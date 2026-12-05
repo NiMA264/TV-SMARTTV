@@ -1,0 +1,29 @@
+﻿== Waechterausdruck gegen alle vorhandenen Zielsysteme
+/opt/tvsmart/bau/target treffer=2 andere=0
+/opt/tvsmart/bau-aarch64/target treffer=2 andere=0
+/opt/tvsmart/bau-0.9-aarch64/target treffer=2 andere=0
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target treffer=2 andere=0
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3/target treffer=2 andere=0
+== Grenzfall: laengste X-Folge in Dateien ohne aserver/libatopology (Abstand zur Schwelle 32)
+      8 6
+      1 12
+      2 70
+  /bin/busybox max=6
+  /lib/libc.so max=6
+  /usr/lib/libavutil.so.58.29.100 max=6
+  /usr/share/tvs/medien/film-mpeg4-aac.mp4 max=12
+== Nutzung von aserver / shm-Plugin / libatopology im Zielsystem
+-- /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/share/alsa/alsa.conf:275:pcm.shm {
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/share/alsa/alsa.conf:283:	type shm
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/share/alsa/alsa.conf:397:ctl.shm {
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/share/alsa/alsa.conf:405:	type shm
+libasound-Verwender: /usr/bin/tvs-oberflaeche /usr/bin/aserver /usr/lib/libatopology.so.2.0.0 /usr/lib/libasound.so.2.0.0 /usr/lib/libavdevice.so.60.3.100 
+libatopology-Verwender: 
+-- /opt/tvsmart/vollbau-0.9-s3/s3-arm-a3/target
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3/target/usr/share/alsa/alsa.conf:275:pcm.shm {
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3/target/usr/share/alsa/alsa.conf:283:	type shm
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3/target/usr/share/alsa/alsa.conf:397:ctl.shm {
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3/target/usr/share/alsa/alsa.conf:405:	type shm
+libasound-Verwender: /usr/bin/tvs-oberflaeche /usr/bin/aserver /usr/lib/libatopology.so.2.0.0 /usr/lib/libasound.so.2.0.0 /usr/lib/libavdevice.so.60.3.100 
+libatopology-Verwender: 

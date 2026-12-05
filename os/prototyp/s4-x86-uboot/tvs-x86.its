@@ -1,0 +1,56 @@
+/dts-v1/;
+/* S4-Prototyp: FIT-Abbild fuer qemu-x86_64 nach doc/usage/fit/x86-fit-boot.rst von U-Boot. Gleiche Konfiguration
+ * "tvs" und gleicher Schluessel "tvs-start" wie qemu-aarch64 (tvs.its); statt Devicetree enthaelt es das
+ * setup.bin des Kernels (x86 nutzt ACPI). Signiert werden Kernel, setup und die Eigenschaften der Konfiguration. */
+/ {
+	description = "TV-SMARTTV qemu-x86_64 (S4-Prototyp)";
+	#address-cells = <1>;
+
+	images {
+		/* Geschuetzter Teil des bzImage (arch/x86/boot/vmlinux.bin, entpackt sich selbst) an 0x100000 nach dem
+		 * Linux-Bootprotokoll; U-Boot springt bei 64-Bit-Kerneln (XLF_KERNEL_64) auf entry + 0x200 (startup_64).
+		 * Befund s4-proto-01: der flache vmlinux passt dazu nicht (Neustart direkt nach "Starting kernel"). */
+		kernel {
+			description = "Linux (geschuetzter Teil des bzImage)";
+			data = /incbin/("@KERNEL@");
+			type = "kernel";
+			arch = "x86_64";
+			os = "linux";
+			compression = "none";
+			load = <0x00100000>;
+			entry = <0x00100000>;
+			hash-1 {
+				algo = "sha256";
+			};
+		};
+		setup {
+			description = "Linux setup.bin";
+			data = /incbin/("@SETUP@");
+			type = "x86_setup";
+			arch = "x86_64";
+			os = "linux";
+			compression = "none";
+			load = <0x00090000>;
+			entry = <0x00090000>;
+			hash-1 {
+				algo = "sha256";
+			};
+		};
+	};
+
+	configurations {
+		default = "tvs";
+		tvs {
+			description = "TV-SMARTTV";
+			kernel = "kernel";
+			setup = "setup";
+			tvs,folge = "1";
+			tvs,rolle = "@ROLLE@";
+			signature-1 {
+				algo = "sha256,rsa3072";
+				key-name-hint = "tvs-start";
+				sign-images = "kernel", "setup";
+			};
+		};
+	};
+};

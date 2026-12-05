@@ -1,0 +1,36 @@
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 37834464 ns
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda2","ziel":"/daten","bestaendig":true}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"kernel-direkt","update":"keins","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":4923,"rss_kb":4844,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":54,"p95_ms":63,"rss_kb":4844,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":63,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":5723,"rss_kb":4844,"mem_total_kb":499880,"mem_avail_kb":464644,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":115,"bilder":9,"flaeche_kpx":34843,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":78,"stufe":3,"bild_ms":39,"eingang_ms":875,"verarbeitung_ms":39,"gesamt_ms":953,"flaeche_px":9305821}
+TVS:mess {"uptime_ms":14254,"rss_kb":4848,"mem_total_kb":499880,"mem_avail_kb":464644,"last1":0.07,"stufe":3,"taste_p95_ms":78,"bild_p95_ms":115,"bilder":1,"flaeche_kpx":9305,"ansicht":"start","gast_cpu_prozent":0.9}

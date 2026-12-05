@@ -1,0 +1,23 @@
+TVS:senderliste {"ereignis":"geladen","ok":0,"sender":0,"empfang":"","tuner":"","systeme":0}
+TVS:ansicht {"name":"start","elemente":8,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":8,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":861831,"rss_kb":0,"mem_total_kb":16338816,"mem_avail_kb":15713744,"last1":0.16,"stufe":1,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+PRUEF:ok senderliste "ereignis":"geladen"
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":436128}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Fernsehen"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":436128}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:fernsehen {"bereit":0,"grund":"Geraet ohne nutzbaren Tuner"}
+TVS:ansicht {"name":"fernsehen","elemente":0,"sprache":"de","schrift":"normal","stufe":1}
+TVS:latenz {"ms":13,"stufe":1,"bild_ms":3,"eingang_ms":-1,"verarbeitung_ms":10,"gesamt_ms":-1,"flaeche_px":9604231}
+PRUEF:ok fernsehen "bereit":0,"grund":"Geraet ohne nutzbaren Tuner"
+PRUEF:ok ansicht "name":"fernsehen","elemente":0
+PRUEF:bild 17-ohne-tuner ok
+PRUEF:ende bestanden

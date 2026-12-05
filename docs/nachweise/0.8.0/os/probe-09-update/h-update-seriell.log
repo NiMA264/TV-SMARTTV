@@ -1,0 +1,197 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest=
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+Linux version 6.18.7 (buildroot@buildroot) (x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0, GNU ld (GNU Binutils) 2.44) #1 SMP PREEMPT_DYNAMIC Mon Nov 23 00:00:00 UTC 2026
+Kernel command line: BOOT_IMAGE=(hd0,msdos2)/boot/bzImage root=/dev/vda2 ro rootwait init=/sbin/init panic=5 console=ttyS0,115200 loglevel=6 tvs.modus=normal tvs.slot=A
+random: crng init done
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+SCSI subsystem initialized
+virtio_blk virtio1: [vda] 442661 512-byte logical blocks (227 MB/216 MiB)
+virtio_blk virtio2: [vdb] 198656 512-byte logical blocks (102 MB/97.0 MiB)
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":5294,"rss_kb":4848}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":50,"p95_ms":54,"rss_kb":4848,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":54,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":5998,"rss_kb":4848,"mem_total_kb":497072,"mem_avail_kb":457076,"last1":0.00,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":92}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":196,"stufe":3,"bild_ms":54}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:latenz {"ms":137,"stufe":3,"bild_ms":38}
+TVS:taste {"name":"menue","ansicht":"start"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1181928337 wd_nsec: 1181919540
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":201,"stufe":3,"bild_ms":44}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":32}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:latenz {"ms":77,"stufe":3,"bild_ms":35}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Spatial)"}
+TVS:latenz {"ms":119,"stufe":3,"bild_ms":87}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":101,"stufe":3,"bild_ms":34}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-u1"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":234,"stufe":3,"bild_ms":79}
+TVS:taste {"name":"ok","ansicht":"aktualisierung"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:latenz {"ms":130,"stufe":3,"bild_ms":23}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:latenz {"ms":50,"stufe":3,"bild_ms":13}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:update_start {"gestartet":1}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-u1"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":252,"stufe":3,"bild_ms":81}
+TVS:update_phase {"phase":"pruefen","fortschritt":0,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:update_phase {"phase":"schreiben","fortschritt":8,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:mess {"uptime_ms":14723,"rss_kb":4920,"mem_total_kb":497072,"mem_avail_kb":433964,"last1":0.15,"stufe":3,"taste_p95_ms":252,"bild_p95_ms":81}
+TVS:update_phase {"phase":"kontrolle","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:update_phase {"phase":"fertig","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:herunterfahren {"art":"neustart"}
+TVS:beendet {"uptime_ms":23275}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 163)
+OK
+Stopping network: OK
+Stopping klogd: stopped /sbin/klogd (pid 59)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 55)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+reboot: machine restart
+[H[J[1;1HTVS-GRUB ziel=B probe=B rest=2
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+Linux version 6.18.7 (buildroot@buildroot) (x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0, GNU ld (GNU Binutils) 2.44) #1 SMP PREEMPT_DYNAMIC Mon Nov 23 00:00:00 UTC 2026
+Kernel command line: BOOT_IMAGE=(hd0,msdos3)/boot/bzImage root=/dev/vda3 ro rootwait init=/sbin/init panic=5 console=ttyS0,115200 loglevel=6 tvs.modus=normal tvs.slot=B
+random: crng init done
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+SCSI subsystem initialized
+virtio_blk virtio1: [vda] 442661 512-byte logical blocks (227 MB/216 MiB)
+virtio_blk virtio2: [vdb] 198656 512-byte logical blocks (102 MB/97.0 MiB)
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"2","version":"0.8.0-u1"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"2","warte_s":90}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":54,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":5184,"rss_kb":4864,"mem_total_kb":497072,"mem_avail_kb":457520,"last1":0.00,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1117973479 wd_nsec: 1117973820
+TVS:bereit {"uptime_ms":5422,"rss_kb":4896}
+TVS:update {"ereignis":"bestaetigt","slot":"B","version":"0.8.0-u1"}
+TVS:mess {"uptime_ms":14697,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":457076,"last1":0.00,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":24706,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":461724,"last1":0.15,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":34713,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462420,"last1":0.28,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":44721,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462428,"last1":0.39,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":54729,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462428,"last1":0.33,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":64729,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462428,"last1":0.28,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":74737,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462428,"last1":0.24,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":84741,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462440,"last1":0.20,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":94741,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462444,"last1":0.32,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":104745,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462444,"last1":0.27,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":114753,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462444,"last1":0.23,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":124761,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462460,"last1":0.20,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":134769,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462468,"last1":0.32,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":144769,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462468,"last1":0.27,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":154777,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462468,"last1":0.23,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":164785,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462484,"last1":0.35,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":174785,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462484,"last1":0.45,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":184793,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462484,"last1":0.38,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":194802,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462484,"last1":0.32,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":204811,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462496,"last1":0.42,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":214820,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462496,"last1":0.36,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":224829,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462496,"last1":0.30,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":234839,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462504,"last1":0.26,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":244847,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462508,"last1":0.22,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":254849,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462508,"last1":0.18,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":264853,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462508,"last1":0.23,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":274862,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462516,"last1":0.19,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":284863,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462516,"last1":0.32,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":294872,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462524,"last1":0.27,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":304880,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462528,"last1":0.38,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":314881,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462528,"last1":0.35,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":324890,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462528,"last1":0.30,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":334899,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462540,"last1":0.25,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":344907,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462544,"last1":0.37,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":354916,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462544,"last1":0.46,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}
+TVS:mess {"uptime_ms":364925,"rss_kb":4896,"mem_total_kb":497072,"mem_avail_kb":462556,"last1":0.39,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":154}

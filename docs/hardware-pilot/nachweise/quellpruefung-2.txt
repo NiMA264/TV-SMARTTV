@@ -1,0 +1,406 @@
+=== vdec Plattformen und Formate
+18:		.pixfmt = V4L2_PIX_FMT_H264,
+26:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+30:		.pixfmt = V4L2_PIX_FMT_MPEG1,
+38:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+41:		.pixfmt = V4L2_PIX_FMT_MPEG2,
+49:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+56:		.pixfmt = V4L2_PIX_FMT_VP9,
+64:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+68:		.pixfmt = V4L2_PIX_FMT_H264,
+76:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+80:		.pixfmt = V4L2_PIX_FMT_MPEG1,
+88:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+91:		.pixfmt = V4L2_PIX_FMT_MPEG2,
+99:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+106:		.pixfmt = V4L2_PIX_FMT_H264,
+114:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+118:		.pixfmt = V4L2_PIX_FMT_MPEG1,
+126:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+129:		.pixfmt = V4L2_PIX_FMT_MPEG2,
+137:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+144:		.pixfmt = V4L2_PIX_FMT_VP9,
+152:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+156:		.pixfmt = V4L2_PIX_FMT_H264,
+164:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+168:		.pixfmt = V4L2_PIX_FMT_MPEG1,
+176:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+179:		.pixfmt = V4L2_PIX_FMT_MPEG2,
+187:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+194:		.pixfmt = V4L2_PIX_FMT_VP9,
+202:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+206:		.pixfmt = V4L2_PIX_FMT_H264,
+214:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+218:		.pixfmt = V4L2_PIX_FMT_MPEG1,
+226:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+229:		.pixfmt = V4L2_PIX_FMT_MPEG2,
+237:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+244:		.pixfmt = V4L2_PIX_FMT_VP9,
+252:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+256:		.pixfmt = V4L2_PIX_FMT_H264,
+264:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, 0 },
+268:		.pixfmt = V4L2_PIX_FMT_MPEG1,
+276:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+279:		.pixfmt = V4L2_PIX_FMT_MPEG2,
+287:		.pixfmts_cap = { V4L2_PIX_FMT_NV12M, V4L2_PIX_FMT_YUV420M, 0 },
+292:const struct vdec_platform vdec_platform_gxbb = {
+295:	.revision = VDEC_REVISION_GXBB,
+298:const struct vdec_platform vdec_platform_gxl = {
+301:	.revision = VDEC_REVISION_GXL,
+304:const struct vdec_platform vdec_platform_gxlx = {
+307:	.revision = VDEC_REVISION_GXLX,
+310:const struct vdec_platform vdec_platform_gxm = {
+313:	.revision = VDEC_REVISION_GXM,
+316:const struct vdec_platform vdec_platform_g12a = {
+319:	.revision = VDEC_REVISION_G12A,
+322:const struct vdec_platform vdec_platform_sm1 = {
+325:	.revision = VDEC_REVISION_SM1,
+=== vdec TODO
+This driver is in staging until the V4L2 documentation about stateful video
+decoders is finalized, as well as the corresponding compliance tests.
+
+It is at the moment not guaranteed to work properly with a userspace
+stack that follows the latest version of the specification, especially
+with compression standards like MPEG1/2 where the driver does not support
+dynamic resolution switching, including the first one used to determine coded
+resolution.
+=== hantro rk3588
+722:	{ .compatible = "rockchip,rk3588-vepu121", .data = &rk3568_vepu_variant, },
+723:	{ .compatible = "rockchip,rk3588-av1-vpu", .data = &rk3588_vpu981_variant, },
+=== rkvdec compatibles
+1113:	{ .compatible = "rockchip,rk3399-vdec" },
+=== IR / CEC in DTS
+-- linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-gx-libretech-pc.dtsi
+247:	status = "okay";
+251:	status = "okay";
+254:&cec_AO {
+258:	status = "okay";
+273:	status = "okay";
+313:&hdmi_tx {
+317:	status = "okay";
+320:&hdmi_tx_tmds_port {
+326:&ir {
+329:	status = "okay";
+335:	status = "okay";
+348:	status = "okay";
+354:	status = "okay";
+360:	status = "okay";
+365:	status = "okay";
+369:&sd_emmc_b {
+388:	status = "okay";
+408:	status = "okay";
+411:&spifc {
+414:	status = "okay";
+-- linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-gxl-s905x-libretech-cc.dts
+195:	status = "okay";
+199:	status = "okay";
+202:&cec_AO {
+203:	status = "okay";
+216:	status = "okay";
+224:&ir {
+225:	status = "okay";
+230:&hdmi_tx {
+231:	status = "okay";
+237:&hdmi_tx_tmds_port {
+301:	status = "okay";
+306:&sd_emmc_b {
+307:	status = "okay";
+325:	status = "okay";
+343:	status = "okay";
+349:	status = "okay";
+-- linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-khadas-vim3.dtsi
+255:	status = "okay";
+259:	status = "okay";
+262:&cec_AO {
+269:&cecb_AO {
+272:	status = "okay";
+308:	status = "okay";
+315:	status = "okay";
+319:	status = "okay";
+323:	status = "okay";
+326:&hdmi_tx {
+327:	status = "okay";
+333:&hdmi_tx_tmds_port {
+340:	status = "okay";
+365:&ir {
+366:	status = "okay";
+369:	linux,rc-map-name = "rc-khadas";
+377:	status = "okay";
+383:	status = "okay";
+389:	status = "okay";
+418:&sd_emmc_b {
+-- linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-sm1-odroid-c4.dts
+56:&ir {
+57:	linux,rc-map-name = "rc-odroid";
+-- linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-sm1-odroid.dtsi
+228:	status = "okay";
+231:&cec_AO {
+238:&cecb_AO {
+241:	status = "okay";
+246:	status = "okay";
+292:	status = "okay";
+299:	status = "okay";
+303:	status = "okay";
+307:	status = "okay";
+369:&hdmi_tx {
+370:	status = "okay";
+376:&hdmi_tx_tmds_port {
+382:&ir {
+383:	status = "okay";
+391:	status = "okay";
+395:	status = "okay";
+399:&sd_emmc_b {
+400:	status = "okay";
+421:	status = "okay";
+439:	status = "okay";
+-- linux-6.18.7/arch/arm64/boot/dts/broadcom/bcm2712-rpi-5-b.dts
+36:	status = "okay";
+63:	status = "okay";
+67:	status = "okay";
+=== U-Boot rpi_arm64 (bcm2712?)
+7:CONFIG_DEFAULT_DEVICE_TREE="bcm2711-rpi-4-b"
+=== U-Boot Doku
+-- u-boot-2026.01/doc/board/amlogic/khadas-vim3.rst
+.. SPDX-License-Identifier: GPL-2.0+
+
+U-Boot for Khadas VIM3 (A311D)
+==============================
+
+Khadas VIM3 is a Single Board Computer manufactured by Shenzhen Wesion Technology Co. Ltd
+with the following specifications:
+
+ - Amlogic A311D Arm Cortex-A53 dual-core + Cortex-A73 quad-core SoC
+ - 4GB LPDDR4 SDRAM
+ - Gigabit Ethernet
+ - HDMI 2.1 display
+ - 40-pin GPIO header
+ - 1 x USB 3.0 Host, 1 x USB 2.0 Host
+ - eMMC, microSD
+ - M.2
+ - Infrared receiver
+
+Schematics are available on the manufacturer website.
+
+PCIe Setup
+----------
+
+The on-board MCU can mux the PCIe/USB3.0 shared differential lines using a FUSB340TMX USB
+3.1 SuperSpeed Data Switch between a USB3.0 Type-A connector and an M.2 Key M slot. The
+PHY driving these differential lines is shared between the USB3.0 controller and the PCIe
+Controller, thus only a single controller can use it.
+
+To setup for PCIe run the following commands from U-Boot then power-cycle the board:
+
+.. code-block:: none
+
+    i2c dev i2c@5000
+    i2c mw 0x18 0x33 1
+
+To revert to USB3.0 run the following commands from U-Boot then power-cycle the board:
+
+.. code-block:: none
+
+    i2c dev i2c@5000
+    i2c mw 0x18 0x33 0
+
+U-Boot Compilation
+------------------
+
+.. code-block:: bash
+
+    $ export CROSS_COMPILE=aarch64-none-elf-
+    $ make khadas-vim3_defconfig
+    $ make
+
+U-Boot Signing with Pre-Built FIP repo
+--------------------------------------
+
+.. code-block:: bash
+
+    $ git clone https://github.com/LibreELEC/amlogic-boot-fip --depth=1
+    $ cd amlogic-boot-fip
+    $ mkdir my-output-dir
+    $ ./build-fip.sh khadas-vim3 /path/to/u-boot/u-boot.bin my-output-dir
+-- u-boot-2026.01/doc/board/amlogic/libretech-cc.rst
+.. SPDX-License-Identifier: GPL-2.0+
+
+U-Boot for LibreTech CC 'LePotato' (S905X)
+==========================================
+
+LibreTech CC is a Single Board Computer manufactured by Libre Computer Technology with
+the following specifications:
+
+v1:
+
+ - Amlogic S905X ARM Cortex-A53 quad-core SoC @ 1.5GHz
+ - ARM Mali 450 GPU
+ - 2GB DDR3 SDRAM
+ - 10/100 Ethernet
+ - HDMI 2.0 4K/60Hz display
+ - 40-pin GPIO header
+ - 4 x USB 2.0 Host
+ - eMMC, microSD
+ - Infrared receiver
+ - Jack for CVBS and Audio
+
+v2:
+
+ - Added SPI NOR
+ - Removed Jack
+
+Schematics are available on the manufacturer website.
+
+U-Boot Compilation
+------------------
+
+.. code-block:: bash
+
+    $ export CROSS_COMPILE=aarch64-none-elf-
+    $ make libretech-cc_defconfig
+    $ make
+
+Use libretech-cc_v2_defconfig for v2.
+
+U-Boot Signing with Pre-Built FIP repo
+--------------------------------------
+
+.. code-block:: bash
+
+    $ git clone https://github.com/LibreELEC/amlogic-boot-fip --depth=1
+    $ cd amlogic-boot-fip
+    $ mkdir my-output-dir
+    $ ./build-fip.sh lepotato /path/to/u-boot/u-boot.bin my-output-dir
+
+U-Boot Manual Signing
+---------------------
+
+Amlogic does not provide sources for the firmware and tools needed to create a bootloader
+image so it is necessary to obtain binaries from sources published by the board vendor:
+
+.. code-block:: bash
+
+    $ wget https://releases.linaro.org/archive/13.11/components/toolchain/binaries/gcc-linaro-aarch64-none-elf-4.8-2013.11_linux.tar.xz
+    $ wget https://releases.linaro.org/archive/13.11/components/toolchain/binaries/gcc-linaro-arm-none-eabi-4.8-2013.11_linux.tar.xz
+    $ tar xvfJ gcc-linaro-aarch64-none-elf-4.8-2013.11_linux.tar.xz
+-- u-boot-2026.01/doc/board/amlogic/odroid-c4.rst
+.. SPDX-License-Identifier: GPL-2.0+
+
+U-Boot for ODROID-C4 (S905X3)
+=============================
+
+ODROID-C4 is a Single Board Computer manufactured by Hardkernel with the following
+specifications:
+
+ - Amlogic S905X3 Arm Cortex-A55 quad-core SoC
+ - 4GB DDR4 SDRAM
+ - Gigabit Ethernet
+ - HDMI 2.1 display
+ - 40-pin GPIO header
+ - 4x USB 3.0 Host
+ - 1x USB 2.0 Host/OTG (micro)
+ - eMMC, microSD
+ - UART serial
+ - Infrared receiver
+
+Schematics are available on the manufacturer website.
+
+U-Boot Compilation
+------------------
+
+.. code-block:: bash
+
+    $ export CROSS_COMPILE=aarch64-none-elf-
+    $ make odroid-c4_defconfig
+    $ make
+
+U-Boot Signing with Pre-Built FIP repo
+--------------------------------------
+
+.. code-block:: bash
+
+    $ git clone https://github.com/LibreELEC/amlogic-boot-fip --depth=1
+    $ cd amlogic-boot-fip
+    $ mkdir my-output-dir
+    $ ./build-fip.sh odroid-c4 /path/to/u-boot/u-boot.bin my-output-dir
+
+U-Boot Manual Signing
+---------------------
+
+Amlogic does not provide sources for the firmware and tools needed to create a bootloader
+image so it is necessary to obtain binaries from sources published by the board vendor:
+
+.. code-block:: bash
+
+    $ wget https://releases.linaro.org/archive/13.11/components/toolchain/binaries/gcc-linaro-aarch64-none-elf-4.8-2013.11_linux.tar.xz
+    $ wget https://releases.linaro.org/archive/13.11/components/toolchain/binaries/gcc-linaro-arm-none-eabi-4.8-2013.11_linux.tar.xz
+    $ tar xvfJ gcc-linaro-aarch64-none-elf-4.8-2013.11_linux.tar.xz
+    $ tar xvfJ gcc-linaro-arm-none-eabi-4.8-2013.11_linux.tar.xz
+    $ export PATH=$PWD/gcc-linaro-aarch64-none-elf-4.8-2013.11_linux/bin:$PWD/gcc-linaro-arm-none-eabi-4.8-2013.11_linux/bin:$PATH
+
+    $ DIR=odroid-c4
+    $ git clone --depth 1 \
+       https://github.com/hardkernel/u-boot.git -b odroidg12-v2015.01 \
+       $DIR
+
+    $ cd odroid-c4
+-- u-boot-2026.01/doc/board/amlogic/pre-generated-fip.rst
+.. SPDX-License-Identifier: GPL-2.0+
+
+Pre-Generated FIP File Repo
+===========================
+
+Pre-built Flattened Image Package (FIP) sources and Amlogic signing binaries for many
+commercially available boards and some Android STB devices are collected for use with
+distro build-systems here: https://github.com/LibreELEC/amlogic-boot-fip
+
+Using the pre-built FIP sources to sign U-Boot is simple, e.g. for LePotato:
+
+.. code-block:: bash
+
+    $ git clone https://github.com/LibreELEC/amlogic-boot-fip --depth=1
+    $ cd amlogic-boot-fip
+    $ mkdir my-output-dir
+    $ ./build-fip.sh lepotato /path/to/u-boot/u-boot.bin my-output-dir
+
+Then write U-Boot to SD or eMMC with:
+
+.. code-block:: bash
+
+    $ DEV=/dev/boot_device
+    $ dd if=fip/u-boot.bin.sd.bin of=$DEV conv=fsync,notrunc bs=512 skip=1 seek=1
+    $ dd if=fip/u-boot.bin.sd.bin of=$DEV conv=fsync,notrunc bs=1 count=440
+
+Files Included
+--------------
+
+Amlogic ARMv8 SoCs use a vendor modified variant of the ARM Trusted Firmware-A boot
+architecture. See documentation here: https://www.trustedfirmware.org/projects/tf-a/
+
+Trusted Firmware-A uses the following boot elements (simplified):
+
+- BL1: First boot step implemented in ROM on Amlogic SoCs
+
+- BL2: Second boot step used to initialize the SoC main clocks & DDR interface. BL21
+  and ACS board-specific binaries must be "inserted" into the BL2 binary before signing
+  and packaging in order to be flashed on the platform
+
+- BL30: Amlogic Secure Co-Processor (SCP) firmware used to handle all system management
+  operations (DVFS, suspend/resume, ..)
+
+- BL301: Amlogic Secure Co-Processor (SCP) board-specific firmware "plug-in" to handle
+  custom DVFS & suspend-resume parameters
+
+- BL31: Initializes the interrupt controller and the system management interface (PSCI)
+
+- BL32 (Optional): Is the Trusted Environment Execution (TEE) Operating System used to
+  run secure Trusted Apps, e.g. OP-TEE
+
+- BL33: Is the last non-secure step, usually U-Boot which loads Linux
+
+Amlogic sources provide the following binaries:
+
+- bl2.bin
+- bl30.bin
+- bl30.bin
+- bl31.img
+- bl32.bin

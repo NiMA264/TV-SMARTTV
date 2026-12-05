@@ -1,0 +1,63 @@
+﻿=== Bau x86-a 2026-11-27T07:07:59
+Rahmen 115 GB, Reserve 2 GB; vhdx 66.46 GB, frei 299.4 GB
+Bau läuft, eigene Prozessgruppe 255
+ende 2026-11-27T06:47:24Z dauer_s=2364
+c73ce1d7a8eeaaca30c63fbd6686899a50b1587cf63e1bffd567b11213ec4486  disk.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  bzImage
+d505681b20d7fb876bcd405e48222682cf3c4c3e745108370917fe4233b875b7  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  steuerung.ext4
+bauordner_kb 11892904
+
+Bau x86-a: Exitcode 0; vhdx 66.46 -> 78.74 GB, Spitze 78.74 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\vollbau-0.8\x86-a-speicher.json
+=== Bau x86-a Exitcode 0 2026-11-27T07:48:09
+=== Bau x86-b 2026-11-27T07:48:09
+Rahmen 115 GB, Reserve 2 GB; vhdx 78.74 GB, frei 287.1 GB
+Bau läuft, eigene Prozessgruppe 526834
+ende 2026-11-27T07:27:49Z dauer_s=2379
+29037743a65d0224627a157b45d591c7a8097cc6d0f7493006f49ce2f6a8de4c  disk.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  bzImage
+4460097db01bd034480405ea5bd6d9a2aa8249f76f58f99c595936372171c63c  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  steuerung.ext4
+bauordner_kb 11892932
+
+Bau x86-b: Exitcode 0; vhdx 78.74 -> 91.12 GB, Spitze 91.12 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\vollbau-0.8\x86-b-speicher.json
+=== Bau x86-b Exitcode 0 2026-11-27T08:28:49
+=== Bau arm-a 2026-11-27T08:28:49
+Rahmen 115 GB, Reserve 2 GB; vhdx 91.12 GB, frei 274.7 GB
+Bau läuft, eigene Prozessgruppe 238
+ende 2026-11-27T07:54:12Z dauer_s=1520
+5cabd4e5599b52689e5c04a0eef6cdd7e0c4d48ecbccfb17886a8faef1d7433f  disk.img
+e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070  Image
+5be5afc73ee4b0ec0a90ecb2e14bfef9d833f75128ffa616004b72b5798bb9ed  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  steuerung.roh
+94c84a8c72fccccf690e3eaff488344e2651c70771706023c6e28170ba31830d  u-boot.bin
+b9a8980bcc6a4c319ef8e0157a1aaea7d8185a511b820657d48b04067108926a  tvs-start-schluessel.dtb
+bauordner_kb 5970276
+
+Bau arm-a: Exitcode 0; vhdx 91.12 -> 97.23 GB, Spitze 97.23 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\vollbau-0.8\arm-a-speicher.json
+=== Bau arm-a Exitcode 0 2026-11-27T08:54:55
+=== Bau arm-b 2026-11-27T08:54:55
+Rahmen 115 GB, Reserve 2 GB; vhdx 97.30 GB, frei 268.5 GB
+Bau läuft, eigene Prozessgruppe 249
+ende 2026-11-27T08:20:35Z dauer_s=1532
+07b27d3365054ac6b1dc96ff96c01a940eaa1cedb1c029752beb1a1c34425149  disk.img
+e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070  Image
+63c0fde7dc5007261cd4b05e7aadd258f5418aadbf1486bc5b70ccffaa7660c9  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  steuerung.roh
+94c84a8c72fccccf690e3eaff488344e2651c70771706023c6e28170ba31830d  u-boot.bin
+b9a8980bcc6a4c319ef8e0157a1aaea7d8185a511b820657d48b04067108926a  tvs-start-schluessel.dtb
+bauordner_kb 5970256
+
+Bau arm-b: Exitcode 0; vhdx 97.30 -> 103.47 GB, Spitze 103.47 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\vollbau-0.8\arm-b-speicher.json
+=== Bau arm-b Exitcode 0 2026-11-27T09:21:20
+=== Vergleich x86-a gegen x86-b 2026-11-27T09:21:20
+=== Vergleich Exitcode 1
+=== Vergleich arm-a gegen arm-b 2026-11-27T09:21:29
+=== Vergleich Exitcode 1
+=== Zusatz x86-a gegen /opt/tvsmart/bau Exitcode 1
+=== Zusatz arm-a gegen /opt/tvsmart/bau-aarch64 Exitcode 1
+=== fertig 2026-11-27T09:21:41

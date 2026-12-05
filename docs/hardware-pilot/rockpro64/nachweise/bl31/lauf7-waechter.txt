@@ -1,0 +1,45 @@
+﻿	 \
+	/opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-qemu/rootfs-overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-arm64-gemeinsam/rootfs-overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-rockpro64/rootfs-overlay
+[7m>>>   Copying overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-qemu/rootfs-overlay[27m
+[7m>>>   Copying overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay[27m
+[7m>>>   Copying overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-arm64-gemeinsam/rootfs-overlay[27m
+[7m>>>   Copying overlay /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-rockpro64/rootfs-overlay[27m
+[7m>>>   Executing post-build script /opt/tvsmart/quelle-0.9.1-ea1d09a/os/br2-external/board/tvsmart-rockpro64/post-build.sh[27m
+Ueberschriebener Pfadrest (X-Folge, Laenge haengt vom Bauordner ab) im Zielsystem:
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gresource
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gsettings
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gdbus
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gst-transcoder-1.0
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gi-compile-repository
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gio
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/pcre2test
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gapplication
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gio-querymodules
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gi-decompile-typelib
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/pcre2grep
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/bin/gi-inspect-typelib
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/libgio-2.0.so.0.8600.5
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/libpcre2-posix.so.3.0.7
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/libgirepository-2.0.so.0.8600.5
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/libgstpbutils-1.0.so.0.2413.0
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/libgstnet-1.0.so.0.2413.0
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstvideoparsersbad.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstplayback.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstaudioconvert.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstapp.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstcodectimestamper.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstnvcodec.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstvolume.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstbasedebug.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstv4l2codecs.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgsttypefindfunctions.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstpbtypes.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstcoreelements.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstvideoconvertscale.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstaudioresample.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/gstreamer-1.0/libgstdsd.so
+/opt/tvsmart/bau-0.9.1-rp64-l7/target/usr/lib/libgstsdp-1.0.so.0.2413.0
+make[1]: *** [Makefile:788: target-finalize] Error 1
+make: *** [Makefile:23: _all] Error 2
+
+[exited with code 1]

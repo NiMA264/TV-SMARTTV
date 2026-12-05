@@ -1,0 +1,39 @@
+﻿F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel DESKTOP-3EVSC5K\Marko:(OI)(CI)(F)
+                                                   VORDEFINIERT\Administratoren:(F)
+                                                   VORDEFINIERT\Administratoren:(OI)(CI)(IO)(F)
+                                                   NT-AUTORIT�T\SYSTEM:(F)
+                                                   NT-AUTORIT�T\SYSTEM:(OI)(CI)(IO)(F)
+
+F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel\a DESKTOP-3EVSC5K\Marko:(I)(OI)(CI)(F)
+                                                     VORDEFINIERT\Administratoren:(I)(F)
+                                                     VORDEFINIERT\Administratoren:(I)(OI)(CI)(IO)(F)
+                                                     NT-AUTORIT�T\SYSTEM:(I)(F)
+                                                     NT-AUTORIT�T\SYSTEM:(I)(OI)(CI)(IO)(F)
+
+F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel\eigene-kopie.zip DESKTOP-3EVSC5K\Marko:(I)(F)
+                                                                    VORDEFINIERT\Administratoren:(I)(F)
+                                                                    NT-AUTORIT�T\SYSTEM:(I)(F)
+
+F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel\profil ZERTIFIZIERUNGSSTELLE F�R ANWENDUNGSPAKETE\ALLE ANWENDUNGSPAKETE:(OI)(CI)(RX)
+                                                          DESKTOP-3EVSC5K\Marko:(I)(OI)(CI)(F)
+                                                          VORDEFINIERT\Administratoren:(I)(F)
+                                                          VORDEFINIERT\Administratoren:(I)(OI)(CI)(IO)(F)
+                                                          NT-AUTORIT�T\SYSTEM:(I)(F)
+                                                          NT-AUTORIT�T\SYSTEM:(I)(OI)(CI)(IO)(F)
+
+F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel\a\b DESKTOP-3EVSC5K\Marko:(I)(OI)(CI)(F)
+                                                       VORDEFINIERT\Administratoren:(I)(F)
+                                                       VORDEFINIERT\Administratoren:(I)(OI)(CI)(IO)(F)
+                                                       NT-AUTORIT�T\SYSTEM:(I)(F)
+                                                       NT-AUTORIT�T\SYSTEM:(I)(OI)(CI)(IO)(F)
+
+F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel\a\datei.txt DESKTOP-3EVSC5K\Marko:(I)(F)
+                                                               VORDEFINIERT\Administratoren:(I)(F)
+                                                               NT-AUTORIT�T\SYSTEM:(I)(F)
+
+F:\Projekte\TV-SMARTTV\sicherung\rechte-probe\ziel\a\b\tief.txt DESKTOP-3EVSC5K\Marko:(I)(F)
+                                                                VORDEFINIERT\Administratoren:(I)(F)
+                                                                NT-AUTORIT�T\SYSTEM:(I)(F)
+
+7 Dateien erfolgreich verarbeitet, bei 0 Dateien ist ein Verarbeitungsfehler aufgetreten.
+

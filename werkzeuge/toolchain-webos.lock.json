@@ -1,0 +1,46 @@
+{
+  "simulator": {
+    "lizenz": "LG Software Development Kit License Agreement",
+    "lizenztext": "https://webostv.developer.lge.com/develop/tools/simulator-installation",
+    "pakete": [
+      {
+        "id": "sim-6.0",
+        "version": "6.0",
+        "datei": "webOS_TV_6.0_Simulator_1.4.1_win.zip",
+        "fileId": "RF00021083",
+        "bytes": 57971787,
+        "sha256": "6ffe1b25b7b079103057265e5d94b4960afbeec79a91bbab78f107bdfebf38a8"
+      },
+      {
+        "id": "sim-26",
+        "version": "26",
+        "datei": "webOS_TV_26_Simulator_1.5.0_win.zip",
+        "fileId": "RF00021104",
+        "bytes": 124601107,
+        "sha256": "54b92393622f7dc86ee09ac4433fad31dee96e4094cc4856065cfa19a8a01d05"
+      }
+    ]
+  },
+  "cli": {
+    "paket": "@webos-tools/cli",
+    "version": "3.2.6",
+    "integrity": "sha512-VkCV8oBycgd0UTT3n8xOCUKjzIFaJM5MzJWr9BqmHfplUemtMsTBx+1GNOyxio6Ky1mj/iyqAUx4VcUy2nQu3Q=="
+  },
+  "testfirmware": {
+    "basis": "https://downloads.openwrt.org/releases/23.05.5/targets/ramips/mt7621/",
+    "pakete": [
+      {
+        "datei": "openwrt-23.05.5-ramips-mt7621-xiaomi_mi-router-3g-squashfs-rootfs0.bin",
+        "sha256": "a01fd3f096225b747a046775b36d9f8fbc0251bdfadbe8937a88cd5640808b7b"
+      },
+      {
+        "datei": "openwrt-23.05.5-ramips-mt7621-xiaomi_mi-router-3g-squashfs-kernel1.bin",
+        "sha256": "65f973996fe0162a5bd4809efa1a1e79515158cabba3d22d7950eb5815ce01db"
+      },
+      {
+        "datei": "openwrt-23.05.5-ramips-mt7621-d-team_newifi-d2-squashfs-sysupgrade.bin",
+        "sha256": "883aa0cf9c38f89d855f7df5f4d3cf3fac46f14550ef184350caf707f860ee30"
+      }
+    ]
+  }
+}

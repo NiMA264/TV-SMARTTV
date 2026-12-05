@@ -1,0 +1,62 @@
+﻿geraet /dev/sdd
+df: 1081101176832 91865128960 934243692544
+--- tune2fs
+Filesystem state:         clean
+Block count:              268435456
+Free blocks:              241512709
+Mount count:              189
+Last checked:             Mon Nov 23 05:53:40 2026
+--- dmesg ext4/EXT4/I/O-Fehler
+anzahl 0
+--- e2fsck -fn (nur lesend; am eingehaengten System sind Abweichungen bei offenen Inoden moeglich)
+e2fsck Exit 0
+
+Free inodes count wrong (63386201, counted=63386199).
+Fix? no
+
+Feature orphan_present is set but orphan file is clean.
+Clear? no
+
+/dev/sdd: 3722663/67108864 files (0.1% non-contiguous), 26922747/268435456 blocks
+--- Inhalt /opt/tvsmart
+ansicht
+bau
+bau-0.9-aarch64
+bau-aarch64
+buildroot-2026.02.3
+dl
+laeufe
+quelle-0.8.0-530841e
+quelle-0.8.0-8f446bd
+quelle-0.9.0-9c8aa56
+quelle-0.9.0-d932f58
+quelle-0.9.0-fc7f0fc
+quelle-0.9.0-fd806d0
+quellen
+s4-proto
+schluessel
+vollbau-0.8
+vollbau-0.9-s3
+--- Lesetest aktiver Baeume
+bau dateien=763500 gelesen=11026332682
+bau-aarch64 dateien=264451 gelesen=6159281087
+bau-0.9-aarch64 dateien=264500 gelesen=6501175342
+dl dateien=129 gelesen=726687830
+buildroot-2026.02.3 dateien=14911 gelesen=23453089
+--- Fingerabdruck
+babf914f2e6a1179c563d678f37a350d5155c5e93ce1b966614b38dd5a72e5b5
+--- Toolchains
+x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+/tmp/t-x86: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-musl-x86_64.so.1, with debug_info, not stripped
+/tmp/t-arm: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-musl-aarch64.so.1, not stripped
+--- s3-Bauten
+s3-arm-a3
+s3-arm-b3
+s3-x86-a
+s3-x86-b
+s3-arm-a3 bilder_exit 0 (/opt/tvsmart/quelle-0.9.0-fd806d0/docs/nachweise/0.9.0/os/bau-aarch64/s3-arm-a3-20261128T203535Z.sha256)
+s3-arm-b3 bilder_exit 0 (/opt/tvsmart/quelle-0.9.0-fd806d0/docs/nachweise/0.9.0/os/bau-aarch64/s3-arm-b3-20261128T210550Z.sha256)
+s3-x86-a bilder_exit 0 (/opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau/s3-x86-a-20261128T091454Z.sha256)
+s3-x86-b bilder_exit 0 (/opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau/s3-x86-b-20261128T102123Z.sha256)

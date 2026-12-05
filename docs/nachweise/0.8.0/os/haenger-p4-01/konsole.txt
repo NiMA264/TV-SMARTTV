@@ -1,0 +1,21 @@
+﻿Lauf haenger-p4-01, Abbild f5a1f06d029c6de4d99558bc9fedb2c14acd4d52dc2b8a277ce0cc2d1c45cd51, RAM 512 MB
+
+== Teil haenger
+FAIL  H1 Öffnen unter Last, synchron (bisher)  (QEMU beendet (1): qemu-system-x86_64: -fw_cfg name=opt/tvsmart/test,string=last,oeffnen-synchron: warning: short-form boolean option 'oeffnen-synchron' deprecated
+Please use oeffnen-synchron=on instead
+qemu-system-x86_64: -fw_cfg name=opt/tvsmart/test,string=last,oeffnen-synchron: Invalid parameter 'oeffnen-synchron'
+)
+INFO  h2-oeffnen-faden: QEMU-PID in WSL 22568
+PASS  H2 Kaltstart: Oberfläche bereit  (Gast 6084 ms seit Kernelstart, 13638 ms seit QEMU-Start)
+PASS  H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet  (Öffnen 610/655/603/664 ms (Probe 217/40/63/136 ms); Stillstände beim Öffnen keine; größter Stillstand 0 ms)
+INFO  h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h3-io-last: QEMU-PID in WSL 22613
+PASS  H3 Kaltstart: Oberfläche bereit  (Gast 6219 ms seit Kernelstart, 14232 ms seit QEMU-Start)
+PASS  H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert  (kein Stillstand ≥ 1 s)
+INFO  h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h4-stufe-im-spieler: QEMU-PID in WSL 22660
+PASS  H4 Kaltstart: Oberfläche bereit  (Gast 7964 ms seit Kernelstart, 18059 ms seit QEMU-Start)
+PASS  H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter  (Stufe 2 -> 1 bei 4382 ms, danach 8648 ms; Start/Ende-Ereignisse 1; Positionen 2269,4382,6578,8648)
+INFO  h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner
+
+6 PASS, 1 FAIL, 168 s. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\os\haenger-p4-01\protokoll.json

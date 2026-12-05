@@ -1,0 +1,61 @@
+{
+  "lauf": "usb-installer-x86",
+  "abbild": "C:\\Users\\49159\\AppData\\Local\\Temp\\claude\\e06365271641a5e9\\6ec9f8b7-0945-4f26-bb58-88463aeb1f69\\scratchpad\\installer-x86_64.img",
+  "pruefungen": [
+    {
+      "name": "Installer-Medium bootet: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5715 ms seit Kernelstart, 13543 ms seit QEMU-Start"
+    },
+    {
+      "name": "Installationsmenue erscheint direkt im gebooteten System",
+      "ergebnis": "PASS",
+      "detail": "6 Menuepunkte"
+    },
+    {
+      "name": "Fernbedienungsnavigation bewegt den Fokus",
+      "ergebnis": "PASS",
+      "detail": "Fokus erreichte Index 1"
+    },
+    {
+      "name": "Geraeteidentifikation liest Board und Prozessor",
+      "ergebnis": "PASS",
+      "detail": "{\"board\":\"QEMU Standard PC (Q35 + ICH9, 2009)\",\"prozessor\":\"QEMU TCG CPU version 2.5+\",\"modell\":\"qemu-x86_64\"}"
+    },
+    {
+      "name": "Kompatibilitaetsdaten vom Medium geladen",
+      "ergebnis": "PASS",
+      "detail": "{\"datei\":\"/usr/share/tvs/kompatibilitaet.tsv\",\"geladen\":1,\"geraete\":16}"
+    },
+    {
+      "name": "Kompatibilitaetsbewertung laeuft",
+      "ergebnis": "PASS",
+      "detail": "{\"idx\":-1,\"id\":\"\",\"einstufung\":\"unbekannt\",\"entscheidung\":0}"
+    },
+    {
+      "name": "Unbekanntes Geraet: Entscheidung gesperrt (nicht erlaubt)",
+      "ergebnis": "PASS",
+      "detail": "entscheidung=0"
+    },
+    {
+      "name": "Installation auf unbekanntem Geraet bleibt gesperrt",
+      "ergebnis": "PASS",
+      "detail": "{\"entscheidung\":0,\"testumgebung\":0,\"grund\":\"Unbekanntes Gerät: keine nachgewiesene Kompatibilität. Installation gesperrt.\"}"
+    },
+    {
+      "name": "Keine (auch keine simulierte) Installation ausgeloest",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Diagnosebericht wird gespeichert",
+      "ergebnis": "PASS",
+      "detail": "{\"ok\":1,\"datei\":\"diagnose.json\",\"ort\":\"/daten\",\"bytes\":317}"
+    }
+  ],
+  "notizen": [
+    "installer: QEMU-PID in WSL 248",
+    "Installer-Lauf fertig; Gast bereit nach 5715 ms",
+    "installer: beendet über QMP quit; eigener QEMU übrig keiner"
+  ]
+}

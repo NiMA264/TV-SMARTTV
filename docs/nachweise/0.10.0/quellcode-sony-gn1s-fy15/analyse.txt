@@ -1,0 +1,186 @@
+﻿Nur lesende Auswertung der offiziellen Sony-Quellpakete GN1S_Salvia_FY15 (Europa), Download freigegeben am 2026-12-02
+Quelle: https://oss.sony.net/Products/Linux/TV/KDL-32R303C.html (21 Modellnummern, u. a. KDL-32R400C, KDL-40R450C)
+linux-3.0-archive.tar.gz      114563004 Bytes, MD5 b4d557389fa01a15c855cfb407e01028 (stimmt mit Sony-Angabe)
+u-boot-2011.12-archive.tar.gz  77986514 Bytes, MD5 933ab35d9040a36e94d360113da28324 (stimmt mit Sony-Angabe)
+Ablage der Pakete: E:\DevTools\tvsmart-arbeit\quellcode\sony-gn1s-fy15\ ; entpackt (nur Daten) in /opt/tvsmart/quellcode-sony-gn1s-fy15 der Bau-Distribution.
+Nichts uebersetzt oder ausgefuehrt. Ein erster Durchgang (sony-analyse.sh, nicht beigelegt) hatte einen Filterfehler
+(der Arbeitsordnername enthaelt "sony"); massgeblich sind die Durchgaenge 2 und 3.
+
+== Durchgang 2
+== Kernel
+-- MediaTek-Konfigurationen
+mt5369_defconfig mt5396_android_mod_dbg_defconfig mt5396_android_mod_defconfig mt5396_defconfig mt5396_dmverity.cdiff mt5396_extfs.cdiff mt5396_ipv6.cdiff mt5396_mod_dbg_defconfig mt5396_mod_defconfig mt5398_dmverity.cdiff mt5398_emmc.cdiff mt5398_extfs.cdiff mt5398_ipv6.cdiff mt5398_iso.cdiff mt5398_mod_dbg_defconfig mt5398_mod_defconfig mt5398_nfsclient.cdiff mt5398_pq_tool.cdiff mt5398_sdio.cdiff mt5398_sdmmc.cdiff mt5398_smp_mod_dbg_defconfig mt5398_smp_mod_defconfig mt5398_usbconsole.cdiff mt5399_android_smp_mod_dbg_defconfig mt5399_android_smp_mod_defconfig mt5399_dmverity.cdiff mt5399_emmc.cdiff mt5399_extfs.cdiff mt5399_iso.cdiff mt5399_mod_dbg_defconfig mt5399_mod_defconfig mt5399_pq_tool.cdiff mt5399_sdmmc.cdiff mt5399_smp_mod_dbg_defconfig mt5399_smp_mod_defconfig mt5399_star_mac.cdiff mt5399_usbconsole.cdiff mt5880_android_mod_dbg_defconfig mt5880_android_mod_defconfig mt5880_android_smp_mod_dbg_defconfig mt5880_android_smp_mod_defconfig mt5880_dmverity.cdiff mt5880_emmc.cdiff mt5880_extfs.cdiff mt5880_ipv6.cdiff mt5880_iso.cdiff mt5880_mod_dbg_defconfig mt5880_mod_defconfig mt5880_mod_vfy_dbg_defconfig mt5880_mod_vfy_defconfig mt5880_nfsclient.cdiff mt5880_sdio.cdiff mt5880_sdmmc.cdiff mt5880_smp_mod_dbg_defconfig mt5880_smp_mod_defconfig mt5880_smp_mod_vfy_dbg_defconfig mt5880_smp_mod_vfy_defconfig mt5880_star_mac.cdiff mt5880_stram.cdiff mt5880_usb20_buildin.cdiff mt5880_usbconsole.cdiff mt5880_zram.cdiff mt5881_dmverity.cdiff mt5881_extfs.cdiff mt5881_iso.cdiff mt5881_mod_dbg_defconfig mt5881_mod_defconfig mt5881_mod_vfy_dbg_defconfig mt5881_mod_vfy_defconfig mt5881_usb20_buildin.cdiff mt5881_usbconsole.cdiff 
+-- Herstellerverzeichnisse
+./arch/arm/mach-mt53xx
+./arch/arm/mach-mt53xx/include
+./arch/arm/mach-mt53xx/include/mach
+./arch/arm/mach-mt53xx/include/mach/mt5399
+./arch/arm/mach-mt53xx/include/mach/mt5398
+./arch/arm/mach-mt53xx/include/mach/mt5880
+./arch/arm/mach-mt53xx/include/mach/mt5881
+./sound/drivers/mtk
+./include/config/serial/mt53xx
+./include/config/serial/mt53xx/factory
+./include/config/usb/mtk53xx
+./include/config/mt53xx
+./include/config/mt53xx/native
+./include/config/mt53xx/up
+./include/config/mt53xx/use
+./include/config/mt53xx/use/channelb
+-- Ton: Quelltext oder nur Objektdateien?
+alsa_card.c
+alsa_card.o
+alsa_pcm.c
+alsa_pcm.h
+alsa_pcm.o
+Makefile
+modules.builtin
+modules.order
+mtk.c
+snd-mtk.ko
+snd-mtk.mod.c
+snd-mtk.mod.o
+snd-mtk.o
+-- Herstellerteile nur als Objekt ohne gleichnamige .c
+./sound/drivers/mtk/snd-mtk.o
+./drivers/hid/usbhid/usbhid.o
+./drivers/media/video/uvc/uvcvideo.o
+./drivers/media/video/videodev.o
+./drivers/net/star_mac/star_mac.o
+./fs/cifs/cifs.o
+./fs/fuse/fuse.o
+./fs/ntfs/ntfs.o
+-- Hinweise auf Tuner/Demodulator der MediaTek-Plattform
+arch/arm/mach-mt53xx/include/mach/mt5880/x_gpio_hw.h
+arch/arm/mach-mt53xx/include/mach/irqs.h
+drivers/media/common/tuners/mt2060.c
+drivers/media/common/tuners/mt20xx.c
+drivers/media/common/tuners/mt2266.c
+drivers/media/common/tuners/mt2060.h
+drivers/media/common/tuners/mt2131.c
+drivers/media/common/tuners/mt2131.h
+drivers/media/common/tuners/mt2060_priv.h
+drivers/media/common/tuners/mt2266.h
+drivers/media/common/tuners/mt2131_priv.h
+drivers/media/common/tuners/mt20xx.h
+drivers/media/radio/radio-gemtek.c
+drivers/media/dvb/dvb-usb/umt-010.c
+drivers/media/dvb/frontends/mt312.h
+-- Anzeige (Framebuffer/Panel) der Plattform
+-- IR-Fernbedienung der Plattform
+-- Dateien in mach-mt53xx
+cache_operation.c cache_operation.h core.c cpu.c gpio6896.c headsmp.S hotplug.c include Kconfig localtimer.c Makefile Makefile.boot modules.builtin modules.order mtk_pci.c mtk_pcimsi.c mtk_pciproc.c pdwnc_gpio6896.c platsmp.c pm.c pm.h sleep.c sleep_coreoff.c suspend.S swsusp.S timer.c 
+-- Kernel-Konfiguration im Baum (.config)
+CONFIG_ARCH_MT5880=y
+CONFIG_MT53XX_UP_CHECK=y
+CONFIG_MT53XX_NATIVE_GPIO=y
+CONFIG_MT53XX_USE_CHANNELB_DRAM=y
+CONFIG_DM_VERITY=y
+
+== U-Boot (Herstelleraufbau)
+How to build 
+/usr/bin/make -f Makefile.uboot all  2>&1 |tee make.log
+
+How to clean 
+/usr/bin/make -f Makefile.uboot clean 2>&1 |tee make.log
+
+Output folder 
+./out  
+
+Output elf && binary
+./out/u-boot.bin && ./out/u-boot
+-- drv_lib/mt5880
+drv_lib/mt5880:
+drv_cust
+drv_inc
+inc
+nptv
+
+drv_lib/mt5880/drv_cust:
+drvcust_if.c
+drvcust_if.h
+drvcust_init.c
+drvcust_lib.c
+drv_default.h
+drv_def_file.h
+Makefile
+mhl
+modelIndexCustom.h
+modelIndex.h
+mtk
+panel.h
+panel_table.c
+Sony
+-- Konfigurationen
+mt5389.h mt5396.h mt5398.h mt5399.h mt5880 mt5880.h mt5881.h mt5882.h mt5890.h 
+-- mt5880: Start, USB, Pruefungen
+-- Fundstellen im Herstellercode: USB-Update, Signatur, Secure Boot (nur Dateinamen und Anzahl)
+usb.*upgrade|upgrade.*usb: 50 Dateien
+secure_?boot: 4 Dateien
+signature|rsa_verify|verify_sig: 10 Dateien
+sha256|sha1: 4 Dateien
+drv_lib/mt5880/inc/x_ldr_env.h
+drv_lib/mt5880/inc/x_bim.h
+u-boot-2011.12/common/cmd_nand.c
+u-boot-2011.12/common/cmd_mmc.c
+-- Binaerteile in U-Boot
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_COL/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_EU/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_BZ/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_PAA/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_CHD/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_PAD/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_SA/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_DEFAULT/pq.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_DEFAULT/pq2.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_DEFAULT/pq3d.bin
+./drv_lib/mt5880/drv_cust/Sony/QTY_Salvia_US/pq.bin
+./drv_lib/mt5880/drv_cust/mtk/QTY_DEFAULT/pq.bin
+./drv_lib/mt5880/drv_cust/mtk/QTY_DEFAULT/pq2.bin
+./drv_lib/mt5880/drv_cust/mtk/QTY_DEFAULT/pq_lg.bin
+./board/mt5880/drv_lib/drv_cust/Sony/QTY_Salvia_COL/pq.bin
+Anzahl: 0
+== Durchgang 3
+-- Erwaehnung von Secure Boot/Signatur in den Laderkopfdateien (nur Zeilen mit Kennungen)
+drv_lib/mt5880/inc/x_ldr_env.h:120:#if defined(CC_SECURE_BOOT_SCRAMBLE)
+drv_lib/mt5880/inc/x_bim.h:661:#define BIM_IS_SECURE_BOOT ((BIM_READ32(0x664) & (0x1U << 20)) == (0x1U << 20))
+drv_lib/mt5880/inc/x_bim.h:719:EXTERN INT32 BIM_IsSecureBoot(VOID); // check if this is a secure boot IC
+-- nptv (Bildverarbeitung): Dateiarten
+      1 drv_lib/mt5880/nptv/inc/drv/Makefile
+      1 drv_lib/mt5880/nptv/inc/hw/Makefile
+      1 drv_lib/mt5880/nptv/inc/Makefile
+      1 drv_lib/mt5880/nptv/inc/sys/Makefile
+    138 h
+-- Panel-Tabelle: Quelltext vorhanden
+3122 drv_lib/mt5880/drv_cust/panel_table.c
+-- Kernel: star_mac Quelltext
+Makefile
+modules.order
+star.c
+star_dev.c
+star_dev.h
+star_dev.o
+star.h
+star_mac.ko
+star_mac.mod.c
+star_mac.mod.o
+-- Kernel: DVB-Kern und Frontends in der Konfiguration
+CONFIG_INPUT_EVDEV=y
+CONFIG_VIDEO_DEV=m
+CONFIG_FB=y
+-- Kernel: vfy-Variante der Konfiguration (Unterschied zur normalen, nur Namen)
+106,107d105
+< CONFIG_EXT3_FS=y
+< CONFIG_EXT4_FS=y
+118c116
+< CONFIG_FORCE_MAX_ZONEORDER=11
+---
+> CONFIG_FORCE_MAX_ZONEORDER=17
+163d160
+< CONFIG_HIGH_RES_TIMERS=y
+166,169d162
+< CONFIG_INET6_XFRM_MODE_BEET=y
+< CONFIG_INET6_XFRM_MODE_TRANSPORT=y
+< CONFIG_INET6_XFRM_MODE_TUNNEL=y
+< CONFIG_INET_TUNNEL=y
+188,190d180

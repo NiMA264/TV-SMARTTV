@@ -1,0 +1,23 @@
+#!/bin/sh
+# System-Watchdog (tvs-wache): ueberwacht Start und Puls der Oberflaeche und bedient /dev/watchdog.
+# Laeuft nach S07update. In der Wiederherstellung (tvs.wache=0) bleibt der Watchdog aus, damit dort kein
+# automatischer Neustart und damit keine Endlosschleife entstehen kann.
+case "$1" in
+	start)
+		# Nur mit Watchdog im Profil
+		grep -q '^wache.geraet=' /etc/tvs/profil.conf || exit 0
+		if grep -q 'tvs\.wache=0' /proc/cmdline; then
+			echo 'TVS:wache {"ereignis":"aus","grund":"wiederherstellung"}' > /dev/console
+			exit 0
+		fi
+		mkdir -p /run/tvs
+		/usr/sbin/tvs-wache > /dev/console 2>&1 &
+		echo $! > /run/tvs/wache.pid
+		;;
+	stop)
+		# Beim kontrollierten Herunterfahren den Dienst beenden; der Watchdog bleibt bis zum Neustart scharf und
+		# laeuft hoechstens wache.zeit_s nach, falls das Herunterfahren haengt.
+		[ -f /run/tvs/wache.pid ] && kill "$(cat /run/tvs/wache.pid)" 2>/dev/null
+		;;
+	*) echo "Aufruf: $0 {start|stop}"; exit 1 ;;
+esac

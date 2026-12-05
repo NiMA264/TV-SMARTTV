@@ -1,0 +1,124 @@
+{
+  "lauf": "probe-01-start",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "start"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 61,
+  "bestanden": 11,
+  "gescheitert": 1,
+  "pruefungen": [
+    {
+      "name": "A Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6807 ms seit Kernelstart, 14935 ms seit QEMU-Start"
+    },
+    {
+      "name": "A alle neun Schnittstellen bereit, Aktualisierung A/B aktiv",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"grub-bios\",\"update\":\"ab-grub\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A GRUB startet System A ohne Probestart",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Bootsteuerung gelesen: Partition A, Version 0.8.0",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.8.0\"}"
+    },
+    {
+      "name": "A Datenpartition (Partition 4) eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Kernel ohne Panik und ohne Speicherzugriffsfehler",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Fähigkeiten der Grafik-Engine per Probezeichnung bestimmt",
+      "ergebnis": "PASS",
+      "detail": "{\"deckkraft\":1,\"unschaerfe\":1,\"schatten\":1,\"transformation\":1,\"hoechste\":3,\"probe_deckkraft\":\"fe7f7f/7e0000\",\"probe_unschaerfe\":37,\"probe_scharf\":255}"
+    },
+    {
+      "name": "A Darstellungsstufe nach Messung gewählt",
+      "ergebnis": "PASS",
+      "detail": "gewählt 3 (raum), höchste mögliche 3; raum p95 58 ms"
+    },
+    {
+      "name": "A Startbildschirm sichtbar, 1280x720",
+      "ergebnis": "PASS",
+      "detail": "99.9 % Inhalt"
+    },
+    {
+      "name": "B Stufen",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:darstellung"
+    },
+    {
+      "name": "C 20 Tasten schnell hintereinander: keine verloren, Ziel erreicht",
+      "ergebnis": "PASS",
+      "detail": "20 Tasten in 220 ms gesendet, Ziel 0 (erwartet 0)"
+    },
+    {
+      "name": "C kein Absturz der Oberfläche",
+      "ergebnis": "PASS",
+      "detail": ""
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-start: QEMU-PID in WSL 18683",
+      "Stufe 0 flach: Taste bis Bild p95 124 ms (max 124), Bildaufbau p95 3 ms, RSS 4876 kB",
+      "a-start: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "e11badef240535a42f6aab62ac23b399560dd522b4310fbb5ffe0c74130235d8"
+    },
+    "faehigkeit": {
+      "deckkraft": 1,
+      "unschaerfe": 1,
+      "schatten": 1,
+      "transformation": 1,
+      "hoechste": 3,
+      "probe_deckkraft": "fe7f7f/7e0000",
+      "probe_unschaerfe": 37,
+      "probe_scharf": 255
+    },
+    "startmessung": [
+      {
+        "stufe": 3,
+        "name": "raum",
+        "bilder": 8,
+        "median_ms": 46,
+        "p95_ms": 58,
+        "rss_kb": 4844,
+        "ok": 1
+      }
+    ],
+    "stufen": [
+      {
+        "stufe": 0,
+        "name": "flach",
+        "tasten": 12,
+        "p95_ms": 124,
+        "max_ms": 124,
+        "bild_p95_ms": 3,
+        "rss_kb": 4876
+      }
+    ],
+    "schnellfolge": {
+      "tasten": 20,
+      "gesendet_ms": 220,
+      "latenz_p95_ms": 224
+    }
+  }
+}

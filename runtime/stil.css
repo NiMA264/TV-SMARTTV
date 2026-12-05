@@ -1,0 +1,64 @@
+/* Gestaltung fuer 1920x1080, skaliert mit der Breite.
+   Ohne Flexbox, Grid und Variablen fuer alte TV-Engines. Ohne Animationen und Schatten fuer schwache Hardware.
+   Kleinste Schrift: 24 px bei 1080p. */
+html, body { margin: 0; height: 100%; overflow: hidden; background: #07111c; color: #f2f5f7; font-family: "LG Smart UI", Roboto, Arial, sans-serif; }
+div, p, input { -webkit-box-sizing: border-box; box-sizing: border-box; }
+:focus { outline: none; }
+
+#rahmen { position: absolute; top: 2.7vw; left: 5vw; right: 5vw; bottom: 2.4vw; }
+
+#kopf { position: relative; height: 3vw; }
+#marke { position: absolute; left: 0; top: .5vw; color: #f0b84b; font-size: 26px; font-size: 1.4vw; font-weight: bold; letter-spacing: .18vw; }
+#status { position: absolute; right: 0; top: 0; }
+.chip { display: inline-block; margin-right: 1.4vw; padding: .35vw 1.1vw; border-radius: 2vw; background: #132436; color: #b9c7d4; font-size: 24px; font-size: 1.3vw; }
+.chip.verbunden { color: #7fe0b0; }
+.chip.getrennt { color: #ff9b8f; }
+#uhr { display: inline-block; font-size: 34px; font-size: 1.8vw; }
+
+#titel { margin: 1vw 0 0; font-size: 68px; font-size: 3.6vw; line-height: 1.15; font-weight: bold; }
+#info { height: 2.4vw; margin-top: .3vw; overflow: hidden; color: #b9c7d4; font-size: 30px; font-size: 1.6vw; line-height: 2.4vw; white-space: nowrap; text-overflow: ellipsis; }
+
+#liste { margin-top: 1.5vw; }
+.reihe { height: 11.6vw; font-size: 0; white-space: nowrap; }
+.kachel {
+  position: relative; display: inline-block; vertical-align: top; overflow: hidden;
+  width: 28.8vw; height: 10.4vw; margin-right: 1.2vw; padding: 1.2vw 1.4vw;
+  border: .22vw solid #132436; border-radius: .9vw; background: #132436; color: #f2f5f7;
+  white-space: normal; cursor: pointer;
+}
+.zeichen {
+  height: 3.1vw; width: 3.1vw; margin-bottom: 1vw; border-radius: .6vw;
+  background: #20364d; color: #f0b84b; text-align: center; font-size: 32px; font-size: 1.8vw; line-height: 3.1vw; font-weight: bold;
+}
+.zeichen svg { width: 3.1vw; height: 3.1vw; fill: currentColor; }
+.seite-start .zeichen { background: transparent; width: 4.6vw; height: 4.6vw; margin: .6vw 0 1.6vw; }
+.seite-start .zeichen svg { width: 4.6vw; height: 4.6vw; }
+.seite-start .reihe { height: 16.2vw; }
+.seite-start .kachel { height: 15vw; padding: 1.5vw 1.8vw; }
+.name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 36px; font-size: 1.9vw; line-height: 2.3vw; font-weight: bold; }
+.detail { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #b9c7d4; font-size: 24px; font-size: 1.3vw; line-height: 1.7vw; }
+
+/* Fokus ueber Flaeche, Rand und Textfarbe, damit er auch ohne Farbsehen aus drei Metern erkennbar ist. */
+.fokus { border-color: #fff; background: #f0b84b; color: #07111c; }
+.fokus .detail { color: #07111c; }
+.fokus .zeichen { background: transparent; color: #07111c; }
+
+#meldung { margin-top: 1vw; color: #f0b84b; font-size: 30px; font-size: 1.6vw; }
+#blatt { position: absolute; right: 0; bottom: 0; color: #b9c7d4; font-size: 24px; font-size: 1.3vw; }
+
+#ebene { display: none; }
+#ebene.offen { display: block; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #07111c; }
+#ebene.dialog { padding: 15vw 18vw 0; text-align: center; }
+#ebene p { margin: 0 0 3vw; font-size: 46px; font-size: 2.4vw; }
+.knopf { display: inline-block; min-width: 18vw; margin: 0 1vw; padding: 1.2vw; border: .22vw solid #132436; border-radius: .9vw; background: #132436; font-size: 34px; font-size: 1.8vw; }
+.knopf.fokus { border-color: #fff; background: #f0b84b; color: #07111c; }
+#eingabe { width: 100%; padding: 1vw; border: .22vw solid #f0b84b; background: #fff; color: #07111c; font-size: 34px; font-size: 1.8vw; }
+#eingabe_hilfe { margin-top: 1.5vw; color: #b9c7d4; font-size: 28px; font-size: 1.5vw; }
+#eingabe_fehler { margin-top: 1.5vw; color: #ffb4a8; font-size: 32px; font-size: 1.7vw; }
+#eingabe_fehler.sichtbar { padding: .8vw 1vw; border: .22vw solid #ff8a78; background: #3a1414; }
+#medium { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+
+.gross .name { font-size: 46px; font-size: 2.4vw; line-height: 2.8vw; }
+.gross .detail { font-size: 31px; font-size: 1.6vw; line-height: 2vw; }
+.gross #info, .gross #meldung { font-size: 36px; font-size: 1.9vw; }
+.gross .zeichen { margin-bottom: .2vw; }

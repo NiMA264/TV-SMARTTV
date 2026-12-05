@@ -1,0 +1,14 @@
+﻿x86_64: 230 Eintraege (ohne host-sources), Ausschluss host-sources: 199
+x86_64: alle OK
+aarch64: 117 Eintraege (ohne host-sources), Ausschluss host-sources: 94
+aarch64: alle OK
+== persoenliche Daten
+TREFFER lizenzen/aarch64/sources/busybox-1.37.0/0012-archival-libarchive-sanitize-filenames-on-output.patch ['googlemail']
+TREFFER lizenzen/aarch64/sources/busybox-1.37.0/0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch ['marko', 'Marko']
+TREFFER lizenzen/x86_64/sources/busybox-1.37.0/0012-archival-libarchive-sanitize-filenames-on-output.patch ['googlemail']
+TREFFER lizenzen/x86_64/sources/busybox-1.37.0/0013-testsuite-tar-tests-fix-test-after-cve-2025-46394.patch ['marko', 'Marko']
+Dateien 384 mit Treffer 4
+== Schluessel
+  /opt/tvsmart/schluessel/start-fremd/tvs-start.key Muster 6
+BAUM /mnt/f/Projekte/TV-SMARTTV-Releases/0.9.0-beta.1 384 Dateien
+GEPRUEFT 384 TREFFER 0

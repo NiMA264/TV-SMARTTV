@@ -1,0 +1,100 @@
+Abnahme TV-SMARTTV 0.5.0
+Zeit: 2026-11-22T17:47:49.925Z
+Ziel: emulator-5580, Google AOSP TV on x86, Android 14, API 34, CPU x86/armeabi-v7a/armeabi
+Firmware: google/sdk_google_atv_x86/emulator_x86_arm:14/UTT1.240131.001.F1/11825476:user/dev-keys
+
+Paket 0.5.0: SHA-256 1450dd470d4264bbc29c54c026ed52b3da5cd9a47e49361ebd79d9a7c6fd4593
+Paket 0.5.1: SHA-256 09bfca66aa711ee4c85c8f214c99d075a769b7c9676e0e699993334d8012e013
+PASS  Ausgangszustand: App nicht installiert
+PASS  Gerät meldet TV-Oberfläche
+PASS  ohne genaue Bestätigung keine Installation
+PASS  verändertes Paket abgewiesen
+PASS  Installation über den Programmeinstieg
+PASS  installierte Version stimmt
+PASS  App läuft nach der Installation im Vordergrund
+PASS  App ist beim TV-Launcher angemeldet
+PASS  Gegenprobe: fremde Kategorie findet die App nicht
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung steht auf dem ersten Bereich
+PASS  alle Kacheln gleich breit (Messgenauigkeit 2 px)
+PASS  Bildschirmfoto 01-start
+PASS  Taste rechts
+PASS  Taste rechts, zweite Stelle
+PASS  Taste links
+PASS  Taste runter
+PASS  Taste hoch
+PASS  OK öffnet Medien, ohne Erlaubnis nur die Bitte um Zugriff
+PASS  Zurück führt zum Start mit alter Markierung
+PASS  Apps zeigt installierte TV-Apps
+PASS  Bildschirmfoto 02-apps
+PASS  Zielkachel in der App-Liste markiert
+PASS  OK startet eine andere App
+PASS  zurück aus der anderen App, Markierung erhalten
+PASS  Zurück aus Apps
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 03-netzwerk
+PASS  Updates zeigt installierte Version
+PASS  Einstellungen öffnen
+PASS  Sprache fr
+PASS  Sprache es
+PASS  Sprache it
+PASS  Sprache pt
+PASS  Sprache tr
+PASS  Sprache pl
+PASS  Sprache de
+PASS  Sprache en
+PASS  Sprache fr
+PASS  Schriftgröße umschalten
+PASS  Bildschirmfoto 04-einstellungen
+PASS  Zurück am Start schließt die App
+PASS  erneut öffnen, Sprache ist gespeichert
+PASS  Kaltstart nach Prozessende
+PASS  Bildschirmfoto 05-neu-geoeffnet
+PASS  Update über den Programmeinstieg
+PASS  neue Version installiert
+PASS  Einstellungen überleben das Update
+PASS  App zeigt die neue Version
+PASS  Bildschirmfoto 06-nach-update
+PASS  Downgrade abgewiesen
+PASS  echte Vorversion 0.4.0 installiert
+PASS  Sprache in 0.4.0 umgestellt
+PASS  Update von echter 0.4.0 auf diese Version
+PASS  Einstellung aus 0.4.0 bleibt erhalten
+PASS  Start vor dem Medientest
+PASS  Medienbibliothek enthält tvs-video.mp4
+PASS  Kachel "tvs-video.mp4" markiert
+PASS  Wiedergabe video im eigenen Spieler
+PASS  Bildschirmfoto 09-video
+PASS  Spieler video bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (video)
+PASS  zurück am Start
+PASS  Medienbibliothek enthält tvs-ton.wav
+PASS  Kachel "tvs-ton.wav" markiert
+PASS  Wiedergabe musik im eigenen Spieler
+PASS  Spieler musik bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (musik)
+PASS  zurück am Start
+PASS  Medienbibliothek enthält tvs-bild.png
+PASS  Kachel "tvs-bild.png" markiert
+PASS  Wiedergabe bild im eigenen Spieler
+PASS  Spieler bild bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (bild)
+PASS  Bildschirmfoto 10-medien
+PASS  zurück am Start
+PASS  Standard ist die gemeinsame Web-Runtime
+PASS  nativer Rückfall lässt sich nutzen
+PASS  nativer Rückfall zeigt dieselben Bereiche
+PASS  nativer Rückfall: Kacheln gleich breit
+PASS  nativer Rückfall: Fernbedienung
+PASS  Bildschirmfoto 11-nativer-rueckfall
+INFO  Kaltstart Web 2356 ms, nativ 1695 ms. Speicher (PSS) Web 58871 KB, nativ 18091 KB
+PASS  Rückweg einer Erstinstallation stellt Ausgangszustand her
+PASS  Android verweigert Downgrade: Fehler gemeldet, nichts gelöscht
+INFO  Update-Rückweg hier nur manuell: Failure [INSTALL_FAILED_VERSION_DOWNGRADE: Downgrade detected: Update version code 500 is older than current 501]
+PASS  Deinstallation über den Programmeinstieg
+PASS  App ist entfernt
+PASS  Neuinstallation nach Deinstallation
+PASS  Neuinstallation beginnt ohne alte Einstellungen
+
+Ergebnis: 88 PASS, 0 FAIL
+Skript SHA-256: d073cc1c9a834ceb626c1f6a13db10e2c3fef8a38a2ec1d181abf3e3565c1950

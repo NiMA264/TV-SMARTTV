@@ -1,0 +1,60 @@
+# TV-SMARTTV, Board-Support-Paket ODROID-C4 (Referenzhardware, Amlogic S905X3). Gleiche Pakete und Oberflaeche wie
+# qemu-aarch64; boardspezifisch sind nur CPU, Kernel-/U-Boot-Konfiguration, Devicetree, Abbild und Profil
+# (board/tvsmart-odroid-c4). Der bootfaehige Amlogic-Bootloader entsteht erst mit den Amlogic-Startbausteinen
+# (fip-einsetzen.sh), die nicht im Projekt sind.
+BR2_aarch64=y
+BR2_cortex_a55=y
+BR2_TOOLCHAIN_EXTERNAL=y
+BR2_TOOLCHAIN_EXTERNAL_BOOTLIN=y
+BR2_TOOLCHAIN_EXTERNAL_BOOTLIN_AARCH64_MUSL_STABLE=y
+# Pruefsummen fuer Linux 6.18.7 und U-Boot aus Buildroot (board/qemu/patches enthaelt nur .hash-Dateien)
+BR2_GLOBAL_PATCH_DIR="board/qemu/patches"
+BR2_DOWNLOAD_FORCE_CHECK_HASHES=y
+BR2_DL_DIR="/opt/tvsmart/dl"
+BR2_REPRODUCIBLE=y
+BR2_TARGET_GENERIC_HOSTNAME="tvsmart"
+BR2_TARGET_GENERIC_ISSUE="TV-SMARTTV"
+# BR2_TARGET_ENABLE_ROOT_LOGIN is not set
+# BR2_TARGET_GENERIC_GETTY is not set
+# BR2_TARGET_GENERIC_REMOUNT_ROOTFS_RW is not set
+BR2_SYSTEM_DHCP="eth0"
+BR2_ROOTFS_OVERLAY="$(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-qemu/rootfs-overlay $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-qemu-aarch64/rootfs-overlay $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-arm64-gemeinsam/rootfs-overlay $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/rootfs-overlay"
+BR2_ROOTFS_POST_BUILD_SCRIPT="$(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/post-build.sh"
+BR2_ROOTFS_POST_IMAGE_SCRIPT="$(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/post-image.sh support/scripts/genimage.sh $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/nach-genimage.sh"
+BR2_ROOTFS_POST_SCRIPT_ARGS="-c $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/genimage.cfg"
+BR2_LINUX_KERNEL=y
+BR2_LINUX_KERNEL_CUSTOM_VERSION=y
+BR2_LINUX_KERNEL_CUSTOM_VERSION_VALUE="6.18.7"
+BR2_LINUX_KERNEL_USE_ARCH_DEFAULT_CONFIG=y
+BR2_LINUX_KERNEL_CONFIG_FRAGMENT_FILES="$(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/linux-plattformen.fragment $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/linux.fragment $(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-arm64-gemeinsam/linux-verkleinern.fragment"
+BR2_LINUX_KERNEL_DTS_SUPPORT=y
+BR2_LINUX_KERNEL_CUSTOM_DTS_PATH="$(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/tvsmart-odroid-c4.dts"
+BR2_LINUX_KERNEL_NEEDS_HOST_OPENSSL=y
+BR2_PACKAGE_ZLIB=y
+BR2_PACKAGE_ALSA_LIB=y
+# BR2_PACKAGE_ALSA_LIB_TOPOLOGY is not set
+BR2_PACKAGE_LIBDRM=y
+BR2_PACKAGE_FFMPEG=y
+BR2_PACKAGE_FFMPEG_SWSCALE=y
+BR2_PACKAGE_DEJAVU=y
+# BR2_PACKAGE_DEJAVU_MONO is not set
+# BR2_PACKAGE_DEJAVU_SERIF is not set
+# BR2_PACKAGE_DEJAVU_SANS_CONDENSED is not set
+# BR2_PACKAGE_DEJAVU_SERIF_CONDENSED is not set
+BR2_PACKAGE_LIBSODIUM=y
+BR2_PACKAGE_TVS_OBERFLAECHE=y
+BR2_TARGET_ROOTFS_EXT2=y
+BR2_TARGET_ROOTFS_EXT2_4=y
+BR2_TARGET_ROOTFS_EXT2_LABEL="TVS-SYSTEM"
+BR2_TARGET_ROOTFS_EXT2_SIZE="80M"
+BR2_TARGET_ROOTFS_EXT2_MKFS_OPTIONS="-b 4096 -O ^64bit -U 2d8f4a61-5b3c-4e7a-9c1d-6e0f2a3b4c5d -E hash_seed=9a1b2c3d-4e5f-4a6b-8c7d-0e1f2a3b4c5d"
+# BR2_TARGET_ROOTFS_TAR is not set
+BR2_PACKAGE_HOST_GENIMAGE=y
+BR2_TARGET_UBOOT=y
+BR2_TARGET_UBOOT_BUILD_SYSTEM_KCONFIG=y
+BR2_TARGET_UBOOT_LATEST_VERSION=y
+BR2_TARGET_UBOOT_BOARD_DEFCONFIG="odroid-c4"
+BR2_TARGET_UBOOT_CONFIG_FRAGMENT_FILES="$(BR2_EXTERNAL_TVSMART_PATH)/board/tvsmart-odroid-c4/uboot.fragment"
+BR2_TARGET_UBOOT_NEEDS_DTC=y
+BR2_TARGET_UBOOT_NEEDS_OPENSSL=y
+BR2_TARGET_UBOOT_FORMAT_BIN=y

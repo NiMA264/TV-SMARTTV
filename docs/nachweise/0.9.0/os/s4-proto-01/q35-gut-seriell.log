@@ -1,0 +1,6 @@
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Failed to set up video
+resetting ...
+  sysreset_walk_halt() no sysreset
+### ERROR ### Please RESET the board ###

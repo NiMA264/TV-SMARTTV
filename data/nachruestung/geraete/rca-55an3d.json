@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "id": "rca-55an3d",
+  "rolle": "modell",
+  "bezeichnung": "RCA 55AN3D (MBoot, MStar-Updateverfahren)",
+  "stand": "2026-12-02",
+  "adapter": "mstar-mstarupgrade",
+  "kennung": {
+    "modelle": [
+      "55AN3D"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software; zudem ATSC-Gerät, für das DVB-Ziel nicht geeignet.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "handbuch": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://www.manualslib.com/manual/1954450/Rca-55an3d.html?page=27"
+    },
+    "werkzeug": {
+      "art": "quellcode",
+      "guete": "C",
+      "fundstelle": "https://github.com/dipcore/mstar-bin-tool"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "RCA 55AN3D",
+      "erfuellt": true,
+      "beleg": "handbuch"
+    },
+    "mainboard_soc": {
+      "wert": "MBoot laut Handbuch (MStar-Bootloader); Chip nicht genannt",
+      "erfuellt": null,
+      "beleg": "handbuch"
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "usb_update": {
+      "wert": "MBoot-Update vom Stick mit Taste beim Einschalten (manueller Start)",
+      "erfuellt": true,
+      "beleg": "handbuch"
+    },
+    "signatur": {
+      "wert": "Neuere MStar-Builds mit SECURE_BOOT: Abbilder AES-verschlüsselt und RSA-signiert (Community-Werkzeug); für dieses Modell nicht belegt",
+      "erfuellt": null,
+      "beleg": "werkzeug"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

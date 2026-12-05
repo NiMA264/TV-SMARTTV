@@ -1,0 +1,257 @@
+﻿Lauf rel-x86-1, Abbild 5ce0f80a593f29c4ff3e624940153ffec09c7470eaaa471c2100d93599faa342, RAM 512 MB
+
+== Teil start
+INFO  a-start: QEMU-PID in WSL 255
+PASS  A Kaltstart: Oberfläche bereit  (Gast 11214 ms seit Kernelstart, 26850 ms seit QEMU-Start)
+PASS  A alle neun Schnittstellen bereit, Aktualisierung A/B aktiv  ({"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"})
+PASS  A GRUB startet System A ohne Probestart
+PASS  A Bootsteuerung gelesen: Partition A, Version 0.9.0  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+PASS  A Datenpartition (Partition 4) eingehängt
+PASS  A Kernel ohne Panik und ohne Speicherzugriffsfehler
+PASS  A Fähigkeiten der Grafik-Engine per Probezeichnung bestimmt  ({"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255})
+PASS  A Darstellungsstufe nach Messung gewählt  (gewählt 3 (raum), höchste mögliche 3; raum p95 56 ms)
+PASS  A Startbildschirm sichtbar, 1280x720  (99.9 % Inhalt)
+PASS  B0 Rückfall nur bei gemessenem p95 ab 100 ms  (1 Rückfälle (auf milchglas nach p95 4131 ms), Endstufe milchglas)
+PASS  B0 jeder Rückfall wird beständig gespeichert  (1 gespeichert)
+INFO  Stufe 0 flach: Fokus Taste bis Bild p95 66 ms (Eingang 170 ms, Verarbeitung 62 ms, Bildaufbau 27 ms, Fläche 466848 px), Ansichtswechsel p95 249 ms (Bildaufbau 123 ms), RSS 4980 kB, Rechnerlast 38.5 % (fremd 6.8 %, chrome:6.2%, testhost:0.6%)
+INFO  Stufe 1 glas: Fokus Taste bis Bild p95 842 ms (Eingang 1254 ms, Verarbeitung 836 ms, Bildaufbau 33 ms, Fläche 469152 px), Ansichtswechsel p95 262 ms (Bildaufbau 43 ms), RSS 4984 kB, Rechnerlast 14.4 % (fremd 6.2 %, chrome:6.2%)
+INFO  Stufe 2 milchglas: Fokus Taste bis Bild p95 342 ms (Eingang 105 ms, Verarbeitung 335 ms, Bildaufbau 31 ms, Fläche 586112 px), Ansichtswechsel p95 270 ms (Bildaufbau 33 ms), RSS 4988 kB, Rechnerlast 15.8 % (fremd 6.1 %, chrome:6.1%)
+INFO  Stufe 3 raum: Fokus Taste bis Bild p95 214 ms (Eingang 29 ms, Verarbeitung 180 ms, Bildaufbau 64 ms, Fläche 1846742 px), Ansichtswechsel p95 348 ms (Bildaufbau 56 ms), RSS 5000 kB, Rechnerlast 40 % (fremd 8.4 %, chrome:8.4%)
+PASS  B jede freigegebene Stufe einstellbar, gemessen, ohne Absturz  (flach: Fokus p95 66 ms, Wechsel p95 249 ms, 4980 kB; glas: Fokus p95 842 ms, Wechsel p95 262 ms, 4984 kB; milchglas: Fokus p95 342 ms, Wechsel p95 270 ms, 4988 kB; raum: Fokus p95 214 ms, Wechsel p95 348 ms, 5000 kB)
+PASS  B flache Darstellung: Fokuswechsel unter der Grenze  (p95 66 ms)
+PASS  B zurück auf automatische Wahl  ({"stufe":2,"name":"milchglas","quelle":"auto","p95_ms":0,"hoechste":3,"neubau":1})
+PASS  C 20 Tasten schnell hintereinander: keine verloren, Ziel erreicht  (20 Tasten in 19 ms gesendet, Ziel 0 (erwartet 0))
+PASS  C kein Absturz der Oberfläche
+INFO  a-start: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil einstellungen
+INFO  b-einstellungen: QEMU-PID in WSL 295
+PASS  D Kaltstart: Oberfläche bereit  (Gast 6349 ms seit Kernelstart, 15432 ms seit QEMU-Start)
+PASS  D erster Start mit Vorgaben  ({"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  D Sprache, Schrift, Lautstärke, Darstellung beständig gespeichert  (sprache=en, schrift=gross, lautstaerke=60, darstellung=flach)
+PASS  E Schnittstelle erkannt (Kernel), Art und MAC  ([{"name":"eth0","art":"ethernet","verbindung":1,"ipv4":"10.0.2.15","mac":"52:54:00:12:34:56"},{"name":"sit0","art":"sonstige","verbindung":0,"ipv4":"","mac":"00:00:00:00"}])
+PASS  E DHCP-Adresse, Gateway und Status aus dem System  ({"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"})
+PASS  E Verbindungsdiagnose: Schnittstelle, Leitung, Adresse, Gateway  ({"schnittstelle":"ok eth0","leitung":"ok","adresse":"ok 10.0.2.15/24","gateway":"ok 10.0.2.2 antwortet","dns":"ok example.org -> 172.66.157.237"})
+INFO  E DNS-Prüfung: ok example.org -> 172.66.157.237 (hängt am Internetzugang des Prüfrechners, keine Abnahmebedingung)
+PASS  E Leitung getrennt: Status und Diagnose melden den Fehler  ({"schnittstelle":"ok eth0","leitung":"fehler keine Verbindung","adresse":"ok 10.0.2.15/24","gateway":"fehler 10.0.2.2 nicht erreichbar","dns":"fehler example.org nicht aufgeloest"})
+PASS  E Leitung wieder da: verbunden mit derselben Adresse
+PASS  E statische Adresse gesetzt und vom System übernommen  ({"st":{"adresse":"ok 10.0.2.50/24","gateway":"ok 10.0.2.2","dns":"ok 10.0.2.3"},"neu":{"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":0,"ipv4":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}})
+PASS  E Diagnose mit statischer Adresse: Gateway erreichbar  ({"schnittstelle":"ok eth0","leitung":"ok","adresse":"ok 10.0.2.50/24","gateway":"ok 10.0.2.2 antwortet","dns":"ok example.org -> 172.66.157.237"})
+PASS  E falsches Gateway wird als nicht erreichbar erkannt  ({"schnittstelle":"ok eth0","leitung":"ok","adresse":"ok 10.0.2.50/24","gateway":"fehler 10.0.2.99 nicht erreichbar","dns":"ok example.org -> 104.20.26.136"})
+PASS  E korrigiertes Gateway gespeichert und gesetzt
+PASS  F alle Einstellungen nach Neustart erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"gross","lautstaerke":60,"darstellung":"flach","gemessen":3,"netz":{"modus":"statisch","adresse":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3"}}})
+PASS  F Darstellung und Netz nach Neustart wiederhergestellt  ({"d":{"stufe":0,"name":"flach","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1},"nk":{"modus":"statisch","adresse":"10.0.2.50","gestartet":1}})
+PASS  F statische Adresse nach Neustart aktiv  ({"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":0,"ipv4":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"})
+PASS  F zurück auf DHCP: Adresse wieder vom DHCP-Server  ({"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"})
+PASS  F Datenpartition war sauber ausgehängt
+INFO  c-nach-stromausfall: QEMU-PID in WSL 329
+PASS  G Kaltstart: Oberfläche bereit  (Gast 7935 ms seit Kernelstart, 19549 ms seit QEMU-Start)
+PASS  G Einstellungen nach hartem Ausschalten erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"gross","lautstaerke":60,"darstellung":"flach","gemessen":3,"netz":{"modus":"dhcp","adresse":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3"}}})
+INFO  c-nach-stromausfall: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  f-schreibabbruch: QEMU-PID in WSL 355
+PASS  I Start: Oberfläche bereit  (Gast 7236 ms seit Kernelstart, 15254 ms seit QEMU-Start)
+PASS  I Abbruch mitten im Schreiben: alte Fassung bleibt vollständig gültig  (vorher 60, nach Abbruch 60 (datei))
+INFO  f-schreibabbruch: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  d-datei-beschaedigt: QEMU-PID in WSL 391
+PASS  H Start mit beschädigter Datei: Oberfläche bereit  (Gast 10698 ms seit Kernelstart, 22035 ms seit QEMU-Start)
+PASS  H Prüfsumme erkennt die Beschädigung, letzte gültige Fassung gilt  ({"e":{"quelle":"sicherung","bestaendig":1,"werte":{"sprache":"en","schrift":"gross","lautstaerke":60,"darstellung":"flach","gemessen":3,"netz":{"modus":"dhcp","adresse":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3"}}},"f":{"modul":"einstellungen","text":"Datei fehlerhaft, letzte gueltige Fassung wiederhergestellt"}})
+INFO  d-datei-beschaedigt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  e-beide-beschaedigt: QEMU-PID in WSL 427
+PASS  H Start mit zwei beschädigten Dateien: Oberfläche bereit  (Gast 8422 ms seit Kernelstart, 18074 ms seit QEMU-Start)
+PASS  H Rückfall auf Standardwerte mit Fehlermeldung  ({"quelle":"vorgabe_nach_fehler","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+INFO  e-beide-beschaedigt: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil medien
+INFO  g-medien: QEMU-PID in WSL 472
+PASS  J Kaltstart: Oberfläche bereit  (Gast 7243 ms seit Kernelstart, 15466 ms seit QEMU-Start)
+PASS  J Mediathek listet die lokalen Dateien  (clip-mjpeg-mp2.avi, defekt-abgeschnitten.mp4, film-mpeg4-aac.mp4, musik-flac.flac, nur-untertitel.mkv, testton.wav, unbekannt.mp4)
+PASS  J Film geöffnet: MPEG-4-Video und AAC-Ton dekodierbar  ({"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":""})
+PASS  J Bilder werden dekodiert und angezeigt (Bild ändert sich)  (10.44 % geändert, 82 Bilder, 12 verworfen)
+PASS  J Ton wird dekodiert und ausgegeben  (190464 Rahmen an ALSA)
+INFO  J Ressourcen beim Film: CPU 67 % (2 vCPU, TCG), RSS 17604 kB, 82 Bilder angezeigt, 12 verworfen
+PASS  J Pause hält Bild und Position an  (Position 5433 -> 5433 ms, 0.000 % Bildänderung)
+PASS  J Wiedergabetaste setzt fort  (Position 6203 ms)
+PASS  J rechts springt 10 s vor  (6203 -> 18144 ms)
+PASS  J Stopptaste hält an und setzt auf den Anfang  ({"zustand":"gestoppt","position_ms":0,"dauer_ms":20000,"bilder":178,"verworfen":33,"ton_rahmen":433808,"cpu_prozent":22.6,"rss_kb":17572})
+PASS  J Zurück beendet die Wiedergabe
+PASS  J FLAC ohne Bild wird dekodiert  ({"ereignis":"start","datei":"musik-flac.flac","video":"","ton":"flac","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":10000,"hinweis":""})
+PASS  J AVI mit MJPEG und MP2 (44,1 kHz mono) wird dekodiert  ({"ereignis":"start","datei":"clip-mjpeg-mp2.avi","video":"mjpeg","ton":"mp2","breite":320,"hoehe":180,"rate":44100,"kanaele":1,"dauer_ms":8019,"hinweis":""})
+PASS  J abgeschnittene Datei: erkannt und gemeldet, kein Absturz  ({"ereignis":"ende","datei":"defekt-abgeschnitten.mp4","position_ms":6933,"bilder":162,"verworfen":12,"ton_rahmen":332800,"fehler":"medien_unvollstaendig","detail":"6933 von 20000 ms"})
+PASS  J unbekanntes Format wird mit Grund abgewiesen  ({"ereignis":"fehler","datei":"unbekannt.mp4","fehler":"medien_unbekannt","detail":"Invalid data found when processing input"})
+PASS  J Datei ohne Bild- und Tonspur: nicht unterstützt  ({"ereignis":"fehler","datei":"nur-untertitel.mkv","fehler":"medien_keine_spur","detail":"matroska,webm"})
+PASS  J kein Absturz der Oberfläche während der Wiedergabe
+INFO  g-medien: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  J Tonausgang: 1000 Hz des Films, 660 Hz des FLAC, 440 Hz des AVI hörbar  (1000 Hz 15.5 s, 660 Hz 3 s, 440 Hz 3.5 s; Folge 1000x18 660x6 440x7 1000x13)
+
+== Teil update
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-gut.img art=gut version=0.8.0-u1 folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=8bf81814639f125dd2a5fb33d4e586c70d8ccb3d3efb14e936e6d74d485e896c
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-pruefsumme.img art=pruefsumme version=0.8.0-u2 folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=57824034aab6ae4851ebe1c5570d69d749f224caff4da2cb3441868588d01ef7
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-ohne-oberflaeche.img art=ohne-oberflaeche version=0.8.0-kaputt-ui folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=18cc1c1466902c6d48c23e4afe56a60906ccf27fcfc7105da6a391938926ae36
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-ohne-init.img art=ohne-init version=0.8.0-kaputt-init folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=325e934e04e24e260012242577669e5647e0f1582da8925117d020ae523faaac
+INFO  h-update: QEMU-PID in WSL 685
+PASS  K Kaltstart: Oberfläche bereit  (Gast 6799 ms seit Kernelstart, 14880 ms seit QEMU-Start)
+PASS  K Medium erkannt, Update gestartet  ({"aktiv":"A","version":"0.9.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-u1"})
+PASS  K Prüfen, Schreiben, Kontrolle, fertig  (pruefen -> schreiben -> kontrolle -> fertig in 16590 ms)
+PASS  K kontrollierter Neustart in Partition B, Probestart bestätigt  ({"st":{"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"2","version":"0.8.0-u1","folge":801,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"},"be":{"ereignis":"bestaetigt","slot":"B","version":"0.8.0-u1","min_folge":801}})
+PASS  K Benutzereinstellungen über das Update erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  K nach Bestätigung startet B dauerhaft  ({"ereignis":"start","slot":"B","aktiv":"B","probe":"","probe_rest":"","version":"0.8.0-u1","folge":801,"modus":"normal","zaehler":"1","wache":"0","gut_A":"1","gut_B":"1","steuer":"haupt"})
+PASS  K gleiches Paket auf dem bestätigten System: als Rückschritt abgewiesen  ({"phase":"fehler","fortschritt":0,"grund":"update_rueckschritt","aktiv":"B","medium":"0.8.0-u1"})
+INFO  h-update: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h2-system-b-kaputt: QEMU-PID in WSL 722
+PASS  W5 beschädigte aktive Partition B: GRUB erkennt den fehlenden Kernel und startet sofort das gültige A  (A/normal/1, kernel_fehlt=true; {"ereignis":"rueckfall","art":"fehlstarts","slot":"A","gescheitert":"0.8.0-u1"})
+INFO  h2-system-b-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  i-update-unterbrochen: QEMU-PID in WSL 760
+PASS  L Kaltstart: Oberfläche bereit  (Gast 8482 ms seit Kernelstart, 16535 ms seit QEMU-Start)
+PASS  L hart ausgeschaltet während der Schreibphase  (pruefen -> schreiben)
+INFO  j-nach-unterbrechung: QEMU-PID in WSL 792
+PASS  L Start nach Unterbrechung: Oberfläche bereit  (Gast 7733 ms seit Kernelstart, 15726 ms seit QEMU-Start)
+PASS  L nach Unterbrechung startet das bisherige System A unverändert  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"2","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+PASS  L erneuter Versuch gelingt vollständig
+INFO  j-nach-unterbrechung: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  k-update-pruefsumme: QEMU-PID in WSL 825
+PASS  M Kaltstart: Oberfläche bereit  (Gast 6326 ms seit Kernelstart, 14282 ms seit QEMU-Start)
+PASS  M falsche Prüfsumme: abgewiesen, nichts umgeschaltet, kein Neustart  ({"phase":"fehler","fortschritt":0,"grund":"update_pruefsumme","aktiv":"A","medium":"0.8.0-u2"})
+INFO  k-update-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  l-update-ohne-oberflaeche: QEMU-PID in WSL 870
+PASS  N Kaltstart: Oberfläche bereit  (Gast 6061 ms seit Kernelstart, 15055 ms seit QEMU-Start)
+PASS  N gescheitertes Update: drei Probestarts, dann automatisch zurück auf A  (3 Probestarts, 0 Fehlstarts der Überwachung, 0 Kernel-Paniken, Rückfall nach 299 s)
+PASS  N Einstellungen nach dem Rückfall erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  N Oberfläche zeigt den Rückfall  ({"aktiv":"A","version":"0.9.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-ui"})
+INFO  l-update-ohne-oberflaeche: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  m-update-ohne-init: QEMU-PID in WSL 919
+PASS  O Kaltstart: Oberfläche bereit  (Gast 6019 ms seit Kernelstart, 13958 ms seit QEMU-Start)
+PASS  O gescheitertes Update: drei Probestarts, dann automatisch zurück auf A  (3 Probestarts, 0 Fehlstarts der Überwachung, 3 Kernel-Paniken, Rückfall nach 71 s)
+PASS  O Einstellungen nach dem Rückfall erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  O Oberfläche zeigt den Rückfall  ({"aktiv":"A","version":"0.9.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-init"})
+INFO  m-update-ohne-init: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil fehler
+INFO  n-wiederherstellung: QEMU-PID in WSL 966
+PASS  P Vorbereitung: Oberfläche bereit  (Gast 7711 ms seit Kernelstart, 15647 ms seit QEMU-Start)
+PASS  P Wiederherstellungsmodus über GRUB erreichbar
+PASS  P Einstellungen und Sicherung zurückgesetzt
+INFO  n-wiederherstellung: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  o-absturz: QEMU-PID in WSL 1012
+PASS  Q Absturz protokolliert, Oberfläche startet neu
+INFO  o-absturz: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  p-ohne-daten: QEMU-PID in WSL 1060
+PASS  R ohne Datenpartition: Fehler gemeldet, flüchtiger Betrieb mit Vorgaben  (Datenpartition /dev/vda4 nicht eingehaengt)
+INFO  p-ohne-daten: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil sicherheit
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-unsigniert.img art=unsigniert version=0.8.0-unsigniert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=7356cf94e99f59377d4de4b24bfabbc6e7feb8b8cbc231aa8a46d6f5cec7fe15
+INFO  s-unsigniert: QEMU-PID in WSL 1128
+PASS  S unsigniert Kaltstart: Oberfläche bereit  (Gast 7234 ms seit Kernelstart, 15385 ms seit QEMU-Start)
+PASS  S Paket ohne Signatur (altes Format): abgewiesen (update_unsigniert), kein Neustart  (Medium 0.8.0-unsigniert)
+INFO  s-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S unsigniert: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-manipuliert.img art=manipuliert version=0.8.0-manipuliert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=ce0d0b69569a3758ee0b96fc7ef1a085259a053be52b1773f124f6bd08f52f2e
+INFO  s-manipuliert: QEMU-PID in WSL 1253
+PASS  S manipuliert Kaltstart: Oberfläche bereit  (Gast 14482 ms seit Kernelstart, 22281 ms seit QEMU-Start)
+PASS  S Manifest nach dem Signieren verändert: abgewiesen (update_signatur), kein Neustart  (Medium 0.8.0-manipuliert)
+INFO  s-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S manipuliert: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-fremd.img art=fremd version=0.8.0-fremd folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=3b71c643fb51b3560c5ab272dd42fab558a234e64d8cc8ace291abcea9e14ea1
+INFO  s-fremd: QEMU-PID in WSL 1370
+PASS  S fremd Kaltstart: Oberfläche bereit  (Gast 6127 ms seit Kernelstart, 13750 ms seit QEMU-Start)
+PASS  S mit nicht zugelassenem Schlüssel signiert: abgewiesen (update_schluessel), kein Neustart  (Medium 0.8.0-fremd)
+INFO  s-fremd: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S fremd: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-fremd-tarnung.img art=fremd-tarnung version=0.8.0-fremd-tarnung folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=3a065812eb643464a5aaf68ef36ee293b644babd65d55f43017d4c14a4b16842
+INFO  s-fremd-tarnung: QEMU-PID in WSL 1486
+PASS  S fremd-tarnung Kaltstart: Oberfläche bereit  (Gast 5909 ms seit Kernelstart, 14164 ms seit QEMU-Start)
+PASS  S fremder Schlüssel unter der Kennung des zugelassenen: abgewiesen (update_signatur), kein Neustart  (Medium 0.8.0-fremd-tarnung)
+INFO  s-fremd-tarnung: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S fremd-tarnung: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-rueckschritt.img art=rueckschritt version=0.8.0-rueckschritt folge=700 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=6757aba79af4a65088075f2c6b609e4d17c2a0d99842905408fa05b779799c57
+INFO  s-rueckschritt: QEMU-PID in WSL 1604
+PASS  S rueckschritt Kaltstart: Oberfläche bereit  (Gast 6274 ms seit Kernelstart, 15677 ms seit QEMU-Start)
+PASS  S gültig signiert, aber ältere Folgenummer: abgewiesen (update_rueckschritt), kein Neustart  (Medium 0.8.0-rueckschritt)
+INFO  s-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S rueckschritt: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/rel-x86-1/medium-anderes-geraet.img art=anderes-geraet version=0.8.0-anderes-geraet folge=801 geraet=tvsmart-anderes-geraet bytes=100663296 sha256=0fa77a696d62bb1ddad0f6565c221cbb6d96c7313b636dee33849fc2ca47bd63
+INFO  s-anderes-geraet: QEMU-PID in WSL 1718
+PASS  S anderes-geraet Kaltstart: Oberfläche bereit  (Gast 5807 ms seit Kernelstart, 14487 ms seit QEMU-Start)
+PASS  S gültig signiert für ein anderes Gerät: abgewiesen (update_geraet), kein Neustart  (Medium 0.8.0-anderes-geraet)
+INFO  s-anderes-geraet: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S anderes-geraet: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  Bootsteuerung im Abbild: Hauptkopie bei 1814016, Sicherung bei 1815040
+INFO  t-steuerung-haupt: QEMU-PID in WSL 1816
+PASS  T haupt beschädigt: Oberfläche bereit  (Gast 7111 ms seit Kernelstart, 16643 ms seit QEMU-Start)
+PASS  T Hauptdatei beschädigt: GRUB startet A normal (steuer=sicherung)  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"sicherung"})
+PASS  T haupt: Bootsteuerung repariert (durch das System)  ({"ereignis":"steuerung_repariert","quelle":"sicherung","grub":"sicherung","slot":"A"})
+PASS  T haupt: nächster Start liest wieder die Hauptdatei  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"2","wache":"","steuer":"haupt"})
+INFO  t-steuerung-haupt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  t-steuerung-beide: QEMU-PID in WSL 1867
+PASS  T beide beschädigt: Oberfläche bereit  (Gast 8770 ms seit Kernelstart, 18683 ms seit QEMU-Start)
+PASS  T Haupt- und Sicherungsdatei beschädigt: GRUB startet A normal (steuer=keine)  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"keine"})
+PASS  T beide: Bootsteuerung repariert (durch das System)  ({"ereignis":"steuerung_repariert","quelle":"keine","grub":"keine","slot":"A"})
+PASS  T beide: nächster Start liest wieder die Hauptdatei  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"2","wache":"0","steuer":"haupt"})
+INFO  t-steuerung-beide: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil wache
+INFO  w-einfrieren: QEMU-PID in WSL 1913
+PASS  W1 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 38, 50, 51 s)
+PASS  W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-ui-startet-nicht: QEMU-PID in WSL 1975
+PASS  W2 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 80, 91, 91 s)
+PASS  W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-kein-bereit: QEMU-PID in WSL 2027
+PASS  W3 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 80, 92, 92 s)
+PASS  W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-system-a-kaputt: QEMU-PID in WSL 2101
+PASS  W4 ohne startfähiges System: GRUB meldet kein_system und startet nichts automatisch (keine Endlosschleife)  (kernel_fehlt 1 vor, 1 nach 90 s; Linux gestartet: nein)
+INFO  w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-messung-langsam: QEMU-PID in WSL 2142
+PASS  W6 Kaltstart: Oberfläche bereit  (Gast 7209 ms seit Kernelstart, 15099 ms seit QEMU-Start)
+PASS  W6 Startmessung länger als die Pulsfrist (Oberfläche läuft): keine Auslösung, kein Neustart, gesunder Betrieb gemeldet  (Messung bis zur Hauptschleife 13168 ms, Stufen gemessen 1, Auslösungen keine, Systemstarts 1, gesund kurz)
+INFO  w-messung-langsam: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil last
+INFO  x-parallel: QEMU-PID in WSL 2192
+PASS  X Kaltstart: Oberfläche bereit  (Gast 5890 ms seit Kernelstart, 13339 ms seit QEMU-Start)
+PASS  X Leerlauf auf der Startseite: keine unnötigen Neuzeichnungen  ({"uptime_ms":25300,"rss_kb":4916,"mem_total_kb":497060,"mem_avail_kb":462324,"last1":0.06,"stufe":3,"taste_p95_ms":172,"bild_p95_ms":121,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1})
+PASS  X Aktualisierungsansicht im Leerlauf: Takt zeichnet nichts neu  ({"uptime_ms":45306,"rss_kb":4956,"mem_total_kb":497060,"mem_avail_kb":462964,"last1":0.04,"stufe":3,"taste_p95_ms":282,"bild_p95_ms":121,"bilder":0,"flaeche_kpx":0,"ansicht":"aktualisierung","gast_cpu_prozent":2.9})
+PASS  X Film läuft während der Bedienung weiter (Bilder, Ton, ohne Neustart der Wiedergabe, kein Absturz)  (154 Bilder, 22 verworfen, Ton 425136 Rahmen, CPU 124 %)
+INFO  X Taste bis Bild während der Wiedergabe: p95 257 ms (Eingang p95 63 ms, Bildaufbau p95 123 ms)
+INFO  x-parallel: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  X Ton des Films am Ausgang während der Bedienung  (1000 Hz 12.5 s; Folge 1000x25)
+INFO  y-last: QEMU-PID in WSL 2243
+PASS  Y Kaltstart unter Last: Oberfläche bereit  (Gast 7685 ms seit Kernelstart, 15451 ms seit QEMU-Start)
+PASS  Y Last im Gast gemessen (beide vCPU belegt)  (Gast-CPU 100 %, loadavg 0.72)
+PASS  Y unter Last: Wahl und Rückfall nur nach gemessener Überschreitung, flach bleibt Rückfallebene  (Start gewählt milchglas (raum 117 ms, milchglas 58 ms), 1 Rückfälle (glas nach 327 ms), Endstufe glas; ohne Last: raum 56 ms)
+INFO  y-last: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  z-dauer: QEMU-PID in WSL 2287
+PASS  Z Kaltstart: Oberfläche bereit  (Gast 7257 ms seit Kernelstart, 14745 ms seit QEMU-Start)
+PASS  Z 10 min Bedienung und Wiedergabe: kein Absturz, kein Speicherzuwachs über 2 MB nach dem Einlauf  (73 Runden, RSS 4836 -> 11620 (nach 2 min) -> 11100 kB, MemAvailable 459276 -> 462896 kB)
+INFO  z-dauer: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil haenger
+INFO  h1-oeffnen-synchron: QEMU-PID in WSL 2332
+PASS  H1 Kaltstart: Oberfläche bereit  (Gast 7668 ms seit Kernelstart, 15173 ms seit QEMU-Start)
+PASS  H1 synchrones Öffnen unter Last (Vergleichsweg): jeder Film startet, keine Watchdog-Auslösung, kein Neustart, kein Absturz  (Öffnen 424/77/76/308 ms (Probe 158/16/21/78 ms); Stillstände beim Öffnen keine; größter Stillstand 1100 ms; Watchdog-Auslösungen 0; Systemstarts 1)
+HYPO  H1 synchrones Öffnen blockiert die Hauptschleife ≥ 1 s (vermutete Ursache des 10-s-Hängers aus abnahme-03): nicht bestätigt  (Öffnen 424/77/76/308 ms (Probe 158/16/21/78 ms); Stillstände beim Öffnen keine; größter Stillstand 1100 ms)
+INFO  h1-oeffnen-synchron: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h2-oeffnen-faden: QEMU-PID in WSL 2379
+PASS  H2 Kaltstart: Oberfläche bereit  (Gast 7899 ms seit Kernelstart, 15553 ms seit QEMU-Start)
+PASS  H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet  (Öffnen 625/450/253/322 ms (Probe 328/180/110/115 ms); Stillstände beim Öffnen keine; größter Stillstand 0 ms)
+INFO  h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h3-io-last: QEMU-PID in WSL 2427
+PASS  H3 Kaltstart: Oberfläche bereit  (Gast 6021 ms seit Kernelstart, 13811 ms seit QEMU-Start)
+PASS  H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert  (kein Stillstand ≥ 1 s)
+INFO  h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h4-stufe-im-spieler: QEMU-PID in WSL 2476
+PASS  H4 Kaltstart: Oberfläche bereit  (Gast 6050 ms seit Kernelstart, 14982 ms seit QEMU-Start)
+PASS  H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter  (Stufe 3 -> 2 bei 4414 ms, danach 9200 ms; Start/Ende-Ereignisse 1; Positionen 2859,4971,7062,9200)
+INFO  h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner
+
+145 PASS, 0 FAIL; Hypothesen 0 bestätigt, 1 nicht bestätigt, 3943 s. F:\Projekte\TV-SMARTTV-release-0.9.0-beta.1\docs\nachweise\0.9.0\os\rel-x86-1\protokoll.json

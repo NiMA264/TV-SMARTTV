@@ -1,0 +1,112 @@
+TVS:senderliste {"ereignis":"geladen","ok":1,"quelle":"datei","sender":20,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:mess {"uptime_ms":113877,"rss_kb":0,"mem_total_kb":16338812,"mem_avail_kb":15721356,"last1":0.58,"stufe":1,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+PRUEF:ok senderliste "ereignis":"geladen","ok":1,"quelle":"datei","sender":20
+PRUEF:ok ansicht "name":"start","elemente":11
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Pay","system":"dvbs","frequenz_khz":10729000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":22,"stufe":1,"bild_ms":5,"eingang_ms":-1,"verarbeitung_ms":17,"gesamt_ms":-1,"flaeche_px":10320645}
+PRUEF:ok sender "ereignis":"abstimmen","name":"TVS Pay"
+TVS:taste {"name":"start","ansicht":"sender"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":6,"stufe":1,"bild_ms":2,"eingang_ms":-1,"verarbeitung_ms":4,"gesamt_ms":-1,"flaeche_px":8719787}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":375032}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Fernsehen   ◂ ▸"}
+TVS:latenz {"ms":12,"stufe":1,"bild_ms":4,"eingang_ms":-1,"verarbeitung_ms":8,"gesamt_ms":-1,"flaeche_px":8621367}
+PRUEF:ok fernsehen "bereit":1,"modus":"fernsehen","sender":15
+TVS:taste {"name":"links","ansicht":"fernsehen"}
+TVS:fernsehen {"bereit":1,"modus":"favoriten","sender":1,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Favoriten   ◂ ▸"}
+TVS:latenz {"ms":3,"stufe":1,"bild_ms":2,"eingang_ms":-1,"verarbeitung_ms":1,"gesamt_ms":-1,"flaeche_px":7849351}
+PRUEF:ok fernsehen "modus":"favoriten","sender":1
+TVS:taste {"name":"rechts","ansicht":"fernsehen"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Fernsehen   ◂ ▸"}
+TVS:latenz {"ms":5,"stufe":1,"bild_ms":3,"eingang_ms":-1,"verarbeitung_ms":2,"gesamt_ms":-1,"flaeche_px":8621367}
+PRUEF:ok fernsehen "modus":"fernsehen"
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":1,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":629136}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:ansicht {"name":"suchlauf","elemente":8,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Empfangsweg: Satellit (DVB-S/S2)   ◂ ▸"}
+TVS:latenz {"ms":14,"stufe":1,"bild_ms":4,"eingang_ms":-1,"verarbeitung_ms":10,"gesamt_ms":-1,"flaeche_px":8828869}
+PRUEF:ok ansicht "name":"suchlauf"
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:ansicht {"name":"suchlauf","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Empfangsweg: Kabel (DVB-C)   ◂ ▸"}
+TVS:latenz {"ms":3,"stufe":1,"bild_ms":2,"eingang_ms":-1,"verarbeitung_ms":1,"gesamt_ms":-1,"flaeche_px":7836373}
+PRUEF:ok ansicht "name":"suchlauf"
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":1,"text":"Suchart: Automatisch"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":1,"gesamt_ms":-1,"flaeche_px":537216}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:ansicht {"name":"suchlauf","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"suchlauf","index":1,"text":"Suchart: Manuell"}
+TVS:latenz {"ms":5,"stufe":1,"bild_ms":3,"eingang_ms":-1,"verarbeitung_ms":2,"gesamt_ms":-1,"flaeche_px":8175061}
+PRUEF:ok ansicht "name":"suchlauf"
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":2,"text":"Frequenz: 114,000 MHz"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":537216}
+TVS:taste {"name":"seite_vor","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"seite_vor","ansicht":"suchlauf"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":1,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":1,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":1,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":1,"gesamt_ms":-1,"flaeche_px":75264}
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":3,"text":"Symbolrate: 6900 kSym/s"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":1,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":537216}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:latenz {"ms":1,"stufe":1,"bild_ms":1,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":75264}
+PRUEF:bild 16-suchlauf-manuell ok
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":4,"text":"Modulation: Automatisch"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":537216}
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":5,"text":"Suchlauf starten"}
+TVS:latenz {"ms":0,"stufe":1,"bild_ms":0,"eingang_ms":-1,"verarbeitung_ms":0,"gesamt_ms":-1,"flaeche_px":537216}
+TVS:taste {"name":"ok","ansicht":"suchlauf"}
+TVS:suchlauf {"ereignis":"start","weg":"kabel","art":"manuell","frequenz_khz":346000,"system":"dvbc","diseqc":-1,"faden":1}
+TVS:ansicht {"name":"suchlauf","elemente":1,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Abbrechen"}
+TVS:latenz {"ms":3,"stufe":1,"bild_ms":1,"eingang_ms":-1,"verarbeitung_ms":2,"gesamt_ms":-1,"flaeche_px":9374677}
+PRUEF:ok suchlauf "ereignis":"start","weg":"kabel","art":"manuell","frequenz_khz":346000
+TVS:suchlauf {"ereignis":"ende","weg":"kabel","r":0,"grund":"","tv":0,"radio":0,"transponder":0,"ohne_signal":1,"datenfehler":0,"schritte":1,"netz":"","uebernommen":0,"liste":20,"epg":18,"dauer_ms":69}
+TVS:ansicht {"name":"suchlauf","elemente":2,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Zur Senderliste"}
+PRUEF:ok suchlauf "ereignis":"ende","weg":"kabel","r":0,"grund":"","tv":0,"radio":0,"transponder":0,"ohne_signal":1
+PRUEF:ok suchlauf "liste":20
+PRUEF:bild 17-kein-empfang ok
+PRUEF:ende bestanden

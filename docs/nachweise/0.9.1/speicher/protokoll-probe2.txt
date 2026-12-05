@@ -1,0 +1,8 @@
+== 2026-12-01 12:33:58 s3-x86-a4: Archivpruefsumme
+s3-x86-a4.tar.xz: OK
+== 2026-12-01 12:34:24 s3-x86-a4: Wiederholte Wiederherstellungsprobe
+entpacken xz=0 tar=0
+probe2_meta=GLEICH
+probe2_gruppen=GLEICH
+probe2_sha256=GLEICH
+== 2026-12-01 12:42:05 s3-x86-a4: wiederholte Probe ERG=0

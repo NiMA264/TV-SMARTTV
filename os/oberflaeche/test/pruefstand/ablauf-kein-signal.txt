@@ -1,0 +1,12 @@
+# Lauf 5: gespeicherte Senderliste, aber kein Signal mehr (Antenne abgezogen: in der Testanlage hat jeder Transponder
+# 0 % Signal). Fernsehen stimmt den ersten Sender ab, rastet nicht ein und zeigt den Hinweis "Kein Empfang" mit
+# Pruefanleitung auf dem Bildschirm; es wird kein Bild vorgetaeuscht.
+warte senderliste "ereignis":"geladen","ok":1,"quelle":"datei","sender":20
+warte ansicht "name":"start","elemente":11
+taste ok
+warte sender "ereignis":"abstimmen"
+warte sender "ereignis":"kein_empfang"
+warte sender "sperre":0,"signal":0
+warte sender "ereignis":"bild"
+warte sender "strom":"","grund":"empfang_kein_hinweis"
+bild 20-kein-signal

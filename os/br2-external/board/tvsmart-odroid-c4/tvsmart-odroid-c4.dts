@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: GPL-2.0+ OR MIT
+/*
+ * TV-SMARTTV auf ODROID-C4: Devicetree des Kernels (unveraendert meson-sm1-odroid-c4.dts) mit zwei Ergaenzungen:
+ *  - feste Namen der Datentraeger: mmc0 = microSD (sd_emmc_b), damit das System immer /dev/mmcblk0 ist
+ *    (ohne Alias haengt die Nummer von der asynchronen Reihenfolge der Treiber ab)
+ *  - eMMC-Steckplatz (sd_emmc_c) abgeschaltet: Das System greift nie auf Bordspeicher zu, auch nicht, wenn ein
+ *    eMMC-Modul steckt.
+ */
+#include "amlogic/meson-sm1-odroid-c4.dts"
+
+/ {
+	aliases {
+		mmc0 = &sd_emmc_b;
+	};
+};
+
+&sd_emmc_c {
+	status = "disabled";
+};

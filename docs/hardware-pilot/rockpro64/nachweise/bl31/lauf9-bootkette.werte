@@ -1,0 +1,73 @@
+tpl=U-Boot TPL aus Quellen (RAM_ROCKCHIP_LPDDR4), ROCKCHIP_EXTERNAL_TPL aus
+spl=U-Boot SPL aus Quellen
+bl31=aus TF-A-Quellbau v2.14, in u-boot.itb geprueft (4 Segmente), ohne HDCP, sha256 eb86d98e774a1f1333677a75389744bb52dcb81cda3a84c73d4a012cf3a4f2f9
+u_boot_itb_sektor=0x4000
+idbloader_sha256=678e08a6f7b29ee98aef01a36693c4b3ce09e7b6a35fc10cdfdbc99339b1fb28
+u_boot_itb_sha256=5507f816d0532a60f80ca4c002f3853017de9e203575332728e4e9397180d6ef
+== bl31
+segment=0x40000 bytes=143360 in_u_boot_itb=ja
+segment=0x63000 bytes=81 in_u_boot_itb=ja
+segment=0xff3b0000 bytes=8024 in_u_boot_itb=ja
+segment=0xff8c0000 bytes=8192 in_u_boot_itb=ja
+bl31_segmente=4
+== u-boot.itb
+FIT description: FIT image for U-Boot with bl31 (TF-A)
+Created:         Wed Nov 25 00:00:00 2026
+ Image 0 (u-boot)
+  Description:  U-Boot
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Standalone Program
+  Compression:  uncompressed
+  Data Size:    935240 Bytes = 913.32 KiB = 0.89 MiB
+  Architecture: AArch64
+  Load Address: 0x00800000
+  Entry Point:  0x00800000
+  Hash algo:    sha256
+  Hash value:   7574adf52438413482d5ee855fb5b18c329977659a4ac91d2f064d6ee0f61b60
+ Image 1 (atf-1)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    143360 Bytes = 140.00 KiB = 0.14 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0x00040000
+  Hash algo:    sha256
+  Hash value:   c2029b2b126a996aa258d00d5df37baa2269d0def600d2a7fd2880482a75db58
+ Image 2 (atf-2)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    81 Bytes = 0.08 KiB = 0.00 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0x00063000
+  Hash algo:    sha256
+  Hash value:   7380684a38dedb22d648d835934ef573c3e32a15e4b81cbc4ec158d17cb707ea
+ Image 3 (atf-3)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    8024 Bytes = 7.84 KiB = 0.01 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0xff3b0000
+  Hash algo:    sha256
+  Hash value:   7f87297e7a0a4026d007270bda4adb5c6605d2488463be403efb22a7ba3bfa98
+ Image 4 (atf-4)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    8192 Bytes = 8.00 KiB = 0.01 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0xff8c0000
+  Hash algo:    sha256
+  Hash value:   67bf4dd100c6c99dbbf76c0b19072e6e9756383925795d94ced000c2a7cf3b9e
+ Image 5 (atf-5)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026

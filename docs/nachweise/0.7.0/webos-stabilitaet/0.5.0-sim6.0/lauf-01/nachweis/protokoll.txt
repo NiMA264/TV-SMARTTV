@@ -1,0 +1,46 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.5.0
+Zeit: 2026-11-23T08:57:00.977Z
+IPK SHA-256: be1f1ce68329daa7cd3ea4545b0bdb4fdc427cbb1ab1f78fa8ee4b513319c298
+Inhalt SHA-256: c3451e7403031dde3ca61c4cde2c666c15bc96bff6f66f21394f7832b317395a
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+PASS  Bildschirmfoto 01-start ist nicht leer
+PASS  Fernbedienung rechts
+PASS  Fernbedienung links
+PASS  Fernbedienung runter
+PASS  Fernbedienung hoch
+PASS  App-Übersicht: fehlende Plattformfunktion wird ehrlich gezeigt
+PASS  Zurück (461) führt zum Start mit alter Markierung
+PASS  Medienbibliothek öffnet
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Bildadresse gespeichert
+PASS  Bild wird wirklich angezeigt
+PASS  Zurück schließt den Betrachter
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Tonadresse gespeichert
+PASS  Ton läuft wirklich
+FAIL  OK pausiert
+PASS  Zurück schließt den Tonspieler
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Videoadresse gespeichert
+FAIL  Video läuft wirklich
+      {"h264":"probably"}
+FAIL  Ablauf ohne Ausnahme
+      Error: Zeitüberschreitung: Page.captureScreenshot
+    at Timeout._onTimeout (file:///F:/Projekte/TV-SMARTTV/.toolchain/pruefung-0.5.0/werkzeuge/cdp.mjs:37:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+
+Ergebnis: 30 PASS, 3 FAIL
+Skript SHA-256: 21de366a728c02af3f366266461f17055564c0eb164153cf24208a4f4f31fa5e

@@ -1,0 +1,18 @@
+#!/bin/sh
+# Beim Herunterfahren zuerst die Oberflaeche beenden, damit /daten frei wird und sauber aushaengt.
+# BusyBox init fuehrt shutdown-Eintraege aus, bevor es alle Prozesse beendet; ohne diesen Schritt
+# hielte die Oberflaeche ihr Protokoll offen und das Aushaengen schluege fehl.
+killall tvs-start 2>/dev/null
+killall -TERM tvs-oberflaeche 2>/dev/null
+i=0
+while pidof tvs-oberflaeche >/dev/null && [ "$i" -lt 30 ]; do
+	usleep 100000
+	i=$((i + 1))
+done
+killall -KILL tvs-oberflaeche 2>/dev/null
+sync
+if umount /daten 2>/dev/null; then
+	echo "TVS:daten {\"ausgehaengt\":true}"
+else
+	echo "TVS:fehler {\"modul\":\"speicher\",\"text\":\"Datenpartition beim Herunterfahren nicht aushaengbar\"}"
+fi

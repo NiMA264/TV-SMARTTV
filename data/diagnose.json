@@ -1,0 +1,78 @@
+{
+  "faehigkeiten": [
+    {
+      "id": "bildschirm",
+      "name": "Meldet eine Bildschirmkennung (EDID)",
+      "muster": [
+        "edid"
+      ]
+    },
+    {
+      "id": "wiedergabe",
+      "name": "Nimmt Medien per DLNA/UPnP an",
+      "muster": [
+        ":MediaRenderer:",
+        ":AVTransport:"
+      ]
+    },
+    {
+      "id": "appstart",
+      "name": "App-Start per DIAL",
+      "muster": [
+        ":dial:"
+      ]
+    },
+    {
+      "id": "cast",
+      "name": "Google Cast",
+      "muster": [
+        "_googlecast._tcp"
+      ]
+    },
+    {
+      "id": "fernbedienung",
+      "name": "Fernbedienungsdienst im Netz",
+      "muster": [
+        "_androidtvremote2._tcp",
+        "roku:ecp"
+      ]
+    },
+    {
+      "id": "debug",
+      "name": "ADB-Debugging wird angeboten",
+      "muster": [
+        "_adb._tcp",
+        "_adb-tls-connect._tcp",
+        "adb"
+      ]
+    }
+  ],
+  "diagnose": [
+    {
+      "id": "typenschild",
+      "text": "Typenschild fotografieren, Seriennummer abdecken."
+    },
+    {
+      "id": "version",
+      "text": "Softwareversion im Menü ablesen, nichts ändern."
+    },
+    {
+      "id": "suche",
+      "text": "Suche am PC und im Netzwerk wiederholen, sie liest nur."
+    },
+    {
+      "id": "datei",
+      "text": "Originale Firmware- oder Exportdatei am PC untersuchen, nie importieren."
+    },
+    {
+      "id": "edid",
+      "wenn": "bildschirm",
+      "text": "Bildschirmkennung mit dem Typenschild vergleichen. Sie kann vom Zulieferer stammen."
+    },
+    {
+      "id": "adb",
+      "wenn": "debug",
+      "text": "Nur lesend prüfen, ob das Debugging vom Besitzer freigegeben ist."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+﻿=== start 2026-11-29T19:21:08 vhdx 60099133440
+distribution: Debian GNU/Linux 13 (trixie)
+kernel: 6.18.58.1-microsoft-standard-WSL2
+binutils 2.44-3
+build-essential 12.12
+cpio 2.15+dfsg-2
+gcc 4:14.2.0-1
+git 1:2.47.3-0+deb13u1
+make 4.4.1-2
+openssl 3.5.6-1~deb13u1
+perl 5.40.1-6+deb13u1
+python3 3.13.5-1
+qemu-system-arm 1:10.0.13+ds-0+deb13u1
+qemu-system-x86 1:10.0.13+ds-0+deb13u1
+qemu-utils 1:10.0.13+ds-0+deb13u1
+rsync 3.5.0+ds1-0+deb13u2
+socat 1.8.0.3-1+deb13u1
+wget 1.25.0-2
+toolchain x86_64-buildroot-linux-musl-gcc: x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+toolchain aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+NEU pcre2/pcre2-10.47.tar.bz2
+NEU python-pyelftools/pyelftools-0.32.tar.gz
+NEU python-pylibfdt/pylibfdt-1.7.2.post1.tar.gz
+NEU python-setuptools-scm/setuptools_scm-9.2.2.tar.gz
+NEU swig/swig-4.1.1.tar.gz
+=== Bau r1-x86-a (x86_64) 2026-11-29T19:21:13
+Rahmen 115 GB, Reserve 2 GB; vhdx 60.10 GB, frei 228.3 GB
+Bau läuft, eigene Prozessgruppe 809
+ende 2026-11-29T19:12:16Z dauer_s=3062
+5ce0f80a593f29c4ff3e624940153ffec09c7470eaaa471c2100d93599faa342  disk.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  bzImage
+0cca0c02512aed2cce9b03b717ddefe762be8b7d6c4e12782a123b2be1e93efe  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  steuerung.ext4
+bauordner_kb 11894216
+
+Bau r1-x86-a: Exitcode 0; vhdx 60.10 -> 71.21 GB, Spitze 71.21 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\r1-x86-a-speicher.json
+=== Bau r1-x86-a Exitcode 0 2026-11-29T20:13:42 vhdx 71205650432
+=== Bau r1-x86-bbbbb (x86_64) 2026-11-29T20:13:42
+Rahmen 115 GB, Reserve 2 GB; vhdx 71.21 GB, frei 217.2 GB
+Bau läuft, eigene Prozessgruppe 256
+ende 2026-11-29T20:07:27Z dauer_s=3204
+5ce0f80a593f29c4ff3e624940153ffec09c7470eaaa471c2100d93599faa342  disk.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  bzImage
+0cca0c02512aed2cce9b03b717ddefe762be8b7d6c4e12782a123b2be1e93efe  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  steuerung.ext4
+bauordner_kb 11896092
+
+Bau r1-x86-bbbbb: Exitcode 0; vhdx 71.21 -> 83.15 GB, Spitze 83.15 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\r1-x86-bbbbb-speicher.json
+=== Bau r1-x86-bbbbb Exitcode 0 2026-11-29T21:08:35 vhdx 83151028224
+=== Vergleich r1-x86-a gegen r1-x86-bbbbb 2026-11-29T21:08:35
+=== Vergleich Exitcode 0
+=== Zusatz legal-info Exitcode 0
+=== Medienpruefung 2026-11-29T21:08:43
+=== Medienpruefung Exitcode 0
+=== Bau r1-arm-a (aarch64) 2026-11-29T21:08:44
+Rahmen 115 GB, Reserve 2 GB; vhdx 83.15 GB, frei 205.3 GB
+Bau läuft, eigene Prozessgruppe 526488
+ende 2026-11-29T20:43:58Z dauer_s=2112
+9e431afd5aedf5cf77b947989fc80db70c827cf8c98ac29d1b4f6f639b6a29d2  disk.img
+74438bb787ff18d1e7d34b7f6cebc3f7debd07ffaf0e0a797537a7d4714c6116  Image
+0dbf48e0d7279da27382273b5a5e26a566146472e6f9aa7152df566ec2ba801a  rootfs.ext2
+50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b  daten.ext4
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  steuerung.roh
+ee60e6b61b99c70272453d54e5f07d310696f70e2e58a7b927e43dadfa2310f2  u-boot.bin
+67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586  tvs-start-schluessel.dtb
+e3ee9c42d88a51d138a192671ca98600b0ff461dbd8480e59e20484e30e0eaf7  sicher.img
+22adc63418aab228a4fa01013095690ffc09057926260906fdd303e566c733a1  system.img
+756da47dc1eab74378c7e1b62fb2a563e4184df9b7fac913ae2ab6205d295e7e  tvs.itb
+a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a  linux.dtb
+f00824b7c1cbca9c71bb2b54b1104efa77dd0d3bfa971a44a47da0bcc2be23db  wiederherstellung.img
+f3126d7341600aaa0857f5f27411564180a9430171f5009add3b410c87324a1c  installation.img
+bauordner_kb 6350896
+
+Bau r1-arm-a: Exitcode 0; vhdx 83.15 -> 89.22 GB, Spitze 89.22 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\r1-arm-a-speicher.json
+=== Bau r1-arm-a Exitcode 0 2026-11-29T21:44:41 vhdx 89224380416
+=== Bau r1-arm-bbbbb (aarch64) 2026-11-29T21:44:41
+Rahmen 115 GB, Reserve 2 GB; vhdx 89.22 GB, frei 199.2 GB
+Bau läuft, eigene Prozessgruppe 808475
+ende 2026-11-29T21:19:37Z dauer_s=2093
+9e431afd5aedf5cf77b947989fc80db70c827cf8c98ac29d1b4f6f639b6a29d2  disk.img
+74438bb787ff18d1e7d34b7f6cebc3f7debd07ffaf0e0a797537a7d4714c6116  Image
+0dbf48e0d7279da27382273b5a5e26a566146472e6f9aa7152df566ec2ba801a  rootfs.ext2
+50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b  daten.ext4
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  steuerung.roh
+ee60e6b61b99c70272453d54e5f07d310696f70e2e58a7b927e43dadfa2310f2  u-boot.bin
+67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586  tvs-start-schluessel.dtb
+e3ee9c42d88a51d138a192671ca98600b0ff461dbd8480e59e20484e30e0eaf7  sicher.img
+22adc63418aab228a4fa01013095690ffc09057926260906fdd303e566c733a1  system.img
+756da47dc1eab74378c7e1b62fb2a563e4184df9b7fac913ae2ab6205d295e7e  tvs.itb
+a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a  linux.dtb
+f00824b7c1cbca9c71bb2b54b1104efa77dd0d3bfa971a44a47da0bcc2be23db  wiederherstellung.img
+f3126d7341600aaa0857f5f27411564180a9430171f5009add3b410c87324a1c  installation.img
+bauordner_kb 6351792
+
+Bau r1-arm-bbbbb: Exitcode 0; vhdx 89.22 -> 95.43 GB, Spitze 95.43 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\r1-arm-bbbbb-speicher.json
+=== Bau r1-arm-bbbbb Exitcode 0 2026-11-29T22:20:29 vhdx 95431950336
+=== Vergleich r1-arm-a gegen r1-arm-bbbbb 2026-11-29T22:20:29
+=== Vergleich Exitcode 0
+=== Zusatz legal-info Exitcode 0
+=== ende 2026-11-29T22:20:48

@@ -1,0 +1,89 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.7.0
+Zeit: 2026-11-24T05:59:27.250Z
+IPK SHA-256: ddd571475a6d95fbd0662228a3a4189612f53089a9ab19abf36095f5e0a6a819
+Inhalt SHA-256: 8bbe37e49ba0f2de6a459a6f890e39503e7817b231377aad240b1c2422625a43
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+PASS  Bildschirmfoto 01-start ist nicht leer
+PASS  Fernbedienung rechts
+PASS  Fernbedienung links
+PASS  Fernbedienung runter
+PASS  Fernbedienung hoch
+PASS  App-Übersicht: fehlende Plattformfunktion wird ehrlich gezeigt
+PASS  Zurück (461) führt zum Start mit alter Markierung
+PASS  Medienbibliothek öffnet
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Bildadresse gespeichert
+PASS  Bild wird wirklich angezeigt
+PASS  Zurück schließt den Betrachter
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Tonadresse gespeichert
+PASS  Ton läuft wirklich
+PASS  OK pausiert
+PASS  Zurück schließt den Tonspieler
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Videoadresse gespeichert
+PASS  Video läuft wirklich
+PASS  Bildschirmfoto 02-video ist nicht leer
+PASS  zurück in der Medienbibliothek
+PASS  Bildschirmfoto 03-medien ist nicht leer
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 04-netzwerk ist nicht leer
+PASS  Updates zeigt Paketversion
+PASS  Einstellungen öffnen
+PASS  Sprache en
+PASS  Sprache fr
+PASS  Sprache es
+PASS  Sprache it
+PASS  Sprache pt
+PASS  Sprache tr
+PASS  Sprache pl
+PASS  Sprache de
+PASS  Schrift groß
+PASS  Bildschirmfoto 05-einstellungen ist nicht leer
+PASS  Systemart nennt die App
+PASS  Bildschirmfoto 05b-systemart ist nicht leer
+PASS  Systemart ist nur Auskunft
+PASS  zurück auf Schriftgröße, unverändert
+PASS  große Schrift schneidet in den Einstellungen nichts ab (fr)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (es)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (it)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (pt)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (tr)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (pl)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (en)
+PASS  Sprachrunde endet auf Schriftgröße
+PASS  große Schrift schneidet keinen Bereichsnamen ab
+PASS  Bildschirmfoto 06-start-grosse-schrift ist nicht leer
+INFO  Taste bis Bild bei 6-fach gedrosselter CPU, 200 Einträge: Median 13.1 ms, p95 17.2 ms, 65 DOM-Knoten
+PASS  p95 Taste bis Bild unter 100 ms bei gedrosselter CPU
+PASS  lange Liste hält die DOM-Größe klein
+PASS  Programmtaste (eingespeist) blättert
+PASS  Gegentaste (eingespeist) blättert zurück
+INFO  JS-Speicher mit 200 Einträgen 9.5 MB, IPK 15290 Bytes
+PASS  Zurück am Start fragt nach
+PASS  Bildschirmfoto 07-beenden ist nicht leer
+PASS  Bleiben lässt die App offen
+PASS  Beenden ist wählbar
+PASS  keine Skriptfehler
+PASS  App schließt sich
+PASS  erneut öffnen, Sprache gespeichert
+PASS  Schriftgröße gespeichert
+PASS  Medienadressen gespeichert
+PASS  keine Skriptfehler nach Neustart
+INFO  Prozesse: beendet 8768,9420; eigene übrig keine; fremde gleichnamige 0 (unberührt)
+
+Ergebnis: 78 PASS, 0 FAIL
+Skript SHA-256: 9115314bca38d3ef02e8dc1a10141a0de87ac0c87b1e3f4f3755a9c363688f27

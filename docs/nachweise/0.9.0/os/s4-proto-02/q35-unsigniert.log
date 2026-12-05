@@ -1,0 +1,29 @@
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: 256 KiB
+Loading Environment from nowhere... OK
+Model: QEMU x86 (Q35)
+Net:   e1000: 00:00:00:00:00:00
+       
+Error: e1000#0 No valid MAC address found.
+      eth_initialize() No ethernet found.
+
+[?25h
+TVS-PROTO start
+TVS-PROTO flash gelesen
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ...  error!
+No 'signature' subnode found for '<NULL>' hash node in 'tvs' config node
+Failed to verify required signature 'key-tvs-start'
+Bad Data Hash
+ERROR -2: can't get kernel image!
+TVS-PROTO kein_start

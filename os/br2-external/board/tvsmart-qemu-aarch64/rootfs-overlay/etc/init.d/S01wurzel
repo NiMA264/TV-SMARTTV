@@ -1,0 +1,14 @@
+#!/bin/sh
+# Meldet, worauf das Wurzeldateisystem liegt (ab 0.9.0-Entwicklung: dm-verity-Geraet "system").
+# Eine Zeile TVS:wurzel fuer Pruefungen; aendert nichts am System.
+case "$1" in
+	start)
+		mm=$(mountpoint -d / 2>/dev/null)
+		dm=""; [ -n "$mm" ] && [ -r "/sys/dev/block/$mm/dm/name" ] && dm=$(cat "/sys/dev/block/$mm/dm/name")
+		ro=$(awk '$2 == "/" { print $4 }' /proc/mounts | cut -d, -f1 | tail -n 1)
+		wurzel=$(sed -n 's/.* verity 1 [^ ]* [^ ]* [0-9]* [0-9]* [0-9]* [0-9]* sha256 \([0-9a-f]*\) .*/\1/p' /proc/cmdline)
+		folge=$(sed -n 's/.*tvs\.folge=\([0-9]*\).*/\1/p' /proc/cmdline)
+		printf 'TVS:wurzel {"geraet":"%s","dm":"%s","modus":"%s","verity_wurzel":"%s","folge":"%s"}\n' "$mm" "$dm" "$ro" "$wurzel" "$folge"
+		;;
+esac
+exit 0

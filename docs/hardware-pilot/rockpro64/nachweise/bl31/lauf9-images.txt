@@ -1,0 +1,24 @@
+total 502860
+-rw-r--r-- 1 root root    288072 Dec  1 22:38 bl31.elf
+-rw-r--r-- 1 root root      2798 Dec  1 22:57 bootkette.werte
+-rw-r--r-- 1 root root  16777216 Nov 25 01:00 daten.ext4
+-rw-r--r-- 1 root root 263192576 Dec  1 22:57 disk.img
+-rw-r--r-- 1 root root       413 Dec  1 22:57 disk.werte
+-rw-r--r-- 1 root root    194560 Dec  1 22:42 idbloader.img
+-rw-r--r-- 1 root root  23097352 Dec  1 22:56 Image
+-rw-r--r-- 1 root root 155189248 Nov 25 01:00 installation.img
+-rw-r--r-- 1 root root       176 Dec  1 22:57 installation.werte
+-rw-r--r-- 1 root root        52 Dec  1 22:57 kernel.werte
+-rwxr-xr-x 1 root root     64845 Nov 25 01:00 linux.dtb
+-rw-r--r-- 1 root root  83886080 Dec  1 22:57 rootfs.ext2
+lrwxrwxrwx 1 root root        11 Dec  1 22:57 rootfs.ext4 -> rootfs.ext2
+-rw-r--r-- 1 root root      1024 Nov 25 01:00 sicher.block
+-rw-r--r-- 1 root root   1048576 Nov 25 01:00 steuerung.roh
+-rw-r--r-- 1 root root 100663296 Nov 25 01:00 system.img
+-rw-r--r-- 1 root root       226 Dec  1 22:57 system.werte
+-rw-r--r-- 1 root root   8940914 Nov 25 01:00 tvs.itb
+-rwxr-xr-x 1 root root     64845 Dec  1 22:56 tvsmart-rockpro64.dtb
+-rw-r--r-- 1 root root   1035240 Dec  1 22:42 u-boot.bin
+-rw-r--r-- 1 root root   1199104 Dec  1 22:42 u-boot.itb
+-rw-r--r-- 1 root root  25165824 Nov 25 01:00 wiederherstellung.img
+-rw-r--r-- 1 root root       250 Dec  1 22:57 wiederherstellung.werte

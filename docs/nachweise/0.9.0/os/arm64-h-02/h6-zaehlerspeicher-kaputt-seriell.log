@@ -1,0 +1,22 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5
+sha256 for 47f00000 ... 47f0037f ==> d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5
+TVS-UBOOT zaehlerspeicher_ungueltig
+TVS-UBOOT kein_system

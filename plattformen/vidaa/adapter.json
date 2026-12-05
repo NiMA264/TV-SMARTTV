@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "vidaa",
+  "name": "VIDAA",
+  "quellen": {
+    "partner": {
+      "art": "suchauszug",
+      "fundstelle": "https://help.muvi.com/help/how-to-create-and-publish-your-vidaa-app"
+    }
+  },
+  "erkennung": {
+    "ssdp": [
+      "vidaa"
+    ],
+    "dateien": [
+      "vidaa"
+    ]
+  },
+  "methoden": [
+    {
+      "id": "partner",
+      "name": "App über Partnerprogramm",
+      "modus": "app",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "nicht-verifiziert",
+      "startbildschirm": "bleibt",
+      "grund": "Veröffentlichung soll nur über eine Partnerschaft mit VIDAA möglich sein. Die Quelle war nicht abrufbar.",
+      "quellen": [
+        "partner"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Web-Apps werden berichtet, Herstellerdokumentation lag nicht vor."
+  },
+  "grenzen": [
+    "Keine App. Öffentliches SDK und Emulator nicht gefunden."
+  ]
+}

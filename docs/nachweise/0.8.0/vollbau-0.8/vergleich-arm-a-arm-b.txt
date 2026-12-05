@@ -1,0 +1,48 @@
+﻿== Abbilder
+2c2
+< 5cabd4e5599b52689e5c04a0eef6cdd7e0c4d48ecbccfb17886a8faef1d7433f  ./disk.img
+---
+> 07b27d3365054ac6b1dc96ff96c01a940eaa1cedb1c029752beb1a1c34425149  ./disk.img
+4c4
+< 5be5afc73ee4b0ec0a90ecb2e14bfef9d833f75128ffa616004b72b5798bb9ed  ./rootfs.ext2
+---
+> 63c0fde7dc5007261cd4b05e7aadd258f5418aadbf1486bc5b70ccffaa7660c9  ./rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  ./daten.ext4
+5cabd4e5599b52689e5c04a0eef6cdd7e0c4d48ecbccfb17886a8faef1d7433f  ./disk.img
+e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070  ./Image
+5be5afc73ee4b0ec0a90ecb2e14bfef9d833f75128ffa616004b72b5798bb9ed  ./rootfs.ext2
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  ./steuerung.roh
+b9a8980bcc6a4c319ef8e0157a1aaea7d8185a511b820657d48b04067108926a  ./tvs-start-schluessel.dtb
+94c84a8c72fccccf690e3eaff488344e2651c70771706023c6e28170ba31830d  ./u-boot.bin
+== Partitionen von disk.img (MBR: Steuerung, System A, System B, Daten) und Startdateien
+2c2
+< p2 start=4096 sektoren=196608 5be5afc73ee4b0ec0a90ecb2e14bfef9d833f75128ffa616004b72b5798bb9ed
+---
+> p2 start=4096 sektoren=196608 63c0fde7dc5007261cd4b05e7aadd258f5418aadbf1486bc5b70ccffaa7660c9
+p1 start=2048 sektoren=2048 2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e
+p2 start=4096 sektoren=196608 5be5afc73ee4b0ec0a90ecb2e14bfef9d833f75128ffa616004b72b5798bb9ed
+p3 start=200704 sektoren=196608 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8
+p4 start=397312 sektoren=32768 c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d
+u-boot.bin 94c84a8c72fccccf690e3eaff488344e2651c70771706023c6e28170ba31830d
+tvs-start-schluessel.dtb b9a8980bcc6a4c319ef8e0157a1aaea7d8185a511b820657d48b04067108926a
+steuerung.roh 2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e
+Image e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+rootfs:/boot/tvs.itb b95b983fd768bbf5c637f4751b13ad27b0241159c771d8a9f9204ef684162000
+== Zielsystem Inhalt
+dateien_a 179 dateien_b 179
+./usr/bin/ffmpeg
+./usr/lib/libavcodec.so.60.31.102
+./usr/lib/libavdevice.so.60.3.100
+./usr/lib/libavfilter.so.9.12.100
+./usr/lib/libavformat.so.60.16.100
+./usr/lib/libavutil.so.58.29.100
+./usr/lib/libstdc++.so.6.0.33-gdb.py
+./usr/lib/libswresample.so.4.12.100
+./usr/lib/libswscale.so.7.5.100
+== Zielsystem Metadaten (Art, Rechte, Besitzer, Groesse, Linkziel)
+eintraege_a 560 eintraege_b 560
+GLEICH
+== Lizenzmanifeste
+GLEICH manifest.csv
+GLEICH host-manifest.csv
+ERGEBNIS: ABWEICHUNGEN

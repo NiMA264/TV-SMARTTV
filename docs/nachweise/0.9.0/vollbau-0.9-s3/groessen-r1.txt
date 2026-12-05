@@ -1,0 +1,14 @@
+﻿s3-x86-a4 disk.img bytes=226642432 belegt_kib=50856 xz6=20600456 sha256=879399fdfdb3fca3
+s3-x86-a4 boot.img bytes=512 belegt_kib=4 xz6=476 sha256=6343b7e9f0638856
+s3-x86-a4 grub.img bytes=149277 belegt_kib=148 xz6=149272 sha256=b74adb1c5f5721d0
+s3-x86-a4 grub-eltorito.img bytes=151325 belegt_kib=148 xz6=149464 sha256=55e619417ec806e5
+s3-x86-a4 bzImage bytes=6616064 belegt_kib=6464 xz6=6551964 sha256=0dea71c37b0ab5ae
+s3-x86-a4 rootfs.ext2 bytes=100663296 belegt_kib=47676 xz6=20462300 sha256=60ac7a50e6358355
+s3-arm-a3 disk.img bytes=247463936 belegt_kib=125204 xz6=26894296 sha256=8eecbf37753a8ca7
+s3-arm-a3 installation.img bytes=155189248 belegt_kib=150532 xz6=33750108 sha256=66d5253de6fdda69
+s3-arm-a3 wiederherstellung.img bytes=25165824 belegt_kib=24576 xz6=6874292 sha256=f00824b7c1cbca9c
+s3-arm-a3 system.img bytes=100663296 belegt_kib=98304 xz6=19967892 sha256=433f13fdd2193a99
+s3-arm-a3 tvs.itb bytes=5995462 belegt_kib=5856 xz6=5980824 sha256=6753bd8f465ec624
+s3-arm-a3 Image bytes=13709824 belegt_kib=13260 xz6=4434244 sha256=74438bb787ff18d1
+s3-arm-a3 rootfs.ext2 bytes=83886080 belegt_kib=41308 xz6=13693944 sha256=3425620b94cd9706
+s3-arm-a3 u-boot.bin bytes=1448256 belegt_kib=1416 xz6=443844 sha256=ee60e6b61b99c702

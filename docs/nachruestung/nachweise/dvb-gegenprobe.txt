@@ -1,0 +1,63 @@
+ls: cannot access '/opt/tvsmart/bau/target/usr/bin/ffprobe': No such file or directory
+/opt/tvsmart/bau/target/usr/bin/ffmpeg
+== sat-a-dvbs2-11494000h.ts
+  Program 4097 
+      service_name    : TVS Eins HD
+      service_provider: TVS Testnetz
+  Stream #0:0[0x101]: Video: h264 ([27][0][0][0] / 0x001B), none, 90k tbr, 90k tbn
+  Stream #0:1[0x102](deu): Audio: mp3 ([3][0][0][0] / 0x0003), 0 channels, fltp
+  Stream #0:2[0x103](eng): Audio: ac3 ([6][0][0][0] / 0x0006), 0 channels, fltp
+  Stream #0:3[0x104](deu): Subtitle: dvb_subtitle ([6][0][0][0] / 0x0006)
+  Program 4098 
+      service_name    : TVS Zwei
+      service_provider: TVS Testnetz
+  Stream #0:4[0x111]: Video: mpeg2video ([2][0][0][0] / 0x0002), none, 90k tbr, 90k tbn
+  Stream #0:5[0x112](deu): Audio: mp3 ([3][0][0][0] / 0x0003), 0 channels, fltp
+  Program 4099 
+      service_name    : TVS Radio Klassik
+      service_provider: TVS Testnetz
+  Stream #0:6[0x121](deu): Audio: mp3 ([3][0][0][0] / 0x0003), 0 channels, fltp
+  Program 4100 
+      service_name    : TVS Datendienst
+      service_provider: TVS Testnetz
+  No Program
+  Stream #0:7[0x12]: Data: epg
+== sat-a-dvbs-12188000h.ts
+grep: (standard input): binary file matches
+  Program 4129 
+      service_provider: TVS Testnetz
+  Stream #0:0[0x301]: Video: mpeg2video ([2][0][0][0] / 0x0002), none(tv), 90k tbr, 90k tbn
+  Stream #0:1[0x302](deu): Audio: mp3 ([3][0][0][0] / 0x0003), 0 channels, fltp
+  Stream #0:2[0x303](deu): Subtitle: dvb_teletext ([6][0][0][0] / 0x0006)
+  Program 4130 
+      service_name    : ?Café Ñandú
+      service_provider: TVS Testnetz
+  Stream #0:3[0x311]: Video: hevc ([36][0][0][0] / 0x0024), none, 90k tbr, 90k tbn
+  Stream #0:4[0x312](spa): Audio: eac3 ([6][0][0][0] / 0x0006), 0 channels, fltp
+  Program 4131 
+      service_name    : ?
+      service_provider: TVS Testnetz
+  Stream #0:5[0x321](deu): Audio: mp3 ([3][0][0][0] / 0x0003), 0 channels, fltp
+  No Program
+  Stream #0:6[0x12]: Data: epg
+== antenne-dvbt2-474000.ts
+  Program 16385 
+      service_name    : TVS Antenne Eins HD
+      service_provider: TVS Testnetz
+  Stream #0:0[0x101]: Video: hevc ([36][0][0][0] / 0x0024), none, 90k tbr, 90k tbn
+  Stream #0:1[0x102](deu): Audio: eac3 ([6][0][0][0] / 0x0006), 0 channels, fltp
+  Stream #0:2[0x103](deu): Audio: aac ([15][0][0][0] / 0x000F), 0 channels, fltp
+  Stream #0:3[0x104](deu): Subtitle: dvb_subtitle ([6][0][0][0] / 0x0006)
+  Program 16386 
+      service_name    : TVS Antenne Zwei HD
+      service_provider: TVS Testnetz
+  Stream #0:4[0x111]: Video: hevc ([36][0][0][0] / 0x0024), none, 90k tbr, 90k tbn
+  Stream #0:5[0x112](deu): Audio: eac3 ([6][0][0][0] / 0x0006), 0 channels, fltp
+  Program 16387 
+      service_name    : TVS Antenne Radio
+      service_provider: TVS Testnetz
+  Stream #0:6[0x121](deu): Audio: aac ([15][0][0][0] / 0x000F), 0 channels, fltp
+  No Program
+  Stream #0:7[0x12]: Data: epg
+== kabel-defekt-450000.ts
+  Stream #0:0[0x12]: Data: epg

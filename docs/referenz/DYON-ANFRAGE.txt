@@ -1,0 +1,19 @@
+Betreff: Softwaredatei und technische Angaben zu DYON [MODELL]
+
+Guten Tag,
+
+ich besitze einen DYON [MODELL], Softwareversion [VERSION, falls im Menü angezeigt],
+und bitte Sie um folgende Angaben:
+
+1. Gibt es für dieses Modell eine Softwaredatei für das Update per USB?
+   Falls ja, bitte ich um die Datei samt Anleitung.
+2. Gibt es ein Verfahren und eine Datei zur Wiederherstellung nach einem
+   fehlgeschlagenen Update?
+3. Welches Mainboard und welcher Prozessor sind verbaut, mit wie viel RAM und Flash?
+4. Akzeptiert das Gerät nur vom Hersteller signierte Software?
+5. Unterstützt das Gerät Netzwerk, auch über einen USB-Adapter?
+6. Falls die Software Open-Source-Bestandteile enthält (z. B. Linux unter GPL):
+   Wo erhalte ich die zugehörigen Quelltexte?
+
+Vielen Dank und freundliche Grüße
+[NAME]

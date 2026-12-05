@@ -1,0 +1,1027 @@
+{
+  "lauf": "arm64-h-02",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "grund",
+    "startkette",
+    "haertung",
+    "update",
+    "sicherheit",
+    "wache"
+  ],
+  "hinweis": "QEMU virt aarch64 per TCG auf x86-Wirt, Firmware U-Boot 2026.01. Kein Nachweis für Fernsehgeräte oder TV-SoCs.",
+  "ram_mb": 512,
+  "dauer_s": 2889,
+  "bestanden": 109,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "A ARM64 Kaltstart über U-Boot: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5785 ms seit Kernelstart, 12609 ms seit QEMU-Start"
+    },
+    {
+      "name": "A Profil qemu-aarch64, alle neun Schnittstellen bereit",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"uboot-fit\",\"update\":\"ab-uboot\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A Bootlader U-Boot mit FIT-Signatur, Aktualisierung A/B aktiv",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A U-Boot startet System A ohne Probestart, Bootsteuerung aus der Hauptkopie",
+      "ergebnis": "PASS",
+      "detail": "[{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"steuer\":\"haupt\",\"folge\":\"800\",\"min\":\"799\"}]"
+    },
+    {
+      "name": "A Signatur des Kernels (RSA-3072, Schlüssel tvs-start) von U-Boot geprüft",
+      "ergebnis": "PASS",
+      "detail": "Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK\r"
+    },
+    {
+      "name": "A Firmware U-Boot 2026.01 in qemu-system-aarch64, keine Panik",
+      "ergebnis": "PASS",
+      "detail": "QEMU-PID 243"
+    },
+    {
+      "name": "A Datenpartition (Partition 4) eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Wurzeldateisystem über dm-verity (\"system\", nur lesbar), Root-Hash aus dem signierten FIT",
+      "ergebnis": "PASS",
+      "detail": "{\"geraet\":\"253:0\",\"dm\":\"system\",\"modus\":\"ro\",\"verity_wurzel\":\"095ded813af2c05c0931ff38d7e6b3ef38f881bee8c5d7093372617e1e19b15d\",\"folge\":\"800\"}"
+    },
+    {
+      "name": "A Anti-Rollback: Mindestzähler beim ersten bestätigten Start auf 799 angehoben (Folge 800, N-1)",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT zaehler alt=0 neu=799\r; Startzeile folge=800 min=799"
+    },
+    {
+      "name": "A Watchdog aktiv (i6300esb am PCI-Bus)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "A grafische Oberfläche sichtbar, 1280x720 (virtio-gpu)",
+      "ergebnis": "PASS",
+      "detail": "99.9 % Inhalt"
+    },
+    {
+      "name": "B Pfeiltasten bewegen den Fokus (Rundgang zurück auf Kachel 0)",
+      "ergebnis": "PASS",
+      "detail": "{\"ansicht\":\"start\",\"index\":0,\"text\":\"Medien\"}"
+    },
+    {
+      "name": "B OK öffnet, Zurück kehrt um",
+      "ergebnis": "PASS",
+      "detail": "Taste bis Bild p95 77 ms (Eingang 110 ms, Bildaufbau 42 ms), Wechsel 151/127 ms"
+    },
+    {
+      "name": "C Sprache umgestellt und beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "{\"schluessel\":\"sprache\",\"wert\":\"en\",\"gespeichert\":1,\"bestaendig\":1}"
+    },
+    {
+      "name": "C nach Neustart (wieder über U-Boot) aus der Datei geladen",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "D Netzwerk aus dem Kernel: eth0 per DHCP",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":1,\"ipv4\":\"10.0.2.15\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "E Film auf ARM64 dekodiert: Bild und Ton",
+      "ergebnis": "PASS",
+      "detail": "114 Bilder, 7 verworfen, CPU 42.6 %, RSS 17404 kB"
+    },
+    {
+      "name": "E FLAC gestartet",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"musik-flac.flac\",\"video\":\"\",\"ton\":\"flac\",\"breite\":0,\"hoehe\":0,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":10000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 6 s, 660 Hz 2.5 s"
+    },
+    {
+      "name": "V1 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5742 ms seit Kernelstart, 12591 ms seit QEMU-Start"
+    },
+    {
+      "name": "V1 Paket selbst gültig signiert: wird geschrieben (Prüfung des Kernels erst durch U-Boot)",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fertig\",\"fortschritt\":100,\"grund\":\"\",\"aktiv\":\"A\",\"medium\":\"0.9.0-kernel-fremd\"}"
+    },
+    {
+      "name": "V1 U-Boot verweigert den fremd signierten Kernel auf B, Probestart abgebrochen, A läuft weiter",
+      "ergebnis": "PASS",
+      "detail": "U-Boot: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"0.9.0-kernel-fremd\"}"
+    },
+    {
+      "name": "V2 kernel-manipuliert auf B (probe=B): U-Boot startet ihn nicht, startet das gültige A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A; U-Boot: Bad hash value for 'hash-1' hash node in 'kernel'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "V2: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "V3 kernel-unsigniert auf B (probe=B): U-Boot startet ihn nicht, startet das gültige A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A; U-Boot: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "V3: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "V4 kernel-fremd auf B (aktiv=B): U-Boot startet ihn nicht, startet das gültige A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A; U-Boot: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"fehlstarts\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "V4: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "H1 erster Start (Zähler): Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5748 ms seit Kernelstart, 12556 ms seit QEMU-Start"
+    },
+    {
+      "name": "H1 Dateisystem nach dem Signieren verändert: Kernel startet, dm-verity erkennt den Block, B kommt nicht bis zum System, Rückfall auf A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen B(801/799),B(801/799),B(801/799),A(800/799); Befund: device-mapper: verity: 254:3: data block 0 is corrupted; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "H1: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "H2 erster Start (Zähler): Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5855 ms seit Kernelstart, 12737 ms seit QEMU-Start"
+    },
+    {
+      "name": "H2 Devicetree im signierten FIT verändert: U-Boot startet B nicht",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A(800/799); Befund: Bad hash value for 'hash-1' hash node in 'fdt'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "H2: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "H3 erster Start (Zähler): Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5816 ms seit Kernelstart, 12735 ms seit QEMU-Start"
+    },
+    {
+      "name": "H3 signierte Angabe tvs,folge verändert: U-Boot startet B nicht",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A(800/799); Befund: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "H3: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "H4 erster Start (Zähler): Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6098 ms seit Kernelstart, 13102 ms seit QEMU-Start"
+    },
+    {
+      "name": "H4 älteres, gültig signiertes System (Folge 790) als aktiv gesetzt: Anti-Rollback, U-Boot startet es nicht, Wechsel auf A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A(800/799); Befund: TVS-UBOOT veraltet ziel=B folge=790 min=799; {\"ereignis\":\"rueckfall\",\"art\":\"fehlstarts\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "H4: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "H5 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5850 ms seit Kernelstart, 12729 ms seit QEMU-Start"
+    },
+    {
+      "name": "H5 während des Probestarts von 801 bleibt der Zähler bei 799 (Rückfall auf 800 möglich)",
+      "ergebnis": "PASS",
+      "detail": "Probestart folge=801 min=799"
+    },
+    {
+      "name": "H5 nach Bestätigung hebt U-Boot den Zähler auf 800 (Vorgänger 800 bleibt startbar)",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT zaehler alt=799 neu=800\r; folge=801 min=800"
+    },
+    {
+      "name": "H5 System mit Folge 799 auf A als aktiv gesetzt: nach dem Anheben gesperrt, U-Boot startet B (801)",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT veraltet ziel=A folge=799 min=800\r; {\"ereignis\":\"start\",\"slot\":\"B\",\"aktiv\":\"B\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0-gut\",\"folge\":801,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"\",\"gut_B\":\"1\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "H6 beide Kopien des Mindestzählers ungültig: U-Boot startet nichts und hält ohne Schleife an",
+      "ergebnis": "PASS",
+      "detail": "2 U-Boot-Zeilen vor, 2 nach 60 s"
+    },
+    {
+      "name": "K Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5836 ms seit Kernelstart, 12790 ms seit QEMU-Start"
+    },
+    {
+      "name": "K Medium erkannt, Update gestartet",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.9.0\",\"probe\":\"\",\"rueckfall\":0,\"medium\":1,\"medium_version\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "K Prüfen, Schreiben, Kontrolle, fertig",
+      "ergebnis": "PASS",
+      "detail": "pruefen -> schreiben -> kontrolle -> fertig in 13858 ms"
+    },
+    {
+      "name": "K kontrollierter Neustart in Partition B, Probestart bestätigt",
+      "ergebnis": "PASS",
+      "detail": "{\"st\":{\"ereignis\":\"start\",\"slot\":\"B\",\"aktiv\":\"A\",\"probe\":\"B\",\"probe_rest\":\"2\",\"version\":\"0.8.0-u1\",\"folge\":801,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"},\"be\":{\"ereignis\":\"bestaetigt\",\"slot\":\"B\",\"version\":\"0.8.0-u1\",\"min_folge\":801}}"
+    },
+    {
+      "name": "K Benutzereinstellungen über das Update erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "K nach Bestätigung startet B dauerhaft",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"B\",\"aktiv\":\"B\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.8.0-u1\",\"folge\":801,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"1\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "K gleiches Paket auf dem bestätigten System: als Rückschritt abgewiesen",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fehler\",\"fortschritt\":0,\"grund\":\"update_rueckschritt\",\"aktiv\":\"B\",\"medium\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "W5 beschädigte aktive Partition B: U-Boot erkennt den fehlenden Kernel und startet sofort das gültige A",
+      "ergebnis": "PASS",
+      "detail": "A/normal/1, kernel_fehlt=true; {\"ereignis\":\"rueckfall\",\"art\":\"fehlstarts\",\"slot\":\"A\",\"gescheitert\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "L Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5869 ms seit Kernelstart, 12787 ms seit QEMU-Start"
+    },
+    {
+      "name": "L hart ausgeschaltet während der Schreibphase",
+      "ergebnis": "PASS",
+      "detail": "pruefen -> schreiben"
+    },
+    {
+      "name": "L Start nach Unterbrechung: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6049 ms seit Kernelstart, 12573 ms seit QEMU-Start"
+    },
+    {
+      "name": "L nach Unterbrechung startet das bisherige System A unverändert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"2\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "L erneuter Versuch gelingt vollständig",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "M Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5790 ms seit Kernelstart, 12809 ms seit QEMU-Start"
+    },
+    {
+      "name": "M falsche Prüfsumme: abgewiesen, nichts umgeschaltet, kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fehler\",\"fortschritt\":0,\"grund\":\"update_pruefsumme\",\"aktiv\":\"A\",\"medium\":\"0.8.0-u2\"}"
+    },
+    {
+      "name": "N Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5832 ms seit Kernelstart, 12639 ms seit QEMU-Start"
+    },
+    {
+      "name": "N gescheitertes Update: drei Probestarts, dann automatisch zurück auf A",
+      "ergebnis": "PASS",
+      "detail": "3 Probestarts, 0 Fehlstarts der Überwachung, 0 Kernel-Paniken, Rückfall nach 304 s"
+    },
+    {
+      "name": "N Einstellungen nach dem Rückfall erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "N Oberfläche zeigt den Rückfall",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.9.0\",\"probe\":\"\",\"rueckfall\":1,\"medium\":1,\"medium_version\":\"0.8.0-kaputt-ui\"}"
+    },
+    {
+      "name": "O Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5846 ms seit Kernelstart, 12838 ms seit QEMU-Start"
+    },
+    {
+      "name": "O gescheitertes Update: drei Probestarts, dann automatisch zurück auf A",
+      "ergebnis": "PASS",
+      "detail": "3 Probestarts, 0 Fehlstarts der Überwachung, 3 Kernel-Paniken, Rückfall nach 69 s"
+    },
+    {
+      "name": "O Einstellungen nach dem Rückfall erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "O Oberfläche zeigt den Rückfall",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.9.0\",\"probe\":\"\",\"rueckfall\":1,\"medium\":1,\"medium_version\":\"0.8.0-kaputt-init\"}"
+    },
+    {
+      "name": "S unsigniert Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5905 ms seit Kernelstart, 12891 ms seit QEMU-Start"
+    },
+    {
+      "name": "S Paket ohne Signatur (altes Format): abgewiesen (update_unsigniert), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-unsigniert"
+    },
+    {
+      "name": "S unsigniert: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S manipuliert Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5883 ms seit Kernelstart, 12882 ms seit QEMU-Start"
+    },
+    {
+      "name": "S Manifest nach dem Signieren verändert: abgewiesen (update_signatur), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-manipuliert"
+    },
+    {
+      "name": "S manipuliert: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S fremd Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5915 ms seit Kernelstart, 12907 ms seit QEMU-Start"
+    },
+    {
+      "name": "S mit nicht zugelassenem Schlüssel signiert: abgewiesen (update_schluessel), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-fremd"
+    },
+    {
+      "name": "S fremd: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S fremd-tarnung Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5921 ms seit Kernelstart, 12958 ms seit QEMU-Start"
+    },
+    {
+      "name": "S fremder Schlüssel unter der Kennung des zugelassenen: abgewiesen (update_signatur), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-fremd-tarnung"
+    },
+    {
+      "name": "S fremd-tarnung: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S rueckschritt Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5906 ms seit Kernelstart, 12873 ms seit QEMU-Start"
+    },
+    {
+      "name": "S gültig signiert, aber ältere Folgenummer: abgewiesen (update_rueckschritt), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-rueckschritt"
+    },
+    {
+      "name": "S rueckschritt: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S anderes-geraet Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5909 ms seit Kernelstart, 12918 ms seit QEMU-Start"
+    },
+    {
+      "name": "S gültig signiert für ein anderes Gerät: abgewiesen (update_geraet), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-anderes-geraet"
+    },
+    {
+      "name": "S anderes-geraet: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "T haupt beschädigt: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6608 ms seit Kernelstart, 13625 ms seit QEMU-Start"
+    },
+    {
+      "name": "T Hauptdatei beschädigt: U-Boot startet A normal (steuer=sicherung)",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"steuer\":\"sicherung\",\"folge\":\"800\",\"min\":\"799\"}"
+    },
+    {
+      "name": "T haupt: Bootsteuerung repariert (durch U-Boot vor dem Start, vom System gemeldet)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"steuerung_repariert\",\"quelle\":\"haupt\",\"grub\":\"sicherung\",\"slot\":\"A\"}"
+    },
+    {
+      "name": "T haupt: nächster Start liest wieder die Hauptdatei",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"2\",\"wache\":\"\",\"steuer\":\"haupt\",\"folge\":\"800\",\"min\":\"799\"}"
+    },
+    {
+      "name": "T beide beschädigt: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6589 ms seit Kernelstart, 13504 ms seit QEMU-Start"
+    },
+    {
+      "name": "T Haupt- und Sicherungsdatei beschädigt: U-Boot startet A normal (steuer=keine)",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"steuer\":\"keine\",\"folge\":\"800\",\"min\":\"799\"}"
+    },
+    {
+      "name": "T beide: Bootsteuerung repariert (durch U-Boot vor dem Start, vom System gemeldet)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"steuerung_repariert\",\"quelle\":\"haupt\",\"grub\":\"keine\",\"slot\":\"A\"}"
+    },
+    {
+      "name": "T beide: nächster Start liest wieder die Hauptdatei",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"2\",\"wache\":\"\",\"steuer\":\"haupt\",\"folge\":\"800\",\"min\":\"799\"}"
+    },
+    {
+      "name": "W1 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 39, 51, 51 s"
+    },
+    {
+      "name": "W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W2 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 82, 95, 94 s"
+    },
+    {
+      "name": "W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W3 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 82, 94, 94 s"
+    },
+    {
+      "name": "W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W4 ohne startfähiges System: U-Boot meldet kein_system und startet nichts automatisch (keine Endlosschleife)",
+      "ergebnis": "PASS",
+      "detail": "kernel_fehlt 1 vor, 1 nach 90 s; Linux gestartet: nein"
+    },
+    {
+      "name": "W6 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5763 ms seit Kernelstart, 12580 ms seit QEMU-Start"
+    },
+    {
+      "name": "W6 Startmessung länger als die Pulsfrist (Oberfläche läuft): keine Auslösung, kein Neustart, gesunder Betrieb gemeldet",
+      "ergebnis": "PASS",
+      "detail": "Messung bis zur Hauptschleife 12727 ms, Stufen gemessen 1, Auslösungen keine, Systemstarts 1, gesund kurz"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-arm64: QEMU-PID in WSL 243",
+      "A Darstellung: raum (messung), höchste mögliche 3; bereit nach 5785 ms Gastzeit",
+      "a-arm64: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-kernel-fremd.img art=kernel-fremd version=0.9.0-kernel-fremd folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=45b15e71756588f2366c14121981c2fd3535a2bee01065176546dc8c2d837690",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-kernel-manipuliert.img art=kernel-manipuliert version=0.9.0-kernel-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=795a86dc6c0ec8009abd27892bc416771fb2717080240dd676f8f4a1b2715769",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-kernel-unsigniert.img art=kernel-unsigniert version=0.9.0-kernel-unsigniert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=6d9ace8b7cd9155f4cc864675fd2ff3a3d904585c515ebc26b93276717dfb244",
+      "v1-kernel-fremd-update: QEMU-PID in WSL 534",
+      "v1-kernel-fremd-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "v2-kernel-manipuliert-direkt: QEMU-PID in WSL 623",
+      "v2-kernel-manipuliert-direkt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "v3-kernel-unsigniert-direkt: QEMU-PID in WSL 707",
+      "v3-kernel-unsigniert-direkt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: aktiv=B gut_A=1 gut_B=1 zaehler=0",
+      "v4-kernel-fremd-direkt: QEMU-PID in WSL 791",
+      "v4-kernel-fremd-direkt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-system-manipuliert.img art=system-manipuliert version=0.9.0-system-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=e5fd792c97ece3208e4f3f469c5eb4370d6cc6a637839941d83075ea0d04334b",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-dtb-manipuliert.img art=dtb-manipuliert version=0.9.0-dtb-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=6c92570344409dad62e2e12f03e39ff4e898dbaafeaa8bea49d1db1bb27a9e27",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-angabe-manipuliert.img art=angabe-manipuliert version=0.9.0-angabe-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=e0a582494279a242b0041ccbbf62d9246f6cdd8eb2f8219103cec7e07fbf1c62",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-veraltet-790.img art=veraltet version=0.9.0-veraltet folge=790 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=407876a52f1e6b88e5759644aeaeb4e3cfbc572e488491c492000cdc7683660d",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-gut-801.img art=gut version=0.9.0-gut folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=eebb4778f44d14841affe84a43c684cabd72c54d8762373d7e83f38550d56f36",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-veraltet-799.img art=veraltet version=0.9.0-veraltet folge=799 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=1de5ebec3d359a0c267db3723b44a17bef6f8044946e2464be471ccd8968d46d",
+      "h1-erststart: QEMU-PID in WSL 1323",
+      "h1-erststart: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "h1-system-manipuliert: QEMU-PID in WSL 1400",
+      "h1-system-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h2-erststart: QEMU-PID in WSL 1456",
+      "h2-erststart: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "h2-dtb-manipuliert: QEMU-PID in WSL 1528",
+      "h2-dtb-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h3-erststart: QEMU-PID in WSL 1580",
+      "h3-erststart: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "h3-angabe-manipuliert: QEMU-PID in WSL 1653",
+      "h3-angabe-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h4-erststart: QEMU-PID in WSL 1700",
+      "h4-erststart: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: aktiv=B gut_A=1 gut_B=1 zaehler=0",
+      "h4-veraltet: QEMU-PID in WSL 1776",
+      "h4-veraltet: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h5-zaehler-update: QEMU-PID in WSL 1827",
+      "h5-zaehler-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 2097152",
+      "steuerblock beide: aktiv=A gut_A=1 gut_B=1 zaehler=0",
+      "h5-veraltet-auf-a: QEMU-PID in WSL 1914",
+      "h5-veraltet-auf-a: beendet über QMP quit; eigener QEMU übrig keiner",
+      "zaehlerspeicher /opt/tvsmart/laeufe/arm64-h-02/haertung-h6-sicher.qcow2 beschaedigt",
+      "h6-zaehlerspeicher-kaputt: QEMU-PID in WSL 1976",
+      "h6-zaehlerspeicher-kaputt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-gut.img art=gut version=0.8.0-u1 folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=0ee59ed1800d3ad0866ecfed985fcc6708e461944d37babc7b55ea84d9d07f82",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-pruefsumme.img art=pruefsumme version=0.8.0-u2 folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=e81eec64db4a82996fd363afde6dd017011ba7bd84c9a3d29e6a372aa7af525e",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-ohne-oberflaeche.img art=ohne-oberflaeche version=0.8.0-kaputt-ui folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=c0e75bf2091f955fbeb9f487b1b86722d6bcab3971b5ba58f8cc04a6f44bbd8c",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-ohne-init.img art=ohne-init version=0.8.0-kaputt-init folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=14d06042bd4c24a3650d7db7c71d48363515f3f01dcaf84cca0219a3411c56c2",
+      "h-update: QEMU-PID in WSL 2348",
+      "h-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h2-system-b-kaputt: QEMU-PID in WSL 2393",
+      "h2-system-b-kaputt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "i-update-unterbrochen: QEMU-PID in WSL 2438",
+      "j-nach-unterbrechung: QEMU-PID in WSL 2485",
+      "j-nach-unterbrechung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "k-update-pruefsumme: QEMU-PID in WSL 2532",
+      "k-update-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner",
+      "l-update-ohne-oberflaeche: QEMU-PID in WSL 2589",
+      "l-update-ohne-oberflaeche: beendet über QMP quit; eigener QEMU übrig keiner",
+      "m-update-ohne-init: QEMU-PID in WSL 2659",
+      "m-update-ohne-init: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-unsigniert.img art=unsigniert version=0.8.0-unsigniert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=19a4978dfa80fb2e516ca71acdcc2e195a859095ff95324f6bb1b1c078214f17",
+      "s-unsigniert: QEMU-PID in WSL 2796",
+      "s-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-manipuliert.img art=manipuliert version=0.8.0-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=7b1dc01482bec0150307b37d33146fd1499ada2b032d30e14bb60e144bb84032",
+      "s-manipuliert: QEMU-PID in WSL 2972",
+      "s-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-fremd.img art=fremd version=0.8.0-fremd folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=3802a6f325af45e80024b2d82938f53c8969415a1db8868db55b084efb82f19f",
+      "s-fremd: QEMU-PID in WSL 3133",
+      "s-fremd: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-fremd-tarnung.img art=fremd-tarnung version=0.8.0-fremd-tarnung folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=4577c677b31b105c9f19b00682c7ac9cd58eea3741fb5d54a97e94120b9f425f",
+      "s-fremd-tarnung: QEMU-PID in WSL 3300",
+      "s-fremd-tarnung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-rueckschritt.img art=rueckschritt version=0.8.0-rueckschritt folge=700 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=17c57f60a6e0d87de536698014a60f0dbbee284de7683836251bdffec8ed4491",
+      "s-rueckschritt: QEMU-PID in WSL 3465",
+      "s-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/arm64-h-02/medium-anderes-geraet.img art=anderes-geraet version=0.8.0-anderes-geraet folge=801 geraet=tvsmart-anderes-geraet bytes=100663296 sha256=f3724cf75e2e39e0ec983b9282d7c50e2221d42b11a7eb3b50ed18afe0ec466f",
+      "s-anderes-geraet: QEMU-PID in WSL 3634",
+      "s-anderes-geraet: beendet über QMP quit; eigener QEMU übrig keiner",
+      "Bootsteuerung im Abbild: Hauptkopie bei 1048576, Sicherung bei 1081344",
+      "t-steuerung-haupt: QEMU-PID in WSL 3728",
+      "t-steuerung-haupt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "t-steuerung-beide: QEMU-PID in WSL 3793",
+      "t-steuerung-beide: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-einfrieren: QEMU-PID in WSL 3852",
+      "w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-ui-startet-nicht: QEMU-PID in WSL 3921",
+      "w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-kein-bereit: QEMU-PID in WSL 3987",
+      "w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-system-a-kaputt: QEMU-PID in WSL 4065",
+      "w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-messung-langsam: QEMU-PID in WSL 4121",
+      "w-messung-langsam: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "disk": "0aeac13c7a5bf66c030064d9ff41529a66b1de6b8a645eeba69b59a215198c98",
+      "rootfs": "4279e99569ef14f1f343ef692b6f590e6a1935fd2117d01b143fb35243f212d2",
+      "firmware": "c837b677a56720ac9b3ecde0f357736c2e5fe686f1ac9c63f2de6a1dea435cd7",
+      "schluessel_dtb": "67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586"
+    },
+    "rechnerlast_beginn": {
+      "gesamt_prozent": 7.5,
+      "kerne": 16,
+      "fremd_prozent": 1.7,
+      "wsl_vm_prozent": 0,
+      "nicht_zuordenbar_prozent": 5.8,
+      "groesste": [
+        "claude:1.7%"
+      ]
+    },
+    "faehigkeit": {
+      "deckkraft": 1,
+      "unschaerfe": 1,
+      "schatten": 1,
+      "transformation": 1,
+      "hoechste": 3,
+      "probe_deckkraft": "fe7f7f/7e0000",
+      "probe_unschaerfe": 37,
+      "probe_scharf": 255
+    },
+    "latenz": {
+      "fokus": [
+        {
+          "ms": 77,
+          "stufe": 3,
+          "bild_ms": 41,
+          "eingang_ms": 110,
+          "verarbeitung_ms": 36,
+          "gesamt_ms": 187,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 74,
+          "stufe": 3,
+          "bild_ms": 39,
+          "eingang_ms": 28,
+          "verarbeitung_ms": 35,
+          "gesamt_ms": 102,
+          "flaeche_px": 1846742
+        },
+        {
+          "ms": 65,
+          "stufe": 3,
+          "bild_ms": 31,
+          "eingang_ms": 26,
+          "verarbeitung_ms": 34,
+          "gesamt_ms": 91,
+          "flaeche_px": 1677922
+        },
+        {
+          "ms": 76,
+          "stufe": 3,
+          "bild_ms": 42,
+          "eingang_ms": 27,
+          "verarbeitung_ms": 34,
+          "gesamt_ms": 103,
+          "flaeche_px": 1932436
+        },
+        {
+          "ms": 69,
+          "stufe": 3,
+          "bild_ms": 38,
+          "eingang_ms": 25,
+          "verarbeitung_ms": 31,
+          "gesamt_ms": 94,
+          "flaeche_px": 1893124
+        },
+        {
+          "ms": 61,
+          "stufe": 3,
+          "bild_ms": 28,
+          "eingang_ms": 24,
+          "verarbeitung_ms": 33,
+          "gesamt_ms": 85,
+          "flaeche_px": 1588032
+        }
+      ],
+      "wechsel": [
+        {
+          "ms": 151,
+          "stufe": 3,
+          "bild_ms": 37,
+          "eingang_ms": 24,
+          "verarbeitung_ms": 114,
+          "gesamt_ms": 175,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 127,
+          "stufe": 3,
+          "bild_ms": 35,
+          "eingang_ms": 30,
+          "verarbeitung_ms": 92,
+          "gesamt_ms": 157,
+          "flaeche_px": 9003483
+        }
+      ]
+    },
+    "film": {
+      "zustand": "laeuft",
+      "position_ms": 4826,
+      "dauer_ms": 20000,
+      "bilder": 114,
+      "verworfen": 7,
+      "ton_rahmen": 243712,
+      "cpu_prozent": 42.6,
+      "rss_kb": 17404
+    },
+    "medien_ort": "/opt/tvsmart/laeufe",
+    "update_dauer_ms": 13858,
+    "unterbrechung": [
+      "pruefen",
+      "schreiben"
+    ],
+    "wache_W1": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        }
+      ],
+      "abstand_s": [
+        39,
+        51,
+        51
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.3,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.4,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.4,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W2": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        }
+      ],
+      "abstand_s": [
+        82,
+        95,
+        94
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.3,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 63.2,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 63,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W3": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt",
+          "folge": "800",
+          "min": "799"
+        }
+      ],
+      "abstand_s": [
+        82,
+        94,
+        94
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.3,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.4,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.3,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    }
+  }
+}

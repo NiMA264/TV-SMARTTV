@@ -1,0 +1,8 @@
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795499931398,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499931399,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499931399,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795499931458,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795499931884,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499931889,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499931892,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795499931930,"aktiv":"DIV","feldlaenge":null}

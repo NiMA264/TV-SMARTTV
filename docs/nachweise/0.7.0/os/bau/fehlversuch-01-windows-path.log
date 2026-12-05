@@ -1,0 +1,40 @@
+beginn 2026-11-23T05:16:14Z ausgabe=/opt/tvsmart/bau
+distribution: Debian GNU/Linux 13 (trixie)
+kernel: 6.18.58.1-microsoft-standard-WSL2
+binutils 2.44-3
+build-essential 12.12
+cpio 2.15+dfsg-2
+gcc 4:14.2.0-1
+git 1:2.47.3-0+deb13u1
+make 4.4.1-2
+perl 5.40.1-6+deb13u1
+python3 3.13.5-1
+qemu-system-x86 1:10.0.13+ds-0+deb13u1
+qemu-utils 1:10.0.13+ds-0+deb13u1
+rsync 3.5.0+ds1-0+deb13u2
+socat 1.8.0.3-1+deb13u1
+wget 1.25.0-2
+make: Entering directory '/opt/tvsmart/buildroot-2026.02.3'
+mkdir -p /opt/tvsmart/bau/build/buildroot-config/lxdialog
+PKG_CONFIG_PATH="" make CC="/usr/bin/gcc" HOSTCC="/usr/bin/gcc" \
+    obj=/opt/tvsmart/bau/build/buildroot-config -C support/kconfig -f Makefile.br conf
+make[1]: Entering directory '/opt/tvsmart/buildroot-2026.02.3/support/kconfig'
+/usr/bin/gcc -I/usr/include/ncursesw -DCURSES_LOC="<curses.h>"  -DNCURSES_WIDECHAR=1 -DLOCALE  -I/opt/tvsmart/bau/build/buildroot-config -DCONFIG_=\"\"  -MM *.c > /opt/tvsmart/bau/build/buildroot-config/.depend 2>/dev/null || :
+/usr/bin/gcc -I/usr/include/ncursesw -DCURSES_LOC="<curses.h>"  -DNCURSES_WIDECHAR=1 -DLOCALE  -I/opt/tvsmart/bau/build/buildroot-config -DCONFIG_=\"\"   -c conf.c -o /opt/tvsmart/bau/build/buildroot-config/conf.o
+/usr/bin/gcc -I/usr/include/ncursesw -DCURSES_LOC="<curses.h>"  -DNCURSES_WIDECHAR=1 -DLOCALE  -I/opt/tvsmart/bau/build/buildroot-config -DCONFIG_=\"\"  -I. -c /opt/tvsmart/bau/build/buildroot-config/zconf.tab.c -o /opt/tvsmart/bau/build/buildroot-config/zconf.tab.o
+/usr/bin/gcc -I/usr/include/ncursesw -DCURSES_LOC="<curses.h>"  -DNCURSES_WIDECHAR=1 -DLOCALE  -I/opt/tvsmart/bau/build/buildroot-config -DCONFIG_=\"\"   /opt/tvsmart/bau/build/buildroot-config/conf.o /opt/tvsmart/bau/build/buildroot-config/zconf.tab.o  -o /opt/tvsmart/bau/build/buildroot-config/conf
+rm /opt/tvsmart/bau/build/buildroot-config/zconf.tab.c
+make[1]: Leaving directory '/opt/tvsmart/buildroot-2026.02.3/support/kconfig'
+  GEN     /opt/tvsmart/bau/Makefile
+#
+# configuration written to /opt/tvsmart/bau/.config
+#
+make: Leaving directory '/opt/tvsmart/buildroot-2026.02.3'
+/usr/bin/make -j1  O=/opt/tvsmart/bau HOSTCC="/usr/bin/gcc" HOSTCXX="/usr/bin/g++" syncconfig
+  GEN     /opt/tvsmart/bau/Makefile
+
+Your PATH contains spaces, TABs, and/or newline (\n) characters.
+This doesn't work. Fix your PATH environment variable.
+make[1]: *** [support/dependencies/dependencies.mk:27: dependencies] Error 1
+make: *** [Makefile:23: _all] Error 2
+ende 2026-11-23T05:17:15Z dauer_s=61

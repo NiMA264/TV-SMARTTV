@@ -1,0 +1,49 @@
+Kernelarchiv: /mnt/f/Projekte/TV-SMARTTV-Releases/0.9.0-beta.1/lizenzen/aarch64/sources/linux-6.18.7/linux-6.18.7.tar.xz
+U-Boot-Archiv: /mnt/f/Projekte/TV-SMARTTV-Releases/0.9.0-beta.1/lizenzen/aarch64/sources/uboot-2026.01/u-boot-2026.01.tar.bz2
+=== Kernel: Geraetebaeume
+linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-g12b-a311d-khadas-vim3.dts
+linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-g12b-odroid-n2.dts
+linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-gxl-s905x-libretech-cc-v2.dts
+linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-gxl-s905x-libretech-cc.dts
+linux-6.18.7/arch/arm64/boot/dts/amlogic/meson-sm1-odroid-c4.dts
+linux-6.18.7/arch/arm64/boot/dts/broadcom/bcm2712-rpi-5-b.dts
+linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3588-rock-5b.dts
+linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3588s-orangepi-5.dts
+=== Kernel: Treiber
+drivers/gpu/drm/lima/lima_drv.c
+drivers/gpu/drm/meson/meson_drv.c
+drivers/gpu/drm/panfrost/panfrost_drv.c
+drivers/gpu/drm/rockchip/dw_hdmi_qp-rockchip.c
+drivers/gpu/drm/rockchip/rockchip_drm_drv.c
+drivers/gpu/drm/v3d/v3d_drv.c
+drivers/gpu/drm/vc4/vc4_drv.c
+drivers/media/cec/platform/meson/ao-cec-g12a.c
+drivers/media/cec/platform/meson/ao-cec.c
+drivers/media/platform/rockchip/rkvdec/rkvdec.c
+drivers/media/platform/verisilicon/hantro_drv.c
+drivers/media/rc/meson-ir.c
+drivers/staging/media/meson/vdec/vdec.c
+drivers/watchdog/bcm2835_wdt.c
+drivers/watchdog/meson_gxbb_wdt.c
+sound/soc/meson/axg-card.c
+sound/soc/meson/gx-card.c
+=== Kernel: rkvdec VDPU381/383 (RK3588)
+obj-$(CONFIG_VIDEO_ROCKCHIP_VDEC) += rockchip-vdec.o
+
+rockchip-vdec-y += rkvdec.o rkvdec-h264.o rkvdec-vp9.o
+=== U-Boot: defconfigs
+configs/khadas-vim3_defconfig
+configs/libretech-cc_defconfig
+configs/libretech-cc_v2_defconfig
+configs/odroid-c4_defconfig
+configs/odroid-n2_defconfig
+configs/orangepi-5-rk3588s_defconfig
+configs/rock5b-rk3588_defconfig
+configs/rpi_arm64_defconfig
+=== Buildroot: defconfigs
+/opt/tvsmart/buildroot-2026.02.3/configs
+khadas_vim3_defconfig
+odroidc2_defconfig
+orangepi_5_plus_defconfig
+raspberrypi5_defconfig
+rock5b_defconfig

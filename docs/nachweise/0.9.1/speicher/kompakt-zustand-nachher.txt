@@ -1,0 +1,102 @@
+﻿== nachher 2026-12-01T16:06:33Z
+== Prozesse (ohne Kernel-Threads)
+      1       0       2 systemd         /sbin/init
+      2       1       2 init-systemd(TV /init
+      3       2       2 init-watcher    init-watcher
+     10       2       1 init            plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+     43       1       1 systemd-journal /usr/lib/systemd/systemd-journald
+     81       1       1 systemd-udevd   /usr/lib/systemd/systemd-udevd
+    111      81       1 (udev-worker)   (udev-worker)
+    113      81       1 (udev-worker)   (udev-worker)
+    114      81       1 (udev-worker)   (udev-worker)
+    115      81       1 (udev-worker)   (udev-worker)
+    117      81       1 (udev-worker)   (udev-worker)
+    119      81       1 (udev-worker)   (udev-worker)
+    120      81       1 (udev-worker)   (udev-worker)
+    121      81       1 (udev-worker)   (udev-worker)
+    123      81       1 (udev-worker)   (udev-worker)
+    124      81       1 (udev-worker)   (udev-worker)
+    125      81       1 (udev-worker)   (udev-worker)
+    126      81       1 (udev-worker)   (udev-worker)
+    128      81       1 (udev-worker)   (udev-worker)
+    130      81       1 (udev-worker)   (udev-worker)
+    131      81       1 (udev-worker)   (udev-worker)
+    132      81       1 (udev-worker)   (udev-worker)
+    133      81       1 (udev-worker)   (udev-worker)
+    134      81       1 (udev-worker)   (udev-worker)
+    136      81       0 (udev-worker)   (udev-worker)
+    141      81       0 (udev-worker)   (udev-worker)
+    142      81       0 (udev-worker)   (udev-worker)
+    143      81       0 (udev-worker)   (udev-worker)
+    145      81       0 (udev-worker)   (udev-worker)
+    148      81       0 (udev-worker)   (udev-worker)
+    152      81       0 (udev-worker)   (udev-worker)
+    153      81       0 (udev-worker)   (udev-worker)
+    154      81       0 (udev-worker)   (udev-worker)
+    155      81       0 (udev-worker)   (udev-worker)
+    156      81       0 (udev-worker)   (udev-worker)
+    157       1       0 cron            /usr/sbin/cron -f
+    158      81       0 (udev-worker)   (udev-worker)
+    159       1       0 dbus-daemon     /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    160      81       0 (udev-worker)   (udev-worker)
+    161      81       0 (udev-worker)   (udev-worker)
+    163      81       0 (udev-worker)   (udev-worker)
+    164      81       0 (udev-worker)   (udev-worker)
+    168      81       0 (udev-worker)   (udev-worker)
+    169      81       0 (udev-worker)   (udev-worker)
+    170       1       0 systemd-logind  /usr/lib/systemd/systemd-logind
+    187       1       0 agetty          /sbin/agetty -o -- \u --noreset --noclear - linux
+    192       2       0 SessionLeader   /init
+    193     192       0 Relay(194)      /init
+    194     193       0 bash            bash /mnt/e/DevTools/tvsmart-arbeit/speicher-2026-12-01/kompakt-nachpruefung.sh
+    195       2       0 login           login -- root
+    205       1       0 systemd         /usr/lib/systemd/systemd --user
+    207     205       0 (sd-pam)        (sd-pam)
+    216     195       0 bash            -bash
+== Bau-/Emulatorprozesse: 0
+== df
+/dev/sdd       1081101176832 44626898944 981481922560   5% /
+== Dateisystem
+geraet /dev/sdd
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present
+Filesystem state:         clean
+Errors behavior:          Continue
+Mount count:              286
+Last checked:             Mon Nov 23 05:53:40 2026
+ext4-Fehler im Kernelprotokoll: 0
+== Fingerabdruck aktive Ordner
+51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+== Inhalt /opt/tvsmart
+ansicht bau bau-0.9.1-c4 bau-0.9.1-rp64 bau-0.9-aarch64 bau-aarch64 buildroot-2026.02.3 dl laeufe quelle-0.8.0-530841e quelle-0.8.0-8f446bd quelle-0.9.1-25da618 quelle-0.9.1-d59aef4 quellen s4-proto schluessel vollbau-0.8 vollbau-0.9-r1 vollbau-0.9-s3 
+== Toolchains
+/opt/tvsmart/bau-0.9.1-rp64/host/bin/aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+  kompiliert: ELF 64-bit LSB executable, ARM aarch64
+/opt/tvsmart/bau-0.9.1-c4/host/bin/aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+  kompiliert: ELF 64-bit LSB executable, ARM aarch64
+/opt/tvsmart/bau/host/bin/x86_64-buildroot-linux-musl-gcc: x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+  kompiliert: ELF 64-bit LSB executable, x86-64
+vorhanden: /opt/tvsmart/bau/host/bin/x86_64-buildroot-linux-musl-gcc
+== Vergleich mit vorher
+fingerabdruck vorher 51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+== Archive auf F: (sha256sum -c ueber alle 19)
+laeufe.tar.xz: OK
+quelle-0.9.0-459ef7c.tar.xz: OK
+quelle-0.9.0-9c8aa56.tar.xz: OK
+quelle-0.9.0-d932f58.tar.xz: OK
+quelle-0.9.0-fc7f0fc.tar.xz: OK
+quelle-0.9.0-fd806d0.tar.xz: OK
+quelle-0.9.1-1761d50.tar.xz: OK
+quelle-0.9.1-306dc1b.tar.xz: OK
+quelle-0.9.1-698507a.tar.xz: OK
+quelle-0.9.1-6988619.tar.xz: OK
+quelle-0.9.1-75c839e.tar.xz: OK
+quelle-0.9.1-909956f.tar.xz: OK
+quelle-0.9.1-a2c17e0.tar.xz: OK
+quelle-0.9.1-a835db5.tar.xz: OK
+r1-arm-a.tar.xz: OK
+r1-arm-bbbbb.tar.xz: OK
+r1-x86-a.tar.xz: OK
+r1-x86-bbbbb.tar.xz: OK
+s3-x86-a4.tar.xz: OK
+archive_sha256_ok
+ende 2026-12-01T16:13:37Z

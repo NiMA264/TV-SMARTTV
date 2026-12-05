@@ -1,0 +1,47 @@
+{
+  "stand": "0.5.0",
+  "sim": "6.0",
+  "last": 0,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-23T08:55:49.832Z",
+      "ende": "2026-11-23T09:00:00.148Z",
+      "pass": 30,
+      "fail": 3,
+      "erster_fail": "OK pausiert"
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-23T09:00:03.162Z",
+      "ende": "2026-11-23T09:01:00.111Z",
+      "pass": 9,
+      "fail": 1,
+      "erster_fail": "Ablauf ohne Ausnahme"
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-23T09:01:03.124Z",
+      "ende": "2026-11-23T09:03:29.888Z",
+      "pass": 63,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-23T09:03:32.898Z",
+      "ende": "2026-11-23T09:05:54.460Z",
+      "pass": 63,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-23T09:05:57.474Z",
+      "ende": "2026-11-23T09:06:54.355Z",
+      "pass": 9,
+      "fail": 1,
+      "erster_fail": "Ablauf ohne Ausnahme"
+    }
+  ]
+}

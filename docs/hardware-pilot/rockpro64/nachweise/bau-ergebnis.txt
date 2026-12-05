@@ -1,0 +1,100 @@
+== Bau
+beginn 2026-12-01T07:25:59Z commit=25da618 offline_ohne_tfa
+/dev/sdd       1081101176832 133643411456 892465410048  14% /
+# BR2_TARGET_ARM_TRUSTED_FIRMWARE is not set
+BR2_TARGET_UBOOT_CUSTOM_MAKEOPTS="BINMAN_ALLOW_MISSING=1"
+quellen_vollstaendig 2026-12-01T07:27:10Z
+ende 2026-12-01T07:30:59Z
+/dev/sdd       1081101176832 133643419648 892465401856  14% /
+6747426494	/opt/tvsmart/bau-0.9.1-rp64
+== Kernelpruefung
+Kernelkonfiguration RockPro64: alle Pflichtoptionen gesetzt
+== binman
+Image 'simple-bin' is missing external blobs and is non-functional: atf-bl31
+Image 'simple-bin' is missing optional external blobs but is still functional: tee-os
+Image 'simple-bin-spi' is missing external blobs and is non-functional: atf-bl31
+Image 'simple-bin-spi' is missing optional external blobs but is still functional: tee-os
+-- kernel
+kernel_image_bytes=23097352 kernel_gz_bytes=8873544
+-- system
+datenbloecke=20480
+hash_start=20480
+hash_bloecke=163
+wurzel=dc4a8483196856d39e7092535ffb1c3ec7f5ad7f156b319cb283d6dd61792537
+salz=efd39c7d2fe71c0994161809277bb6c8580812d6d8ed335ffb834e29ace263bb
+fit_bytes=8940914
+rolle=system
+-- wiederherstellung
+datenbloecke=2048
+hash_start=2048
+hash_bloecke=17
+wurzel=3f6a00d2a77032184273c807cacc9479be829ecf2b8c79729a57291bd3fbe9c8
+salz=51a8cb96acb95c59150456f4fd5ed49412ec7585ceb36d863fd2a88dc37cbb8c
+fit_bytes=8940926
+rolle=wiederherstellung
+inhalt_kib=2032
+-- disk
+bootloader=idbloader@32KiB u-boot.itb@8MiB
+idbloader_bytes=194560 u_boot_itb_bytes=1037312 luecken_leer=ja erste_partition_sektor=32768
+sicher_kopie1_bytes=3145728 sicher_kopie2_bytes=3670016
+p1 start=32768 sektoren=2048 typ=0xda
+p2 start=34816 sektoren=196608 typ=0x83
+p3 start=231424 sektoren=196608 typ=0x83
+p5 start=430080 sektoren=32768 typ=0x83
+p6 start=464896 sektoren=49152 typ=0x83
+ebr 428032
+ebr 462848
+-- installation
+installation installation.img art=gut version=0.9.1 folge=810 folge_system=810 geraet=tvsmart-rockpro64 sha256=cfb9b11049d8a2495e5efdf6982c8f36c1ce439598b542d810e989a0a6ab8437
+-- bootkette
+tpl=U-Boot TPL aus Quellen (RAM_ROCKCHIP_LPDDR4), ROCKCHIP_EXTERNAL_TPL aus
+spl=U-Boot SPL aus Quellen
+bl31=fehlt (Offline-Bau ohne TF-A; u-boot.itb NICHT startfaehig)
+u_boot_itb_sektor=0x4000
+idbloader_sha256=678e08a6f7b29ee98aef01a36693c4b3ce09e7b6a35fc10cdfdbc99339b1fb28
+u_boot_itb_sha256=d6e4473584f42bf2a66f994507e88a5648ad6d286d4ecad5f505de88c0d70561
+== u-boot.itb
+FIT description: FIT image for U-Boot with bl31 (TF-A)
+Created:         Wed Nov 25 00:00:00 2026
+ Image 0 (u-boot)
+  Description:  U-Boot
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Standalone Program
+  Compression:  uncompressed
+  Data Size:    935240 Bytes = 913.32 KiB = 0.89 MiB
+  Architecture: AArch64
+  Load Address: 0x00800000
+  Entry Point:  0x00800000
+  Hash algo:    sha256
+  Hash value:   7574adf52438413482d5ee855fb5b18c329977659a4ac91d2f064d6ee0f61b60
+ Image 1 (fdt-1)
+  Description:  fdt-rockchip/rk3399-rockpro64
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Flat Device Tree
+  Compression:  uncompressed
+  Data Size:    100000 Bytes = 97.66 KiB = 0.10 MiB
+  Architecture: Unknown Architecture
+  Hash algo:    sha256
+  Hash value:   c9f527734a052fd0931c679b24f7534eebf503bf6dc4a6e092d4ba32305603ac
+ Default Configuration: 'config-1'
+ Configuration 0 (config-1)
+  Description:  rockchip/rk3399-rockpro64.dtb
+  Kernel:       unavailable
+  Firmware:     u-boot
+  FDT:          fdt-1
+  Loadables:    
+== Groessen und SHA-256
+disk.img 263192576 a1750cad9413558979a598e19eb43dcc58f0b72448a787ab30bc28412cdba003
+installation.img 155189248 cfb9b11049d8a2495e5efdf6982c8f36c1ce439598b542d810e989a0a6ab8437
+system.img 100663296 145f84e69ef0ca2948d085aefe536876f113229a18b20a962aeda4b658cc2f16
+wiederherstellung.img 25165824 fdbb0fa58fa394540213cbdd168401e68f1c7c33a985ef5f6a1eac3879fb277e
+tvs.itb 8940914 218ca1f881de9e6511ca93ac02c42ecf475f34b6a2adac2f6250450dde6f1618
+Image 23097352 75e1ac6722f1cd0d53b757996b0f2cfc9f9558326b5ef3f4f81e803349be253d
+linux.dtb 64845 fe2ad8fae5ba625b691e3bf23dc6f9d11e53befa14d0f67532a3b2920e17c583
+idbloader.img 194560 678e08a6f7b29ee98aef01a36693c4b3ce09e7b6a35fc10cdfdbc99339b1fb28
+u-boot.itb 1037312 d6e4473584f42bf2a66f994507e88a5648ad6d286d4ecad5f505de88c0d70561
+rootfs.ext2 83886080 e817f6c46c8ec8423e4358f17c2db94dc9cdc7ec1efd4af48382a4fa597c36c3
+== Zielsystem belegt (KiB)
+36180
+== Bauordner (Bytes)
+6747426494

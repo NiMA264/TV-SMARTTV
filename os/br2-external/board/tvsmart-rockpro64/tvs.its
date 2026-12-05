@@ -1,0 +1,67 @@
+/dts-v1/;
+/* ERZEUGT von werkzeuge/c4-ableiten.mjs aus board/tvsmart-qemu-aarch64/tvs.its.
+ * FIT-Abbild des Systems fuer RockPro64, abgeleitet vom Emulatorprofil qemu-aarch64 (ab 0.9.0-Entwicklung). Signiert wird die Konfiguration "tvs": Kernel,
+ * Devicetree fuer Linux und die Eigenschaften der Konfiguration selbst (tvs,folge, tvs,folge-min, tvs,verity-*).
+ * U-Boot prueft sie gegen den Schluessel "tvs-start" im Devicetree der Firmware (required = "conf") und liest die
+ * Eigenschaften erst danach aus dem geprueften Abbild im Speicher.
+ *   tvs,folge       Folgenummer dieses Systems (Anti-Rollback: kleiner als der Mindestzaehler -> kein Start)
+ *   tvs,folge-min   Mindestzaehler, auf den U-Boot nach bestaetigtem Betrieb dieses Systems anhebt
+ *   tvs,verity-*    dm-verity des Wurzeldateisystems (Datenbloecke, Beginn des Hash-Baums, Wurzel, Salz)
+ *   tvs,rolle       "system" (Partition A/B) oder "wiederherstellung" (Wiederherstellungssystem, ab S3); U-Boot startet
+ *                   ein FIT nur in der Rolle, fuer die es den Ort liest
+ * Zahlen sind Zeichenketten in Dezimalschreibweise ohne fuehrende Null (U-Boot "test" liest mit Basis 0).
+ * Kernel (ab S3): gzip-komprimiert (gzip -9n), U-Boot entpackt nach der Pruefung an die Ladeadresse. */
+/ {
+	description = "TV-SMARTTV rockpro64";
+	#address-cells = <1>;
+
+	images {
+		kernel {
+			description = "Linux";
+			data = /incbin/("@IMAGE@");
+			type = "kernel";
+			arch = "arm64";
+			os = "linux";
+			compression = "gzip";
+			load = <0x02000000>;
+			entry = <0x02000000>;
+			hash-1 {
+				algo = "sha256";
+			};
+		};
+		fdt {
+			description = "Devicetree RockPro64 fuer Linux";
+			data = /incbin/("@DTB@");
+			type = "flat_dt";
+			arch = "arm64";
+			compression = "none";
+			/* ausgerichtet ausserhalb des FIT, Platz fuer die Ergaenzungen von U-Boot (chosen, memory) */
+			load = <0x01f00000>;
+			hash-1 {
+				algo = "sha256";
+			};
+		};
+	};
+
+	configurations {
+		default = "tvs";
+		tvs {
+			description = "TV-SMARTTV";
+			kernel = "kernel";
+			fdt = "fdt";
+			tvs,folge = "@FOLGE@";
+			tvs,folge-min = "@FOLGE_MIN@";
+			tvs,verity-sektoren = "@VSEKTOREN@";
+			tvs,verity-bloecke = "@VBLOECKE@";
+			tvs,verity-hashstart = "@VHASH@";
+			tvs,verity-wurzel = "@VWURZEL@";
+			tvs,verity-salz = "@VSALZ@";
+			tvs,rolle = "@ROLLE@";
+			signature-1 {
+				algo = "sha256,rsa3072";
+				key-name-hint = "tvs-start";
+				sign-images = "kernel", "fdt";
+			};
+		};
+	};
+};

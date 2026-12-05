@@ -1,0 +1,115 @@
+2026-12-01T11:56:45Z start Loeschlauf
+2026-12-01T11:56:45Z eintraege 77
+2026-12-01T11:56:45Z liste geprueft: 77 Ordner, alle mit Archiv
+2026-12-01T11:56:45Z keine Prozesse in den Kandidaten
+2026-12-01T11:56:45Z == Archivpruefung sha256sum -c
+laeufe.tar.xz: OK
+quelle-0.9.0-459ef7c.tar.xz: OK
+quelle-0.9.0-9c8aa56.tar.xz: OK
+quelle-0.9.0-d932f58.tar.xz: OK
+quelle-0.9.0-fc7f0fc.tar.xz: OK
+quelle-0.9.0-fd806d0.tar.xz: OK
+quelle-0.9.1-1761d50.tar.xz: OK
+quelle-0.9.1-306dc1b.tar.xz: OK
+quelle-0.9.1-698507a.tar.xz: OK
+quelle-0.9.1-6988619.tar.xz: OK
+quelle-0.9.1-75c839e.tar.xz: OK
+quelle-0.9.1-909956f.tar.xz: OK
+quelle-0.9.1-a2c17e0.tar.xz: OK
+quelle-0.9.1-a835db5.tar.xz: OK
+r1-arm-a.tar.xz: OK
+r1-arm-bbbbb.tar.xz: OK
+r1-x86-a.tar.xz: OK
+r1-x86-bbbbb.tar.xz: OK
+s3-x86-a4.tar.xz: OK
+2026-12-01T12:07:46Z alle 19 Archive unveraendert
+2026-12-01T12:07:46Z df vorher: 133643423744 892465397760
+2026-12-01T12:09:23Z fingerabdruck_aktiv_vorher 51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+2026-12-01T12:09:24Z entfernt /opt/tvsmart/quelle-0.9.0-fc7f0fc (Exit 0)
+2026-12-01T12:09:24Z entfernt /opt/tvsmart/quelle-0.9.0-9c8aa56 (Exit 0)
+2026-12-01T12:09:24Z entfernt /opt/tvsmart/quelle-0.9.0-d932f58 (Exit 0)
+2026-12-01T12:09:24Z entfernt /opt/tvsmart/quelle-0.9.0-fd806d0 (Exit 0)
+2026-12-01T12:09:25Z entfernt /opt/tvsmart/quelle-0.9.0-459ef7c (Exit 0)
+2026-12-01T12:09:25Z entfernt /opt/tvsmart/quelle-0.9.1-909956f (Exit 0)
+2026-12-01T12:09:25Z entfernt /opt/tvsmart/quelle-0.9.1-1761d50 (Exit 0)
+2026-12-01T12:09:25Z entfernt /opt/tvsmart/quelle-0.9.1-6988619 (Exit 0)
+2026-12-01T12:09:25Z entfernt /opt/tvsmart/quelle-0.9.1-a2c17e0 (Exit 0)
+2026-12-01T12:09:26Z entfernt /opt/tvsmart/quelle-0.9.1-a835db5 (Exit 0)
+2026-12-01T12:09:26Z entfernt /opt/tvsmart/quelle-0.9.1-698507a (Exit 0)
+2026-12-01T12:09:26Z entfernt /opt/tvsmart/quelle-0.9.1-306dc1b (Exit 0)
+2026-12-01T12:09:26Z entfernt /opt/tvsmart/quelle-0.9.1-75c839e (Exit 0)
+2026-12-01T12:10:01Z entfernt /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4 (Exit 0)
+2026-12-01T12:10:15Z entfernt /opt/tvsmart/vollbau-0.9-r1/r1-arm-a (Exit 0)
+2026-12-01T12:10:29Z entfernt /opt/tvsmart/vollbau-0.9-r1/r1-arm-bbbbb (Exit 0)
+2026-12-01T12:11:05Z entfernt /opt/tvsmart/vollbau-0.9-r1/r1-x86-a (Exit 0)
+2026-12-01T12:11:39Z entfernt /opt/tvsmart/vollbau-0.9-r1/r1-x86-bbbbb (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-04 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-04-128mb (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-05 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-05-repro (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-06 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-p4-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-p4-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-p4-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-p4-04 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-p5-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/abnahme-p5-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p4-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p4-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p4-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p4-04 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p5-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p5-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-abnahme-p5-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-h-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-h-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-s3-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-s3-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-s3-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/arm64-s3-04-regression (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/haenger-p4-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/haenger-p4-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/nachtest-arm64 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/nachtest-x86 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-01-start (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-02-start (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-03-start (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-04-einstellungen (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-05-einstellungen (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-06-medien (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-07-medien (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-08-update (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-09-update (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-p3-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-p3-02 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/probe-p3-03 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/prozess-probe (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/ram-128 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/ram-256 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/ram-64 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/ram-96 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rauch-01-start (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rauch-aarch64-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rauch-aarch64-p4-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rauch-x86-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rauch-x86-p4-01 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rel-arm64-1 (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rel-arm64-2-haertung (Exit 0)
+2026-12-01T12:11:40Z entfernt /opt/tvsmart/laeufe/rel-x86-1 (Exit 0)
+2026-12-01T12:11:40Z rest vollbau-0.9-r1: 
+2026-12-01T12:11:40Z rest vollbau-0.9-s3: 
+2026-12-01T12:11:40Z rest laeufe: 0 Eintraege; laeufe vorhanden: ja
+2026-12-01T12:11:40Z df nach Loeschung: 44626898944 981481922560
+2026-12-01T12:12:25Z fingerabdruck_aktiv_nachher 51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+2026-12-01T12:12:26Z aktive Ordner unveraendert
+2026-12-01T12:12:26Z == fstrim
+/: 951.7 GiB (1021842698240 bytes) trimmed
+2026-12-01T12:12:27Z fstrim Exit 0
+2026-12-01T12:12:27Z df nach fstrim: 44626898944 981481922560
+2026-12-01T12:12:27Z ende FEHLER=0

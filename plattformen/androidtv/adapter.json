@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "androidtv",
+  "name": "Android TV / Google TV",
+  "quellen": {
+    "adb": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.android.com/tools/adb"
+    },
+    "tvapp": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.android.com/training/tv/get-started/create"
+    },
+    "home": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.android.com/reference/android/content/Intent#CATEGORY_HOME"
+    },
+    "sperre": {
+      "art": "suchauszug",
+      "fundstelle": "https://www.androidauthority.com/google-tv-update-blocks-projectivy-override-3649445"
+    },
+    "mdns": {
+      "art": "suchauszug",
+      "fundstelle": "https://github.com/tronikos/androidtvremote2/blob/main/src/demo.py"
+    },
+    "verifizierung": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.android.com/developer-verification/guides/faq"
+    },
+    "unbekannteApps": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.android.com/distribute/marketing-tools/alternative-distribution"
+    },
+    "sonyUpdate": {
+      "art": "suchauszug",
+      "fundstelle": "https://www.sony.ca/en/electronics/support/televisions-projectors-lcd-tvs/articles/00119543"
+    }
+  },
+  "erkennung": {
+    "mdns": [
+      "_androidtvremote2._tcp.local"
+    ],
+    "dateien": [
+      "com.google.android.tvlauncher",
+      "com.google.android.apps.tv.launcherx",
+      "android.software.leanback"
+    ]
+  },
+  "methoden": [
+    {
+      "id": "adb-app",
+      "name": "App per ADB",
+      "modus": "app",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "dokumentiert",
+      "startbildschirm": "bleibt",
+      "grund": "APK per ADB. Kabelloses Koppeln ab Android 13 (TV), ältere Geräte brauchen meist zuerst eine ADB-Verbindung per USB.",
+      "quellen": [
+        "adb",
+        "tvapp"
+      ],
+      "installer": "installation.js",
+      "faehigkeiten": [
+        "installieren",
+        "aktualisieren",
+        "entfernen"
+      ]
+    },
+    {
+      "id": "adb-app-usb",
+      "name": "App per ADB über USB",
+      "modus": "app",
+      "transporte": [
+        "usb"
+      ],
+      "beleg": "dokumentiert",
+      "startbildschirm": "bleibt",
+      "grund": "APK per ADB, aber nur an einem dafür vorgesehenen USB-Debug-Anschluss. Kein USB-A-auf-A-Kabel zwischen PC und TV ohne Herstellerfreigabe.",
+      "quellen": [
+        "adb"
+      ],
+      "installer": "installation.js",
+      "faehigkeiten": [
+        "installieren",
+        "aktualisieren",
+        "entfernen"
+      ]
+    },
+    {
+      "id": "launcher",
+      "name": "Eigene Startoberfläche",
+      "modus": "launcher",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "nicht-verifiziert",
+      "startbildschirm": "moeglich",
+      "grund": "Android kennt Home-Apps. Berichten zufolge unterbinden manche Google-TV-Versionen den Ersatz der Startoberfläche.",
+      "quellen": [
+        "home",
+        "sperre"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "nativ",
+    "grund": "Gemeinsame Web-Runtime im WebView, nativer Rückfall ohne WebView oder bei wenig RAM."
+  },
+  "paketendung": ".apk",
+  "usb": {
+    "datentraeger": {
+      "beleg": "nicht-verifiziert",
+      "grund": "Android kennt die Installation unbekannter Apps. Vom Stick braucht sie einen Dateimanager, den nicht jedes Gerät hat. Googles Entwickler-Verifizierung kann diesen Weg ab 2027 erschweren, ADB ist ausgenommen.",
+      "quellen": [
+        "unbekannteApps",
+        "verifizierung"
+      ]
+    },
+    "update": {
+      "beleg": "nicht-verifiziert",
+      "grund": "Einzelne Hersteller bieten Firmware-Updates per USB an, je Modell verschieden.",
+      "quellen": [
+        "sonyUpdate"
+      ]
+    },
+    "installation": {
+      "beleg": "dokumentiert",
+      "grund": "ADB über einen Debug-fähigen USB-Anschluss. Gesteuert wird am PC, auf dem TV erscheint nur die Debug-Bestätigung.",
+      "quellen": [
+        "adb"
+      ],
+      "menue_auf_tv": false
+    }
+  },
+  "erprobung": [
+    {
+      "umgebung": "emulator",
+      "api": 23,
+      "ergebnis": "bestanden",
+      "datum": "2026-11-22",
+      "protokoll": "docs/nachweise/0.5.0/android-api23/protokoll.txt"
+    },
+    {
+      "umgebung": "emulator",
+      "api": 34,
+      "ergebnis": "bestanden",
+      "datum": "2026-11-22",
+      "protokoll": "docs/nachweise/0.5.0/android-api34/protokoll.txt"
+    }
+  ],
+  "grenzen": [
+    "Nur Emulatoren mit Android TV 6 und 14 getestet.",
+    "Eigene Startoberfläche nicht implementiert.",
+    "adb spricht hier nur Emulatoren an, USB-Geräte sind technisch ausgesperrt."
+  ]
+}

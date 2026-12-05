@@ -1,0 +1,137 @@
+# Lauf 1 (leere Datenpartition): Ersteinrichtung erkennt die Testanlage und bietet die Suchlaeufe an; Satellit aus
+# dem Assistenten, dann Kabel und Antenne; neue Startseite; Sender mit Ton/Untertitel/Favorit; Programmfuehrer je
+# Sender und fuer alle; Empfangsdiagnose; Programm +; verschluesselter Sender; Smart-Apps; Radio; Favoriten.
+warte einrichtung "ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]
+bild 01-einrichtung
+taste ok
+warte einrichtung "ereignis":"fertig","wie":"satellit"
+warte suchlauf "ereignis":"start","weg":"satellit","art":"netz","frequenz_khz":11494000,"system":"dvbs2","diseqc":0
+warte suchlauf "ereignis":"ende","weg":"satellit","r":0,"grund":"","tv":6,"radio":3,"transponder":3
+bild 02-suchlauf-satellit-ergebnis
+taste ok
+warte fernsehen "modus":"fernsehen","sender":6
+# Kabel automatisch: Empfangsweg rechts, dann Starten (Index 2)
+taste hoch
+taste ok
+warte ansicht "name":"suchlauf"
+taste rechts
+warte ansicht "name":"suchlauf"
+bild 03-suchlauf-kabel
+taste runter
+taste runter
+taste ok
+warte suchlauf "ereignis":"ende","weg":"kabel","r":0,"grund":"","tv":4,"radio":1,"transponder":3,"ohne_signal":
+warte suchlauf "datenfehler":1
+taste ok
+# Antenne automatisch
+taste hoch
+taste ok
+warte ansicht "name":"suchlauf"
+taste rechts
+warte ansicht "name":"suchlauf"
+taste runter
+taste runter
+taste ok
+warte suchlauf "ereignis":"ende","weg":"antenne","r":0,"grund":"","tv":5,"radio":1,"transponder":3
+bild 04-suchlauf-antenne-ergebnis
+taste ok
+warte fernsehen "modus":"fernsehen","sender":15
+bild 05-senderliste
+# Neue Startseite: Fernsehen vorn
+taste start
+warte ansicht "name":"start","elemente":11
+bild 06-startseite
+warte fokus "ansicht":"start","index":0,"text":"Fernsehen"
+# Kachel Fernsehen: erster Fernsehsender startet mit Bild (der Pruefstand hat keinen Videoadapter: ehrlich gemeldet)
+taste ok
+warte sender "ereignis":"empfang","name":"Café Ñandú"
+warte sender "ereignis":"bild","name":"Café Ñandú","strom":"","grund":"bild_nicht"
+taste start
+# Kachel Sender und Favoriten
+taste rechts
+warte fokus "ansicht":"start","index":1,"text":"Sender und Favoriten"
+taste ok
+warte fernsehen "modus":"fernsehen","sender":15
+# Dritter Sender der Liste: TVS Eins HD (Satellit, nach Namen: Café Ñandú, Grüße aus Köln, TVS Eins HD); der Fokus
+# steht nach dem Oeffnen auf der Zeile "Liste"
+taste runter
+taste runter
+taste runter
+taste runter
+warte fokus "ansicht":"fernsehen","index":4
+taste ok
+warte sender "ereignis":"empfang","name":"TVS Eins HD","sperre":1,"signal":82
+bild 07-sender
+taste runter
+taste rechts
+warte sender "ereignis":"einstellung","name":"TVS Eins HD","ton":1
+taste runter
+taste rechts
+warte sender "untertitel":0
+taste runter
+taste rechts
+warte sender "favorit":1
+bild 08-sender-ton-untertitel-favorit
+taste runter
+taste ok
+warte epg "sender":"TVS Eins HD","eintraege":5,"erster":"Nachrichten","letzter":"Spätausgabe"
+bild 09-programmfuehrer
+taste zurueck
+warte sender "ereignis":"empfang","name":"TVS Eins HD"
+taste runter
+taste ok
+warte empfangsdiagnose "sperre":1,"signal":82,"snr_zehntel_db":128
+bild 10-empfangsdiagnose
+taste zurueck
+warte sender "ereignis":"empfang","name":"TVS Eins HD"
+# Programm +: naechster Sender der Liste
+taste seite_vor
+warte sender "ereignis":"programmwechsel","richtung":1,"name":"TVS Nachrichten"
+warte sender "ereignis":"empfang","name":"TVS Nachrichten"
+taste seite_vor
+warte sender "ereignis":"empfang","name":"TVS Pay"
+# Verschluesselter Sender: Bild wird mit Begruendung abgelehnt
+taste hoch
+taste hoch
+taste hoch
+taste hoch
+taste hoch
+warte fokus "ansicht":"sender","index":0
+taste ok
+warte sender "ereignis":"bild","name":"TVS Pay","strom":"","grund":"tv_verschluesselt_nicht"
+bild 11-verschluesselt
+taste zurueck
+warte fernsehen "modus":"fernsehen"
+taste hoch
+taste hoch
+taste hoch
+taste hoch
+taste hoch
+taste hoch
+warte fokus "ansicht":"fernsehen","index":0
+taste links
+warte fernsehen "modus":"favoriten","sender":1
+bild 12-favoriten
+taste rechts
+taste rechts
+warte fernsehen "modus":"radio","sender":5
+bild 13-radio
+# Programmfuehrer aller Sender (Startkachel 3)
+taste start
+taste rechts
+taste rechts
+warte fokus "ansicht":"start","index":2,"text":"Programm-\nführer"
+taste ok
+warte programmuebersicht "sender":20,"mit_epg":16
+bild 14-programmuebersicht
+taste ok
+warte epg "eintraege":5
+taste zurueck
+warte ansicht "name":"programmuebersicht"
+# Smart-Apps (Startkachel 5): ehrlicher Stand
+taste start
+taste runter
+warte fokus "ansicht":"start","index":4,"text":"Smart-Apps"
+taste ok
+warte smart_apps "apps":0
+bild 15-smart-apps

@@ -1,0 +1,16 @@
+Messung TV-SMARTTV 0.6.0 am PC
+Zeit: 2026-11-22T20:49:17.890Z
+
+PASS  Kontrast Text auf Kachel 14.4:1 (mindestens 4,5)
+PASS  Kontrast Detail auf Kachel 9.1:1 (mindestens 4,5)
+PASS  Kontrast Text auf Fokus 10.5:1 (mindestens 4,5)
+PASS  Kontrast Fokus gegen Hintergrund 10.5:1 (mindestens 4,5)
+PASS  apps: 1 Tasten vom Start (höchstens 4)
+PASS  medien: 2 Tasten vom Start (höchstens 4)
+PASS  netzwerk: 3 Tasten vom Start (höchstens 4)
+PASS  updates: 2 Tasten vom Start (höchstens 4)
+PASS  einstellungen: 3 Tasten vom Start (höchstens 4)
+INFO  Web-Runtime 34.6 KiB unkomprimiert
+INFO  androidtv/tv-smarttv-androidtv-0.6.0.apk: 49774 Bytes
+INFO  webos/tvsmarttv.app_0.6.0_all.ipk: 15290 Bytes
+INFO  Analysator: 32 MiB Zufallsdaten in 1628 ms, Spitze 202 MB RSS (keine TV-Firmware)

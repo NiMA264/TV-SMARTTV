@@ -1,0 +1,238 @@
+﻿Lauf arm64-h-02, Abbild 0aeac13c7a5bf66c030064d9ff41529a66b1de6b8a645eeba69b59a215198c98, U-Boot c837b677a56720ac9b3ecde0f357736c2e5fe686f1ac9c63f2de6a1dea435cd7
+
+== Teil grund
+INFO  a-arm64: QEMU-PID in WSL 243
+PASS  A ARM64 Kaltstart über U-Boot: Oberfläche bereit  (Gast 5785 ms seit Kernelstart, 12609 ms seit QEMU-Start)
+PASS  A Profil qemu-aarch64, alle neun Schnittstellen bereit  ({"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"})
+PASS  A Bootlader U-Boot mit FIT-Signatur, Aktualisierung A/B aktiv
+PASS  A U-Boot startet System A ohne Probestart, Bootsteuerung aus der Hauptkopie  ([{"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"haupt","folge":"800","min":"799"}])
+PASS  A Signatur des Kernels (RSA-3072, Schlüssel tvs-start) von U-Boot geprüft  (Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+)
+PASS  A Firmware U-Boot 2026.01 in qemu-system-aarch64, keine Panik  (QEMU-PID 243)
+PASS  A Datenpartition (Partition 4) eingehängt
+PASS  A Wurzeldateisystem über dm-verity ("system", nur lesbar), Root-Hash aus dem signierten FIT  ({"geraet":"253:0","dm":"system","modus":"ro","verity_wurzel":"095ded813af2c05c0931ff38d7e6b3ef38f881bee8c5d7093372617e1e19b15d","folge":"800"})
+PASS  A Anti-Rollback: Mindestzähler beim ersten bestätigten Start auf 799 angehoben (Folge 800, N-1)  (TVS-UBOOT zaehler alt=0 neu=799
+; Startzeile folge=800 min=799)
+PASS  A Watchdog aktiv (i6300esb am PCI-Bus)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+INFO  A Darstellung: raum (messung), höchste mögliche 3; bereit nach 5785 ms Gastzeit
+PASS  A grafische Oberfläche sichtbar, 1280x720 (virtio-gpu)  (99.9 % Inhalt)
+PASS  B Pfeiltasten bewegen den Fokus (Rundgang zurück auf Kachel 0)  ({"ansicht":"start","index":0,"text":"Medien"})
+PASS  B OK öffnet, Zurück kehrt um  (Taste bis Bild p95 77 ms (Eingang 110 ms, Bildaufbau 42 ms), Wechsel 151/127 ms)
+PASS  C Sprache umgestellt und beständig gespeichert  ({"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1})
+PASS  C nach Neustart (wieder über U-Boot) aus der Datei geladen  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  D Netzwerk aus dem Kernel: eth0 per DHCP  ({"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"})
+PASS  E Film auf ARM64 dekodiert: Bild und Ton  (114 Bilder, 7 verworfen, CPU 42.6 %, RSS 17404 kB)
+PASS  E FLAC gestartet  ({"ereignis":"start","datei":"musik-flac.flac","video":"","ton":"flac","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":10000,"hinweis":""})
+INFO  a-arm64: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar  (1000 Hz 6 s, 660 Hz 2.5 s)
+
+== Teil startkette
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-kernel-fremd.img art=kernel-fremd version=0.9.0-kernel-fremd folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=45b15e71756588f2366c14121981c2fd3535a2bee01065176546dc8c2d837690
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-kernel-manipuliert.img art=kernel-manipuliert version=0.9.0-kernel-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=795a86dc6c0ec8009abd27892bc416771fb2717080240dd676f8f4a1b2715769
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-kernel-unsigniert.img art=kernel-unsigniert version=0.9.0-kernel-unsigniert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=6d9ace8b7cd9155f4cc864675fd2ff3a3d904585c515ebc26b93276717dfb244
+INFO  v1-kernel-fremd-update: QEMU-PID in WSL 534
+PASS  V1 Kaltstart: Oberfläche bereit  (Gast 5742 ms seit Kernelstart, 12591 ms seit QEMU-Start)
+PASS  V1 Paket selbst gültig signiert: wird geschrieben (Prüfung des Kernels erst durch U-Boot)  ({"phase":"fertig","fortschritt":100,"grund":"","aktiv":"A","medium":"0.9.0-kernel-fremd"})
+PASS  V1 U-Boot verweigert den fremd signierten Kernel auf B, Probestart abgebrochen, A läuft weiter  (U-Boot: Failed to verify required signature 'key-tvs-start'; {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":"0.9.0-kernel-fremd"})
+INFO  v1-kernel-fremd-update: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1
+INFO  v2-kernel-manipuliert-direkt: QEMU-PID in WSL 623
+PASS  V2 kernel-manipuliert auf B (probe=B): U-Boot startet ihn nicht, startet das gültige A  (Startzeilen A; U-Boot: Bad hash value for 'hash-1' hash node in 'kernel'; {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":""})
+PASS  V2: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  v2-kernel-manipuliert-direkt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1
+INFO  v3-kernel-unsigniert-direkt: QEMU-PID in WSL 707
+PASS  V3 kernel-unsigniert auf B (probe=B): U-Boot startet ihn nicht, startet das gültige A  (Startzeilen A; U-Boot: Failed to verify required signature 'key-tvs-start'; {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":""})
+PASS  V3: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  v3-kernel-unsigniert-direkt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: aktiv=B gut_A=1 gut_B=1 zaehler=0
+INFO  v4-kernel-fremd-direkt: QEMU-PID in WSL 791
+PASS  V4 kernel-fremd auf B (aktiv=B): U-Boot startet ihn nicht, startet das gültige A  (Startzeilen A; U-Boot: Failed to verify required signature 'key-tvs-start'; {"ereignis":"rueckfall","art":"fehlstarts","slot":"A","gescheitert":""})
+PASS  V4: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"0","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  v4-kernel-fremd-direkt: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil haertung
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-system-manipuliert.img art=system-manipuliert version=0.9.0-system-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=e5fd792c97ece3208e4f3f469c5eb4370d6cc6a637839941d83075ea0d04334b
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-dtb-manipuliert.img art=dtb-manipuliert version=0.9.0-dtb-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=6c92570344409dad62e2e12f03e39ff4e898dbaafeaa8bea49d1db1bb27a9e27
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-angabe-manipuliert.img art=angabe-manipuliert version=0.9.0-angabe-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=e0a582494279a242b0041ccbbf62d9246f6cdd8eb2f8219103cec7e07fbf1c62
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-veraltet-790.img art=veraltet version=0.9.0-veraltet folge=790 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=407876a52f1e6b88e5759644aeaeb4e3cfbc572e488491c492000cdc7683660d
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-gut-801.img art=gut version=0.9.0-gut folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=eebb4778f44d14841affe84a43c684cabd72c54d8762373d7e83f38550d56f36
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-veraltet-799.img art=veraltet version=0.9.0-veraltet folge=799 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=1de5ebec3d359a0c267db3723b44a17bef6f8044946e2464be471ccd8968d46d
+INFO  h1-erststart: QEMU-PID in WSL 1323
+PASS  H1 erster Start (Zähler): Oberfläche bereit  (Gast 5748 ms seit Kernelstart, 12556 ms seit QEMU-Start)
+INFO  h1-erststart: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1
+INFO  h1-system-manipuliert: QEMU-PID in WSL 1400
+PASS  H1 Dateisystem nach dem Signieren verändert: Kernel startet, dm-verity erkennt den Block, B kommt nicht bis zum System, Rückfall auf A  (Startzeilen B(801/799),B(801/799),B(801/799),A(800/799); Befund: device-mapper: verity: 254:3: data block 0 is corrupted; {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":""})
+PASS  H1: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  h1-system-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h2-erststart: QEMU-PID in WSL 1456
+PASS  H2 erster Start (Zähler): Oberfläche bereit  (Gast 5855 ms seit Kernelstart, 12737 ms seit QEMU-Start)
+INFO  h2-erststart: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1
+INFO  h2-dtb-manipuliert: QEMU-PID in WSL 1528
+PASS  H2 Devicetree im signierten FIT verändert: U-Boot startet B nicht  (Startzeilen A(800/799); Befund: Bad hash value for 'hash-1' hash node in 'fdt'; {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":""})
+PASS  H2: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  h2-dtb-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h3-erststart: QEMU-PID in WSL 1580
+PASS  H3 erster Start (Zähler): Oberfläche bereit  (Gast 5816 ms seit Kernelstart, 12735 ms seit QEMU-Start)
+INFO  h3-erststart: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1
+INFO  h3-angabe-manipuliert: QEMU-PID in WSL 1653
+PASS  H3 signierte Angabe tvs,folge verändert: U-Boot startet B nicht  (Startzeilen A(800/799); Befund: Failed to verify required signature 'key-tvs-start'; {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":""})
+PASS  H3: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  h3-angabe-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h4-erststart: QEMU-PID in WSL 1700
+PASS  H4 erster Start (Zähler): Oberfläche bereit  (Gast 6098 ms seit Kernelstart, 13102 ms seit QEMU-Start)
+INFO  h4-erststart: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 102760448
+INFO  steuerblock beide: aktiv=B gut_A=1 gut_B=1 zaehler=0
+INFO  h4-veraltet: QEMU-PID in WSL 1776
+PASS  H4 älteres, gültig signiertes System (Folge 790) als aktiv gesetzt: Anti-Rollback, U-Boot startet es nicht, Wechsel auf A  (Startzeilen A(800/799); Befund: TVS-UBOOT veraltet ziel=B folge=790 min=799; {"ereignis":"rueckfall","art":"fehlstarts","slot":"A","gescheitert":""})
+PASS  H4: B gilt danach nicht mehr als gut  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"0","gut_A":"1","gut_B":"","steuer":"haupt"})
+INFO  h4-veraltet: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h5-zaehler-update: QEMU-PID in WSL 1827
+PASS  H5 Kaltstart: Oberfläche bereit  (Gast 5850 ms seit Kernelstart, 12729 ms seit QEMU-Start)
+PASS  H5 während des Probestarts von 801 bleibt der Zähler bei 799 (Rückfall auf 800 möglich)  (Probestart folge=801 min=799)
+PASS  H5 nach Bestätigung hebt U-Boot den Zähler auf 800 (Vorgänger 800 bleibt startbar)  (TVS-UBOOT zaehler alt=799 neu=800
+; folge=801 min=800)
+INFO  h5-zaehler-update: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  eingespielt 100663296 Bytes bei 2097152
+INFO  steuerblock beide: aktiv=A gut_A=1 gut_B=1 zaehler=0
+INFO  h5-veraltet-auf-a: QEMU-PID in WSL 1914
+PASS  H5 System mit Folge 799 auf A als aktiv gesetzt: nach dem Anheben gesperrt, U-Boot startet B (801)  (TVS-UBOOT veraltet ziel=A folge=799 min=800
+; {"ereignis":"start","slot":"B","aktiv":"B","probe":"","probe_rest":"","version":"0.9.0-gut","folge":801,"modus":"normal","zaehler":"1","wache":"0","gut_A":"","gut_B":"1","steuer":"haupt"})
+INFO  h5-veraltet-auf-a: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  zaehlerspeicher /opt/tvsmart/laeufe/arm64-h-02/haertung-h6-sicher.qcow2 beschaedigt
+INFO  h6-zaehlerspeicher-kaputt: QEMU-PID in WSL 1976
+PASS  H6 beide Kopien des Mindestzählers ungültig: U-Boot startet nichts und hält ohne Schleife an  (2 U-Boot-Zeilen vor, 2 nach 60 s)
+INFO  h6-zaehlerspeicher-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil update
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-gut.img art=gut version=0.8.0-u1 folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=0ee59ed1800d3ad0866ecfed985fcc6708e461944d37babc7b55ea84d9d07f82
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-pruefsumme.img art=pruefsumme version=0.8.0-u2 folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=e81eec64db4a82996fd363afde6dd017011ba7bd84c9a3d29e6a372aa7af525e
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-ohne-oberflaeche.img art=ohne-oberflaeche version=0.8.0-kaputt-ui folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=c0e75bf2091f955fbeb9f487b1b86722d6bcab3971b5ba58f8cc04a6f44bbd8c
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-ohne-init.img art=ohne-init version=0.8.0-kaputt-init folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=14d06042bd4c24a3650d7db7c71d48363515f3f01dcaf84cca0219a3411c56c2
+INFO  h-update: QEMU-PID in WSL 2348
+PASS  K Kaltstart: Oberfläche bereit  (Gast 5836 ms seit Kernelstart, 12790 ms seit QEMU-Start)
+PASS  K Medium erkannt, Update gestartet  ({"aktiv":"A","version":"0.9.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-u1"})
+PASS  K Prüfen, Schreiben, Kontrolle, fertig  (pruefen -> schreiben -> kontrolle -> fertig in 13858 ms)
+PASS  K kontrollierter Neustart in Partition B, Probestart bestätigt  ({"st":{"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"2","version":"0.8.0-u1","folge":801,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"},"be":{"ereignis":"bestaetigt","slot":"B","version":"0.8.0-u1","min_folge":801}})
+PASS  K Benutzereinstellungen über das Update erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  K nach Bestätigung startet B dauerhaft  ({"ereignis":"start","slot":"B","aktiv":"B","probe":"","probe_rest":"","version":"0.8.0-u1","folge":801,"modus":"normal","zaehler":"1","wache":"0","gut_A":"1","gut_B":"1","steuer":"haupt"})
+PASS  K gleiches Paket auf dem bestätigten System: als Rückschritt abgewiesen  ({"phase":"fehler","fortschritt":0,"grund":"update_rueckschritt","aktiv":"B","medium":"0.8.0-u1"})
+INFO  h-update: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h2-system-b-kaputt: QEMU-PID in WSL 2393
+PASS  W5 beschädigte aktive Partition B: U-Boot erkennt den fehlenden Kernel und startet sofort das gültige A  (A/normal/1, kernel_fehlt=true; {"ereignis":"rueckfall","art":"fehlstarts","slot":"A","gescheitert":"0.8.0-u1"})
+INFO  h2-system-b-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  i-update-unterbrochen: QEMU-PID in WSL 2438
+PASS  L Kaltstart: Oberfläche bereit  (Gast 5869 ms seit Kernelstart, 12787 ms seit QEMU-Start)
+PASS  L hart ausgeschaltet während der Schreibphase  (pruefen -> schreiben)
+INFO  j-nach-unterbrechung: QEMU-PID in WSL 2485
+PASS  L Start nach Unterbrechung: Oberfläche bereit  (Gast 6049 ms seit Kernelstart, 12573 ms seit QEMU-Start)
+PASS  L nach Unterbrechung startet das bisherige System A unverändert  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"2","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+PASS  L erneuter Versuch gelingt vollständig
+INFO  j-nach-unterbrechung: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  k-update-pruefsumme: QEMU-PID in WSL 2532
+PASS  M Kaltstart: Oberfläche bereit  (Gast 5790 ms seit Kernelstart, 12809 ms seit QEMU-Start)
+PASS  M falsche Prüfsumme: abgewiesen, nichts umgeschaltet, kein Neustart  ({"phase":"fehler","fortschritt":0,"grund":"update_pruefsumme","aktiv":"A","medium":"0.8.0-u2"})
+INFO  k-update-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  l-update-ohne-oberflaeche: QEMU-PID in WSL 2589
+PASS  N Kaltstart: Oberfläche bereit  (Gast 5832 ms seit Kernelstart, 12639 ms seit QEMU-Start)
+PASS  N gescheitertes Update: drei Probestarts, dann automatisch zurück auf A  (3 Probestarts, 0 Fehlstarts der Überwachung, 0 Kernel-Paniken, Rückfall nach 304 s)
+PASS  N Einstellungen nach dem Rückfall erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  N Oberfläche zeigt den Rückfall  ({"aktiv":"A","version":"0.9.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-ui"})
+INFO  l-update-ohne-oberflaeche: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  m-update-ohne-init: QEMU-PID in WSL 2659
+PASS  O Kaltstart: Oberfläche bereit  (Gast 5846 ms seit Kernelstart, 12838 ms seit QEMU-Start)
+PASS  O gescheitertes Update: drei Probestarts, dann automatisch zurück auf A  (3 Probestarts, 0 Fehlstarts der Überwachung, 3 Kernel-Paniken, Rückfall nach 69 s)
+PASS  O Einstellungen nach dem Rückfall erhalten  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  O Oberfläche zeigt den Rückfall  ({"aktiv":"A","version":"0.9.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-init"})
+INFO  m-update-ohne-init: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil sicherheit
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-unsigniert.img art=unsigniert version=0.8.0-unsigniert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=19a4978dfa80fb2e516ca71acdcc2e195a859095ff95324f6bb1b1c078214f17
+INFO  s-unsigniert: QEMU-PID in WSL 2796
+PASS  S unsigniert Kaltstart: Oberfläche bereit  (Gast 5905 ms seit Kernelstart, 12891 ms seit QEMU-Start)
+PASS  S Paket ohne Signatur (altes Format): abgewiesen (update_unsigniert), kein Neustart  (Medium 0.8.0-unsigniert)
+INFO  s-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S unsigniert: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-manipuliert.img art=manipuliert version=0.8.0-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=7b1dc01482bec0150307b37d33146fd1499ada2b032d30e14bb60e144bb84032
+INFO  s-manipuliert: QEMU-PID in WSL 2972
+PASS  S manipuliert Kaltstart: Oberfläche bereit  (Gast 5883 ms seit Kernelstart, 12882 ms seit QEMU-Start)
+PASS  S Manifest nach dem Signieren verändert: abgewiesen (update_signatur), kein Neustart  (Medium 0.8.0-manipuliert)
+INFO  s-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S manipuliert: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-fremd.img art=fremd version=0.8.0-fremd folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=3802a6f325af45e80024b2d82938f53c8969415a1db8868db55b084efb82f19f
+INFO  s-fremd: QEMU-PID in WSL 3133
+PASS  S fremd Kaltstart: Oberfläche bereit  (Gast 5915 ms seit Kernelstart, 12907 ms seit QEMU-Start)
+PASS  S mit nicht zugelassenem Schlüssel signiert: abgewiesen (update_schluessel), kein Neustart  (Medium 0.8.0-fremd)
+INFO  s-fremd: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S fremd: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-fremd-tarnung.img art=fremd-tarnung version=0.8.0-fremd-tarnung folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=4577c677b31b105c9f19b00682c7ac9cd58eea3741fb5d54a97e94120b9f425f
+INFO  s-fremd-tarnung: QEMU-PID in WSL 3300
+PASS  S fremd-tarnung Kaltstart: Oberfläche bereit  (Gast 5921 ms seit Kernelstart, 12958 ms seit QEMU-Start)
+PASS  S fremder Schlüssel unter der Kennung des zugelassenen: abgewiesen (update_signatur), kein Neustart  (Medium 0.8.0-fremd-tarnung)
+INFO  s-fremd-tarnung: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S fremd-tarnung: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-rueckschritt.img art=rueckschritt version=0.8.0-rueckschritt folge=700 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=17c57f60a6e0d87de536698014a60f0dbbee284de7683836251bdffec8ed4491
+INFO  s-rueckschritt: QEMU-PID in WSL 3465
+PASS  S rueckschritt Kaltstart: Oberfläche bereit  (Gast 5906 ms seit Kernelstart, 12873 ms seit QEMU-Start)
+PASS  S gültig signiert, aber ältere Folgenummer: abgewiesen (update_rueckschritt), kein Neustart  (Medium 0.8.0-rueckschritt)
+INFO  s-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S rueckschritt: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/arm64-h-02/medium-anderes-geraet.img art=anderes-geraet version=0.8.0-anderes-geraet folge=801 geraet=tvsmart-anderes-geraet bytes=100663296 sha256=f3724cf75e2e39e0ec983b9282d7c50e2221d42b11a7eb3b50ed18afe0ec466f
+INFO  s-anderes-geraet: QEMU-PID in WSL 3634
+PASS  S anderes-geraet Kaltstart: Oberfläche bereit  (Gast 5909 ms seit Kernelstart, 12918 ms seit QEMU-Start)
+PASS  S gültig signiert für ein anderes Gerät: abgewiesen (update_geraet), kein Neustart  (Medium 0.8.0-anderes-geraet)
+INFO  s-anderes-geraet: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S anderes-geraet: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  Bootsteuerung im Abbild: Hauptkopie bei 1048576, Sicherung bei 1081344
+INFO  t-steuerung-haupt: QEMU-PID in WSL 3728
+PASS  T haupt beschädigt: Oberfläche bereit  (Gast 6608 ms seit Kernelstart, 13625 ms seit QEMU-Start)
+PASS  T Hauptdatei beschädigt: U-Boot startet A normal (steuer=sicherung)  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"sicherung","folge":"800","min":"799"})
+PASS  T haupt: Bootsteuerung repariert (durch U-Boot vor dem Start, vom System gemeldet)  ({"ereignis":"steuerung_repariert","quelle":"haupt","grub":"sicherung","slot":"A"})
+PASS  T haupt: nächster Start liest wieder die Hauptdatei  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"2","wache":"","steuer":"haupt","folge":"800","min":"799"})
+INFO  t-steuerung-haupt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  t-steuerung-beide: QEMU-PID in WSL 3793
+PASS  T beide beschädigt: Oberfläche bereit  (Gast 6589 ms seit Kernelstart, 13504 ms seit QEMU-Start)
+PASS  T Haupt- und Sicherungsdatei beschädigt: U-Boot startet A normal (steuer=keine)  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"keine","folge":"800","min":"799"})
+PASS  T beide: Bootsteuerung repariert (durch U-Boot vor dem Start, vom System gemeldet)  ({"ereignis":"steuerung_repariert","quelle":"haupt","grub":"keine","slot":"A"})
+PASS  T beide: nächster Start liest wieder die Hauptdatei  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"2","wache":"","steuer":"haupt","folge":"800","min":"799"})
+INFO  t-steuerung-beide: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil wache
+INFO  w-einfrieren: QEMU-PID in WSL 3852
+PASS  W1 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 39, 51, 51 s)
+PASS  W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-ui-startet-nicht: QEMU-PID in WSL 3921
+PASS  W2 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 82, 95, 94 s)
+PASS  W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-kein-bereit: QEMU-PID in WSL 3987
+PASS  W3 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 82, 94, 94 s)
+PASS  W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-system-a-kaputt: QEMU-PID in WSL 4065
+PASS  W4 ohne startfähiges System: U-Boot meldet kein_system und startet nichts automatisch (keine Endlosschleife)  (kernel_fehlt 1 vor, 1 nach 90 s; Linux gestartet: nein)
+INFO  w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-messung-langsam: QEMU-PID in WSL 4121
+PASS  W6 Kaltstart: Oberfläche bereit  (Gast 5763 ms seit Kernelstart, 12580 ms seit QEMU-Start)
+PASS  W6 Startmessung länger als die Pulsfrist (Oberfläche läuft): keine Auslösung, kein Neustart, gesunder Betrieb gemeldet  (Messung bis zur Hauptschleife 12727 ms, Stufen gemessen 1, Auslösungen keine, Systemstarts 1, gesund kurz)
+INFO  w-messung-langsam: beendet über QMP quit; eigener QEMU übrig keiner
+
+109 PASS, 0 FAIL, 2889 s
+exit 0

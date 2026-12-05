@@ -1,0 +1,5 @@
+# Lauf 6: Tuner kann nur DVB-T/T2 (systeme dvbt dvbt2). Die Ersteinrichtung bietet nur den Antennensuchlauf an,
+# keinen Satelliten- oder Kabelsuchlauf, den der Tuner nicht beherrscht.
+warte einrichtung "ereignis":"anzeige","tuner":1,"wege":["antenne"]
+warte ansicht "name":"einrichtung"
+bild 21-einrichtung-nur-antenne

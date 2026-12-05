@@ -1,0 +1,148 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.10.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch","empfang":"simuliert"}}
+TVS:testeingriff {"art":"last","faeden":2}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:senderliste {"ereignis":"geladen","ok":0,"quelle":"keine","sender":0,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:bereit {"uptime_ms":6404,"rss_kb":5028,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":76,"p95_ms":82,"rss_kb":5028,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":82,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:mess {"uptime_ms":7494,"rss_kb":5032,"mem_total_kb":497060,"mem_avail_kb":458508,"last1":0.24,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":148,"bilder":9,"flaeche_kpx":36474,"ansicht":"einrichtung","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"start","ansicht":"einrichtung"}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":426,"stufe":3,"bild_ms":105,"eingang_ms":302,"verarbeitung_ms":321,"gesamt_ms":728,"flaeche_px":19695087}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":200,"stufe":3,"bild_ms":79,"eingang_ms":4,"verarbeitung_ms":121,"gesamt_ms":204,"flaeche_px":2356331}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":153,"stufe":3,"bild_ms":92,"eingang_ms":149,"verarbeitung_ms":61,"gesamt_ms":302,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":178,"stufe":3,"bild_ms":119,"eingang_ms":1,"verarbeitung_ms":59,"gesamt_ms":179,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":237,"stufe":3,"bild_ms":75,"eingang_ms":51,"verarbeitung_ms":162,"gesamt_ms":288,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":264,"stufe":3,"bild_ms":89,"eingang_ms":55,"verarbeitung_ms":175,"gesamt_ms":319,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":185,"stufe":3,"bild_ms":116,"eingang_ms":13,"verarbeitung_ms":69,"gesamt_ms":198,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":143,"stufe":3,"bild_ms":74,"eingang_ms":59,"verarbeitung_ms":69,"gesamt_ms":202,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":240,"stufe":3,"bild_ms":137,"eingang_ms":45,"verarbeitung_ms":103,"gesamt_ms":285,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":254,"stufe":3,"bild_ms":80,"eingang_ms":52,"verarbeitung_ms":174,"gesamt_ms":306,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":145,"stufe":3,"bild_ms":66,"eingang_ms":50,"verarbeitung_ms":79,"gesamt_ms":195,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":205,"stufe":3,"bild_ms":142,"eingang_ms":50,"verarbeitung_ms":63,"gesamt_ms":255,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":204,"stufe":3,"bild_ms":127,"eingang_ms":50,"verarbeitung_ms":77,"gesamt_ms":254,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":283,"stufe":3,"bild_ms":93,"eingang_ms":117,"verarbeitung_ms":190,"gesamt_ms":400,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":134,"stufe":3,"bild_ms":59,"eingang_ms":51,"verarbeitung_ms":75,"gesamt_ms":185,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":206,"stufe":3,"bild_ms":143,"eingang_ms":50,"verarbeitung_ms":63,"gesamt_ms":256,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":199,"stufe":3,"bild_ms":33,"eingang_ms":54,"verarbeitung_ms":166,"gesamt_ms":253,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":267,"stufe":3,"bild_ms":110,"eingang_ms":1,"verarbeitung_ms":157,"gesamt_ms":268,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":198,"stufe":3,"bild_ms":119,"eingang_ms":47,"verarbeitung_ms":79,"gesamt_ms":245,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":172,"stufe":3,"bild_ms":118,"eingang_ms":76,"verarbeitung_ms":54,"gesamt_ms":248,"flaeche_px":1723132}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"rueckfall","p95_ms":283,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:mess {"uptime_ms":15793,"rss_kb":5076,"mem_total_kb":497060,"mem_avail_kb":458536,"last1":0.46,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":142,"bilder":20,"flaeche_kpx":109803,"ansicht":"medien","gast_cpu_prozent":99.8}
+TVS:latenz {"ms":233,"stufe":2,"bild_ms":17,"eingang_ms":376,"verarbeitung_ms":216,"gesamt_ms":609,"flaeche_px":16784368}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":270,"stufe":2,"bild_ms":95,"eingang_ms":53,"verarbeitung_ms":175,"gesamt_ms":323,"flaeche_px":9183943}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":89,"stufe":2,"bild_ms":14,"eingang_ms":52,"verarbeitung_ms":75,"gesamt_ms":141,"flaeche_px":428960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":75,"stufe":2,"bild_ms":10,"eingang_ms":102,"verarbeitung_ms":65,"gesamt_ms":177,"flaeche_px":428960}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":234,"stufe":2,"bild_ms":44,"eingang_ms":47,"verarbeitung_ms":190,"gesamt_ms":281,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":306,"stufe":2,"bild_ms":105,"eingang_ms":3,"verarbeitung_ms":201,"gesamt_ms":309,"flaeche_px":9183943}
+TVS:mess {"uptime_ms":25804,"rss_kb":5080,"mem_total_kb":497060,"mem_avail_kb":461696,"last1":0.70,"stufe":2,"taste_p95_ms":306,"bild_p95_ms":142,"bilder":6,"flaeche_kpx":44074,"ansicht":"start","gast_cpu_prozent":99.9}

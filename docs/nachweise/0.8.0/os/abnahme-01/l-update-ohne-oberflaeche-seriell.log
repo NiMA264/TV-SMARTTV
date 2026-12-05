@@ -1,0 +1,426 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest=
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1038274745 wd_nsec: 1038245250
+TVS:bereit {"uptime_ms":5246,"rss_kb":4892}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":52,"p95_ms":81,"rss_kb":4892,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":81,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":5956,"rss_kb":4892,"mem_total_kb":497072,"mem_avail_kb":459688,"last1":0.00,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":93}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":510,"stufe":3,"bild_ms":94}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:latenz {"ms":151,"stufe":3,"bild_ms":53}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":155,"stufe":3,"bild_ms":49}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":80,"stufe":3,"bild_ms":33}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:latenz {"ms":78,"stufe":3,"bild_ms":38}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Spatial)"}
+TVS:latenz {"ms":89,"stufe":3,"bild_ms":36}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":69,"stufe":3,"bild_ms":32}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-kaputt-ui"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:taste {"name":"ok","ansicht":"aktualisierung"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:latenz {"ms":114,"stufe":3,"bild_ms":23}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:latenz {"ms":48,"stufe":3,"bild_ms":14}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:update_start {"gestartet":1}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-kaputt-ui"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":614,"stufe":3,"bild_ms":41}
+TVS:update_phase {"phase":"pruefen","fortschritt":0,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:update_phase {"phase":"schreiben","fortschritt":0,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:mess {"uptime_ms":14629,"rss_kb":4960,"mem_total_kb":497072,"mem_avail_kb":434972,"last1":0.16,"stufe":3,"taste_p95_ms":614,"bild_p95_ms":53}
+TVS:update_phase {"phase":"kontrolle","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:update_phase {"phase":"fertig","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:herunterfahren {"art":"neustart"}
+TVS:beendet {"uptime_ms":24437}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 163)
+OK
+Stopping network: OK
+Stopping klogd: stopped /sbin/klogd (pid 58)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 54)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+[H[J[1;1HTVS-GRUB ziel=B probe=B rest=2
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"2","version":"0.8.0-kaputt-ui"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"2","warte_s":90}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:ausstieg {"code":127,"laufzeit_s":3.93}
+TVS:ausstieg {"code":127,"laufzeit_s":6.02}
+TVS:ausstieg {"code":127,"laufzeit_s":8.10}
+TVS:ausstieg {"code":127,"laufzeit_s":10.18}
+TVS:ausstieg {"code":127,"laufzeit_s":12.26}
+TVS:ausstieg {"code":127,"laufzeit_s":14.34}
+TVS:ausstieg {"code":127,"laufzeit_s":16.42}
+TVS:ausstieg {"code":127,"laufzeit_s":18.50}
+TVS:ausstieg {"code":127,"laufzeit_s":20.57}
+TVS:ausstieg {"code":127,"laufzeit_s":22.65}
+TVS:ausstieg {"code":127,"laufzeit_s":24.73}
+TVS:ausstieg {"code":127,"laufzeit_s":26.81}
+TVS:ausstieg {"code":127,"laufzeit_s":28.89}
+TVS:ausstieg {"code":127,"laufzeit_s":30.98}
+TVS:ausstieg {"code":127,"laufzeit_s":33.06}
+TVS:ausstieg {"code":127,"laufzeit_s":35.14}
+TVS:ausstieg {"code":127,"laufzeit_s":37.22}
+TVS:ausstieg {"code":127,"laufzeit_s":39.30}
+TVS:ausstieg {"code":127,"laufzeit_s":41.39}
+TVS:ausstieg {"code":127,"laufzeit_s":43.47}
+TVS:ausstieg {"code":127,"laufzeit_s":45.55}
+TVS:ausstieg {"code":127,"laufzeit_s":47.63}
+TVS:ausstieg {"code":127,"laufzeit_s":49.72}
+TVS:ausstieg {"code":127,"laufzeit_s":51.80}
+TVS:ausstieg {"code":127,"laufzeit_s":53.88}
+TVS:ausstieg {"code":127,"laufzeit_s":55.97}
+TVS:ausstieg {"code":127,"laufzeit_s":58.05}
+TVS:ausstieg {"code":127,"laufzeit_s":60.13}
+TVS:ausstieg {"code":127,"laufzeit_s":62.22}
+TVS:ausstieg {"code":127,"laufzeit_s":64.37}
+TVS:ausstieg {"code":127,"laufzeit_s":66.45}
+TVS:ausstieg {"code":127,"laufzeit_s":68.53}
+TVS:ausstieg {"code":127,"laufzeit_s":70.61}
+TVS:ausstieg {"code":127,"laufzeit_s":72.69}
+TVS:ausstieg {"code":127,"laufzeit_s":74.78}
+TVS:ausstieg {"code":127,"laufzeit_s":76.86}
+TVS:ausstieg {"code":127,"laufzeit_s":78.95}
+TVS:ausstieg {"code":127,"laufzeit_s":81.02}
+TVS:ausstieg {"code":127,"laufzeit_s":83.20}
+TVS:ausstieg {"code":127,"laufzeit_s":85.28}
+TVS:ausstieg {"code":127,"laufzeit_s":87.36}
+TVS:ausstieg {"code":127,"laufzeit_s":89.44}
+TVS:ausstieg {"code":127,"laufzeit_s":91.53}
+TVS:ausstieg {"code":127,"laufzeit_s":93.61}
+TVS:update {"ereignis":"fehlstart","slot":"B","warte_s":90}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 171)
+OK
+Stopping network: OK
+Stopping klogd: stopped /sbin/klogd (pid 58)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 54)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+[H[J[1;1HTVS-GRUB ziel=B probe=B rest=1
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"1","version":"0.8.0-kaputt-ui"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"1","warte_s":90}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:ausstieg {"code":127,"laufzeit_s":4.11}
+TVS:ausstieg {"code":127,"laufzeit_s":6.20}
+TVS:ausstieg {"code":127,"laufzeit_s":8.28}
+TVS:ausstieg {"code":127,"laufzeit_s":10.37}
+TVS:ausstieg {"code":127,"laufzeit_s":12.45}
+TVS:ausstieg {"code":127,"laufzeit_s":14.53}
+TVS:ausstieg {"code":127,"laufzeit_s":16.62}
+TVS:ausstieg {"code":127,"laufzeit_s":18.71}
+TVS:ausstieg {"code":127,"laufzeit_s":20.79}
+TVS:ausstieg {"code":127,"laufzeit_s":22.88}
+TVS:ausstieg {"code":127,"laufzeit_s":24.97}
+TVS:ausstieg {"code":127,"laufzeit_s":27.07}
+TVS:ausstieg {"code":127,"laufzeit_s":29.15}
+TVS:ausstieg {"code":127,"laufzeit_s":31.23}
+TVS:ausstieg {"code":127,"laufzeit_s":33.32}
+TVS:ausstieg {"code":127,"laufzeit_s":35.40}
+TVS:ausstieg {"code":127,"laufzeit_s":37.49}
+TVS:ausstieg {"code":127,"laufzeit_s":39.57}
+TVS:ausstieg {"code":127,"laufzeit_s":41.66}
+TVS:ausstieg {"code":127,"laufzeit_s":43.74}
+TVS:ausstieg {"code":127,"laufzeit_s":45.82}
+TVS:ausstieg {"code":127,"laufzeit_s":47.90}
+TVS:ausstieg {"code":127,"laufzeit_s":49.99}
+TVS:ausstieg {"code":127,"laufzeit_s":52.08}
+TVS:ausstieg {"code":127,"laufzeit_s":54.16}
+TVS:ausstieg {"code":127,"laufzeit_s":56.25}
+TVS:ausstieg {"code":127,"laufzeit_s":58.33}
+TVS:ausstieg {"code":127,"laufzeit_s":60.40}
+TVS:ausstieg {"code":127,"laufzeit_s":62.49}
+TVS:ausstieg {"code":127,"laufzeit_s":64.58}
+TVS:ausstieg {"code":127,"laufzeit_s":66.67}
+TVS:ausstieg {"code":127,"laufzeit_s":68.76}
+TVS:ausstieg {"code":127,"laufzeit_s":70.85}
+TVS:ausstieg {"code":127,"laufzeit_s":72.94}
+TVS:ausstieg {"code":127,"laufzeit_s":75.03}
+TVS:ausstieg {"code":127,"laufzeit_s":77.12}
+TVS:ausstieg {"code":127,"laufzeit_s":79.20}
+TVS:ausstieg {"code":127,"laufzeit_s":81.28}
+TVS:ausstieg {"code":127,"laufzeit_s":83.37}
+TVS:ausstieg {"code":127,"laufzeit_s":85.45}
+TVS:ausstieg {"code":127,"laufzeit_s":87.53}
+TVS:ausstieg {"code":127,"laufzeit_s":89.62}
+TVS:ausstieg {"code":127,"laufzeit_s":91.70}
+TVS:ausstieg {"code":127,"laufzeit_s":93.78}
+TVS:update {"ereignis":"fehlstart","slot":"B","warte_s":90}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 171)
+OK
+Stopping network: OK
+Stopping klogd: stopped /sbin/klogd (pid 57)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 53)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+[H[J[1;1HTVS-GRUB ziel=B probe=B rest=0
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"0","version":"0.8.0-kaputt-ui"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"0","warte_s":90}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:ausstieg {"code":127,"laufzeit_s":3.95}
+TVS:ausstieg {"code":127,"laufzeit_s":6.04}
+TVS:ausstieg {"code":127,"laufzeit_s":8.15}
+TVS:ausstieg {"code":127,"laufzeit_s":10.27}
+TVS:ausstieg {"code":127,"laufzeit_s":12.42}
+TVS:ausstieg {"code":127,"laufzeit_s":14.59}
+TVS:ausstieg {"code":127,"laufzeit_s":16.81}
+TVS:ausstieg {"code":127,"laufzeit_s":18.93}
+TVS:ausstieg {"code":127,"laufzeit_s":21.02}
+TVS:ausstieg {"code":127,"laufzeit_s":23.12}
+TVS:ausstieg {"code":127,"laufzeit_s":25.21}
+TVS:ausstieg {"code":127,"laufzeit_s":27.31}
+TVS:ausstieg {"code":127,"laufzeit_s":29.42}
+TVS:ausstieg {"code":127,"laufzeit_s":31.52}
+TVS:ausstieg {"code":127,"laufzeit_s":33.61}
+TVS:ausstieg {"code":127,"laufzeit_s":35.70}
+TVS:ausstieg {"code":127,"laufzeit_s":37.81}
+TVS:ausstieg {"code":127,"laufzeit_s":40.03}
+TVS:ausstieg {"code":127,"laufzeit_s":42.12}
+TVS:ausstieg {"code":127,"laufzeit_s":44.22}
+TVS:ausstieg {"code":127,"laufzeit_s":46.31}
+TVS:ausstieg {"code":127,"laufzeit_s":48.70}
+TVS:ausstieg {"code":127,"laufzeit_s":50.80}
+TVS:ausstieg {"code":127,"laufzeit_s":52.91}
+TVS:ausstieg {"code":127,"laufzeit_s":55.00}
+TVS:ausstieg {"code":127,"laufzeit_s":57.11}
+TVS:ausstieg {"code":127,"laufzeit_s":59.20}
+TVS:ausstieg {"code":127,"laufzeit_s":61.30}
+TVS:ausstieg {"code":127,"laufzeit_s":63.43}
+TVS:ausstieg {"code":127,"laufzeit_s":65.57}
+TVS:ausstieg {"code":127,"laufzeit_s":67.69}
+TVS:ausstieg {"code":127,"laufzeit_s":69.79}
+TVS:ausstieg {"code":127,"laufzeit_s":71.88}
+TVS:ausstieg {"code":127,"laufzeit_s":73.98}
+TVS:ausstieg {"code":127,"laufzeit_s":76.08}
+TVS:ausstieg {"code":127,"laufzeit_s":78.22}
+TVS:ausstieg {"code":127,"laufzeit_s":80.35}
+TVS:ausstieg {"code":127,"laufzeit_s":82.47}
+TVS:ausstieg {"code":127,"laufzeit_s":84.60}
+TVS:ausstieg {"code":127,"laufzeit_s":86.72}
+TVS:ausstieg {"code":127,"laufzeit_s":88.84}
+TVS:ausstieg {"code":127,"laufzeit_s":91.02}
+TVS:ausstieg {"code":127,"laufzeit_s":93.23}
+TVS:update {"ereignis":"fehlstart","slot":"B","warte_s":90}
+TVS:ausstieg {"code":127,"laufzeit_s":95.45}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 171)
+OK
+Stopping network: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1009193889 wd_nsec: 1009194340
+OK
+Stopping klogd: stopped /sbin/klogd (pid 58)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 54)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+[H[J[1;1HTVS-GRUB ziel=A probe= rest=
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0"}
+TVS:update {"ereignis":"rueckfall","slot":"A","gescheitert":"0.8.0-kaputt-ui"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":81,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":7109,"rss_kb":4904,"mem_total_kb":497072,"mem_avail_kb":459356,"last1":0.24,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0}
+TVS:bereit {"uptime_ms":7297,"rss_kb":4936}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":232,"stufe":3,"bild_ms":102}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":94,"stufe":3,"bild_ms":35}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1017135237 wd_nsec: 1017135310
+TVS:latenz {"ms":191,"stufe":3,"bild_ms":110}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Spatial)"}
+TVS:latenz {"ms":127,"stufe":3,"bild_ms":61}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":102,"stufe":3,"bild_ms":49}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-ui"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":268,"stufe":3,"bild_ms":88}

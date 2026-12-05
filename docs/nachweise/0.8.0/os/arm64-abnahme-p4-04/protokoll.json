@@ -1,0 +1,313 @@
+{
+  "lauf": "arm64-abnahme-p4-04",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "wache"
+  ],
+  "hinweis": "QEMU virt aarch64 per TCG auf x86-Wirt, Firmware U-Boot 2026.01. Kein Nachweis für Fernsehgeräte oder TV-SoCs.",
+  "ram_mb": 512,
+  "dauer_s": 1100,
+  "bestanden": 13,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "W1 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 37, 49, 49 s"
+    },
+    {
+      "name": "W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W2 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 80, 91, 92 s"
+    },
+    {
+      "name": "W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W3 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 80, 91, 92 s"
+    },
+    {
+      "name": "W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W4 ohne startfähiges System: U-Boot meldet kein_system und startet nichts automatisch (keine Endlosschleife)",
+      "ergebnis": "PASS",
+      "detail": "kernel_fehlt 1 vor, 1 nach 90 s; Linux gestartet: nein"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "w-einfrieren: QEMU-PID in WSL 488",
+      "w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-ui-startet-nicht: QEMU-PID in WSL 543",
+      "w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-kein-bereit: QEMU-PID in WSL 603",
+      "w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-system-a-kaputt: QEMU-PID in WSL 674",
+      "w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "disk": "e9e67b16ae4face49eadd6fdeea1f4a47fe855d84e67552f047c7307cf94a974",
+      "rootfs": "1725c9eb54047ff05ecdb7591b2ebff77f0dd7b3b474b725edbaa0339b553dba",
+      "firmware": "94c84a8c72fccccf690e3eaff488344e2651c70771706023c6e28170ba31830d",
+      "schluessel_dtb": "b9a8980bcc6a4c319ef8e0157a1aaea7d8185a511b820657d48b04067108926a"
+    },
+    "rechnerlast_beginn": {
+      "gesamt_prozent": 7.5,
+      "kerne": 16,
+      "fremd_prozent": 0.7,
+      "wsl_vm_prozent": 0,
+      "nicht_zuordenbar_prozent": 6.8,
+      "groesste": [
+        "chrome:0.7%"
+      ]
+    },
+    "wache_W1": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        37,
+        49,
+        49
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.1,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.2,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.2,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W2": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        80,
+        91,
+        92
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.2,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.3,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.2,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W3": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        80,
+        91,
+        92
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.4,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.2,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.2,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    }
+  }
+}

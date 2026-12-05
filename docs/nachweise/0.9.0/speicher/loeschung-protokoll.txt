@@ -1,0 +1,28 @@
+2026-11-27T19:47:18Z start Loeschlauf
+2026-11-27T19:47:18Z df vorher: 117014364160 909094457344
+2026-11-27T19:48:51Z fingerabdruck_aktiv_vorher c598c5284aea6b58bd78ce4ec08755e06743a2d89573b15dcefc71039f0fcdc2
+2026-11-27T19:48:51Z == Archivpruefung sha256sum -c
+bau-1.tar: OK
+bau-2.tar: OK
+vollbau-0.8_arm-a.tar: OK
+vollbau-0.8_arm-b.tar: OK
+vollbau-0.8_x86-1.tar: OK
+vollbau-0.8_x86-a.tar: OK
+vollbau-0.8_x86-b.tar: OK
+2026-11-27T20:39:47Z alle Archive unveraendert
+2026-11-27T20:40:26Z entfernt /opt/tvsmart/vollbau-0.8/x86-1 (Exit 0)
+2026-11-27T20:41:06Z entfernt /opt/tvsmart/vollbau-0.8/x86-a (Exit 0)
+2026-11-27T20:41:46Z entfernt /opt/tvsmart/vollbau-0.8/x86-b (Exit 0)
+2026-11-27T20:42:43Z entfernt /opt/tvsmart/vollbau-0.8/arm-a (Exit 0)
+2026-11-27T20:43:11Z entfernt /opt/tvsmart/vollbau-0.8/arm-b (Exit 0)
+2026-11-27T20:43:53Z entfernt /opt/tvsmart/bau-1 (Exit 0)
+2026-11-27T20:44:43Z entfernt /opt/tvsmart/bau-2 (Exit 0)
+2026-11-27T20:44:43Z df nach Loeschung: 44055191552 982053629952
+2026-11-27T20:44:43Z rest vollbau-0.8: 
+2026-11-27T20:46:02Z fingerabdruck_aktiv_nachher c598c5284aea6b58bd78ce4ec08755e06743a2d89573b15dcefc71039f0fcdc2
+2026-11-27T20:46:04Z aktive Ordner unveraendert
+2026-11-27T20:46:06Z == fstrim
+/: 953.4 GiB (1023740952576 bytes) trimmed
+2026-11-27T20:46:10Z fstrim Exit 0
+2026-11-27T20:46:10Z df nach fstrim: 44055191552 982053629952
+2026-11-27T20:46:10Z ende FEHLER=0

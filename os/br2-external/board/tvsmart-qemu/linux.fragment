@@ -1,0 +1,28 @@
+# Ergaenzt board/qemu/x86_64/linux.config fuer das TV-System im Emulatorprofil.
+# Anzeige ueber DRM/KMS (bochs-drm fuer QEMU std-VGA), keine Textkonsole auf dem Bildschirm.
+CONFIG_DRM=y
+CONFIG_DRM_BOCHS=y
+# CONFIG_DRM_FBDEV_EMULATION is not set
+# CONFIG_FRAMEBUFFER_CONSOLE is not set
+# CONFIG_VT is not set
+# CONFIG_LOGO is not set
+# Eingabe: PS/2-Tastatur des Emulators steht fuer die Fernbedienung, ausgewertet ueber evdev.
+CONFIG_INPUT_EVDEV=y
+CONFIG_SERIO_I8042=y
+CONFIG_KEYBOARD_ATKBD=y
+# Ton
+CONFIG_SND_HDA_INTEL=y
+CONFIG_SND_HDA_GENERIC=y
+# Testeingriffe des Emulators (nur im Profil qemu-x86_64 ausgewertet)
+CONFIG_FW_CFG_SYSFS=y
+# Kontrolliertes Ausschalten ueber ACPI
+CONFIG_ACPI=y
+CONFIG_EXT4_FS=y
+# System-Watchdog: Intel 6300ESB, im Emulator per "-device i6300esb". Ohne nowayout, damit die
+# Wiederherstellung ohne Watchdog laufen kann (sie oeffnet /dev/watchdog nicht).
+CONFIG_WATCHDOG=y
+CONFIG_WATCHDOG_CORE=y
+# CONFIG_WATCHDOG_NOWAYOUT is not set
+CONFIG_I6300ESB_WDT=y
+# Druckwerte (PSI) fuer die Fehlersuche: Warten auf Rechenzeit und E/A (/proc/pressure)
+CONFIG_PSI=y

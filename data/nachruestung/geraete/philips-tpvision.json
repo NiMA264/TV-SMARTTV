@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "philips-tpvision",
+  "rolle": "plattform",
+  "bezeichnung": "Philips (TP Vision) ohne Android (Plattform)",
+  "stand": "2026-12-02",
+  "adapter": "philips-autorun-upg",
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software (Befund am Modell 43PUS7505/12); Treiber nur auf Anfrage, nicht nachgewiesen.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "support": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.philips.co.uk/c-f/XC000012742/how-to-update-the-software-of-philips-tv-non-android-tvs"
+    },
+    "linux_usb": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.philips.ie/c-f/XC000014221/video-how-to-update-software-via-usb-linux-tv"
+    },
+    "gpl_angebot": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://manualslib.nl/manual/130628/Philips-43Pus7009.html?page=68"
+    },
+    "supportseite": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.philips.de/c-p/43PUS7505_12/7500-series-4k-uhd-led-smart-tv/support"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Plattform, keine einzelnen Modelle erfasst",
+      "erfuellt": null,
+      "beleg": "support"
+    },
+    "mainboard_soc": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": "Quellcode (GPL) laut Handbuch nur auf schriftliche Anfrage beim Hersteller, nicht zum Herunterladen",
+      "erfuellt": null,
+      "beleg": "gpl_angebot",
+      "hinweis": "Kein Quellpaket eingesehen"
+    },
+    "betriebssystem": {
+      "wert": "Linux (Philips nennt diese Geräte \"Linux TV\")",
+      "erfuellt": null,
+      "beleg": "linux_usb",
+      "hinweis": "Nur der Titel der Herstellerseite wurde gelesen (Seite selbst nicht abrufbar); Kernel und Systemaufbau unbekannt"
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "usb_update": {
+      "wert": "Offizielles Update mit autorun.upg im Stammordner des Sticks, Angebot beim Einschalten (automatischer Start)",
+      "erfuellt": true,
+      "beleg": "support"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Ob autorun.upg signiert ist, ist nicht öffentlich dokumentiert; Firmwaredatei nicht analysiert (Download nicht freigegeben, Herstellerportal für dieses Werkzeug nicht erreichbar)"
+    },
+    "recovery": {
+      "wert": "Herstellerangabe: nach Stromausfall setzt das Gerät das Update mit eingestecktem Stick fort (nur für Originalfirmware)",
+      "erfuellt": null,
+      "beleg": "support",
+      "hinweis": "Rückweg nach einem fremden System nicht dokumentiert"
+    }
+  }
+}

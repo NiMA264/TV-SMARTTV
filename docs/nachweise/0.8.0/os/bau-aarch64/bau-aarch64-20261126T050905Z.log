@@ -1,0 +1,1565 @@
+beginn 2026-11-26T05:09:05Z ausgabe=/opt/tvsmart/bau-aarch64
+distribution: Debian GNU/Linux 13 (trixie)
+kernel: 6.18.58.1-microsoft-standard-WSL2
+binutils 2.44-3
+build-essential 12.12
+cpio 2.15+dfsg-2
+gcc 4:14.2.0-1
+git 1:2.47.3-0+deb13u1
+make 4.4.1-2
+perl 5.40.1-6+deb13u1
+python3 3.13.5-1
+qemu-system-x86 1:10.0.13+ds-0+deb13u1
+qemu-utils 1:10.0.13+ds-0+deb13u1
+rsync 3.5.0+ds1-0+deb13u2
+socat 1.8.0.3-1+deb13u1
+wget 1.25.0-2
+make: Entering directory '/opt/tvsmart/buildroot-2026.02.3'
+  GEN     /opt/tvsmart/bau-aarch64/Makefile
+#
+# configuration written to /opt/tvsmart/bau-aarch64/.config
+#
+make: Leaving directory '/opt/tvsmart/buildroot-2026.02.3'
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_rsynced
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_installed
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_staging_installed
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_target_installed
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_images_installed
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_host_installed
+rm -f /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_built
+/usr/bin/make -j1  O=/opt/tvsmart/bau-aarch64 HOSTCC="/usr/bin/gcc" HOSTCXX="/usr/bin/g++" syncconfig
+  GEN     /opt/tvsmart/bau-aarch64/Makefile
+[7m>>> tvs-oberflaeche 0.8.0 Syncing from source dir /mnt/f/Projekte/TV-SMARTTV/os/br2-external/../oberflaeche[27m
+rsync -au --chmod=u=rwX,go=rX  --exclude .svn --exclude .git --exclude .hg --exclude .bzr --exclude CVS /mnt/f/Projekte/TV-SMARTTV/os/br2-external/../oberflaeche/ /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0
+[7m>>> tvs-oberflaeche 0.8.0 Building[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" /usr/bin/make -j17 -C /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0 CC="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc" CFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0 " LDFLAGS=" -ztext" PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" LVGL_PATH="/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl" VERSION="0.8.0" alle
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/app/ansichten.o app/ansichten.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/app/einstellungen.o app/einstellungen.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/app/main.o app/main.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/app/protokoll.o app/protokoll.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/app/texte.o app/texte.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/anzeige_drm.o hal/anzeige_drm.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/audio_alsa.o hal/audio_alsa.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/eingabe_evdev.o hal/eingabe_evdev.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/hal.o hal/hal.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/hintergrund.o hal/hintergrund.c
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/netz_linux.o hal/netz_linux.c
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from app/../hal/tvs_hal.h:11,
+                 from app/app.h:4,
+                 from app/protokoll.c:6:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/anzeige_drm.c:6:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from app/../hal/tvs_hal.h:11,
+                 from app/app.h:4,
+                 from app/texte.c:3:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from app/../hal/tvs_hal.h:11,
+                 from app/app.h:4,
+                 from app/einstellungen.c:13:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/profil.o hal/profil.c
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from app/../hal/tvs_hal.h:11,
+                 from app/app.h:4,
+                 from app/ansichten.c:9:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/hal.c:4:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/speicher_linux.o hal/speicher_linux.c
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from app/../hal/tvs_hal.h:11,
+                 from app/app.h:4,
+                 from app/main.c:11:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/system_linux.o hal/system_linux.c
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/hintergrund.c:8:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/update_ab.o hal/update_ab.c
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/eingabe_evdev.c:12:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/profil.c:5:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/netz_linux.c:13:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/speicher_linux.c:9:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/system_linux.c:6:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/update_ab.c:16:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/audio_alsa.c:9:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -I. -I/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl -DLV_CONF_INCLUDE_SIMPLE -DTVS_VERSION=\"0.8.0\" -I/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/include/libdrm -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0  -Wall -Wextra -Wno-unused-parameter -c -o bau/app/hal/video_ffmpeg.o hal/video_ffmpeg.c
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/lv_3dmath.h:17,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:5,
+                 from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/lvgl.h:1,
+                 from hal/tvs_hal.h:11,
+                 from hal/video_ffmpeg.c:21:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/3d/../config/lv_conf_internal.h:166:6: warning: #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead [-Wcpp]
+  166 |     #warning LV_COLOR_DEPTH is deprecated and will be removed in a future release. Define LV_COLOR_FORMAT_DEFAULT instead
+      |      ^~~~~~~
+app/ansichten.c: In function 'kugeln':
+app/ansichten.c:206:9: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+  206 |         lv_obj_remove_flag(k, LV_OBJ_FLAG_SCROLLABLE | LV_OBJ_FLAG_CLICKABLE);
+      |         ^~~~~~~~~~~~~~~~~~
+In file included from /opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/lvgl.h:21:
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/core/lv_obj.h:248:6: note: declared here
+  248 | void lv_obj_remove_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~~~~
+app/ansichten.c: In function 'element':
+app/ansichten.c:313:5: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+  313 |     lv_obj_remove_flag(b, LV_OBJ_FLAG_SCROLLABLE | LV_OBJ_FLAG_CLICKABLE);
+      |     ^~~~~~~~~~~~~~~~~~
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/core/lv_obj.h:248:6: note: declared here
+  248 | void lv_obj_remove_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~~~~
+app/ansichten.c: In function 'wechsle':
+app/ansichten.c:377:5: warning: 'lv_obj_remove_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, false). [-Wdeprecated-declarations]
+  377 |     lv_obj_remove_flag(bildschirm, LV_OBJ_FLAG_SCROLLABLE);
+      |     ^~~~~~~~~~~~~~~~~~
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/core/lv_obj.h:248:6: note: declared here
+  248 | void lv_obj_remove_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~~~~
+app/ansichten.c: In function 'system_baue':
+app/ansichten.c:1216:5: warning: 'lv_obj_add_flag' is deprecated: Use the dedicated lv_obj_set_<flag>() setters instead, e.g. lv_obj_set_hidden(obj, true). [-Wdeprecated-declarations]
+ 1216 |     lv_obj_add_flag(r, LV_OBJ_FLAG_SCROLLABLE);
+      |     ^~~~~~~~~~~~~~~
+/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl/include/lvgl/core/lv_obj.h:239:6: note: declared here
+  239 | void lv_obj_add_flag(lv_obj_t * obj, lv_obj_flag_t f);
+      |      ^~~~~~~~~~~~~~~
+app/ansichten.c: In function 'thek_baue':
+app/ansichten.c:575:69: warning: '%s' directive output may be truncated writing up to 255 bytes into a region of size between 159 and 160 [-Wformat-truncation=]
+  575 |             snprintf(dateien[dateien_n++], sizeof(dateien[0]), "%s%s%s", ordner[o], o ? "/" : "", e->d_name);
+      |                                                                     ^~
+In function 'dateien_suchen',
+    inlined from 'thek_baue' at app/ansichten.c:588:5:
+app/ansichten.c:575:13: note: 'snprintf' output 1 or more bytes (assuming 257) into a destination of size 160
+  575 |             snprintf(dateien[dateien_n++], sizeof(dateien[0]), "%s%s%s", ordner[o], o ? "/" : "", e->d_name);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+app/ansichten.c: In function 'netz_baue':
+app/ansichten.c:926:41: warning: '%s' directive output may be truncated writing up to 863 bytes into a region of size between 62 and 64 [-Wformat-truncation=]
+  926 |         snprintf(teil, sizeof(teil), "%s%s (%s, %s)", i ? ", " : "", alle[i].schnittstelle, alle[i].art,
+      |                                         ^~
+app/ansichten.c:926:9: note: 'snprintf' output 6 or more bytes (assuming 871) into a destination of size 64
+  926 |         snprintf(teil, sizeof(teil), "%s%s (%s, %s)", i ? ", " : "", alle[i].schnittstelle, alle[i].art,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  927 |                  alle[i].verbindung ? tx("verbunden") : tx("getrennt"));
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+app/ansichten.c: In function 'zeichnen_fertig':
+app/ansichten.c:1400:37: warning: '%d' directive output may be truncated writing between 1 and 10 bytes into a region of size 8 [-Wformat-truncation=]
+ 1400 |             snprintf(w, sizeof(w), "%d", einst->gemessen);
+      |                                     ^~
+app/ansichten.c:1400:36: note: directive argument in the range [0, 2147483646]
+ 1400 |             snprintf(w, sizeof(w), "%d", einst->gemessen);
+      |                                    ^~~~
+app/ansichten.c:1400:13: note: 'snprintf' output between 2 and 11 bytes into a destination of size 8
+ 1400 |             snprintf(w, sizeof(w), "%d", einst->gemessen);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+app/ansichten.c: In function 'tvs_oberflaeche_start':
+app/ansichten.c:1450:29: warning: '%d' directive output may be truncated writing between 1 and 10 bytes into a region of size 8 [-Wformat-truncation=]
+ 1450 |     snprintf(w, sizeof(w), "%d", gewaehlt);
+      |                             ^~
+In function 'darstellung_waehlen',
+    inlined from 'tvs_oberflaeche_start' at app/ansichten.c:1514:5:
+app/ansichten.c:1450:28: note: directive argument in the range [0, 2147483647]
+ 1450 |     snprintf(w, sizeof(w), "%d", gewaehlt);
+      |                            ^~~~
+app/ansichten.c:1450:5: note: 'snprintf' output between 2 and 11 bytes into a destination of size 8
+ 1450 |     snprintf(w, sizeof(w), "%d", gewaehlt);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc -ztext -o tvs-oberflaeche bau/app/app/ansichten.o bau/app/app/einstellungen.o bau/app/app/main.o bau/app/app/protokoll.o bau/app/app/texte.o bau/app/hal/anzeige_drm.o bau/app/hal/audio_alsa.o bau/app/hal/eingabe_evdev.o bau/app/hal/hal.o bau/app/hal/hintergrund.o bau/app/hal/netz_linux.o bau/app/hal/profil.o bau/app/hal/speicher_linux.o bau/app/hal/system_linux.o bau/app/hal/update_ab.o bau/app/hal/video_ffmpeg.o bau/lvgl/src/core/lv_group.o bau/lvgl/src/core/lv_obj.o bau/lvgl/src/core/lv_obj_class.o bau/lvgl/src/core/lv_obj_draw.o bau/lvgl/src/core/lv_obj_event.o bau/lvgl/src/core/lv_obj_id_builtin.o bau/lvgl/src/core/lv_obj_pos.o bau/lvgl/src/core/lv_obj_property.o bau/lvgl/src/core/lv_obj_scroll.o bau/lvgl/src/core/lv_obj_style.o bau/lvgl/src/core/lv_obj_style_gen.o bau/lvgl/src/core/lv_obj_tree.o bau/lvgl/src/core/lv_observer.o bau/lvgl/src/core/lv_refr.o bau/lvgl/src/debugging/monkey/lv_monkey.o bau/lvgl/src/debugging/profiler/lv_profiler_builtin.o bau/lvgl/src/debugging/profiler/lv_profiler_builtin_posix.o bau/lvgl/src/debugging/sysmon/lv_sysmon.o bau/lvgl/src/debugging/test/lv_test_display.o bau/lvgl/src/debugging/test/lv_test_display_egl.o bau/lvgl/src/debugging/test/lv_test_fs.o bau/lvgl/src/debugging/test/lv_test_helpers.o bau/lvgl/src/debugging/test/lv_test_indev.o bau/lvgl/src/debugging/test/lv_test_indev_gesture.o bau/lvgl/src/debugging/test/lv_test_screenshot_compare.o bau/lvgl/src/debugging/vg_lite_tvg/vg_lite_matrix.o bau/lvgl/src/display/lv_display.o bau/lvgl/src/draw/convert/helium/lv_draw_buf_convert_helium.o bau/lvgl/src/draw/convert/lv_draw_buf_convert.o bau/lvgl/src/draw/convert/neon/lv_draw_buf_convert_neon.o bau/lvgl/src/draw/dma2d/lv_draw_dma2d.o bau/lvgl/src/draw/dma2d/lv_draw_dma2d_fill.o bau/lvgl/src/draw/dma2d/lv_draw_dma2d_img.o bau/lvgl/src/draw/espressif/ppa/lv_draw_ppa.o bau/lvgl/src/draw/espressif/ppa/lv_draw_ppa_buf.o bau/lvgl/src/draw/espressif/ppa/lv_draw_ppa_fill.o bau/lvgl/src/draw/espressif/ppa/lv_draw_ppa_img.o bau/lvgl/src/draw/eve/lv_draw_eve.o bau/lvgl/src/draw/eve/lv_draw_eve_arc.o bau/lvgl/src/draw/eve/lv_draw_eve_fill.o bau/lvgl/src/draw/eve/lv_draw_eve_image.o bau/lvgl/src/draw/eve/lv_draw_eve_letter.o bau/lvgl/src/draw/eve/lv_draw_eve_line.o bau/lvgl/src/draw/eve/lv_draw_eve_ram_g.o bau/lvgl/src/draw/eve/lv_draw_eve_triangle.o bau/lvgl/src/draw/eve/lv_eve.o bau/lvgl/src/draw/lv_draw.o bau/lvgl/src/draw/lv_draw_3d.o bau/lvgl/src/draw/lv_draw_arc.o bau/lvgl/src/draw/lv_draw_blur.o bau/lvgl/src/draw/lv_draw_buf.o bau/lvgl/src/draw/lv_draw_image.o bau/lvgl/src/draw/lv_draw_label.o bau/lvgl/src/draw/lv_draw_line.o bau/lvgl/src/draw/lv_draw_mask.o bau/lvgl/src/draw/lv_draw_rect.o bau/lvgl/src/draw/lv_draw_triangle.o bau/lvgl/src/draw/lv_draw_utils.o bau/lvgl/src/draw/lv_draw_vector.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_3d.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_arc.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_blur.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_border.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_box_shadow.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_fill.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_grad.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_image.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_label.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_layer.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_line.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_mask_rect.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_triangle.o bau/lvgl/src/draw/nanovg/lv_draw_nanovg_vector.o bau/lvgl/src/draw/nanovg/lv_nanovg_fbo_cache.o bau/lvgl/src/draw/nanovg/lv_nanovg_image_cache.o bau/lvgl/src/draw/nanovg/lv_nanovg_utils.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_arc.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_border.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_cache.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_fill.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_img.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_label.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_layer.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_line.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_stm32_hal.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_triangle.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_utils.o bau/lvgl/src/draw/nema_gfx/lv_draw_nema_gfx_vector.o bau/lvgl/src/draw/nema_gfx/lv_nema_gfx_path.o bau/lvgl/src/draw/nxp/g2d/lv_draw_buf_g2d.o bau/lvgl/src/draw/nxp/g2d/lv_draw_g2d.o bau/lvgl/src/draw/nxp/g2d/lv_draw_g2d_fill.o bau/lvgl/src/draw/nxp/g2d/lv_draw_g2d_img.o bau/lvgl/src/draw/nxp/g2d/lv_g2d_buf_map.o bau/lvgl/src/draw/nxp/g2d/lv_g2d_utils.o bau/lvgl/src/draw/nxp/pxp/lv_draw_buf_pxp.o bau/lvgl/src/draw/nxp/pxp/lv_draw_pxp.o bau/lvgl/src/draw/nxp/pxp/lv_draw_pxp_fill.o bau/lvgl/src/draw/nxp/pxp/lv_draw_pxp_img.o bau/lvgl/src/draw/nxp/pxp/lv_draw_pxp_layer.o bau/lvgl/src/draw/nxp/pxp/lv_pxp_cfg.o bau/lvgl/src/draw/nxp/pxp/lv_pxp_osa.o bau/lvgl/src/draw/nxp/pxp/lv_pxp_utils.o bau/lvgl/src/draw/opengles/lv_draw_opengles.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_arc.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_border.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_fill.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_image.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_label.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_line.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_mask_rectangle.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_triangle.o bau/lvgl/src/draw/renesas/dave2d/lv_draw_dave2d_utils.o bau/lvgl/src/draw/sdl/lv_draw_sdl.o bau/lvgl/src/draw/sifli/epic/lv_draw_buf_sifli_epic.o bau/lvgl/src/draw/sifli/epic/lv_draw_sifli_epic.o bau/lvgl/src/draw/sifli/epic/lv_draw_sifli_epic_border.o bau/lvgl/src/draw/sifli/epic/lv_draw_sifli_epic_fill.o bau/lvgl/src/draw/sifli/epic/lv_draw_sifli_epic_img.o bau/lvgl/src/draw/sifli/epic/lv_draw_sifli_epic_label.o bau/lvgl/src/draw/sifli/epic/lv_draw_sifli_epic_layer.o bau/lvgl/src/draw/sifli/epic/lv_sifli_epic_cfg.o bau/lvgl/src/draw/sifli/epic/lv_sifli_epic_osa.o bau/lvgl/src/draw/sifli/epic/lv_sifli_epic_utils.o bau/lvgl/src/draw/snapshot/lv_snapshot.o bau/lvgl/src/draw/sw/blend/arm2d/lv_blend_arm2d.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_a8.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_al88.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_argb8888_premultiplied.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_i1.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_l8.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_rgb565_swapped.o bau/lvgl/src/draw/sw/blend/lv_draw_sw_blend_to_rgb888.o bau/lvgl/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb565.o bau/lvgl/src/draw/sw/blend/neon/lv_draw_sw_blend_neon_to_rgb888.o bau/lvgl/src/draw/sw/blend/riscv_v/lv_draw_sw_blend_riscv_v_to_rgb888.o bau/lvgl/src/draw/sw/blend/sve2/lv_draw_sw_blend_sve2_to_rgb888.o bau/lvgl/src/draw/sw/lv_draw_sw.o bau/lvgl/src/draw/sw/lv_draw_sw_arc.o bau/lvgl/src/draw/sw/lv_draw_sw_blur.o bau/lvgl/src/draw/sw/lv_draw_sw_border.o bau/lvgl/src/draw/sw/lv_draw_sw_box_shadow.o bau/lvgl/src/draw/sw/lv_draw_sw_fill.o bau/lvgl/src/draw/sw/lv_draw_sw_grad.o bau/lvgl/src/draw/sw/lv_draw_sw_img.o bau/lvgl/src/draw/sw/lv_draw_sw_letter.o bau/lvgl/src/draw/sw/lv_draw_sw_line.o bau/lvgl/src/draw/sw/lv_draw_sw_mask.o bau/lvgl/src/draw/sw/lv_draw_sw_mask_rect.o bau/lvgl/src/draw/sw/lv_draw_sw_transform.o bau/lvgl/src/draw/sw/lv_draw_sw_triangle.o bau/lvgl/src/draw/sw/lv_draw_sw_vector.o bau/lvgl/src/draw/vg_lite/lv_draw_buf_vg_lite.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_arc.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_border.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_box_shadow.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_fill.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_img.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_label.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_layer.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_line.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_mask_rect.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_triangle.o bau/lvgl/src/draw/vg_lite/lv_draw_vg_lite_vector.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_bitmap_font_cache.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_decoder.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_grad.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_math.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_path.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_pending.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_stroke.o bau/lvgl/src/draw/vg_lite/lv_vg_lite_utils.o bau/lvgl/src/drivers/display/drm/lv_linux_drm.o bau/lvgl/src/drivers/display/drm/lv_linux_drm_common.o bau/lvgl/src/drivers/display/drm/lv_linux_drm_egl.o bau/lvgl/src/drivers/display/fb/lv_linux_fbdev.o bau/lvgl/src/drivers/display/ft81x/lv_ft81x.o bau/lvgl/src/drivers/display/mipi/lv_ili9341.o bau/lvgl/src/drivers/display/mipi/lv_lcd_generic_mipi.o bau/lvgl/src/drivers/display/mipi/lv_nv3007.o bau/lvgl/src/drivers/display/mipi/lv_st7735.o bau/lvgl/src/drivers/display/mipi/lv_st7789.o bau/lvgl/src/drivers/display/mipi/lv_st7796.o bau/lvgl/src/drivers/display/nxp_elcdif/lv_nxp_elcdif.o bau/lvgl/src/drivers/display/renesas_glcdc/lv_renesas_glcdc.o bau/lvgl/src/drivers/display/st_ltdc/lv_st_ltdc.o bau/lvgl/src/drivers/draw/eve/lv_draw_eve_display.o bau/lvgl/src/drivers/evdev/lv_evdev.o bau/lvgl/src/drivers/libinput/lv_libinput.o bau/lvgl/src/drivers/libinput/lv_xkb.o bau/lvgl/src/drivers/nuttx/lv_nuttx_cache.o bau/lvgl/src/drivers/nuttx/lv_nuttx_entry.o bau/lvgl/src/drivers/nuttx/lv_nuttx_fbdev.o bau/lvgl/src/drivers/nuttx/lv_nuttx_image_cache.o bau/lvgl/src/drivers/nuttx/lv_nuttx_lcd.o bau/lvgl/src/drivers/nuttx/lv_nuttx_libuv.o bau/lvgl/src/drivers/nuttx/lv_nuttx_mouse.o bau/lvgl/src/drivers/nuttx/lv_nuttx_profiler.o bau/lvgl/src/drivers/nuttx/lv_nuttx_touchscreen.o bau/lvgl/src/drivers/opengles/assets/lv_opengles_shader.o bau/lvgl/src/drivers/opengles/glad/src/egl.o bau/lvgl/src/drivers/opengles/glad/src/gl.o bau/lvgl/src/drivers/opengles/glad/src/gles2.o bau/lvgl/src/drivers/opengles/lv_opengles_debug.o bau/lvgl/src/drivers/opengles/lv_opengles_driver.o bau/lvgl/src/drivers/opengles/lv_opengles_egl.o bau/lvgl/src/drivers/opengles/lv_opengles_glfw.o bau/lvgl/src/drivers/opengles/lv_opengles_pbuffer.o bau/lvgl/src/drivers/opengles/lv_opengles_texture.o bau/lvgl/src/drivers/opengles/opengl_shader/lv_opengl_shader_manager.o bau/lvgl/src/drivers/opengles/opengl_shader/lv_opengl_shader_program.o bau/lvgl/src/drivers/qnx/lv_qnx.o bau/lvgl/src/drivers/sdl/lv_sdl_egl.o bau/lvgl/src/drivers/sdl/lv_sdl_keyboard.o bau/lvgl/src/drivers/sdl/lv_sdl_mouse.o bau/lvgl/src/drivers/sdl/lv_sdl_mousewheel.o bau/lvgl/src/drivers/sdl/lv_sdl_sw.o bau/lvgl/src/drivers/sdl/lv_sdl_texture.o bau/lvgl/src/drivers/sdl/lv_sdl_window.o bau/lvgl/src/drivers/uefi/lv_uefi_context.o bau/lvgl/src/drivers/uefi/lv_uefi_display.o bau/lvgl/src/drivers/uefi/lv_uefi_indev_keyboard.o bau/lvgl/src/drivers/uefi/lv_uefi_indev_pointer.o bau/lvgl/src/drivers/uefi/lv_uefi_indev_touch.o bau/lvgl/src/drivers/uefi/lv_uefi_private.o bau/lvgl/src/drivers/wayland/lv_wayland.o bau/lvgl/src/drivers/wayland/lv_wayland_backend.o bau/lvgl/src/drivers/wayland/lv_wayland_backend_dmabuf.o bau/lvgl/src/drivers/wayland/lv_wayland_backend_egl.o bau/lvgl/src/drivers/wayland/lv_wayland_backend_g2d.o bau/lvgl/src/drivers/wayland/lv_wayland_backend_shm.o bau/lvgl/src/drivers/wayland/lv_wayland_dmabuf.o bau/lvgl/src/drivers/wayland/lv_wayland_keyboard.o bau/lvgl/src/drivers/wayland/lv_wayland_pointer.o bau/lvgl/src/drivers/wayland/lv_wayland_seat.o bau/lvgl/src/drivers/wayland/lv_wayland_touch.o bau/lvgl/src/drivers/wayland/lv_wayland_window.o bau/lvgl/src/drivers/wayland/lv_wayland_xdg_shell.o bau/lvgl/src/drivers/windows/lv_windows_context.o bau/lvgl/src/drivers/windows/lv_windows_display.o bau/lvgl/src/drivers/windows/lv_windows_input.o bau/lvgl/src/drivers/x11/lv_x11_display.o bau/lvgl/src/drivers/x11/lv_x11_input.o bau/lvgl/src/font/binfont_loader/lv_binfont_loader.o bau/lvgl/src/font/fmt_txt/lv_font_fmt_txt.o bau/lvgl/src/font/font_manager/lv_font_manager.o bau/lvgl/src/font/font_manager/lv_font_manager_recycle.o bau/lvgl/src/font/freetype/lv_freetype.o bau/lvgl/src/font/freetype/lv_freetype_glyph.o bau/lvgl/src/font/freetype/lv_freetype_image.o bau/lvgl/src/font/freetype/lv_freetype_outline.o bau/lvgl/src/font/freetype/lv_ftsystem.o bau/lvgl/src/font/imgfont/lv_imgfont.o bau/lvgl/src/font/lv_font.o bau/lvgl/src/font/lv_font_dejavu_16_persian_hebrew.o bau/lvgl/src/font/lv_font_montserrat_10.o bau/lvgl/src/font/lv_font_montserrat_12.o bau/lvgl/src/font/lv_font_montserrat_14.o bau/lvgl/src/font/lv_font_montserrat_14_aligned.o bau/lvgl/src/font/lv_font_montserrat_16.o bau/lvgl/src/font/lv_font_montserrat_18.o bau/lvgl/src/font/lv_font_montserrat_20.o bau/lvgl/src/font/lv_font_montserrat_22.o bau/lvgl/src/font/lv_font_montserrat_24.o bau/lvgl/src/font/lv_font_montserrat_26.o bau/lvgl/src/font/lv_font_montserrat_28.o bau/lvgl/src/font/lv_font_montserrat_28_compressed.o bau/lvgl/src/font/lv_font_montserrat_30.o bau/lvgl/src/font/lv_font_montserrat_32.o bau/lvgl/src/font/lv_font_montserrat_34.o bau/lvgl/src/font/lv_font_montserrat_36.o bau/lvgl/src/font/lv_font_montserrat_38.o bau/lvgl/src/font/lv_font_montserrat_40.o bau/lvgl/src/font/lv_font_montserrat_42.o bau/lvgl/src/font/lv_font_montserrat_44.o bau/lvgl/src/font/lv_font_montserrat_46.o bau/lvgl/src/font/lv_font_montserrat_48.o bau/lvgl/src/font/lv_font_montserrat_8.o bau/lvgl/src/font/lv_font_source_han_sans_sc_14_cjk.o bau/lvgl/src/font/lv_font_source_han_sans_sc_16_cjk.o bau/lvgl/src/font/lv_font_unscii_16.o bau/lvgl/src/font/lv_font_unscii_8.o bau/lvgl/src/font/tiny_ttf/lv_tiny_ttf.o bau/lvgl/src/fs/lv_fs.o bau/lvgl/src/fs/lv_fs_fatfs.o bau/lvgl/src/fs/lv_fs_frogfs.o bau/lvgl/src/fs/lv_fs_littlefs.o bau/lvgl/src/fs/lv_fs_memfs.o bau/lvgl/src/fs/lv_fs_posix.o bau/lvgl/src/fs/lv_fs_stdio.o bau/lvgl/src/fs/lv_fs_uefi.o bau/lvgl/src/fs/lv_fs_win32.o bau/lvgl/src/image/lv_bin_decoder.o bau/lvgl/src/image/lv_bmp.o bau/lvgl/src/image/lv_image_decoder.o bau/lvgl/src/image/lv_libjpeg_turbo.o bau/lvgl/src/image/lv_libpng.o bau/lvgl/src/image/lv_libwebp.o bau/lvgl/src/image/lv_lodepng.o bau/lvgl/src/image/lv_tjpgd.o bau/lvgl/src/image/svg/lv_svg.o bau/lvgl/src/image/svg/lv_svg_decoder.o bau/lvgl/src/image/svg/lv_svg_parser.o bau/lvgl/src/image/svg/lv_svg_render.o bau/lvgl/src/image/svg/lv_svg_token.o bau/lvgl/src/indev/lv_gridnav.o bau/lvgl/src/indev/lv_indev.o bau/lvgl/src/indev/lv_indev_gesture.o bau/lvgl/src/indev/lv_indev_scroll.o bau/lvgl/src/layouts/flex/lv_flex.o bau/lvgl/src/layouts/grid/lv_grid.o bau/lvgl/src/layouts/lv_layout.o bau/lvgl/src/libs/FT800-FT813/EVE_commands.o bau/lvgl/src/libs/FT800-FT813/EVE_supplemental.o bau/lvgl/src/libs/barcode/code128.o bau/lvgl/src/libs/frogfs/src/decomp_raw.o bau/lvgl/src/libs/frogfs/src/frogfs.o bau/lvgl/src/libs/gif/gif.o bau/lvgl/src/libs/gltf/gltf_data/lv_gltf_model_loader.o bau/lvgl/src/libs/gltf/gltf_environment/lv_gltf_ibl_sampler.o bau/lvgl/src/libs/gltf/gltf_view/assets/chromatic.o bau/lvgl/src/libs/gltf/gltf_view/assets/lv_gltf_view_shader.o bau/lvgl/src/libs/gltf/math/lv_3dmath.o bau/lvgl/src/libs/lodepng/lodepng.o bau/lvgl/src/libs/lz4/lz4.o bau/lvgl/src/libs/nanovg/nanovg.o bau/lvgl/src/libs/qrcode/qrcodegen.o bau/lvgl/src/libs/rle/lv_rle.o bau/lvgl/src/libs/rlottie/lv_rlottie.o bau/lvgl/src/libs/tjpgd/tjpgd.o bau/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite.o bau/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite_image.o bau/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite_matrix.o bau/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite_path.o bau/lvgl/src/libs/vg_lite_driver/VGLite/vg_lite_stroke.o bau/lvgl/src/libs/vg_lite_driver/VGLiteKernel/vg_lite_kernel.o bau/lvgl/src/libs/vg_lite_driver/lv_vg_lite_hal/lv_vg_lite_hal.o bau/lvgl/src/libs/vg_lite_driver/lv_vg_lite_hal/vg_lite_os.o bau/lvgl/src/logging/lv_log.o bau/lvgl/src/lv_init.o bau/lvgl/src/misc/cache/class/lv_cache_lru_ll.o bau/lvgl/src/misc/cache/class/lv_cache_lru_rb.o bau/lvgl/src/misc/cache/class/lv_cache_sc_da.o bau/lvgl/src/misc/cache/instance/lv_image_cache.o bau/lvgl/src/misc/cache/instance/lv_image_header_cache.o bau/lvgl/src/misc/cache/lv_cache.o bau/lvgl/src/misc/cache/lv_cache_entry.o bau/lvgl/src/misc/lv_anim.o bau/lvgl/src/misc/lv_anim_timeline.o bau/lvgl/src/misc/lv_area.o bau/lvgl/src/misc/lv_array.o bau/lvgl/src/misc/lv_async.o bau/lvgl/src/misc/lv_bidi.o bau/lvgl/src/misc/lv_bidi_common.o bau/lvgl/src/misc/lv_circle_buf.o bau/lvgl/src/misc/lv_color.o bau/lvgl/src/misc/lv_color_op.o bau/lvgl/src/misc/lv_event.o bau/lvgl/src/misc/lv_grad.o bau/lvgl/src/misc/lv_iter.o bau/lvgl/src/misc/lv_ll.o bau/lvgl/src/misc/lv_lru.o bau/lvgl/src/misc/lv_math.o bau/lvgl/src/misc/lv_matrix.o bau/lvgl/src/misc/lv_palette.o bau/lvgl/src/misc/lv_pending.o bau/lvgl/src/misc/lv_rb.o bau/lvgl/src/misc/lv_style.o bau/lvgl/src/misc/lv_style_gen.o bau/lvgl/src/misc/lv_templ.o bau/lvgl/src/misc/lv_text.o bau/lvgl/src/misc/lv_text_ap.o bau/lvgl/src/misc/lv_timer.o bau/lvgl/src/misc/lv_tree.o bau/lvgl/src/misc/lv_utils.o bau/lvgl/src/osal/lv_cmsis_rtos2.o bau/lvgl/src/osal/lv_freertos.o bau/lvgl/src/osal/lv_linux.o bau/lvgl/src/osal/lv_mqx.o bau/lvgl/src/osal/lv_os.o bau/lvgl/src/osal/lv_os_none.o bau/lvgl/src/osal/lv_pthread.o bau/lvgl/src/osal/lv_rtthread.o bau/lvgl/src/osal/lv_sdl2.o bau/lvgl/src/osal/lv_windows.o bau/lvgl/src/others/file_explorer/lv_file_explorer.o bau/lvgl/src/others/fragment/lv_fragment.o bau/lvgl/src/others/fragment/lv_fragment_manager.o bau/lvgl/src/others/translation/lv_translation.o bau/lvgl/src/stdlib/builtin/lv_mem_core_builtin.o bau/lvgl/src/stdlib/builtin/lv_sprintf_builtin.o bau/lvgl/src/stdlib/builtin/lv_string_builtin.o bau/lvgl/src/stdlib/builtin/lv_tlsf.o bau/lvgl/src/stdlib/clib/lv_mem_core_clib.o bau/lvgl/src/stdlib/clib/lv_sprintf_clib.o bau/lvgl/src/stdlib/clib/lv_string_clib.o bau/lvgl/src/stdlib/lv_mem.o bau/lvgl/src/stdlib/micropython/lv_mem_core_micropython.o bau/lvgl/src/stdlib/rtthread/lv_mem_core_rtthread.o bau/lvgl/src/stdlib/rtthread/lv_sprintf_rtthread.o bau/lvgl/src/stdlib/rtthread/lv_string_rtthread.o bau/lvgl/src/stdlib/uefi/lv_mem_core_uefi.o bau/lvgl/src/themes/default/lv_theme_default.o bau/lvgl/src/themes/lv_theme.o bau/lvgl/src/themes/mono/lv_theme_mono.o bau/lvgl/src/themes/simple/lv_theme_simple.o bau/lvgl/src/tick/lv_tick.o bau/lvgl/src/widgets/3dtexture/lv_3dtexture.o bau/lvgl/src/widgets/animimage/lv_animimage.o bau/lvgl/src/widgets/arc/lv_arc.o bau/lvgl/src/widgets/arclabel/lv_arclabel.o bau/lvgl/src/widgets/bar/lv_bar.o bau/lvgl/src/widgets/barcode/lv_barcode.o bau/lvgl/src/widgets/button/lv_button.o bau/lvgl/src/widgets/buttonmatrix/lv_buttonmatrix.o bau/lvgl/src/widgets/calendar/lv_calendar.o bau/lvgl/src/widgets/calendar/lv_calendar_chinese.o bau/lvgl/src/widgets/calendar/lv_calendar_header_arrow.o bau/lvgl/src/widgets/calendar/lv_calendar_header_dropdown.o bau/lvgl/src/widgets/canvas/lv_canvas.o bau/lvgl/src/widgets/chart/lv_chart.o bau/lvgl/src/widgets/checkbox/lv_checkbox.o bau/lvgl/src/widgets/dropdown/lv_dropdown.o bau/lvgl/src/widgets/ffmpeg/lv_ffmpeg.o bau/lvgl/src/widgets/gif/lv_gif.o bau/lvgl/src/widgets/gstreamer/lv_gstreamer.o bau/lvgl/src/widgets/image/lv_image.o bau/lvgl/src/widgets/imagebutton/lv_imagebutton.o bau/lvgl/src/widgets/ime/lv_ime_pinyin.o bau/lvgl/src/widgets/keyboard/lv_keyboard.o bau/lvgl/src/widgets/label/lv_label.o bau/lvgl/src/widgets/led/lv_led.o bau/lvgl/src/widgets/line/lv_line.o bau/lvgl/src/widgets/list/lv_list.o bau/lvgl/src/widgets/lottie/lv_lottie.o bau/lvgl/src/widgets/menu/lv_menu.o bau/lvgl/src/widgets/msgbox/lv_msgbox.o bau/lvgl/src/widgets/objx_templ/lv_objx_templ.o bau/lvgl/src/widgets/property/lv_animimage_properties.o bau/lvgl/src/widgets/property/lv_arc_properties.o bau/lvgl/src/widgets/property/lv_bar_properties.o bau/lvgl/src/widgets/property/lv_buttonmatrix_properties.o bau/lvgl/src/widgets/property/lv_chart_properties.o bau/lvgl/src/widgets/property/lv_checkbox_properties.o bau/lvgl/src/widgets/property/lv_dropdown_properties.o bau/lvgl/src/widgets/property/lv_image_properties.o bau/lvgl/src/widgets/property/lv_keyboard_properties.o bau/lvgl/src/widgets/property/lv_label_properties.o bau/lvgl/src/widgets/property/lv_led_properties.o bau/lvgl/src/widgets/property/lv_line_properties.o bau/lvgl/src/widgets/property/lv_menu_properties.o bau/lvgl/src/widgets/property/lv_obj_properties.o bau/lvgl/src/widgets/property/lv_roller_properties.o bau/lvgl/src/widgets/property/lv_scale_properties.o bau/lvgl/src/widgets/property/lv_slider_properties.o bau/lvgl/src/widgets/property/lv_span_properties.o bau/lvgl/src/widgets/property/lv_spinbox_properties.o bau/lvgl/src/widgets/property/lv_spinner_properties.o bau/lvgl/src/widgets/property/lv_style_properties.o bau/lvgl/src/widgets/property/lv_switch_properties.o bau/lvgl/src/widgets/property/lv_table_properties.o bau/lvgl/src/widgets/property/lv_tabview_properties.o bau/lvgl/src/widgets/property/lv_textarea_properties.o bau/lvgl/src/widgets/qrcode/lv_qrcode.o bau/lvgl/src/widgets/roller/lv_roller.o bau/lvgl/src/widgets/scale/lv_scale.o bau/lvgl/src/widgets/slider/lv_slider.o bau/lvgl/src/widgets/span/lv_span.o bau/lvgl/src/widgets/spinbox/lv_spinbox.o bau/lvgl/src/widgets/spinner/lv_spinner.o bau/lvgl/src/widgets/switch/lv_switch.o bau/lvgl/src/widgets/table/lv_table.o bau/lvgl/src/widgets/tabview/lv_tabview.o bau/lvgl/src/widgets/textarea/lv_textarea.o bau/lvgl/src/widgets/tileview/lv_tileview.o bau/lvgl/src/widgets/win/lv_win.o -L/opt/tvsmart/bau-aarch64/host/bin/../aarch64-buildroot-linux-musl/sysroot/usr/lib -ldrm -lasound -lavformat -lavcodec -lavutil -lswscale -lswresample -lpthread -lm
+python3 -I /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/medien/erzeuge.py /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus
+Testmedien in /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus
+sh /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/medien/erzeuge-av.sh /opt/tvsmart/bau-aarch64/target /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus
+Testmedien uebernommen aus /opt/tvsmart/bau/target/usr/share/tvs/medien
+[7m>>> tvs-oberflaeche 0.8.0 Installing to target[27m
+/usr/bin/install -D -m 0755 /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/tvs-oberflaeche /opt/tvsmart/bau-aarch64/target/usr/bin/tvs-oberflaeche
+/usr/bin/install -D -m 0755 /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/tvs-wache /opt/tvsmart/bau-aarch64/target/usr/sbin/tvs-wache
+/usr/bin/install -D -m 0755 /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/tvs-signatur /opt/tvsmart/bau-aarch64/target/usr/bin/tvs-signatur
+/usr/bin/install -d /opt/tvsmart/bau-aarch64/target/usr/share/tvs/medien
+/usr/bin/install -m 0644 /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus/* /opt/tvsmart/bau-aarch64/target/usr/share/tvs/medien/
+comm: /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.files-list.before: No such file or directory
+comm: /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.files-list-staging.before: No such file or directory
+comm: /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.files-list-images.before: No such file or directory
+comm: /opt/tvsmart/bau-aarch64/build/tvs-oberflaeche-0.8.0/.files-list-host.before: No such file or directory
+linux.fragment neuer als die Kernelkonfiguration: linux-reconfigure
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_installed
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_staging_installed
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_target_installed
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_images_installed
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_host_installed
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_built
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_dotconfig
+rm -f /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.stamp_configured
+Using /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.config as base
+Merging /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/linux.fragment
+#
+# merged configuration written to /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.config (needs make)
+#
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTLD  scripts/kconfig/conf
+#
+# configuration written to .config
+#
+[7m>>> linux 6.18.7 Updating kernel config with fixups[27m
+#
+# configuration written to .config
+#
+[7m>>> linux 6.18.7 Configuring[27m
+[7m>>> linux 6.18.7 Building[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/opt/tvsmart/bau-aarch64/host/lib/pkgconfig:/opt/tvsmart/bau-aarch64/host/share/pkgconfig" BR_BINARIES_DIR=/opt/tvsmart/bau-aarch64/images KBUILD_BUILD_VERSION=1 KBUILD_BUILD_USER=buildroot KBUILD_BUILD_HOST=buildroot KBUILD_BUILD_TIMESTAMP="Wed Nov 25 00:00:00 UTC 2026" /usr/bin/make -j17 HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-aarch64/host/include -L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" ARCH=arm64 KCFLAGS="-Wno-attribute-alias" INSTALL_MOD_PATH=/opt/tvsmart/bau-aarch64/target CROSS_COMPILE="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/opt/tvsmart/bau-aarch64/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /opt/tvsmart/bau-aarch64/build/linux-6.18.7 all
+  SYNC    include/config/auto.conf
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/confdata.o
+  HOSTCC  scripts/kconfig/expr.o
+  HOSTCC  scripts/kconfig/lexer.lex.o
+  HOSTCC  scripts/kconfig/menu.o
+  HOSTCC  scripts/kconfig/parser.tab.o
+  HOSTCC  scripts/kconfig/preprocess.o
+  HOSTCC  scripts/kconfig/symbol.o
+  HOSTCC  scripts/kconfig/util.o
+  HOSTLD  scripts/kconfig/conf
+  CALL    scripts/checksyscalls.sh
+  CC      drivers/watchdog/watchdog_core.o
+  CC      drivers/watchdog/watchdog_dev.o
+  CC      drivers/watchdog/i6300esb.o
+  AR      drivers/watchdog/built-in.a
+  AR      drivers/built-in.a
+  AR      built-in.a
+  AR      vmlinux.a
+  LD      vmlinux.o
+  MODPOST Module.symvers
+  CC      .vmlinux.export.o
+  KSYMS   .tmp_vmlinux0.kallsyms.S
+  AS      .tmp_vmlinux0.kallsyms.o
+  LD      .tmp_vmlinux1
+  NM      .tmp_vmlinux1.syms
+  KSYMS   .tmp_vmlinux1.kallsyms.S
+  AS      .tmp_vmlinux1.kallsyms.o
+  LD      .tmp_vmlinux2
+  NM      .tmp_vmlinux2.syms
+  KSYMS   .tmp_vmlinux2.kallsyms.S
+  AS      .tmp_vmlinux2.kallsyms.o
+  LD      vmlinux.unstripped
+  NM      System.map
+  SORTTAB vmlinux.unstripped
+  OBJCOPY vmlinux
+  GEN     modules.builtin.modinfo
+  GEN     modules.builtin
+  OBJCOPY arch/arm64/boot/Image
+  GZIP    arch/arm64/boot/Image.gz
+GIT_DIR=. PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/opt/tvsmart/bau-aarch64/host/lib/pkgconfig:/opt/tvsmart/bau-aarch64/host/share/pkgconfig" BR_BINARIES_DIR=/opt/tvsmart/bau-aarch64/images KBUILD_BUILD_VERSION=1 KBUILD_BUILD_USER=buildroot KBUILD_BUILD_HOST=buildroot KBUILD_BUILD_TIMESTAMP="Wed Nov 25 00:00:00 UTC 2026" /usr/bin/make -j17 HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-aarch64/host/include -L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" ARCH=arm64 KCFLAGS="-Wno-attribute-alias" INSTALL_MOD_PATH=/opt/tvsmart/bau-aarch64/target CROSS_COMPILE="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/opt/tvsmart/bau-aarch64/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /opt/tvsmart/bau-aarch64/build/linux-6.18.7 Image
+  CALL    scripts/checksyscalls.sh
+  MODPOST vmlinux.symvers
+[7m>>> linux 6.18.7 Installing to target[27m
+# Install modules and remove symbolic links pointing to build
+# directories, not relevant on the target
+  SYMLINK /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/build
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/modules.order
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/modules.builtin
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/modules.builtin.modinfo
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/fs/efivarfs/efivarfs.ko
+  STRIP   /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/fs/efivarfs/efivarfs.ko
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/802/psnap.ko
+  STRIP   /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/802/psnap.ko
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/802/stp.ko
+  STRIP   /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/802/stp.ko
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/llc/llc.ko
+  STRIP   /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/llc/llc.ko
+  INSTALL /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/bridge/bridge.ko
+  STRIP   /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7/kernel/net/bridge/bridge.ko
+  DEPMOD  /opt/tvsmart/bau-aarch64/target/lib/modules/6.18.7
+# Installing dtc (device tree compiler) as host tool, if selected
+if grep -q "CONFIG_DTC=y" /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.config; then /usr/bin/install -D -m 0755 /opt/tvsmart/bau-aarch64/build/linux-6.18.7/scripts/dtc/dtc /opt/tvsmart/bau-aarch64/host/bin/linux-dtc ;  fi
+[7m>>> linux 6.18.7 Installing to images directory[27m
+/usr/bin/install -m 0644 -D /opt/tvsmart/bau-aarch64/build/linux-6.18.7/arch/arm64/boot/Image /opt/tvsmart/bau-aarch64/images/Image
+[7m>>> host-dtc 1.7.2 Downloading[27m
+wget -nd -t 3 --connect-timeout=10 -O '/opt/tvsmart/bau-aarch64/build/.dtc-1.7.2.tar.xz.95MCDV/output' 'https://www.kernel.org/pub/software/utils/dtc/dtc-1.7.2.tar.xz' 
+--2026-11-26 05:11:38--  https://www.kernel.org/pub/software/utils/dtc/dtc-1.7.2.tar.xz
+Resolving www.kernel.org (www.kernel.org)... 151.101.65.55, 151.101.193.55, 151.101.129.55, ...
+Connecting to www.kernel.org (www.kernel.org)|151.101.65.55|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 169668 (166K) [application/x-xz]
+Saving to: '/opt/tvsmart/bau-aarch64/build/.dtc-1.7.2.tar.xz.95MCDV/output'
+
+     0K .......... .......... .......... .......... .......... 30%  548K 0s
+    50K .......... .......... .......... .......... .......... 60%  479K 0s
+   100K .......... .......... .......... .......... .......... 90%  980K 0s
+   150K .......... .....                                      100%  922K=0.3s
+
+2026-11-26 05:11:38 (628 KB/s) - '/opt/tvsmart/bau-aarch64/build/.dtc-1.7.2.tar.xz.95MCDV/output' saved [169668/169668]
+
+dtc-1.7.2.tar.xz: OK (sha256: 92d8ca769805ae1f176204230438fe52808f4e1c7944053c9eec0e649b237539)
+[7m>>> host-dtc 1.7.2 Extracting[27m
+xzcat /opt/tvsmart/dl/dtc/dtc-1.7.2.tar.xz | tar --strip-components=1 -C /opt/tvsmart/bau-aarch64/build/host-dtc-1.7.2   -xf -
+[7m>>> host-dtc 1.7.2 Patching[27m
+
+Applying 0001-Fix-include-guards-for-older-kernel-u-boot-sources.patch using patch: 
+patching file libfdt/fdt.h
+patching file libfdt/libfdt.h
+patching file libfdt/libfdt_env.h
+
+Applying 0002-fix-discarded-const-qualifiers.patch using patch: 
+patching file fdtput.c
+Hunk #1 succeeded at 230 (offset -24 lines).
+patching file libfdt/fdt_overlay.c
+Hunk #1 succeeded at 409 (offset 2 lines).
+patching file meson.build
+[7m>>> host-dtc 1.7.2 Configuring[27m
+[7m>>> host-dtc 1.7.2 Building[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/opt/tvsmart/bau-aarch64/host/lib/pkgconfig:/opt/tvsmart/bau-aarch64/host/share/pkgconfig" AR="/usr/bin/ar" AS="/usr/bin/as" LD="/usr/bin/ld" NM="/usr/bin/nm" CC="/usr/bin/gcc" GCC="/usr/bin/gcc" CXX="/usr/bin/g++" CPP="/usr/bin/cpp" OBJCOPY="/usr/bin/objcopy" RANLIB="/usr/bin/ranlib" CPPFLAGS="-I/opt/tvsmart/bau-aarch64/host/include" CFLAGS="-O2 -I/opt/tvsmart/bau-aarch64/host/include" CXXFLAGS="-O2 -I/opt/tvsmart/bau-aarch64/host/include" LDFLAGS="-L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" INTLTOOL_PERL=/usr/bin/perl /usr/bin/make -j17 EXTRA_CFLAGS="-O2 -I/opt/tvsmart/bau-aarch64/host/include -fPIC" -C /opt/tvsmart/bau-aarch64/build/host-dtc-1.7.2 PREFIX=/opt/tvsmart/bau-aarch64/host INCLUDEDIR=/opt/tvsmart/bau-aarch64/host/include/libfdt NO_PYTHON=1 NO_VALGRIND=1 NO_YAML=1
+	 DEP checks.c
+	 DEP data.c
+	 DEP fstree.c
+	 DEP dtc.c
+	 DEP flattree.c
+	 DEP livetree.c
+	 DEP srcpos.c
+	 DEP treesource.c
+	 DEP util.c
+	 LEX dtc-lexer.lex.c
+	 BISON dtc-parser.tab.c
+	 LEX convert-dtsv0-lexer.lex.c
+	 DEP fdtget.c
+	 DEP fdtoverlay.c
+	 DEP fdtdump.c
+	 DEP libfdt/fdt.c
+	 DEP fdtput.c
+	 DEP libfdt/fdt_ro.c
+	 DEP libfdt/fdt_wip.c
+	 DEP libfdt/fdt_sw.c
+	 DEP libfdt/fdt_rw.c
+	 DEP libfdt/fdt_strerror.c
+	 DEP libfdt/fdt_empty_tree.c
+	 DEP libfdt/fdt_addresses.c
+	 DEP libfdt/fdt_overlay.c
+	 DEP libfdt/fdt_check.c
+	 DEP tests/get_mem_rsv.c
+	 DEP tests/root_node.c
+	 DEP tests/subnode_offset.c
+	 DEP tests/path_offset.c
+	 DEP tests/find_property.c
+	 DEP tests/get_name.c
+	 DEP tests/getprop.c
+	 DEP tests/get_prop_offset.c
+	 DEP tests/get_phandle.c
+	 DEP tests/get_path.c
+	 DEP tests/parent_offset.c
+	 DEP tests/supernode_atdepth_offset.c
+	 DEP tests/node_offset_by_prop_value.c
+	 DEP tests/node_offset_by_phandle.c
+	 DEP tests/node_check_compatible.c
+	 DEP tests/node_offset_by_compatible.c
+	 DEP tests/get_alias.c
+	 DEP tests/get_next_tag_invalid_prop_len.c
+	 DEP tests/char_literal.c
+	 DEP tests/sized_cells.c
+	 DEP tests/notfound.c
+	 DEP tests/addr_size_cells.c
+	 DEP tests/addr_size_cells2.c
+	 DEP tests/appendprop_addrrange.c
+	 DEP tests/stringlist.c
+	 DEP tests/setprop_inplace.c
+	 DEP tests/nop_property.c
+	 DEP tests/nop_node.c
+	 DEP tests/sw_tree1.c
+	 DEP tests/sw_states.c
+	 DEP tests/move_and_save.c
+	 DEP tests/mangle-layout.c
+	 DEP tests/nopulate.c
+	 DEP tests/open_pack.c
+	 DEP tests/rw_oom.c
+	 DEP tests/set_name.c
+	 DEP tests/rw_tree1.c
+	 DEP tests/setprop.c
+	 DEP tests/del_property.c
+	 DEP tests/del_node.c
+	 DEP tests/appendprop1.c
+	 DEP tests/appendprop2.c
+	 DEP tests/propname_escapes.c
+	 DEP tests/string_escapes.c
+	 DEP tests/references.c
+	 DEP tests/path-references.c
+	 DEP tests/phandle_format.c
+	 DEP tests/boot-cpuid.c
+	 DEP tests/incbin.c
+	 DEP tests/relref_merge.c
+	 DEP tests/extra-terminating-null.c
+	 DEP tests/dtbs_equal_ordered.c
+	 DEP tests/dtb_reverse.c
+	 DEP tests/dtbs_equal_unordered.c
+	 DEP tests/add_subnode_with_nops.c
+	 DEP tests/path_offset_aliases.c
+	 DEP tests/utilfdt_test.c
+	 DEP tests/integer-expressions.c
+	 DEP tests/property_iterate.c
+	 DEP tests/subnode_iterate.c
+	 DEP tests/overlay.c
+	 DEP tests/overlay_bad_fixup.c
+	 DEP tests/check_path.c
+	 DEP tests/check_header.c
+	 DEP tests/check_full.c
+	 DEP tests/fs_tree1.c
+	 DEP tests/truncated_property.c
+	 DEP tests/truncated_string.c
+	 DEP tests/truncated_memrsv.c
+	 DEP tests/asm_tree_dump.c
+	 DEP tests/value-labels.c
+	 DEP tests/testutils.c
+	 DEP tests/trees.S
+	 DEP tests/dumptrees.c
+	 DEP dtc-lexer.lex.c
+	 DEP dtc-parser.tab.c
+	 DEP convert-dtsv0-lexer.lex.c
+	CHK version_gen.h
+	UPD version_gen.h
+	 DEP util.c
+	CHK version_gen.h
+	 CC srcpos.o
+	 CC util.o
+	 CC convert-dtsv0-lexer.lex.o
+	 CC dtc.o
+	 CC checks.o
+	 CC data.o
+	 CC flattree.o
+	 CC fstree.o
+	 CC livetree.o
+	 CC treesource.o
+	 CC dtc-lexer.lex.o
+	 CC dtc-parser.tab.o
+	 CC fdtdump.o
+	 CC fdtget.o
+	 CC libfdt/fdt.o
+	 CC libfdt/fdt_ro.o
+	 CC libfdt/fdt_wip.o
+	 CC libfdt/fdt_sw.o
+	 CC libfdt/fdt_rw.o
+	 CC libfdt/fdt_strerror.o
+	 CC libfdt/fdt_empty_tree.o
+	 CC libfdt/fdt_addresses.o
+	 CC libfdt/fdt_overlay.o
+	 CC libfdt/fdt_check.o
+	 CC fdtput.o
+	 CC fdtoverlay.o
+	 LD fdtdump
+	 LD convert-dtsv0
+	 LD libfdt/libfdt.so.1.7.2
+	 AR libfdt/libfdt.a
+	 LD fdtget
+	 LD fdtput
+	 LD fdtoverlay
+	 LD dtc
+[7m>>> host-dtc 1.7.2 Installing to host directory[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/opt/tvsmart/bau-aarch64/host/lib/pkgconfig:/opt/tvsmart/bau-aarch64/host/share/pkgconfig" AR="/usr/bin/ar" AS="/usr/bin/as" LD="/usr/bin/ld" NM="/usr/bin/nm" CC="/usr/bin/gcc" GCC="/usr/bin/gcc" CXX="/usr/bin/g++" CPP="/usr/bin/cpp" OBJCOPY="/usr/bin/objcopy" RANLIB="/usr/bin/ranlib" CPPFLAGS="-I/opt/tvsmart/bau-aarch64/host/include" CFLAGS="-O2 -I/opt/tvsmart/bau-aarch64/host/include" CXXFLAGS="-O2 -I/opt/tvsmart/bau-aarch64/host/include" LDFLAGS="-L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" INTLTOOL_PERL=/usr/bin/perl /usr/bin/make -j17 -C /opt/tvsmart/bau-aarch64/build/host-dtc-1.7.2 PREFIX=/opt/tvsmart/bau-aarch64/host INCLUDEDIR=/opt/tvsmart/bau-aarch64/host/include/libfdt NO_PYTHON=1 NO_VALGRIND=1 NO_YAML=1 install
+	CHK version_gen.h
+	 INSTALL-BIN
+	 INSTALL-LIB
+	 INSTALL-INC
+[7m>>> uboot 2026.01 Patching[27m
+for p in  ; do if test -d $p ; then TAR="tar" PATH=/opt/tvsmart/bau-aarch64/host/bin:$PATH support/scripts/apply-patches.sh  /opt/tvsmart/bau-aarch64/build/uboot-2026.01 $p \*.patch || exit 1 ; else TAR="tar" PATH=/opt/tvsmart/bau-aarch64/host/bin:$PATH support/scripts/apply-patches.sh  /opt/tvsmart/bau-aarch64/build/uboot-2026.01 `dirname $p` `basename $p` || exit 1; fi done
+/usr/bin/install -m 0644 -D /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/tvsmart.env /opt/tvsmart/bau-aarch64/build/uboot-2026.01/board/emulation/qemu-arm/tvsmart.env
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  YACC    scripts/kconfig/zconf.tab.c
+  LEX     scripts/kconfig/zconf.lex.c
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+#
+# configuration written to .config
+#
+Using /opt/tvsmart/bau-aarch64/build/uboot-2026.01/.config as base
+Merging /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment
+Value of CONFIG_LEGACY_IMAGE_FORMAT is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_LEGACY_IMAGE_FORMAT=y
+New value: # CONFIG_LEGACY_IMAGE_FORMAT is not set
+
+Value of CONFIG_ENV_IS_IN_FLASH is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_ENV_IS_IN_FLASH=y
+New value: # CONFIG_ENV_IS_IN_FLASH is not set
+
+Value of CONFIG_ENV_IS_NOWHERE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_ENV_IS_NOWHERE is not set
+New value: CONFIG_ENV_IS_NOWHERE=y
+
+Value of CONFIG_ENV_SOURCE_FILE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_ENV_SOURCE_FILE=""
+New value: CONFIG_ENV_SOURCE_FILE="tvsmart"
+
+Value of CONFIG_BOOTDELAY is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_BOOTDELAY=2
+New value: CONFIG_BOOTDELAY=-2
+
+Value of CONFIG_BOOTCOMMAND is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_BOOTCOMMAND="bootflow scan -lb"
+New value: CONFIG_BOOTCOMMAND="run tvs_start"
+
+Value of CONFIG_USE_PREBOOT is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_USE_PREBOOT=y
+New value: # CONFIG_USE_PREBOOT is not set
+
+Value of CONFIG_CMD_HASH is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_CMD_HASH is not set
+New value: CONFIG_CMD_HASH=y
+
+Value of CONFIG_CMD_READ is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_CMD_READ is not set
+New value: CONFIG_CMD_READ=y
+
+Value of CONFIG_CMD_WRITE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_CMD_WRITE is not set
+New value: CONFIG_CMD_WRITE=y
+
+Value of CONFIG_TOOLS_MKEFICAPSULE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_TOOLS_MKEFICAPSULE=y
+New value: # CONFIG_TOOLS_MKEFICAPSULE is not set
+
+#
+# merged configuration written to /opt/tvsmart/bau-aarch64/build/uboot-2026.01/.config (needs make)
+#
+scripts/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to .config
+#
+scripts/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to .config
+#
+[7m>>> uboot 2026.01 Configuring[27m
+[7m>>> uboot 2026.01 Building[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" AR="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc-ar" AS="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-as" LD="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-ld" NM="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc-nm" CC="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc" GCC="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc" CPP="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-cpp" CXX="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-g++" FC="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gfortran" F77="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gfortran" RANLIB="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc-ranlib" READELF="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-readelf" STRIP="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-strip" OBJCOPY="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-objcopy" OBJDUMP="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-objdump" AR_FOR_BUILD="/usr/bin/ar" AS_FOR_BUILD="/usr/bin/as" CC_FOR_BUILD="/usr/bin/gcc" GCC_FOR_BUILD="/usr/bin/gcc" CXX_FOR_BUILD="/usr/bin/g++" LD_FOR_BUILD="/usr/bin/ld" CPPFLAGS_FOR_BUILD="-I/opt/tvsmart/bau-aarch64/host/include" CFLAGS_FOR_BUILD="-O2 -I/opt/tvsmart/bau-aarch64/host/include" CXXFLAGS_FOR_BUILD="-O2 -I/opt/tvsmart/bau-aarch64/host/include" LDFLAGS_FOR_BUILD="-L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" FCFLAGS_FOR_BUILD="" DEFAULT_ASSEMBLER="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-as" DEFAULT_LINKER="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-ld" CPPFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64" CFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0 " CXXFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0 " LDFLAGS=" -ztext" FCFLAGS=" -O2 -g0" FFLAGS=" -O2 -g0" PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" STAGING_DIR="/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot" INTLTOOL_PERL=/usr/bin/perl PKG_CONFIG="/opt/tvsmart/bau-aarch64/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/opt/tvsmart/bau-aarch64/host/lib/pkgconfig:/opt/tvsmart/bau-aarch64/host/share/pkgconfig" /usr/bin/make -j17 -C /opt/tvsmart/bau-aarch64/build/uboot-2026.01 CROSS_COMPILE="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-" ARCH=arm HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-aarch64/host/include" HOSTLDFLAGS="-L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib"  DTC=/opt/tvsmart/bau-aarch64/host/bin/dtc all
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+scripts/kconfig/conf  --syncconfig Kconfig
+  UPD     include/config.h
+  CFG     u-boot.cfg
+  GEN     include/autoconf.mk.dep
+  GEN     include/autoconf.mk
+  UPD     include/config/uboot.release
+  UPD     include/generated/dt.h
+  ENVC    include/generated/env.txt
+  UPD     include/generated/timestamp_autogenerated.h
+  ENVP    include/generated/env.in
+  UPD     include/generated/version_autogenerated.h
+  ENVT    include/generated/environment.h
+  CC      lib/asm-offsets.s
+  CC      arch/arm/lib/asm-offsets.s
+  UPD     include/generated/asm-offsets.h
+  UPD     include/generated/generic-asm-offsets.h
+  AR      tools/built-in.a
+  HOSTCC  tools/bmp_logo
+  HOSTCC  tools/gen_ethaddr_crc.o
+  HOSTCC  tools/gen_eth_addr
+  WRAP    tools/generated/lib/crc8.c
+  HOSTCC  tools/img2srec
+  HOSTCC  tools/mkenvimage.o
+  HOSTCC  tools/fit_image.o
+  HOSTCC  tools/os_support.o
+  WRAP    tools/generated/lib/crc32.c
+  HOSTCC  tools/aisimage.o
+  HOSTCC  tools/atmelimage.o
+  HOSTCC  tools/fit_common.o
+  LDS     u-boot.lds
+  HOSTCC  tools/image-host.o
+  WRAP    tools/generated/boot/image-fit.c
+  HOSTCC  tools/image-sig-host.o
+  WRAP    tools/generated/boot/image-fit-sig.c
+  WRAP    tools/generated/boot/image-cipher.c
+  HOSTCC  tools/generated/lib/crc32.o
+  WRAP    tools/generated/boot/fdt_region.c
+  WRAP    tools/generated/boot/bootm.c
+  HOSTCC  tools/default_image.o
+  WRAP    tools/generated/lib/fdtdec.c
+  WRAP    tools/generated/lib/fdtdec_common.c
+  WRAP    tools/generated/boot/image.c
+  WRAP    tools/generated/boot/image-host.c
+  HOSTCC  tools/imximage.o
+  HOSTCC  tools/imagetool.o
+  HOSTCC  tools/imx8image.o
+  HOSTCC  tools/imx8mimage.o
+  HOSTCC  tools/kwbimage.o
+  WRAP    tools/generated/lib/md5.c
+  HOSTCC  tools/lpc32xximage.o
+  HOSTCC  tools/mxsimage.o
+  HOSTCC  tools/omapimage.o
+  HOSTCC  tools/pblimage.o
+  HOSTCC  tools/pbl_crc32.o
+  HOSTCC  tools/renesas_spkgimage.o
+  HOSTCC  tools/sfspl.o
+  HOSTCC  tools/vybridimage.o
+  HOSTCC  tools/stm32image.o
+  WRAP    tools/generated/lib/rc4.c
+  HOSTCC  tools/rkcommon.o
+  HOSTCC  tools/rkimage.o
+  HOSTCC  tools/rksd.o
+  HOSTCC  tools/rkspi.o
+  HOSTCC  tools/socfpgaimage.o
+  HOSTCC  tools/sunxi_egon.o
+  WRAP    tools/generated/lib/crc16-ccitt.c
+  WRAP    tools/generated/lib/hash-checksum.c
+  WRAP    tools/generated/lib/sha1.c
+  WRAP    tools/generated/lib/sha256.c
+  WRAP    tools/generated/common/hash.c
+  WRAP    tools/generated/lib/sha256_common.c
+  WRAP    tools/generated/lib/sha512.c
+  HOSTCC  tools/ublimage.o
+  HOSTCC  tools/zynqimage.o
+  HOSTCC  tools/zynqmpimage.o
+  HOSTCC  tools/zynqmpbif.o
+  WRAP    tools/generated/lib/fdt-libcrypto.c
+  HOSTCC  tools/sunxi_toc0.o
+  HOSTCC  tools/libfdt/fdt.o
+  HOSTCC  tools/libfdt/fdt_ro.o
+  HOSTCC  tools/libfdt/fdt_wip.o
+  HOSTCC  tools/libfdt/fdt_sw.o
+  HOSTCC  tools/libfdt/fdt_rw.o
+  HOSTCC  tools/libfdt/fdt_strerror.o
+  HOSTCC  tools/libfdt/fdt_empty_tree.o
+  HOSTCC  tools/libfdt/fdt_addresses.o
+  HOSTCC  tools/libfdt/fdt_overlay.o
+  HOSTCC  tools/gpimage.o
+  HOSTCC  tools/gpimage-common.o
+  HOSTCC  tools/mtk_image.o
+  HOSTCC  tools/mtk_nand_headers.o
+  WRAP    tools/generated/lib/ecdsa/ecdsa-libcrypto.c
+  WRAP    tools/generated/lib/rsa/rsa-sign.c
+  WRAP    tools/generated/lib/rsa/rsa-verify.c
+  WRAP    tools/generated/lib/rsa/rsa-mod-exp.c
+  WRAP    tools/generated/lib/aes/aes-encrypt.c
+  WRAP    tools/generated/lib/aes/aes-decrypt.c
+  HOSTCC  tools/dumpimage.o
+  HOSTCC  tools/generated/boot/image-fit.o
+  HOSTCC  tools/generated/boot/fdt_region.o
+  HOSTCC  tools/generated/boot/image-fit-sig.o
+  HOSTCC  tools/generated/boot/image-cipher.o
+  HOSTCC  tools/generated/boot/bootm.o
+  HOSTCC  tools/generated/lib/fdtdec_common.o
+  HOSTCC  tools/generated/lib/fdtdec.o
+  HOSTCC  tools/generated/boot/image.o
+  HOSTCC  tools/generated/boot/image-host.o
+  HOSTCC  tools/generated/lib/md5.o
+  HOSTCC  tools/generated/lib/rc4.o
+  HOSTCC  tools/generated/lib/crc16-ccitt.o
+  HOSTCC  tools/generated/lib/hash-checksum.o
+  HOSTCC  tools/generated/lib/sha1.o
+  HOSTCC  tools/generated/lib/sha256.o
+  HOSTCC  tools/generated/lib/sha256_common.o
+  HOSTCC  tools/generated/lib/sha512.o
+  HOSTCC  tools/generated/common/hash.o
+  HOSTCC  tools/generated/lib/fdt-libcrypto.o
+  HOSTCC  tools/generated/lib/ecdsa/ecdsa-libcrypto.o
+  HOSTCC  tools/generated/lib/rsa/rsa-sign.o
+  HOSTCC  tools/generated/lib/rsa/rsa-verify.o
+  HOSTCC  tools/generated/lib/rsa/rsa-mod-exp.o
+  HOSTCC  tools/generated/lib/aes/aes-encrypt.o
+  HOSTCC  tools/generated/lib/aes/aes-decrypt.o
+  HOSTCC  tools/mkimage.o
+  HOSTCC  tools/fit_info.o
+  HOSTCC  tools/fit_check_sign.o
+  HOSTCC  tools/fdt_add_pubkey.o
+  WRAP    tools/generated/boot/image-pre-load.c
+  HOSTCC  tools/preload_check_sign.o
+  HOSTCC  tools/file2include.o
+  HOSTCC  tools/proftool.o
+  WRAP    tools/generated/lib/abuf.c
+  HOSTCC  tools/relocate-rela
+  HOSTCC  tools/fdtgrep.o
+  HOSTCC  tools/spl_size_limit
+tools/bmp_logo --gen-info ./tools/logos/denx.bmp > include/bmp_logo.h
+tools/bmp_logo --gen-bmp ./tools/logos/denx.bmp > include/bmp_logo_data.h
+  HOSTCC  tools/generated/lib/crc8.o
+  HOSTLD  tools/mkenvimage
+  HOSTCC  tools/generated/boot/image-pre-load.o
+  HOSTLD  tools/file2include
+  HOSTCC  tools/generated/lib/abuf.o
+  HOSTLD  tools/gen_ethaddr_crc
+  HOSTLD  tools/fdtgrep
+  HOSTLD  tools/dumpimage
+  HOSTLD  tools/mkimage
+  HOSTLD  tools/fit_info
+  HOSTLD  tools/fit_check_sign
+  HOSTLD  tools/preload_check_sign
+  HOSTLD  tools/fdt_add_pubkey
+  HOSTLD  tools/proftool
+  AR      arch/arm/cpu/built-in.a
+  CC      arch/arm/cpu/armv8/cpu.o
+  CC      arch/arm/cpu/armv8/generic_timer.o
+  AS      arch/arm/cpu/armv8/cache.o
+  CC      arch/arm/cpu/armv8/cache_v8.o
+  AS      arch/arm/cpu/armv8/exceptions.o
+  AS      arch/arm/cpu/armv8/tlb.o
+  AS      arch/arm/cpu/armv8/smccc-call.o
+  CC      arch/arm/cpu/armv8/exception_level.o
+  CC      arch/arm/cpu/armv8/fwcall.o
+  CC      arch/arm/cpu/armv8/sha1_ce_glue.o
+  AS      arch/arm/cpu/armv8/transition.o
+  AS      arch/arm/cpu/armv8/sha1_ce_core.o
+  CC      arch/arm/cpu/armv8/cpu-dt.o
+  CC      arch/arm/lib/image.o
+  CC      arch/arm/cpu/armv8/sha256_ce_glue.o
+  CC      board/emulation/common/qemu_mtdparts.o
+  CC      board/emulation/qemu-arm/qemu-arm.o
+  AS      arch/arm/cpu/armv8/sha256_ce_core.o
+  CC      board/emulation/common/qemu_dfu.o
+  CC      arch/arm/lib/zimage.o
+  CC      arch/arm/cpu/armv8/sysinfo.o
+  CC      boot/bootm.o
+  CC      boot/bootm_os.o
+  AS      arch/arm/cpu/armv8/start.o
+  CC      arch/arm/lib/bootm.o
+  AS      arch/arm/lib/crt0_64.o
+  CC      boot/pxe_utils.o
+  AS      arch/arm/lib/setjmp_aarch64.o
+  CC      boot/image.o
+  CC      boot/image-board.o
+  CC      boot/bootdev-uclass.o
+  CC      boot/bootflow.o
+  AR      cmd/arm/built-in.a
+  AS      arch/arm/lib/relocate_64.o
+  CC      boot/bootmeth-uclass.o
+  CC      cmd/boot.o
+  CC      common/main.o
+  AR      board/emulation/qemu-arm/built-in.a
+  CC      common/init/board_init.o
+  CC      boot/bootstd-uclass.o
+  CC      disk/part.o
+  AR      board/emulation/common/built-in.a
+  CC      disk/disk-uclass.o
+  CC      cmd/bootm.o
+  CC      cmd/help.o
+  AR      common/init/built-in.a
+  CC      arch/arm/lib/bootm-fdt.o
+  AS      arch/arm/lib/semihosting.o
+  CC      common/memtop.o
+  CC      common/exports.o
+  CC      boot/bootflow_menu.o
+  CC      arch/arm/lib/bdinfo.o
+  CC      disk/part_dos.o
+  CC      arch/arm/lib/sections.o
+  CC      cmd/panic.o
+  CC      disk/part_iso.o
+  CC      arch/arm/lib/stack.o
+  CC      common/cli_getch.o
+  CC      arch/arm/lib/interrupts_64.o
+  CC      cmd/version.o
+  CC      cmd/blk_common.o
+  CC      arch/arm/lib/cache.o
+  AR      arch/arm/cpu/armv8/built-in.a
+  CC      common/cli_simple.o
+  CC      arch/arm/lib/psci-dt.o
+  AR      drivers/axi/built-in.a
+  CC      drivers/ata/ahci-uclass.o
+  CC      cmd/bootdev.o
+  CC      drivers/block/blk-uclass.o
+  CC      cmd/bootflow.o
+  CC      boot/bootmeth_extlinux.o
+n.a
+  CC      drivers/block/blkcache.o
+  CC      drivers/ata/ahci-pci.o
+  CC      drivers/usb/common/common.o
+  AR      drivers/bus/built-in.a
+  CC      common/cli_readline.o
+  CC      drivers/block/blkmap.o
+  CC      drivers/core/device.o
+  AR      arch/arm/lib/lib.a
+  CC      boot/bootmeth_pxe.o
+  AR      drivers/cache/built-in.a
+  CC      arch/arm/lib/xferlist.o
+  CC      drivers/block/blkmap_helper.o
+  AR      drivers/crypto/aes/built-in.a
+  CC      drivers/ata/ahci.o
+  AR      drivers/crypto/aspeed/built-in.a
+  AR      arch/arm/lib/built-in.a
+  CC      boot/bootmeth_efi.o
+  CC      drivers/ata/libata.o
+  CC      drivers/crypto/fsl/sec.o
+  CC      drivers/core/fdtaddr.o
+  CC      boot/bootmeth_qfw.o
+  AR      drivers/usb/common/built-in.a
+  CC      drivers/core/lists.o
+  AR      drivers/usb/dwc3/built-in.a
+  CC      common/cli_hush.o
+  CC      cmd/bootmeth.o
+  AR      drivers/usb/emul/built-in.a
+  AR      drivers/crypto/fsl/built-in.a
+  CC      common/autoboot.o
+  AR      drivers/crypto/hash/built-in.a
+  CC      common/version.o
+  CC      drivers/core/root.o
+  CC      cmd/bootstd.o
+  AR      drivers/crypto/nuvoton/built-in.a
+  CC      cmd/source.o
+  CC      drivers/crypto/rsa_mod_exp/mod_exp_uclass.o
+  CC      drivers/dfu/dfu.o
+  CC      drivers/firmware/firmware-uclass.o
+  AR      disk/built-in.a
+  AR      drivers/block/built-in.a
+  CC      cmd/bdinfo.o
+  AR      drivers/gpio/built-in.a
+  CC      drivers/crypto/rsa_mod_exp/mod_exp_sw.o
+  CC      cmd/blkmap.o
+  CC      boot/bootmeth_script.o
+  AR      drivers/crypto/tegra/built-in.a
+  CC      drivers/core/uclass.o
+  CC      drivers/core/util.o
+  CC      cmd/bloblist.o
+  CC      drivers/dfu/dfu_mtd.o
+  CC      drivers/dfu/dfu_ram.o
+  CC      drivers/firmware/psci.o
+  CC      drivers/dfu/dfu_alt.o
+  CC      cmd/blkcache.o
+  AR      drivers/crypto/rsa_mod_exp/built-in.a
+  CC      drivers/core/tag.o
+  CC      common/board_f.o
+  CC      cmd/bootefi.o
+  AR      drivers/crypto/built-in.a
+  CC      boot/bootmeth_efi_mgr.o
+  CC      boot/fdt_support.o
+  AR      drivers/usb/eth/built-in.a
+  CC      common/board_r.o
+  AR      drivers/i2c/built-in.a
+  AR      drivers/ata/built-in.a
+  CC      common/usb.o
+  AR      drivers/firmware/built-in.a
+  CC      common/miiphyutil.o
+  CC      drivers/input/key_matrix.o
+  AR      drivers/mailbox/built-in.a
+  CC      drivers/core/device-remove.o
+  AR      drivers/memory/built-in.a
+  CC      drivers/core/simple-bus.o
+  CC      common/usb_hub.o
+  CC      cmd/bootz.o
+  CC      drivers/usb/host/usb-uclass.o
+  AR      drivers/dfu/built-in.a
+  CC      drivers/input/input.o
+  CC      common/usb_storage.o
+  AR      drivers/usb/isp1760/built-in.a
+  CC      boot/image-fdt.o
+  CC      drivers/input/keyboard-uclass.o
+  CC      boot/fdt_region.o
+  CC      drivers/core/dump.o
+  CC      cmd/booti.o
+  CC      boot/image-fit.o
+  CC      cmd/cls.o
+  AR      drivers/mfd/built-in.a
+  CC      boot/image-sig.o
+  CC      common/iomux.o
+  CC      common/flash.o
+  CC      boot/image-fit-sig.o
+  CC      drivers/misc/qfw.o
+  CC      drivers/misc/qfw_mmio.o
+  CC      cmd/console.o
+  AR      drivers/input/built-in.a
+  CC      cmd/date.o
+  CC      common/splash.o
+  CC      common/menu.o
+  AR      drivers/mtd/nand/built-in.a
+  CC      boot/expo.o
+  CC      drivers/core/of_extra.o
+  AR      drivers/mtd/onenand/built-in.a
+  CC      drivers/usb/host/usb_bootdev.o
+  AR      drivers/net/mscc_eswitch/built-in.a
+  AR      drivers/mtd/spi/built-in.a
+  CC      drivers/core/ofnode.o
+  AR      drivers/net/phy/mediatek/built-in.a
+  AR      drivers/usb/mtu3/built-in.a
+  AR      drivers/misc/built-in.a
+  CC      drivers/mtd/mtdcore.o
+  AR      drivers/net/phy/built-in.a
+  CC      cmd/dm.o
+  AR      drivers/net/qe/built-in.a
+  AR      drivers/net/ti/built-in.a
+  CC      cmd/cyclic.o
+  CC      cmd/echo.o
+  CC      drivers/net/e1000.o
+  CC      common/update.o
+  CC      drivers/mtd/mtd_uboot.o
+  CC      drivers/mtd/mtd-uclass.o
+  AR      drivers/usb/musb-new/built-in.a
+  CC      drivers/usb/host/ehci-hcd.o
+  CC      cmd/efidebug.o
+  AR      drivers/usb/phy/built-in.a
+  CC      drivers/usb/host/ehci-pci.o
+  CC      drivers/usb/host/xhci.o
+  CC      drivers/core/read_extra.o
+  CC      drivers/nvme/nvme-uclass.o
+  CC      drivers/core/ofnode_graph.o
+  CC      cmd/efi_common.o
+  CC      drivers/mtd/mtdpart.o
+  CC      drivers/usb/host/xhci-mem.o
+  AR      drivers/power/pmic/built-in.a
+  CC      drivers/nvme/nvme.o
+  CC      common/usb_kbd.o
+  CC      drivers/mtd/cfi_flash.o
+  CC      drivers/pci/pci_rom.o
+  CC      drivers/pci/pci-uclass.o
+  AR      drivers/power/regulator/built-in.a
+  AR      drivers/power/built-in.a
+  CC      drivers/nvme/nvme_show.o
+  CC      drivers/mtd/cfi_mtd.o
+  CC      boot/scene.o
+  AR      drivers/pwm/built-in.a
+  CC      drivers/usb/host/xhci-ring.o
+  AR      drivers/usb/tcpm/built-in.a
+  AR      drivers/usb/ulpi/built-in.a
+  CC      cmd/eficonfig.o
+  CC      drivers/pci/pci_auto.o
+  CC      common/bloblist.o
+  AR      drivers/reset/built-in.a
+  CC      boot/expo_build.o
+  CC      drivers/pci/pci_auto_common.o
+  CC      drivers/rng/rng-uclass.o
+  CC      drivers/usb/host/xhci-pci.o
+  AR      drivers/core/built-in.a
+  CC      drivers/rng/tpm_rng.o
+  CC      drivers/nvme/nvme_pci.o
+  CC      common/console.o
+  CC      env/common.o
+  CC      drivers/pci/pci_common.o
+  CC      common/dlmalloc.o
+  CC      boot/scene_menu.o
+  CC      drivers/rtc/rtc-uclass.o
+  CC      fs/ext4/ext4fs.o
+  AR      drivers/nvme/built-in.a
+  AR      lib/crypto/built-in.a
+  AR      drivers/rng/built-in.a
+  CC      boot/scene_textline.o
+  CC      lib/efi_driver/efi_uclass.o
+  CC      fs/ext4/ext4_common.o
+  CC      cmd/elf.o
+  CC      fs/fat/fat_write.o
+  CC      drivers/pci/pcie_ecam_generic.o
+  AR      drivers/mtd/built-in.a
+  AR      drivers/usb/host/built-in.a
+  CC      common/malloc_simple.o
+  CC      cmd/exit.o
+  CC      drivers/rtc/pl031.o
+  CC      env/env.o
+  CC      fs/ext4/dev.o
+  CC      lib/efi_loader/efi_freestanding.o
+  CC      boot/scene_textedit.o
+  CC      net/arp.o
+  CC      lib/efi_driver/efi_block_device.o
+  CC      lib/efi_loader/helloworld.o
+  AS      lib/efi_loader/efi_crt0.o
+  AR      drivers/pci/built-in.a
+  AR      drivers/rtc/built-in.a
+  CC      fs/fs.o
+  CC      env/attr.o
+  CC      common/cyclic.o
+  CC      lib/efi_selftest/efi_freestanding.o
+  CC      lib/libfdt/fdt.o
+  CC      test/boot/vbe_fixup.o
+  CC      test/cmd/command.o
+  CC      env/flags.o
+  CC      boot/vbe.o
+  AR      drivers/net/built-in.a
+  CC      drivers/scsi/scsi.o
+  CC      net/bootp.o
+  CC      lib/efi_selftest/efi_selftest.o
+  CC      net/dns.o
+  AR      test/boot/built-in.a
+  AR      lib/efi_driver/built-in.a
+  CC      lib/efi_loader/efi_reloc.o
+  CC      lib/efi_selftest/efi_selftest_bitblt.o
+  CC      lib/efi_loader/efi_bootmgr.o
+  CC      lib/efi_selftest/efi_selftest_config_table.o
+  CC      boot/vbe_request.o
+  CC      env/callback.o
+  AR      fs/ext4/built-in.a
+  CC      test/cmd/exit.o
+  CC      drivers/scsi/scsi-uclass.o
+  CC      env/nowhere.o
+  CC      drivers/serial/serial-uclass.o
+  CC      lib/libfdt/fdt_ro.o
+  CC      cmd/ext4.o
+  CC      common/event.o
+  CC      lib/lzma/LzmaDec.o
+  AR      env/built-in.a
+  CC      common/hash.o
+  CC      boot/vbe_simple.o
+  CC      lib/efi_selftest/efi_selftest_controllers.o
+  CC      net/net.o
+  CC      drivers/scsi/scsi_bootdev.o
+  CC      lib/mbedtls/md5.o
+  CC      test/cmd/bdinfo.o
+  CC      test/cmd/fdt.o
+  AR      drivers/smem/built-in.a
+  CC      cmd/ext2.o
+  CC      net/ping.o
+  CC      test/common/cyclic.o
+  CC      fs/semihostingfs.o
+  CC      lib/mbedtls/sha1.o
+  AR      drivers/scsi/built-in.a
+  CC      lib/libfdt/fdt_wip.o
+  CC      common/memsize.o
+  CC      boot/vbe_common.o
+  CC      drivers/serial/serial_pl01x.o
+  CC      cmd/fat.o
+  CC      lib/efi_loader/efi_bootbin.o
+  CC      lib/libfdt/fdt_strerror.o
+  CC      test/common/event.o
+  CC      lib/mbedtls/sha256.o
+  CC      test/common/cread.o
+  CC      lib/efi_selftest/efi_selftest_console.o
+  CC      common/stdio.o
+  CC      test/common/print.o
+  AR      test/dm/built-in.a
+  CC      lib/libfdt/fdt_sw.o
+  CC      lib/mbedtls/sha512.o
+  CC      cmd/fdt.o
+  CC      fs/fs_internal.o
+  CC      lib/rsa/rsa-verify.o
+  CC      boot/vbe_simple_os.o
+  CC      lib/mbedtls/external/mbedtls/library/platform_util.o
+  CC      lib/rsa/rsa-mod-exp.o
+  CC      lib/lzma/LzmaTools.o
+  AR      fs/fat/built-in.a
+  CC      lib/efi_loader/efi_boottime.o
+  AR      drivers/serial/built-in.a
+  CC      lib/mbedtls/external/mbedtls/library/constant_time.o
+  CC      common/cli.o
+  CC      common/command.o
+  CC      net/tftp.o
+  AR      fs/built-in.a
+  AR      boot/built-in.a
+  AR      drivers/soc/built-in.a
+  AR      drivers/sound/built-in.a
+  AR      lib/lzma/built-in.a
+  AR      drivers/spmi/built-in.a
+  CC      cmd/flash.o
+  CC      cmd/fs.o
+
+  CC      lib/efi_selftest/efi_selftest_crc32.o
+  CC      lib/zlib/zlib.o
+  CC      drivers/sysinfo/sysinfo-uclass.o
+  CC      lib/mbedtls/external/mbedtls/library/md.o
+  CC      lib/libfdt/fdt_rw.o
+  CC      lib/libfdt/fdt_empty_tree.o
+  CC      test/cmd/hash.o
+  CC      lib/efi_selftest/efi_selftest_devicepath_util.o
+  AR      lib/rsa/built-in.a
+  CC      drivers/sysinfo/smbios.o
+  CC      lib/charset.o
+  CC      drivers/sysreset/sysreset-uclass.o
+  AR      test/common/built-in.a
+  CC      net/wget.o
+  CC      lib/libfdt/fdt_addresses.o
+  CC      drivers/sysreset/sysreset_psci.o
+  CC      lib/efi_selftest/efi_selftest_events.o
+  CC      drivers/tpm/tpm-uclass.o
+  CC      lib/mbedtls/external/mbedtls/library/md5.o
+  CC      cmd/hash.o
+  AR      drivers/sysinfo/built-in.a
+  CC      test/env/cmd_ut_env.o
+  CC      drivers/tpm/tpm2_tis_core.o
+  CC      lib/efi_loader/efi_helper.o
+  CC      lib/mbedtls/external/mbedtls/library/sha1.o
+  CC      common/s_record.o
+  AR      lib/libfdt/built-in.a
+  CC      cmd/itest.o
+  AR      drivers/sysreset/built-in.a
+  CC      test/env/attr.o
+  CC      net/eth-uclass.o
+  AR      drivers/ufs/built-in.a
+  CC      lib/mbedtls/external/mbedtls/library/sha256.o
+  CC      lib/efi_selftest/efi_selftest_event_groups.o
+  CC      common/xyzModem.o
+  CC      lib/efi_selftest/efi_selftest_miniapp_exception.o
+  AR      drivers/video/bridge/built-in.a
+  CC      drivers/tpm/tpm2_tis_mmio.o
+  AR      drivers/video/imx/built-in.a
+  CC      drivers/virtio/virtio-uclass.o
+  CC      cmd/load.o
+  CC      drivers/virtio/virtio_ring.o
+  AR      drivers/video/sunxi/built-in.a
+  CC      test/env/hashtable.o
+  CC      lib/mbedtls/external/mbedtls/library/sha512.o
+  CC      common/qfw.o
+  AR      drivers/video/tegra/built-in.a
+  AR      drivers/video/ti/built-in.a
+  AS      lib/efi_selftest/efi_crt0.o
+  CC      drivers/video/backlight-uclass.o
+  CC      net/eth_bootdev.o
+  CC      drivers/virtio/virtio_mmio.o
+  CC      lib/efi_selftest/efi_reloc.o
+  AR      drivers/tpm/built-in.a
+  CC      lib/efi_selftest/efi_selftest_exitbootservices.o
+  CC      lib/mbedtls/external/mbedtls/library/x509.o
+  CC      cmd/mem.o
+  AR      test/env/built-in.a
+  CC      lib/crc8.o
+  CC      drivers/video/console_normal.o
+  CC      net/eth_common.o
+  CC      lib/fdtdec_common.o
+  AR      lib/mbedtls/built-in.a
+  AR      lib/zlib/built-in.a
+  AR      common/built-in.a
+  CC      test/cmd/mem_copy.o
+  CC      lib/smbios.o
+  CC      lib/efi_loader/efi_console.o
+  CC      lib/efi_loader/efi_device_path.o
+  CC      lib/smbios-parser.o
+  CC      net/net-common.o
+  CC      cmd/mii.o
+  CC      drivers/video/console_core.o
+  CC      lib/efi_loader/efi_device_path_to_text.o
+  CC      lib/efi_loader/efi_device_path_utilities.o
+  CC      test/cmd/qfw.o
+  CC      drivers/virtio/virtio_pci_modern.o
+  CC      drivers/virtio/virtio_pci_legacy.o
+  CC      lib/efi_selftest/efi_selftest_gop.o
+  CC      test/hush/if.o
+  CC      test/lib/abuf.o
+  AR      test/log/built-in.a
+  CC      drivers/video/video-uclass.o
+  CC      drivers/virtio/virtio_net.o
+  CC      test/test-main.o
+  AR      net/built-in.a
+  CC      lib/efi_selftest/efi_selftest_miniapp_exit.o
+  CC      test/cmd/spawn.o
+  CC      test/cmd_ut.o
+  CC      lib/efi_selftest/efi_selftest_loaded_image.o
+  CC      drivers/virtio/virtio_blk.o
+  CC      test/ut.o
+  CC      lib/efi_loader/efi_dt_fixup.o
+  AR      test/cmd/built-in.a
+  CC      cmd/sleep.o
+  AR      drivers/watchdog/built-in.a
+  CC      drivers/video/vidconsole-uclass.o
+  CC      cmd/mtd.o
+  CC      cmd/mtdparts.o
+  CC      cmd/net.o
+  CC      lib/efi_selftest/efi_selftest_manageprotocols.o
+  CC      test/hush/list.o
+  CC      test/hush/loop.o
+  CC      lib/efi_loader/efi_fdt.o
+  CC      drivers/video/video_bmp.o
+  CC      test/lib/alist.o
+  CC      lib/efi_selftest/efi_selftest_mem.o
+  CC      drivers/video/panel-uclass.o
+  CC      test/lib/efi_device_path.o
+  CC      test/lib/efi_memory.o
+  CC      drivers/virtio/virtio_rng.o
+  CC      test/lib/hexdump.o
+  CC      lib/ldiv.o
+  AR      test/hush/built-in.a
+  CC      lib/net_utils.o
+  TTF     drivers/video/u_boot_logo.S
+  CC      lib/efi_loader/efi_file.o
+  CC      lib/efi_selftest/efi_selftest_memory.o
+  CC      lib/efi_loader/efi_hii.o
+  CC      lib/efi_selftest/efi_selftest_open_protocol.o
+  CC      lib/rc4.o
+  AR      drivers/virtio/built-in.a
+  CC      lib/efi_selftest/efi_selftest_register_notify.o
+  CC      drivers/video/bochs.o
+  CC      test/lib/lmb.o
+  AS      drivers/video/u_boot_logo.o
+  CC      cmd/net-common.o
+  CC      lib/list_sort.o
+  CC      lib/tpm-common.o
+  CC      cmd/nvedit.o
+  CC      lib/efi_selftest/efi_selftest_reset.o
+  CC      test/lib/longjmp.o
+  CC      lib/efi_loader/efi_hii_config.o
+  CC      lib/efi_selftest/efi_selftest_set_virtual_address_map.o
+  AR      drivers/video/built-in.a
+  AR      drivers/built-in.a
+  LD      lib/efi_selftest/efi_selftest_miniapp_exit_efi.so
+  CC      lib/efi_loader/efi_image_loader.o
+  CC      cmd/nvedit_efi.o
+  CC      lib/efi_selftest/efi_selftest_miniapp_return.o
+  CC      test/lib/initjmp.o
+  CC      lib/tpm_api.o
+  CC      test/lib/str.o
+  CC      cmd/part.o
+  CC      lib/tpm-v1.o
+  CC      test/lib/string.o
+  CC      cmd/pci.o
+  CC      lib/tpm-v2.o
+  CC      lib/efi_loader/efi_load_options.o
+  CC      lib/tpm_tcg2.o
+  CC      test/lib/strlcat.o
+  CC      lib/efi_selftest/efi_selftest_textinput.o
+  CC      cmd/pxe.o
+  CC      lib/crc16.o
+  CC      lib/efi_loader/efi_memory.o
+  CC      lib/crc16-ccitt.o
+  CC      lib/hash-checksum.o
+  CC      lib/efi_loader/efi_root_node.o
+  CC      lib/efi_selftest/efi_selftest_textinputex.o
+  CC      cmd/qfw.o
+  CC      lib/sha256_common.o
+  CC      lib/gunzip.o
+  CC      test/lib/test_sha256_hmac.o
+  CC      lib/efi_loader/efi_runtime.o
+  CC      cmd/read.o
+  CC      lib/efi_selftest/efi_selftest_textoutput.o
+  CC      cmd/nvme.o
+  CC      cmd/scsi.o
+  CC      lib/efi_selftest/efi_selftest_tpl.o
+  CC      lib/efi_selftest/efi_selftest_util.o
+  CC      lib/efi_selftest/efi_selftest_variables_common.o
+  CC      cmd/disk.o
+  CC      lib/lz4_wrapper.o
+  CC      lib/efi_loader/efi_setup.o
+  CC      test/lib/test_crc8.o
+  CC      lib/fdtdec.o
+  CC      test/lib/slre.o
+  CC      cmd/setexpr.o
+  CC      test/lib/unicode.o
+  CC      test/lib/uthread.o
+  CC      test/lib/uuid.o
+  CC      lib/qsort.o
+  CC      lib/hashtable.o
+  CC      lib/efi_loader/efi_string.o
+  CC      lib/efi_loader/efi_unicode_collation.o
+  CC      lib/efi_selftest/efi_selftest_variables.o
+  CC      lib/efi_selftest/efi_selftest_variables_runtime.o
+  CC      cmd/smbios.o
+  CC      cmd/test.o
+  CC      lib/errno.o
+  CC      lib/efi_selftest/efi_selftest_watchdog.o
+  CC      lib/efi_loader/efi_var_common.o
+  CC      lib/efi_loader/efi_var_mem.o
+  CC      lib/efi_loader/efi_variable.o
+  CC      lib/display_options.o
+  CC      lib/efi_selftest/efi_selftest_ecpt.o
+  CC      cmd/tpm-common.o
+  CC      lib/crc32.o
+  CC      cmd/tpm-v1.o
+  CC      lib/efi_loader/efi_var_file.o
+  CC      lib/efi_loader/efi_watchdog.o
+  CC      lib/efi_loader/efi_gop.o
+  CC      cmd/tpm-v2.o
+  CC      cmd/unlz4.o
+  CC      lib/efi_selftest/efi_selftest_el.o
+  CC      cmd/unzip.o
+  CC      cmd/virtio.o
+  CC      lib/efi_loader/efi_disk.o
+  CC      lib/ctype.o
+  CC      cmd/lzmadec.o
+  CC      lib/efi_loader/efi_net.o
+  CC      lib/efi_loader/efi_ipconfig.o
+  CC      lib/efi_selftest/efi_selftest_snp.o
+  CC      lib/efi_selftest/efi_selftest_http.o
+  CC      cmd/usb.o
+  CC      lib/div64.o
+  CC      lib/efi_loader/efi_http.o
+  CC      cmd/video.o
+  CC      lib/hang.o
+  CC      cmd/vbe.o
+  CC      cmd/ximg.o
+  CC      lib/efi_selftest/efi_selftest_ipconfig.o
+  CC      cmd/dfu.o
+  CC      lib/linux_compat.o
+  CC      cmd/spawn.o
+  CC      lib/efi_selftest/efi_selftest_devicepath.o
+  CC      lib/efi_loader/efi_smbios.o
+  CC      lib/efi_loader/efi_rng.o
+  CC      lib/lmb.o
+  CC      lib/linux_string.o
+  CC      lib/efi_selftest/efi_selftest_unicode_collation.o
+  CC      lib/efi_selftest/efi_selftest_hii.o
+  CC      lib/efi_selftest/efi_selftest_rng.o
+  CC      lib/membuf.o
+  CC      lib/efi_loader/efi_tcg2.o
+  CC      lib/efi_loader/efi_load_initrd.o
+  CC      lib/string.o
+  CC      lib/efi_selftest/efi_selftest_rtc.o
+  AR      cmd/built-in.a
+  CC      lib/efi_loader/efi_conformance.o
+  CC      lib/efi_selftest/efi_selftest_tcg2.o
+  CC      lib/slre.o
+  CC      lib/tables_csum.o
+  CC      lib/efi_loader/efi_debug_support.o
+  CC      lib/time.o
+  CC      lib/hexdump.o
+  CC      lib/uuid.o
+  LD      lib/efi_loader/helloworld_efi.so
+  CC      lib/efi_selftest/efi_selftest_fdt.o
+  CC      lib/rand.o
+  CC      lib/efi_selftest/efi_selftest_block_device.o
+  CC      lib/efi_loader/smbiosdump.o
+  CC      lib/panic.o
+  CC      lib/efi_selftest/efi_selftest_debug_support.o
+  CC      lib/efi_loader/initrddump.o
+  CC      lib/efi_loader/dtbdump.o
+  LD      lib/efi_selftest/efi_selftest_miniapp_exception_efi.so
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_exit.efi
+  CC      lib/efi_loader/testapp.o
+  CC      lib/vsprintf.o
+  CC      lib/strto.o
+  CC      lib/abuf.o
+  AR      test/lib/built-in.a
+  CC      lib/efi_loader/dbginfodump.o
+  AR      test/built-in.a
+  LD      lib/efi_selftest/efi_selftest_miniapp_return_efi.so
+  OBJCOPY lib/efi_loader/helloworld.efi
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_exception.efi
+  LD      lib/efi_loader/testapp_efi.so
+  CC      lib/alist.o
+  CC      lib/rtc-lib.o
+  CC      lib/date.o
+  CC      lib/elf.o
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_exit.efi > \
+lib/efi_selftest/efi_miniapp_file_image_exit.h
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_return.efi
+  CC      lib/semihosting.o
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_exception.efi > \
+lib/efi_selftest/efi_miniapp_file_image_exception.h
+  CC      lib/uthread.o
+  OBJCOPY lib/efi_loader/testapp.efi
+  LD      lib/efi_loader/smbiosdump_efi.so
+  CC      lib/efi_selftest/efi_selftest_load_file.o
+  AS      lib/efi_loader/helloworld_efi.o
+  CC      lib/efi_selftest/efi_selftest_loadimage.o
+  CC      lib/efi_selftest/efi_selftest_startimage_exit.o
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_return.efi > \
+lib/efi_selftest/efi_miniapp_file_image_return.h
+  CC      lib/efi_selftest/efi_selftest_exception.o
+  OBJCOPY lib/efi_loader/smbiosdump.efi
+  CC      lib/efi_selftest/efi_selftest_startimage_return.o
+  LD      lib/efi_loader/initrddump_efi.so
+  OBJCOPY lib/efi_loader/initrddump.efi
+  LD      lib/efi_loader/dbginfodump_efi.so
+  OBJCOPY lib/efi_loader/dbginfodump.efi
+  AR      lib/efi_loader/built-in.a
+  LD      lib/efi_loader/dtbdump_efi.so
+  OBJCOPY lib/efi_loader/dtbdump.efi
+  AR      lib/efi_selftest/built-in.a
+  AR      lib/built-in.a
+  AR      examples/built-in.a
+  LD      u-boot
+  OBJCOPY u-boot.srec
+  OBJCOPY u-boot-nodtb.bin
+  RELOC   u-boot-nodtb.bin
+  SYM     u-boot.sym
+  COPY    u-boot.bin
+  DTC     arch/arm/dts/qemu-arm.dtb
+  DTC     arch/arm/dts/qemu-arm64.dtb
+  SHIPPED dts/dt.dtb
+  OFCHK   .config
+[7m>>> uboot 2026.01 Installing to target[27m
+[7m>>> uboot 2026.01 Installing to images directory[27m
+cp -dpf /opt/tvsmart/bau-aarch64/build/uboot-2026.01/u-boot.bin /opt/tvsmart/bau-aarch64/images/
+[7m>>>   Finalizing host directory[27m
+[7m>>>   Finalizing target directory[27m
+mkdir -p /opt/tvsmart/bau-aarch64/host/etc/meson
+sed -e "s%@TARGET_CFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'@PKG_TARGET_CFLAGS@%g" -e "s%@TARGET_LDFLAGS@%'-ztext'@PKG_TARGET_LDFLAGS@%g" -e "s%@TARGET_CXXFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'@PKG_TARGET_CXXFLAGS@%g" -e "s%@TARGET_FCFLAGS@%'-O2', '-g0'@PKG_TARGET_FCFLAGS@%g"         -e "s%@TARGET_CC@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc%g" -e "s%@TARGET_CXX@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-g++%g" -e "s%@TARGET_AR@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc-ar%g" -e "s%@TARGET_FC@%/bin/false%g" -e "s%@TARGET_STRIP@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-strip%g" -e "s%@TARGET_ARCH@%aarch64%g" -e "s%@TARGET_CPU@%cortex-a72%g" -e "s%@TARGET_ENDIAN@%little%g" -e "s%@TARGET_FCFLAGS@%%g" -e "s%@TARGET_CFLAGS@%%g" -e "s%@TARGET_LDFLAGS@%%g" -e "s%@TARGET_CXXFLAGS@%%g" -e "s%@BR2_CMAKE@%/opt/tvsmart/bau-aarch64/host/bin/cmake%g" -e "s%@PKGCONF_HOST_BINARY@%/opt/tvsmart/bau-aarch64/host/bin/pkgconf%g" -e "s%@HOST_DIR@%/opt/tvsmart/bau-aarch64/host%g" -e "s%@STAGING_DIR@%/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot%g" -e "s%@STATIC@%false%g" /opt/tvsmart/buildroot-2026.02.3/support/misc/cross-compilation.conf.in > /opt/tvsmart/bau-aarch64/host/etc/meson/cross-compilation.conf.in
+sed         -e "s%@TARGET_CC@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc%g" -e "s%@TARGET_CXX@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-g++%g" -e "s%@TARGET_AR@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-gcc-ar%g" -e "s%@TARGET_FC@%/bin/false%g" -e "s%@TARGET_STRIP@%/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-strip%g" -e "s%@TARGET_ARCH@%aarch64%g" -e "s%@TARGET_CPU@%cortex-a72%g" -e "s%@TARGET_ENDIAN@%little%g" -e "s%@TARGET_FCFLAGS@%'-O2', '-g0'%g" -e "s%@TARGET_CFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'%g" -e "s%@TARGET_LDFLAGS@%'-ztext'%g" -e "s%@TARGET_CXXFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'%g" -e "s%@BR2_CMAKE@%/opt/tvsmart/bau-aarch64/host/bin/cmake%g" -e "s%@PKGCONF_HOST_BINARY@%/opt/tvsmart/bau-aarch64/host/bin/pkgconf%g" -e "s%@HOST_DIR@%/opt/tvsmart/bau-aarch64/host%g" -e "s%@STAGING_DIR@%/opt/tvsmart/bau-aarch64/host/aarch64-buildroot-linux-musl/sysroot%g" -e "s%@STATIC@%false%g" /opt/tvsmart/buildroot-2026.02.3/support/misc/cross-compilation.conf.in > /opt/tvsmart/bau-aarch64/host/etc/meson/cross-compilation.conf
+/usr/bin/sed -i -e '/# GENERIC_SERIAL$/s~^.*#~#ttyS0::respawn:/sbin/getty -L ttyS0 115200 vt100 #~' /opt/tvsmart/bau-aarch64/target/etc/inittab
+/usr/bin/sed -i -e '/^[^#].*-o remount,rw \/$/s~^~#~' /opt/tvsmart/bau-aarch64/target/etc/inittab
+if grep -q CONFIG_ASH=y /opt/tvsmart/bau-aarch64/build/busybox-1.37.0/.config; then grep -qsE '^/bin/ash$' /opt/tvsmart/bau-aarch64/target/etc/shells || echo "/bin/ash" >> /opt/tvsmart/bau-aarch64/target/etc/shells; fi
+if grep -q CONFIG_HUSH=y /opt/tvsmart/bau-aarch64/build/busybox-1.37.0/.config; then grep -qsE '^/bin/hush$' /opt/tvsmart/bau-aarch64/target/etc/shells || echo "/bin/hush" >> /opt/tvsmart/bau-aarch64/target/etc/shells; fi
+mkdir -p /opt/tvsmart/bau-aarch64/target/etc
+echo "tvsmart" > /opt/tvsmart/bau-aarch64/target/etc/hostname
+/usr/bin/sed -i -e '$a \127.0.1.1\ttvsmart' -e '/^127.0.1.1/d' /opt/tvsmart/bau-aarch64/target/etc/hosts
+mkdir -p /opt/tvsmart/bau-aarch64/target/etc
+echo "TV-SMARTTV" > /opt/tvsmart/bau-aarch64/target/etc/issue
+/usr/bin/sed -i -e s,^root:[^:]*:,root:"*":, /opt/tvsmart/bau-aarch64/target/etc/shadow
+grep -qsE '^/bin/sh$' /opt/tvsmart/bau-aarch64/target/etc/shells || echo "/bin/sh" >> /opt/tvsmart/bau-aarch64/target/etc/shells
+if [ -x /opt/tvsmart/bau-aarch64/target/sbin/swapon -a -x /opt/tvsmart/bau-aarch64/target/sbin/swapoff ]; then /usr/bin/sed -i -e '/^#.*\/sbin\/swap/s/^#\+[[:blank:]]*//' /opt/tvsmart/bau-aarch64/target/etc/inittab; else /usr/bin/sed -i -e '/^[^#].*\/sbin\/swap/s/^/#/' /opt/tvsmart/bau-aarch64/target/etc/inittab; fi
+if test -d /opt/tvsmart/bau-aarch64/target/lib/modules/`MAKEFLAGS='--no-print-directory' /usr/bin/make -j17 HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-aarch64/host/include -L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" ARCH=arm64 KCFLAGS="-Wno-attribute-alias" INSTALL_MOD_PATH=/opt/tvsmart/bau-aarch64/target CROSS_COMPILE="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/opt/tvsmart/bau-aarch64/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /opt/tvsmart/bau-aarch64/build/linux-6.18.7 --no-print-directory -s kernelrelease 2>/dev/null` && grep -q "CONFIG_MODULES=y" /opt/tvsmart/bau-aarch64/build/linux-6.18.7/.config; then /opt/tvsmart/bau-aarch64/host/sbin/depmod -a -b /opt/tvsmart/bau-aarch64/target `MAKEFLAGS='--no-print-directory' /usr/bin/make -j17 HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-aarch64/host/include -L/opt/tvsmart/bau-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-aarch64/host/lib" ARCH=arm64 KCFLAGS="-Wno-attribute-alias" INSTALL_MOD_PATH=/opt/tvsmart/bau-aarch64/target CROSS_COMPILE="/opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/opt/tvsmart/bau-aarch64/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /opt/tvsmart/bau-aarch64/build/linux-6.18.7 --no-print-directory -s kernelrelease 2>/dev/null`; fi
+printf '%s\n' C en_US locale-archive > /opt/tvsmart/bau-aarch64/build/locales.nopurge
+for dir in /opt/tvsmart/bau-aarch64/target/usr/share/locale /opt/tvsmart/bau-aarch64/target/usr/share/X11/locale /opt/tvsmart/bau-aarch64/target/usr/lib/locale; do if [ ! -d $dir ]; then continue; fi; for langdir in $dir/*; do if [ -e "${langdir}" ]; then grep -qx "${langdir##*/}" /opt/tvsmart/bau-aarch64/build/locales.nopurge || rm -rf $langdir; fi done; done
+if [ -d /opt/tvsmart/bau-aarch64/target/usr/share/X11/locale ]; then for lang in C en_US; do if [ -f /opt/tvsmart/bau-aarch64/target/usr/share/X11/locale/$lang/XLC_LOCALE ]; then echo "$lang/XLC_LOCALE: $lang"; fi done > /opt/tvsmart/bau-aarch64/target/usr/share/X11/locale/locale.dir; fi
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/include /opt/tvsmart/bau-aarch64/target/usr/share/aclocal \
+	/opt/tvsmart/bau-aarch64/target/usr/lib/pkgconfig /opt/tvsmart/bau-aarch64/target/usr/share/pkgconfig \
+	/opt/tvsmart/bau-aarch64/target/usr/lib/cmake /opt/tvsmart/bau-aarch64/target/usr/share/cmake \
+	/opt/tvsmart/bau-aarch64/target/usr/lib/rpm /opt/tvsmart/bau-aarch64/target/usr/doc
+find /opt/tvsmart/bau-aarch64/target/usr/{lib,share}/ -name '*.cmake' -print0 | xargs -0 rm -f
+find /opt/tvsmart/bau-aarch64/target/lib/ /opt/tvsmart/bau-aarch64/target/usr/lib/ /opt/tvsmart/bau-aarch64/target/usr/libexec/ \
+	\( -name '*.a' -o -name '*.la' -o -name '*.prl' \) -print0 | xargs -0 rm -f
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/share/gdb
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/share/bash-completion
+rm -rf /opt/tvsmart/bau-aarch64/target/etc/bash_completion.d
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/share/zsh
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/man /opt/tvsmart/bau-aarch64/target/usr/share/man
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/info /opt/tvsmart/bau-aarch64/target/usr/share/info
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/doc /opt/tvsmart/bau-aarch64/target/usr/share/doc
+rm -rf /opt/tvsmart/bau-aarch64/target/usr/share/gtk-doc
+rmdir /opt/tvsmart/bau-aarch64/target/usr/share 2>/dev/null || true
+rm -rf /opt/tvsmart/bau-aarch64/target/lib/debug /opt/tvsmart/bau-aarch64/target/usr/lib/debug
+find /opt/tvsmart/bau-aarch64/target   -type f \( -perm /111 -o -name '*.so*' \) -not \( -name 'libpthread*.so*' -o -name 'ld-*.so*' -o -name '*.ko' \) -print0 | xargs -0 /opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-strip --remove-section=.comment --remove-section=.note 2>/dev/null || true
+find /opt/tvsmart/bau-aarch64/target   \( -name 'ld-*.so*' -o -name 'libpthread*.so*' \) -print0 | xargs -0 -r /opt/tvsmart/bau-aarch64/host/bin/aarch64-linux-strip --remove-section=.comment --remove-section=.note --strip-debug 2>/dev/null || true
+test -f /opt/tvsmart/bau-aarch64/target/etc/ld.so.conf && \
+	{ echo "ERROR: we shouldn't have a /etc/ld.so.conf file"; exit 1; } || true
+test -d /opt/tvsmart/bau-aarch64/target/etc/ld.so.conf.d && \
+	{ echo "ERROR: we shouldn't have a /etc/ld.so.conf.d directory"; exit 1; } || true
+mkdir -p /opt/tvsmart/bau-aarch64/target/etc
+( \
+	echo "NAME=Buildroot"; \
+	echo "VERSION=2026.02.3"; \
+	echo "ID=buildroot"; \
+	echo "VERSION_ID=2026.02.3"; \
+	echo "PRETTY_NAME=\"Buildroot 2026.02.3\"" \
+) >  /opt/tvsmart/bau-aarch64/target/usr/lib/os-release
+ln -sf ../usr/lib/os-release /opt/tvsmart/bau-aarch64/target/etc
+[7m>>>   Sanitizing RPATH in target tree[27m
+PARALLEL_JOBS=17 \
+	PER_PACKAGE_DIR=/opt/tvsmart/bau-aarch64/per-package \
+	/opt/tvsmart/buildroot-2026.02.3/support/scripts/fix-rpath target
+[7m>>>   Sanity check in overlays /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu/rootfs-overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay[27m
+support/scripts/check-merged \
+	-t overlay \
+	 \
+	 \
+	/mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu/rootfs-overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay
+[7m>>>   Copying overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu/rootfs-overlay[27m
+[7m>>>   Copying overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay[27m
+[7m>>>   Executing post-build script /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/post-build.sh[27m
+touch /opt/tvsmart/bau-aarch64/target/usr
+[7m>>>   Generating root filesystems common tables[27m
+rm -rf /opt/tvsmart/bau-aarch64/build/buildroot-fs
+mkdir -p /opt/tvsmart/bau-aarch64/build/buildroot-fs
+printf '   \n' >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/full_users_table.txt
+printf '   	/bin/busybox                     f 4755 0  0 - - - - -\n\n' > /opt/tvsmart/bau-aarch64/build/buildroot-fs/full_devices_table.txt
+cat system/device_table.txt >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/full_devices_table.txt
+[7m>>>   Generating filesystem image rootfs.ext2[27m
+mkdir -p /opt/tvsmart/bau-aarch64/images
+rm -rf /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2
+mkdir -p /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2
+rsync -auH --exclude=/THIS_IS_NOT_YOUR_ROOT_FILESYSTEM /opt/tvsmart/bau-aarch64/target/ /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target
+echo '#!/bin/sh' > /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "set -e" >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "chown -h -R 0:0 /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target" >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" /opt/tvsmart/buildroot-2026.02.3/support/scripts/mkusers /opt/tvsmart/bau-aarch64/build/buildroot-fs/full_users_table.txt /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "/opt/tvsmart/bau-aarch64/host/bin/makedevs -d /opt/tvsmart/bau-aarch64/build/buildroot-fs/full_devices_table.txt /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target" >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -rf /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target/usr/lib/udev/hwdb.d/ /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target/etc/udev/hwdb.d/\n' >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "find /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target/run/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "find /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target/tmp/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   	find /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target -print0 | xargs -0 -r touch -hd @1795564800\n' >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   \n' >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -f /opt/tvsmart/bau-aarch64/images/rootfs.ext2\n	/opt/tvsmart/bau-aarch64/host/sbin/mkfs.ext4 -d /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target -N 0 -m 5 -L "TVS-SYSTEM" -I 256 -O ^64bit -U 2d8f4a61-5b3c-4e7a-9c1d-6e0f2a3b4c5d -E hash_seed=9a1b2c3d-4e5f-4a6b-8c7d-0e1f2a3b4c5d /opt/tvsmart/bau-aarch64/images/rootfs.ext2 "96M" || { ret=$?; echo "*** Maybe you need to increase the filesystem size (BR2_TARGET_ROOTFS_EXT2_SIZE)" 1>&2; exit $ret; }\n' >> /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+chmod a+x /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+PATH="/opt/tvsmart/bau-aarch64/host/bin:/opt/tvsmart/bau-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" FAKEROOTDONTTRYCHOWN=1 /opt/tvsmart/bau-aarch64/host/bin/fakeroot -- /opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/fakeroot
+rootdir=/opt/tvsmart/bau-aarch64/build/buildroot-fs/ext2/target
+table='/opt/tvsmart/bau-aarch64/build/buildroot-fs/full_devices_table.txt'
+mke2fs 1.47.3 (8-Jul-2025)
+Creating regular file /opt/tvsmart/bau-aarch64/images/rootfs.ext2
+64-bit filesystem support is not enabled.  The larger fields afforded by this feature enable full-strength checksumming.  Pass -O 64bit to rectify.
+Creating filesystem with 98304 1k blocks and 24576 inodes
+Filesystem UUID: 2d8f4a61-5b3c-4e7a-9c1d-6e0f2a3b4c5d
+Superblock backups stored on blocks: 
+	8193, 24577, 40961, 57345, 73729
+
+Allocating group tables:  0/12     done                            
+Writing inode tables:  0/12     done                            
+Creating journal (4096 blocks): done
+Copying files into the device: done
+Writing superblocks and filesystem accounting information:  0/12     done
+
+ln -sf rootfs.ext2 /opt/tvsmart/bau-aarch64/images/rootfs.ext4
+[7m>>>   Executing post-image script /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/post-image.sh[27m
+[7m>>>   Executing post-image script support/scripts/genimage.sh[27m
+INFO: cmd: "mkdir -p "/opt/tvsmart/bau-aarch64/build/genimage.tmp"" (stderr):
+INFO: cmd: "rm -rf "/opt/tvsmart/bau-aarch64/build/genimage.tmp"/*" (stderr):
+INFO: cmd: "mkdir -p "/opt/tvsmart/bau-aarch64/images"" (stderr):
+INFO: ext4(daten.ext4): cmd: "mke2fs -t ext4 -I 256 -E 'root_owner=0:0,lazy_itable_init=0,lazy_journal_init=0' -O '^large_file' -O '^huge_file'  -U 7c0e5b1a-2f6d-4c1e-9a7b-0d5e3f1a2b3c -E hash_seed=3b1f4c2e-8a7d-4e6f-b1c2-9d0e8f7a6b5c -L 'TVS-DATEN'  '/opt/tvsmart/bau-aarch64/images/daten.ext4' 16384k" (stderr):
+mke2fs 1.47.3 (8-Jul-2025)
+INFO: ext4(daten.ext4): cmd: "e2fsck -pvfD '/opt/tvsmart/bau-aarch64/images/daten.ext4'" (stderr):
+INFO: hdimage(disk.img): adding primary partition 'steuerung' (in MBR) from 'steuerung.roh' ...
+INFO: hdimage(disk.img): adding primary partition 'system-a' (in MBR) from 'rootfs.ext2' ...
+INFO: hdimage(disk.img): adding primary partition 'system-b' (in MBR) ...
+INFO: hdimage(disk.img): adding primary partition 'daten' (in MBR) from 'daten.ext4' ...
+INFO: hdimage(disk.img): adding primary partition '[MBR]' ...
+INFO: hdimage(disk.img): writing MBR
+INFO: cmd: "rm -rf "/opt/tvsmart/bau-aarch64/build/genimage.tmp/"" (stderr):
+ende 2026-11-26T05:13:46Z dauer_s=281

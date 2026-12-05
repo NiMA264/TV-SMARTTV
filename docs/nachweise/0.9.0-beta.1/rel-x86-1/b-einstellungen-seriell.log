@@ -1,0 +1,493 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":6349,"rss_kb":4808,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":51,"p95_ms":85,"rss_kb":4808,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":85,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":7098,"rss_kb":4872,"mem_total_kb":497060,"mem_avail_kb":459248,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":91,"bilder":9,"flaeche_kpx":34843,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":222,"stufe":3,"bild_ms":68,"eingang_ms":302,"verarbeitung_ms":154,"gesamt_ms":524,"flaeche_px":17364303}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":288,"stufe":3,"bild_ms":47,"eingang_ms":75,"verarbeitung_ms":241,"gesamt_ms":363,"flaeche_px":8698130}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":78,"stufe":3,"bild_ms":31,"eingang_ms":135,"verarbeitung_ms":47,"gesamt_ms":213,"flaeche_px":2022292}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"schrift","wert":"gross","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"gross","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Large"}
+TVS:latenz {"ms":293,"stufe":3,"bild_ms":69,"eingang_ms":34,"verarbeitung_ms":224,"gesamt_ms":327,"flaeche_px":8965991}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1033746531 wd_nsec: 1033746610
+TVS:latenz {"ms":127,"stufe":3,"bild_ms":81,"eingang_ms":191,"verarbeitung_ms":46,"gesamt_ms":318,"flaeche_px":2494618}
+TVS:taste {"name":"links","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"lautstaerke","wert":"60","gespeichert":1,"bestaendig":1}
+TVS:latenz {"ms":113,"stufe":3,"bild_ms":34,"eingang_ms":34,"verarbeitung_ms":79,"gesamt_ms":147,"flaeche_px":925540}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Spatial)"}
+TVS:latenz {"ms":94,"stufe":3,"bild_ms":39,"eingang_ms":33,"verarbeitung_ms":55,"gesamt_ms":127,"flaeche_px":2494618}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"flach","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":0,"name":"flach","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Flat"}
+TVS:latenz {"ms":255,"stufe":0,"bild_ms":8,"eingang_ms":125,"verarbeitung_ms":247,"gesamt_ms":380,"flaeche_px":7135891}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Network"}
+TVS:latenz {"ms":57,"stufe":0,"bild_ms":21,"eingang_ms":29,"verarbeitung_ms":36,"gesamt_ms":86,"flaeche_px":7731541}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:netz_schnittstellen {"anzahl":2,"liste":[{"name":"eth0","art":"ethernet","verbindung":1,"ipv4":"10.0.2.15","mac":"52:54:00:12:34:56"},{"name":"sit0","art":"sonstige","verbindung":0,"ipv4":"","mac":"00:00:00:00"}]}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:ansicht {"name":"netzwerk","elemente":7,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"netzwerk","index":0,"text":"Addressing: Automatic (DHCP)"}
+TVS:latenz {"ms":455,"stufe":0,"bild_ms":22,"eingang_ms":28,"verarbeitung_ms":433,"gesamt_ms":483,"flaeche_px":11141842}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":1,"text":"IPv4 address: 10.0.2.15"}
+TVS:latenz {"ms":60,"stufe":0,"bild_ms":6,"eingang_ms":33,"verarbeitung_ms":54,"gesamt_ms":93,"flaeche_px":778128}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":2,"text":"Prefix: /24"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":32,"verarbeitung_ms":41,"gesamt_ms":77,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: 10.0.2.2"}
+TVS:latenz {"ms":73,"stufe":0,"bild_ms":41,"eingang_ms":1,"verarbeitung_ms":32,"gesamt_ms":74,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":31,"verarbeitung_ms":41,"gesamt_ms":76,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":49,"stufe":0,"bild_ms":6,"eingang_ms":34,"verarbeitung_ms":43,"gesamt_ms":83,"flaeche_px":776132}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":6,"text":"Check connection"}
+TVS:latenz {"ms":52,"stufe":0,"bild_ms":8,"eingang_ms":32,"verarbeitung_ms":44,"gesamt_ms":84,"flaeche_px":691978}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_auftrag_start {"art":"diagnose","gestartet":1}
+TVS:latenz {"ms":56,"stufe":0,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":52,"gesamt_ms":85,"flaeche_px":83214}
+TVS:netz_auftrag {"art":"diagnose","ok":1,"schritte":{"schnittstelle":"ok eth0","leitung":"ok","adresse":"ok 10.0.2.15/24","gateway":"ok 10.0.2.2 antwortet","dns":"ok example.org -> 172.66.157.237"}}
+TVS:mess {"uptime_ms":15710,"rss_kb":4980,"mem_total_kb":497060,"mem_avail_kb":458684,"last1":0.07,"stufe":0,"taste_p95_ms":455,"bild_p95_ms":69,"bilder":22,"flaeche_kpx":74645,"ansicht":"netzwerk","gast_cpu_prozent":19.3}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":0,"verbunden":0,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_auftrag_start {"art":"diagnose","gestartet":1}
+TVS:latenz {"ms":96,"stufe":0,"bild_ms":7,"eingang_ms":68,"verarbeitung_ms":89,"gesamt_ms":164,"flaeche_px":328635}
+TVS:mess {"uptime_ms":25713,"rss_kb":4976,"mem_total_kb":497060,"mem_avail_kb":459992,"last1":0.07,"stufe":0,"taste_p95_ms":455,"bild_p95_ms":21,"bilder":21,"flaeche_kpx":6985,"ansicht":"netzwerk","gast_cpu_prozent":3.4}
+TVS:netz_auftrag {"art":"diagnose","ok":0,"schritte":{"schnittstelle":"ok eth0","leitung":"fehler keine Verbindung","adresse":"ok 10.0.2.15/24","gateway":"fehler 10.0.2.2 nicht erreichbar","dns":"fehler example.org nicht aufgeloest"}}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":3,"eingang_ms":31,"verarbeitung_ms":39,"gesamt_ms":73,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":50,"stufe":0,"bild_ms":3,"eingang_ms":34,"verarbeitung_ms":47,"gesamt_ms":84,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: 10.0.2.2"}
+TVS:latenz {"ms":56,"stufe":0,"bild_ms":7,"eingang_ms":30,"verarbeitung_ms":49,"gesamt_ms":86,"flaeche_px":776132}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":2,"text":"Prefix: /24"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":5,"eingang_ms":30,"verarbeitung_ms":41,"gesamt_ms":76,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":1,"text":"IPv4 address: 10.0.2.15"}
+TVS:latenz {"ms":95,"stufe":0,"bild_ms":5,"eingang_ms":0,"verarbeitung_ms":90,"gesamt_ms":95,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":0,"text":"Addressing: Automatic (DHCP)"}
+TVS:latenz {"ms":64,"stufe":0,"bild_ms":11,"eingang_ms":29,"verarbeitung_ms":53,"gesamt_ms":93,"flaeche_px":693974}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":0,"text":"Addressing: Static"}
+TVS:latenz {"ms":87,"stufe":0,"bild_ms":9,"eingang_ms":13,"verarbeitung_ms":78,"gesamt_ms":100,"flaeche_px":835875}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":1,"text":"IPv4 address: 10.0.2.15"}
+TVS:latenz {"ms":58,"stufe":0,"bild_ms":5,"eingang_ms":111,"verarbeitung_ms":53,"gesamt_ms":169,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":1,"text":"IPv4 address: [10].0.2.15"}
+TVS:netz_eingabe {"feld":1,"stelle":0,"wert":"10.0.2.15","beginn":1}
+TVS:latenz {"ms":161,"stufe":0,"bild_ms":19,"eingang_ms":40,"verarbeitung_ms":142,"gesamt_ms":201,"flaeche_px":1187420}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":1,"wert":"10.0.2.15"}
+TVS:latenz {"ms":54,"stufe":0,"bild_ms":7,"eingang_ms":108,"verarbeitung_ms":47,"gesamt_ms":162,"flaeche_px":327230}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":2,"wert":"10.0.2.15"}
+TVS:latenz {"ms":105,"stufe":0,"bild_ms":9,"eingang_ms":61,"verarbeitung_ms":96,"gesamt_ms":166,"flaeche_px":327230}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.15"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":6,"eingang_ms":29,"verarbeitung_ms":40,"gesamt_ms":75,"flaeche_px":327230}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.25"}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.35"}
+TVS:latenz {"ms":76,"stufe":0,"bild_ms":6,"eingang_ms":0,"verarbeitung_ms":70,"gesamt_ms":76,"flaeche_px":624021}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.45"}
+TVS:latenz {"ms":76,"stufe":0,"bild_ms":6,"eingang_ms":1,"verarbeitung_ms":70,"gesamt_ms":77,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.46"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":7,"eingang_ms":29,"verarbeitung_ms":39,"gesamt_ms":75,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.47"}
+TVS:latenz {"ms":76,"stufe":0,"bild_ms":7,"eingang_ms":11,"verarbeitung_ms":69,"gesamt_ms":87,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.48"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":7,"eingang_ms":30,"verarbeitung_ms":39,"gesamt_ms":76,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.49"}
+TVS:latenz {"ms":66,"stufe":0,"bild_ms":7,"eingang_ms":12,"verarbeitung_ms":59,"gesamt_ms":78,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"stelle":3,"wert":"10.0.2.50"}
+TVS:latenz {"ms":77,"stufe":0,"bild_ms":9,"eingang_ms":0,"verarbeitung_ms":68,"gesamt_ms":77,"flaeche_px":660086}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":1,"wert":"10.0.2.50"}
+TVS:latenz {"ms":44,"stufe":0,"bild_ms":11,"eingang_ms":25,"verarbeitung_ms":33,"gesamt_ms":69,"flaeche_px":472166}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":2,"text":"Prefix: /24"}
+TVS:latenz {"ms":47,"stufe":0,"bild_ms":3,"eingang_ms":30,"verarbeitung_ms":44,"gesamt_ms":77,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: 10.0.2.2"}
+TVS:latenz {"ms":92,"stufe":0,"bild_ms":3,"eingang_ms":1,"verarbeitung_ms":89,"gesamt_ms":93,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":54,"stufe":0,"bild_ms":7,"eingang_ms":33,"verarbeitung_ms":47,"gesamt_ms":87,"flaeche_px":776132}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":71,"stufe":0,"bild_ms":3,"eingang_ms":0,"verarbeitung_ms":68,"gesamt_ms":71,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:einstellung {"schluessel":"netz.modus","wert":"statisch","gespeichert":1,"bestaendig":1}
+TVS:netz_auftrag_start {"art":"statisch","gestartet":1}
+TVS:latenz {"ms":161,"stufe":0,"bild_ms":7,"eingang_ms":1,"verarbeitung_ms":154,"gesamt_ms":162,"flaeche_px":328635}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":0,"ipv4":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:netz_auftrag {"art":"statisch","ok":1,"schritte":{"adresse":"ok 10.0.2.50/24","gateway":"ok 10.0.2.2","dns":"ok 10.0.2.3"}}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":6,"text":"Check connection"}
+TVS:latenz {"ms":86,"stufe":0,"bild_ms":49,"eingang_ms":1,"verarbeitung_ms":37,"gesamt_ms":87,"flaeche_px":691978}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_auftrag_start {"art":"diagnose","gestartet":1}
+TVS:latenz {"ms":44,"stufe":0,"bild_ms":36,"eingang_ms":31,"verarbeitung_ms":8,"gesamt_ms":75,"flaeche_px":328635}
+TVS:netz_auftrag {"art":"diagnose","ok":1,"schritte":{"schnittstelle":"ok eth0","leitung":"ok","adresse":"ok 10.0.2.50/24","gateway":"ok 10.0.2.2 antwortet","dns":"ok example.org -> 172.66.157.237"}}
+TVS:mess {"uptime_ms":35717,"rss_kb":4984,"mem_total_kb":497060,"mem_avail_kb":461828,"last1":0.14,"stufe":0,"taste_p95_ms":161,"bild_p95_ms":36,"bilder":42,"flaeche_kpx":19573,"ansicht":"netzwerk","gast_cpu_prozent":17.5}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":133,"stufe":0,"bild_ms":72,"eingang_ms":5,"verarbeitung_ms":61,"gesamt_ms":138,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":173,"stufe":0,"bild_ms":22,"eingang_ms":1,"verarbeitung_ms":151,"gesamt_ms":174,"flaeche_px":776132}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: 10.0.2.2"}
+TVS:latenz {"ms":163,"stufe":0,"bild_ms":9,"eingang_ms":1,"verarbeitung_ms":154,"gesamt_ms":164,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: [10].0.2.2"}
+TVS:netz_eingabe {"feld":3,"stelle":0,"wert":"10.0.2.2","beginn":1}
+TVS:latenz {"ms":282,"stufe":0,"bild_ms":29,"eingang_ms":140,"verarbeitung_ms":253,"gesamt_ms":422,"flaeche_px":1187420}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":1,"wert":"10.0.2.2"}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":2,"wert":"10.0.2.2"}
+TVS:latenz {"ms":56,"stufe":0,"bild_ms":14,"eingang_ms":50,"verarbeitung_ms":42,"gesamt_ms":106,"flaeche_px":624021}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.2"}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.12"}
+TVS:latenz {"ms":64,"stufe":0,"bild_ms":16,"eingang_ms":35,"verarbeitung_ms":48,"gesamt_ms":99,"flaeche_px":956877}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.22"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":11,"eingang_ms":33,"verarbeitung_ms":37,"gesamt_ms":81,"flaeche_px":327230}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.32"}
+TVS:latenz {"ms":55,"stufe":0,"bild_ms":10,"eingang_ms":39,"verarbeitung_ms":45,"gesamt_ms":94,"flaeche_px":327230}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.42"}
+TVS:latenz {"ms":100,"stufe":0,"bild_ms":20,"eingang_ms":1,"verarbeitung_ms":80,"gesamt_ms":101,"flaeche_px":660086}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.52"}
+TVS:latenz {"ms":43,"stufe":0,"bild_ms":40,"eingang_ms":115,"verarbeitung_ms":3,"gesamt_ms":158,"flaeche_px":327230}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.62"}
+TVS:latenz {"ms":73,"stufe":0,"bild_ms":20,"eingang_ms":21,"verarbeitung_ms":53,"gesamt_ms":94,"flaeche_px":327230}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.72"}
+TVS:latenz {"ms":75,"stufe":0,"bild_ms":9,"eingang_ms":1,"verarbeitung_ms":66,"gesamt_ms":76,"flaeche_px":327230}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.82"}
+TVS:latenz {"ms":59,"stufe":0,"bild_ms":11,"eingang_ms":36,"verarbeitung_ms":48,"gesamt_ms":95,"flaeche_px":660086}
+TVS:taste {"name":"seite_vor","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.92"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":5,"eingang_ms":116,"verarbeitung_ms":41,"gesamt_ms":162,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.93"}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.94"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":5,"eingang_ms":37,"verarbeitung_ms":41,"gesamt_ms":83,"flaeche_px":624021}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.95"}
+TVS:latenz {"ms":61,"stufe":0,"bild_ms":16,"eingang_ms":33,"verarbeitung_ms":45,"gesamt_ms":94,"flaeche_px":660086}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.96"}
+TVS:latenz {"ms":90,"stufe":0,"bild_ms":11,"eingang_ms":0,"verarbeitung_ms":79,"gesamt_ms":90,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.97"}
+TVS:latenz {"ms":49,"stufe":0,"bild_ms":11,"eingang_ms":35,"verarbeitung_ms":38,"gesamt_ms":84,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.98"}
+TVS:latenz {"ms":49,"stufe":0,"bild_ms":11,"eingang_ms":30,"verarbeitung_ms":38,"gesamt_ms":79,"flaeche_px":327230}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.99"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":35,"eingang_ms":35,"verarbeitung_ms":6,"gesamt_ms":76,"flaeche_px":660086}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"wert":"10.0.2.99"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":10,"eingang_ms":30,"verarbeitung_ms":35,"gesamt_ms":75,"flaeche_px":472166}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":76,"stufe":0,"bild_ms":4,"eingang_ms":1,"verarbeitung_ms":72,"gesamt_ms":77,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":77,"stufe":0,"bild_ms":5,"eingang_ms":1,"verarbeitung_ms":72,"gesamt_ms":78,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:einstellung {"schluessel":"netz.modus","wert":"statisch","gespeichert":1,"bestaendig":1}
+TVS:netz_auftrag_start {"art":"statisch","gestartet":1}
+TVS:latenz {"ms":145,"stufe":0,"bild_ms":30,"eingang_ms":4,"verarbeitung_ms":115,"gesamt_ms":149,"flaeche_px":661491}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":0,"ipv4":"10.0.2.50","praefix":24,"gateway":"10.0.2.99","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:netz_auftrag {"art":"statisch","ok":1,"schritte":{"adresse":"ok 10.0.2.50/24","gateway":"ok 10.0.2.99","dns":"ok 10.0.2.3"}}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":6,"text":"Check connection"}
+TVS:latenz {"ms":53,"stufe":0,"bild_ms":8,"eingang_ms":42,"verarbeitung_ms":45,"gesamt_ms":95,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_auftrag_start {"art":"diagnose","gestartet":1}
+TVS:latenz {"ms":60,"stufe":0,"bild_ms":6,"eingang_ms":30,"verarbeitung_ms":54,"gesamt_ms":90,"flaeche_px":261099}
+TVS:update {"ereignis":"gesund","art":"kurz","slot":"A"}
+TVS:wache {"ereignis":"gesund","art":"kurz","ergebnis":0}
+TVS:wache {"ereignis":"luecke","luecke_s":4.4,"summe_s":4.4}
+TVS:netz_auftrag {"art":"diagnose","ok":0,"schritte":{"schnittstelle":"ok eth0","leitung":"ok","adresse":"ok 10.0.2.50/24","gateway":"fehler 10.0.2.99 nicht erreichbar","dns":"ok example.org -> 104.20.26.136"}}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":64,"stufe":0,"bild_ms":35,"eingang_ms":1,"verarbeitung_ms":29,"gesamt_ms":65,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":75,"stufe":0,"bild_ms":3,"eingang_ms":0,"verarbeitung_ms":72,"gesamt_ms":75,"flaeche_px":443276}
+TVS:taste {"name":"hoch","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: 10.0.2.99"}
+TVS:latenz {"ms":51,"stufe":0,"bild_ms":3,"eingang_ms":30,"verarbeitung_ms":48,"gesamt_ms":81,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: [10].0.2.99"}
+TVS:netz_eingabe {"feld":3,"stelle":0,"wert":"10.0.2.99","beginn":1}
+TVS:mess {"uptime_ms":45880,"rss_kb":4984,"mem_total_kb":497060,"mem_avail_kb":462796,"last1":0.13,"stufe":0,"taste_p95_ms":90,"bild_p95_ms":35,"bilder":39,"flaeche_kpx":19513,"ansicht":"netzwerk","gast_cpu_prozent":28.8}
+TVS:latenz {"ms":282,"stufe":0,"bild_ms":7,"eingang_ms":41,"verarbeitung_ms":275,"gesamt_ms":323,"flaeche_px":854564}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":1,"wert":"10.0.2.99"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":9,"eingang_ms":109,"verarbeitung_ms":39,"gesamt_ms":157,"flaeche_px":709532}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":2,"wert":"10.0.2.99"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":5,"eingang_ms":33,"verarbeitung_ms":40,"gesamt_ms":78,"flaeche_px":327230}
+TVS:taste {"name":"rechts","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.99"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":34,"eingang_ms":79,"verarbeitung_ms":31,"gesamt_ms":144,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.89"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":7,"eingang_ms":103,"verarbeitung_ms":41,"gesamt_ms":151,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.79"}
+TVS:latenz {"ms":63,"stufe":0,"bild_ms":17,"eingang_ms":29,"verarbeitung_ms":46,"gesamt_ms":92,"flaeche_px":709532}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.69"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":8,"eingang_ms":34,"verarbeitung_ms":40,"gesamt_ms":82,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.59"}
+TVS:latenz {"ms":47,"stufe":0,"bild_ms":7,"eingang_ms":38,"verarbeitung_ms":40,"gesamt_ms":85,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.49"}
+TVS:latenz {"ms":53,"stufe":0,"bild_ms":6,"eingang_ms":33,"verarbeitung_ms":47,"gesamt_ms":86,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.39"}
+TVS:latenz {"ms":83,"stufe":0,"bild_ms":6,"eingang_ms":12,"verarbeitung_ms":77,"gesamt_ms":95,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.29"}
+TVS:latenz {"ms":85,"stufe":0,"bild_ms":13,"eingang_ms":74,"verarbeitung_ms":72,"gesamt_ms":159,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.19"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":6,"eingang_ms":35,"verarbeitung_ms":40,"gesamt_ms":81,"flaeche_px":327230}
+TVS:taste {"name":"seite_zurueck","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.9"}
+TVS:latenz {"ms":49,"stufe":0,"bild_ms":8,"eingang_ms":35,"verarbeitung_ms":41,"gesamt_ms":84,"flaeche_px":709532}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.8"}
+TVS:latenz {"ms":43,"stufe":0,"bild_ms":5,"eingang_ms":32,"verarbeitung_ms":38,"gesamt_ms":75,"flaeche_px":327230}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.7"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":5,"eingang_ms":31,"verarbeitung_ms":36,"gesamt_ms":72,"flaeche_px":327230}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.6"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":5,"eingang_ms":32,"verarbeitung_ms":37,"gesamt_ms":74,"flaeche_px":327230}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.5"}
+TVS:latenz {"ms":49,"stufe":0,"bild_ms":9,"eingang_ms":33,"verarbeitung_ms":40,"gesamt_ms":82,"flaeche_px":709532}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.4"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":7,"eingang_ms":32,"verarbeitung_ms":39,"gesamt_ms":78,"flaeche_px":327230}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.3"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":5,"eingang_ms":33,"verarbeitung_ms":36,"gesamt_ms":74,"flaeche_px":327230}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"stelle":3,"wert":"10.0.2.2"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":5,"eingang_ms":32,"verarbeitung_ms":36,"gesamt_ms":73,"flaeche_px":327230}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:netz_eingabe {"feld":3,"wert":"10.0.2.2"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":8,"eingang_ms":30,"verarbeitung_ms":40,"gesamt_ms":78,"flaeche_px":854468}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":3,"eingang_ms":35,"verarbeitung_ms":45,"gesamt_ms":83,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":3,"eingang_ms":33,"verarbeitung_ms":37,"gesamt_ms":73,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:einstellung {"schluessel":"netz.modus","wert":"statisch","gespeichert":1,"bestaendig":1}
+TVS:netz_auftrag_start {"art":"statisch","gestartet":1}
+TVS:latenz {"ms":140,"stufe":0,"bild_ms":10,"eingang_ms":29,"verarbeitung_ms":130,"gesamt_ms":169,"flaeche_px":643401}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":0,"ipv4":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:netz_auftrag {"art":"statisch","ok":1,"schritte":{"adresse":"ok 10.0.2.50/24","gateway":"ok 10.0.2.2","dns":"ok 10.0.2.3"}}
+TVS:taste {"name":"start","ansicht":"netzwerk"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:latenz {"ms":91,"stufe":0,"bild_ms":35,"eingang_ms":28,"verarbeitung_ms":56,"gesamt_ms":119,"flaeche_px":7457941}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":44,"stufe":0,"bild_ms":3,"eingang_ms":28,"verarbeitung_ms":41,"gesamt_ms":72,"flaeche_px":567536}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Restart"}
+TVS:latenz {"ms":71,"stufe":0,"bild_ms":3,"eingang_ms":1,"verarbeitung_ms":68,"gesamt_ms":72,"flaeche_px":567536}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:latenz {"ms":94,"stufe":0,"bild_ms":34,"eingang_ms":25,"verarbeitung_ms":60,"gesamt_ms":119,"flaeche_px":7140948}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:latenz {"ms":71,"stufe":0,"bild_ms":3,"eingang_ms":2,"verarbeitung_ms":68,"gesamt_ms":73,"flaeche_px":279936}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:herunterfahren {"art":"neustart"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":6,"eingang_ms":25,"verarbeitung_ms":34,"gesamt_ms":65,"flaeche_px":144936}
+TVS:beendet {"uptime_ms":51262}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 207)
+OK
+Stopping network: FAIL
+watchdog: watchdog0: watchdog did not stop!
+Stopping klogd: stopped /sbin/klogd (pid 60)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 56)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"gross","lautstaerke":60,"darstellung":"flach","gemessen":3,"netz":{"modus":"statisch","adresse":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3"}}}
+TVS:netz_konfig {"modus":"statisch","adresse":"10.0.2.50","gestartet":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":0,"name":"flach","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":10744,"rss_kb":4868,"mem_total_kb":497060,"mem_avail_kb":457800,"last1":0.24,"stufe":0,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":11124,"rss_kb":4908,"marke":1}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Network"}
+TVS:latenz {"ms":131,"stufe":0,"bild_ms":7,"eingang_ms":2,"verarbeitung_ms":124,"gesamt_ms":133,"flaeche_px":567536}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:netz_schnittstellen {"anzahl":2,"liste":[{"name":"eth0","art":"ethernet","verbindung":1,"ipv4":"10.0.2.50","mac":"52:54:00:12:34:56"},{"name":"sit0","art":"sonstige","verbindung":0,"ipv4":"","mac":"00:00:00:00"}]}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":0,"ipv4":"10.0.2.50","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:ansicht {"name":"netzwerk","elemente":7,"sprache":"en","schrift":"gross","stufe":0}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2049054772 wd_nsec: 2049056530
+TVS:fokus {"ansicht":"netzwerk","index":0,"text":"Addressing: Static"}
+TVS:latenz {"ms":628,"stufe":0,"bild_ms":66,"eingang_ms":168,"verarbeitung_ms":562,"gesamt_ms":796,"flaeche_px":11140844}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":0,"text":"Addressing: Automatic (DHCP)"}
+TVS:latenz {"ms":58,"stufe":0,"bild_ms":49,"eingang_ms":30,"verarbeitung_ms":9,"gesamt_ms":88,"flaeche_px":862821}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":1,"text":"IPv4 address: 10.0.2.50"}
+TVS:latenz {"ms":89,"stufe":0,"bild_ms":4,"eingang_ms":1,"verarbeitung_ms":85,"gesamt_ms":90,"flaeche_px":445272}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":2,"text":"Prefix: /24"}
+TVS:latenz {"ms":53,"stufe":0,"bild_ms":7,"eingang_ms":32,"verarbeitung_ms":46,"gesamt_ms":85,"flaeche_px":776132}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":3,"text":"Gateway: 10.0.2.2"}
+TVS:latenz {"ms":53,"stufe":0,"bild_ms":4,"eingang_ms":34,"verarbeitung_ms":49,"gesamt_ms":87,"flaeche_px":443276}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":4,"text":"DNS: 10.0.2.3"}
+TVS:latenz {"ms":84,"stufe":0,"bild_ms":6,"eingang_ms":0,"verarbeitung_ms":78,"gesamt_ms":84,"flaeche_px":776132}
+TVS:taste {"name":"runter","ansicht":"netzwerk"}
+TVS:fokus {"ansicht":"netzwerk","index":5,"text":"Apply"}
+TVS:latenz {"ms":74,"stufe":0,"bild_ms":3,"eingang_ms":1,"verarbeitung_ms":71,"gesamt_ms":75,"flaeche_px":443276}
+TVS:taste {"name":"ok","ansicht":"netzwerk"}
+TVS:einstellung {"schluessel":"netz.modus","wert":"dhcp","gespeichert":1,"bestaendig":1}
+TVS:netz_auftrag_start {"art":"dhcp","gestartet":1}
+TVS:latenz {"ms":151,"stufe":0,"bild_ms":2,"eingang_ms":11,"verarbeitung_ms":149,"gesamt_ms":162,"flaeche_px":83214}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":0,"dhcp":0,"ipv4":"","praefix":0,"gateway":"","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:netz_auftrag {"art":"dhcp","ok":1,"schritte":{"dhcp":"ok 10.0.2.15/24"}}

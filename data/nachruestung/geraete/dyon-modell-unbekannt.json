@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "dyon-modell-unbekannt",
+  "rolle": "testgeraet",
+  "bezeichnung": "DYON, Modell unbekannt (ohne Apps)",
+  "stand": "2026-12-02",
+  "entscheidung": {
+    "stand": "weiter_untersuchen",
+    "grund": "Testgerät vorhanden: zuerst Modell und Mainboard vom Typenschild ablesen.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "besitzer": {
+      "art": "eigene-angabe",
+      "fundstelle": "Angabe des Besitzers: DYON-Fernseher ohne Apps, Modellbezeichnung noch nicht abgelesen"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "DYON, Modellbezeichnung fehlt",
+      "erfuellt": null,
+      "beleg": "besitzer"
+    },
+    "mainboard_soc": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "betriebssystem": {
+      "wert": "ohne App-System laut Besitzer (nicht belastbar)",
+      "erfuellt": null,
+      "beleg": "besitzer"
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "usb_update": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Typenschild und Infomenü nur ablesen (Herstelleranfragen entfallen seit 2026-12-03)"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

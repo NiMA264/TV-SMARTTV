@@ -1,0 +1,11 @@
+== Bestand (sha256, Bytes)
+6fd749e53c455aec3418288630544e7552bbffab4442ddc48b20ebef9aee87ff  12230586  arm-trusted-firmware/arm-trusted-firmware-v2.14-git4.tar.gz
+ed4678e1d0708db01a469ae5dd31c10cac73c0fb3f7c2c471b0d3cab0affc7d1  1876964  gstreamer1/gstreamer-1.24.13.tar.xz
+31a4a34e02df0471274fd0e8016495475b670320d20a3349faf0634340166c42  2468556  gst1-plugins-base/gst-plugins-base-1.24.13.tar.xz
+3cbe7d7cec5db958781f7ab66caa5afd67b133c223fde71f0403277731f0cc4d  7095312  gst1-plugins-bad/gst-plugins-bad-1.24.13.tar.xz
+ce85a947bb8b3c0204dbeff79aec39bcb46371c6fafb64ba5b8726c71e038d5f  5695864  libglib2/glib-2.86.5.tar.xz
+8da4319102f24abbf7fff5ce9c416af848df163b29590e666d334cc1927f006f  2188254  eudev/eudev-3.2.14.tar.gz
+61266ab1afc9d73dbc60a8b2af73e99d2fdff47d99544d085760e4fa667b5dd1  30548  libgudev/libgudev-238.tar.xz
+fd87e0aba7e43ae054837afd6cd4db03a3f2693deb3619085e6ed9d8d9604ad8  1831294  gperf/gperf-3.3.tar.gz
+71513a31c01a428bccd5367a32fd95f115d6dac50fb5b60c779d5c7942aec071  669820  libxcrypt/libxcrypt-4.5.2.tar.xz
+kein Arm-Binaerpaket im Downloadordner

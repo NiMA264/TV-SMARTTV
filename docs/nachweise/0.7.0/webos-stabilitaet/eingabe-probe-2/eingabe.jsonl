@@ -1,0 +1,130 @@
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795499991448,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499991449,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499991449,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795499991492,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":37,"ziel":"DIV","wiederholt":false,"t":1795499992194,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499992196,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499992196,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":37,"ziel":"DIV","wiederholt":false,"t":1795499992243,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795499992947,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499992949,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499992949,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795499993005,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":40,"ziel":"DIV","wiederholt":false,"t":1795499993445,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499993446,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499993447,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":40,"ziel":"DIV","wiederholt":false,"t":1795499993493,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":38,"ziel":"DIV","wiederholt":false,"t":1795499994196,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499994197,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499994197,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":38,"ziel":"DIV","wiederholt":false,"t":1795499994243,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":37,"ziel":"DIV","wiederholt":false,"t":1795499994933,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499994934,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499994934,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":37,"ziel":"DIV","wiederholt":false,"t":1795499994978,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795499995417,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499995418,"aktiv":"BODY","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"BODY","wiederholt":false,"t":1795499995463,"aktiv":"BODY","feldlaenge":null}
+{"art":"keydown","code":461,"ziel":"BODY","wiederholt":false,"t":1795499996201,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499996203,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":461,"ziel":"DIV","wiederholt":false,"t":1795499996207,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795499996878,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499996878,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499996879,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795499996925,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795499997364,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499997364,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795499997367,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795499997410,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795499998089,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795499998090,"aktiv":"BODY","feldlaenge":0}
+{"art":"focusin","ziel":"eingabe","t":1795499998096,"aktiv":"eingabe","feldlaenge":0}
+{"art":"ebene","klasse":"offen dialog","t":1795499998096,"aktiv":"eingabe","feldlaenge":0}
+{"art":"tastatur","sichtbar":true,"t":1795499998115,"aktiv":"eingabe","feldlaenge":0}
+{"art":"werkzeug","schritt":"vor insertText 35 Zeichen","t":1795499998780,"aktiv":"eingabe","feldlaenge":0}
+{"art":"input","ziel":"eingabe","typ":"insertText","t":1795499998784,"aktiv":"eingabe","feldlaenge":35}
+{"art":"werkzeug","schritt":"nach insertText","t":1795499998787,"aktiv":"eingabe","feldlaenge":35}
+{"art":"tastatur","sichtbar":false,"t":1795499998892,"aktiv":"eingabe","feldlaenge":35}
+{"art":"focusout","ziel":"eingabe","t":1795499999361,"aktiv":"eingabe","feldlaenge":35}
+{"art":"werkzeug","schritt":"vor OK","t":1795499999520,"aktiv":"eingabe","feldlaenge":35}
+{"art":"keydown","code":13,"ziel":"eingabe","wiederholt":false,"t":1795499999568,"aktiv":"eingabe","feldlaenge":35}
+{"art":"speichern","eintraege":1,"letzter":"http://127.0.0.1:50515/testbild.png","t":1795499999570,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"","t":1795499999571,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795499999613,"aktiv":"DIV","feldlaenge":null}
+{"art":"werkzeug","schritt":"nach OK","t":1795499999992,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":37,"ziel":"DIV","wiederholt":false,"t":1795500000307,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":37,"ziel":"DIV","wiederholt":false,"t":1795500000354,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":37,"ziel":"DIV","wiederholt":false,"t":1795500000778,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":37,"ziel":"DIV","wiederholt":false,"t":1795500000824,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795500001262,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"offen spieler","t":1795500001263,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795500001310,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":461,"ziel":"DIV","wiederholt":false,"t":1795500003603,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"","t":1795500003605,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":461,"ziel":"DIV","wiederholt":false,"t":1795500003605,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795500004280,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795500004328,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795500004757,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"offen dialog","t":1795500004758,"aktiv":"eingabe","feldlaenge":0}
+{"art":"keyup","code":13,"ziel":"eingabe","wiederholt":false,"t":1795500004803,"aktiv":"eingabe","feldlaenge":0}
+{"art":"werkzeug","schritt":"vor insertText 34 Zeichen","t":1795500005432,"aktiv":"eingabe","feldlaenge":0}
+{"art":"focusin","ziel":"eingabe","t":1795500005433,"aktiv":"eingabe","feldlaenge":0}
+{"art":"input","ziel":"eingabe","typ":"insertText","t":1795500005434,"aktiv":"eingabe","feldlaenge":34}
+{"art":"tastatur","sichtbar":true,"t":1795500005438,"aktiv":"eingabe","feldlaenge":34}
+{"art":"werkzeug","schritt":"nach insertText","t":1795500005439,"aktiv":"eingabe","feldlaenge":34}
+{"art":"tastatur","sichtbar":false,"t":1795500005543,"aktiv":"eingabe","feldlaenge":34}
+{"art":"werkzeug","schritt":"vor OK","t":1795500006171,"aktiv":"eingabe","feldlaenge":34}
+{"art":"keydown","code":13,"ziel":"eingabe","wiederholt":false,"t":1795500006218,"aktiv":"eingabe","feldlaenge":34}
+{"art":"focusout","ziel":"eingabe","t":1795500006219,"aktiv":"BODY","feldlaenge":34}
+{"art":"focusin","ziel":"DIV","t":1795500006220,"aktiv":"DIV","feldlaenge":null}
+{"art":"speichern","eintraege":2,"letzter":"http://127.0.0.1:50515/testton.wav","t":1795500006220,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"","t":1795500006220,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795500006266,"aktiv":"DIV","feldlaenge":null}
+{"art":"werkzeug","schritt":"nach OK","t":1795500006644,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":37,"ziel":"DIV","wiederholt":false,"t":1795500006961,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795500006961,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795500006961,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":37,"ziel":"DIV","wiederholt":false,"t":1795500007009,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":37,"ziel":"DIV","wiederholt":false,"t":1795500007438,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":37,"ziel":"DIV","wiederholt":false,"t":1795500007485,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795500007924,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795500007924,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795500007924,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795500007970,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795500008397,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"offen spieler","t":1795500008399,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795500008441,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795500009173,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795500009222,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":461,"ziel":"DIV","wiederholt":false,"t":1795500010106,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"","t":1795500010107,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":461,"ziel":"DIV","wiederholt":false,"t":1795500010108,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795500010798,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795500010799,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795500010799,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795500010843,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795500011270,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795500011271,"aktiv":"BODY","feldlaenge":0}
+{"art":"focusin","ziel":"eingabe","t":1795500011271,"aktiv":"eingabe","feldlaenge":0}
+{"art":"ebene","klasse":"offen dialog","t":1795500011271,"aktiv":"eingabe","feldlaenge":0}
+{"art":"tastatur","sichtbar":true,"t":1795500011277,"aktiv":"eingabe","feldlaenge":0}
+{"art":"werkzeug","schritt":"vor insertText 36 Zeichen","t":1795500011945,"aktiv":"eingabe","feldlaenge":0}
+{"art":"input","ziel":"eingabe","typ":"insertText","t":1795500011947,"aktiv":"eingabe","feldlaenge":36}
+{"art":"werkzeug","schritt":"nach insertText","t":1795500011949,"aktiv":"eingabe","feldlaenge":36}
+{"art":"tastatur","sichtbar":false,"t":1795500012060,"aktiv":"eingabe","feldlaenge":36}
+{"art":"werkzeug","schritt":"vor OK","t":1795500012703,"aktiv":"eingabe","feldlaenge":36}
+{"art":"keydown","code":13,"ziel":"eingabe","wiederholt":false,"t":1795500012751,"aktiv":"eingabe","feldlaenge":36}
+{"art":"focusout","ziel":"eingabe","t":1795500012752,"aktiv":"BODY","feldlaenge":36}
+{"art":"focusin","ziel":"DIV","t":1795500012753,"aktiv":"DIV","feldlaenge":null}
+{"art":"speichern","eintraege":3,"letzter":"http://127.0.0.1:50515/testvideo.mp4","t":1795500012753,"aktiv":"DIV","feldlaenge":null}
+{"art":"ebene","klasse":"","t":1795500012753,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795500012797,"aktiv":"DIV","feldlaenge":null}
+{"art":"werkzeug","schritt":"nach OK","t":1795500013174,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":39,"ziel":"DIV","wiederholt":false,"t":1795500088302,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795500088303,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795500088303,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":39,"ziel":"DIV","wiederholt":false,"t":1795500088347,"aktiv":"DIV","feldlaenge":null}
+{"art":"keydown","code":13,"ziel":"DIV","wiederholt":false,"t":1795500088783,"aktiv":"DIV","feldlaenge":null}
+{"art":"focusout","ziel":"DIV","t":1795500088786,"aktiv":"BODY","feldlaenge":null}
+{"art":"focusin","ziel":"DIV","t":1795500088788,"aktiv":"DIV","feldlaenge":null}
+{"art":"keyup","code":13,"ziel":"DIV","wiederholt":false,"t":1795500088831,"aktiv":"DIV","feldlaenge":null}

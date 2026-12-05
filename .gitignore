@@ -1,0 +1,17 @@
+node_modules/
+.claude/
+auftraege/
+dist/
+.toolchain/
+.schluessel/
+sicherung/
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pass
+
+# Tonaufnahmen des Langzeitteils (je ~62 MB, nicht ausgewertet); bleiben auf der Platte, nicht in Git
+docs/nachweise/0.8.0/os/*/z-dauer-ton.wav
+docs/nachweise/0.9.0-beta.1/*/z-dauer-ton.wav
+docs/nachweise/0.10.0/os/*/z-dauer-ton.wav

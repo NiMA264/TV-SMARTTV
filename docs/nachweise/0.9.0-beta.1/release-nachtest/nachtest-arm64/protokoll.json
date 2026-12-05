@@ -1,0 +1,452 @@
+{
+  "lauf": "nachtest-arm64",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "grund",
+    "startkette",
+    "installation"
+  ],
+  "hinweis": "QEMU virt aarch64 per TCG auf x86-Wirt, Firmware U-Boot 2026.01. Kein Nachweis für Fernsehgeräte oder TV-SoCs.",
+  "ram_mb": 512,
+  "dauer_s": 561,
+  "bestanden": 49,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "A ARM64 Kaltstart über U-Boot: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 8602 ms seit Kernelstart, 15441 ms seit QEMU-Start"
+    },
+    {
+      "name": "A Profil qemu-aarch64, alle neun Schnittstellen bereit",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"uboot-fit\",\"update\":\"ab-uboot\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A Bootlader U-Boot mit FIT-Signatur, Aktualisierung A/B aktiv",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A U-Boot startet System A ohne Probestart, Bootsteuerung aus der Hauptkopie",
+      "ergebnis": "PASS",
+      "detail": "[{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"steuer\":\"haupt\",\"folge\":\"800\",\"min\":\"799\"}]"
+    },
+    {
+      "name": "A Signatur des Kernels (RSA-3072, Schlüssel tvs-start) von U-Boot geprüft",
+      "ergebnis": "PASS",
+      "detail": "Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK\r"
+    },
+    {
+      "name": "A Firmware U-Boot 2026.01 in qemu-system-aarch64, keine Panik",
+      "ergebnis": "PASS",
+      "detail": "QEMU-PID 255"
+    },
+    {
+      "name": "A Datenpartition (Partition 5) eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Wurzeldateisystem über dm-verity (\"system\", nur lesbar), Root-Hash aus dem signierten FIT",
+      "ergebnis": "PASS",
+      "detail": "{\"geraet\":\"253:0\",\"dm\":\"system\",\"modus\":\"ro\",\"verity_wurzel\":\"339253894e21c606e86b862b1aa7e5b0b390750018c8fc416325f3aeb0e95d21\",\"folge\":\"800\"}"
+    },
+    {
+      "name": "A Anti-Rollback: Mindestzähler beim ersten bestätigten Start auf 799 angehoben (Folge 800, N-1)",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT zaehler alt=0 neu=799\r; Startzeile folge=800 min=799"
+    },
+    {
+      "name": "A Watchdog aktiv (i6300esb am PCI-Bus)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "A grafische Oberfläche sichtbar, 1280x720 (virtio-gpu)",
+      "ergebnis": "PASS",
+      "detail": "99.9 % Inhalt"
+    },
+    {
+      "name": "B Pfeiltasten bewegen den Fokus (Rundgang zurück auf Kachel 0)",
+      "ergebnis": "PASS",
+      "detail": "{\"ansicht\":\"start\",\"index\":0,\"text\":\"Medien\"}"
+    },
+    {
+      "name": "B OK öffnet, Zurück kehrt um",
+      "ergebnis": "PASS",
+      "detail": "Taste bis Bild p95 111 ms (Eingang 143 ms, Bildaufbau 62 ms), Wechsel 176/141 ms"
+    },
+    {
+      "name": "C Sprache umgestellt und beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "{\"schluessel\":\"sprache\",\"wert\":\"en\",\"gespeichert\":1,\"bestaendig\":1}"
+    },
+    {
+      "name": "C nach Neustart (wieder über U-Boot) aus der Datei geladen",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "D Netzwerk aus dem Kernel: eth0 per DHCP",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":1,\"ipv4\":\"10.0.2.15\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "E Film auf ARM64 dekodiert: Bild und Ton",
+      "ergebnis": "PASS",
+      "detail": "112 Bilder, 10 verworfen, CPU 55 %, RSS 17488 kB"
+    },
+    {
+      "name": "E FLAC gestartet",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"musik-flac.flac\",\"video\":\"\",\"ton\":\"flac\",\"breite\":0,\"hoehe\":0,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":10000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 5.5 s, 660 Hz 3 s"
+    },
+    {
+      "name": "V1 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 8867 ms seit Kernelstart, 15000 ms seit QEMU-Start"
+    },
+    {
+      "name": "V1 Paket selbst gültig signiert: wird geschrieben (Prüfung des Kernels erst durch U-Boot)",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fertig\",\"fortschritt\":100,\"grund\":\"\",\"aktiv\":\"A\",\"medium\":\"0.9.0-kernel-fremd\"}"
+    },
+    {
+      "name": "V1 U-Boot verweigert den fremd signierten Kernel auf B, Probestart abgebrochen, A läuft weiter",
+      "ergebnis": "PASS",
+      "detail": "U-Boot: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"0.9.0-kernel-fremd\"}"
+    },
+    {
+      "name": "V2 kernel-manipuliert auf B (probe=B): U-Boot startet ihn nicht, startet das gültige A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A; U-Boot: Bad hash value for 'hash-1' hash node in 'kernel'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "V2: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "V3 kernel-unsigniert auf B (probe=B): U-Boot startet ihn nicht, startet das gültige A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A; U-Boot: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"probestart\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "V3: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "V4 kernel-fremd auf B (aktiv=B): U-Boot startet ihn nicht, startet das gültige A",
+      "ergebnis": "PASS",
+      "detail": "Startzeilen A; U-Boot: Failed to verify required signature 'key-tvs-start'; {\"ereignis\":\"rueckfall\",\"art\":\"fehlstarts\",\"slot\":\"A\",\"gescheitert\":\"\"}"
+    },
+    {
+      "name": "V4: B gilt danach nicht mehr als gut",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "WH Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6717 ms seit Kernelstart, 13326 ms seit QEMU-Start"
+    },
+    {
+      "name": "WH1 A und B nicht startfähig: U-Boot startet die signierte Wiederherstellung von Partition 6 (quelle=intern)",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT wiederherstellung quelle=intern folge=800 min=0\r"
+    },
+    {
+      "name": "WH1 Wiederherstellung meldet den Zustand (Medium erkannt, Tabelle wie Vorlage, A nicht mehr gut)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"zustand\",\"quelle\":\"intern\",\"medium\":1,\"tabelle\":\"gleich\",\"gut_A\":\"\",\"gut_B\":\"\",\"minfolge\":799,\"version\":\"0.9.0\",\"daten_sha\":\"c4eeefdedefb34f10d1b83d29df536787a8436c06f77204d25bc5db72846faa7\"}"
+    },
+    {
+      "name": "F1 Werkseinstellungen abgelehnt (Vorgabe \"nein\"): Datenpartition unverändert",
+      "ergebnis": "PASS",
+      "detail": "vorher c4eeefdedefb, nachher c4eeefdedefb"
+    },
+    {
+      "name": "F2 Werkseinstellungen bestätigt: Datenpartition wieder im Zustand ab Werk",
+      "ergebnis": "PASS",
+      "detail": "ab Werk 50796c01242f, jetzt 50796c01242f"
+    },
+    {
+      "name": "WH2 Installieren bestätigt: A neu geschrieben und gegen die Signatur kontrolliert, Datenpartition dabei unverändert",
+      "ergebnis": "PASS",
+      "detail": "{\"aktion\":\"installieren\",\"ergebnis\":\"fertig\",\"grund\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"daten_sha\":\"50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b\"}"
+    },
+    {
+      "name": "WH2 danach startet U-Boot A normal, System bereit; Einstellungen auf Vorgabe (nach F2)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}; Einstellungen {\"quelle\":\"vorgabe\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":-1,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "WH3 Byte im Dateisystem der Wiederherstellung verändert: dm-verity erkennt es, Halt ohne Neustart-Schleife",
+      "ergebnis": "PASS",
+      "detail": "device-mapper: verity: 254:6: data block 0 is corrupted; U-Boot-Zeilen 2/2"
+    },
+    {
+      "name": "WH4 unsignierte Wiederherstellung ohne Medium: U-Boot verweigert sie, kein_system, kein Linux",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT kernel_fehlt ziel=A\r | TVS-UBOOT wh_fehlt quelle=intern\r | TVS-UBOOT wh_fehlt quelle=medium\r | TVS-UBOOT kein_system\r"
+    },
+    {
+      "name": "I1 leerer Datenträger: U-Boot startet die Wiederherstellung vom Medium (quelle=medium)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"zustand\",\"quelle\":\"medium\",\"medium\":1,\"tabelle\":\"keine\",\"gut_A\":\"\",\"gut_B\":\"\",\"minfolge\":0,\"version\":\"0.9.0\",\"daten_sha\":\"\"}"
+    },
+    {
+      "name": "I1 nach Bestätigung eingerichtet (Tabelle, Steuerung, Wiederherstellung, A, Daten); A startet normal, Daten auf Partition 5",
+      "ergebnis": "PASS",
+      "detail": "{\"aktion\":\"erstinstallation\",\"ergebnis\":\"fertig\",\"grund\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"daten_sha\":\"50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b\"}; {\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "I1 installierte Wiederherstellung (Partition 6) startet ohne Medium",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"zustand\",\"quelle\":\"intern\",\"medium\":0,\"tabelle\":\"vorhanden\",\"gut_A\":\"\",\"gut_B\":\"\",\"minfolge\":799,\"version\":\"0.9.0\",\"daten_sha\":\"cfa75d1d74a138a9f8c7ac482513b261105129c2d0285d76fee5ba62e841b0ca\"}"
+    },
+    {
+      "name": "I2 unsigniertes Wiederherstellungs-FIT auf dem Medium: U-Boot startet nichts (kein_system)",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "I3 Systempaket nach dem Signieren verändert: abgewiesen (update_pruefsumme)",
+      "ergebnis": "PASS",
+      "detail": "{\"aktion\":\"erstinstallation\",\"ergebnis\":\"abgewiesen\",\"grund\":\"update_pruefsumme\"}"
+    },
+    {
+      "name": "I3: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    },
+    {
+      "name": "I3b Systempaket mit fremdem Schlüssel signiert: abgewiesen (update_schluessel)",
+      "ergebnis": "PASS",
+      "detail": "{\"aktion\":\"erstinstallation\",\"ergebnis\":\"abgewiesen\",\"grund\":\"update_schluessel\"}"
+    },
+    {
+      "name": "I3b: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    },
+    {
+      "name": "I4 Tabellenvorlage nach dem Signieren verändert: abgewiesen (update_pruefsumme)",
+      "ergebnis": "PASS",
+      "detail": "{\"aktion\":\"erstinstallation\",\"ergebnis\":\"abgewiesen\",\"grund\":\"update_pruefsumme\"}"
+    },
+    {
+      "name": "I4: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    },
+    {
+      "name": "I5 Systempaket mit Folge 700 unter dem Mindestzähler 799: abgewiesen (update_rueckschritt)",
+      "ergebnis": "PASS",
+      "detail": "{\"aktion\":\"erstinstallation\",\"ergebnis\":\"abgewiesen\",\"grund\":\"update_rueckschritt\",\"folge\":700,\"minfolge\":799}"
+    },
+    {
+      "name": "I5: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-arm64: QEMU-PID in WSL 255",
+      "A Darstellung: raum (messung), höchste mögliche 3; bereit nach 8602 ms Gastzeit",
+      "a-arm64: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/nachtest-arm64/medium-kernel-fremd.img art=kernel-fremd version=0.9.0-kernel-fremd folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=f2aecca677ebda4959f17125c5834469ad22e0d6e9cb6dc6c3743fb8c67c1b06",
+      "medium /opt/tvsmart/laeufe/nachtest-arm64/medium-kernel-manipuliert.img art=kernel-manipuliert version=0.9.0-kernel-manipuliert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=012eb0f8673c888a3c0ed64432a67bdedbae987f18815a24d5e1ab67a2ecf020",
+      "medium /opt/tvsmart/laeufe/nachtest-arm64/medium-kernel-unsigniert.img art=kernel-unsigniert version=0.9.0-kernel-unsigniert folge=801 geraet=tvsmart-qemu-aarch64 bytes=100663296 sha256=1af4a38534649b1954373cb980d3c923e83e3cada5359b7e6f17b0e22f82a0c2",
+      "v1-kernel-fremd-update: QEMU-PID in WSL 567",
+      "v1-kernel-fremd-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "v2-kernel-manipuliert-direkt: QEMU-PID in WSL 652",
+      "v2-kernel-manipuliert-direkt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: probe=B probe_rest=3 rueckfall=0 aktiv=A gut_A=1",
+      "v3-kernel-unsigniert-direkt: QEMU-PID in WSL 737",
+      "v3-kernel-unsigniert-direkt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "eingespielt 100663296 Bytes bei 102760448",
+      "steuerblock beide: aktiv=B gut_A=1 gut_B=1 zaehler=0",
+      "v4-kernel-fremd-direkt: QEMU-PID in WSL 817",
+      "v4-kernel-fremd-direkt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "installation installation-gut.img art=gut version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=f3126d7341600aaa0857f5f27411564180a9430171f5009add3b410c87324a1c",
+      "installation installation-wh-unsigniert.img art=wh-unsigniert version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=507b67273153c04a61503ba6d1f97794d83c03f44b1a6db6ebaa1db421a8baf5",
+      "installation installation-paket-pruefsumme.img art=paket-pruefsumme version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=17e345e5b06e61f6760ce51914f6b594665e10dba7b9039ebf01728f6c21be4e",
+      "installation installation-paket-fremd.img art=paket-fremd version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=cd2ead5f075552d8813e6811c2759a013811729f5febd059603bf4e39c97d7d4",
+      "installation installation-vorlage-manipuliert.img art=vorlage-manipuliert version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=463168073b813cc1c3162a21981a683e2c7d0fa5388550f914c70a58fee80940",
+      "installation installation-rueckschritt.img art=rueckschritt version=0.9.0 folge=800 folge_system=700 geraet=tvsmart-qemu-aarch64 sha256=13cd39b23607b738c368dd8781f7fd9aa20f06e4bcfda09d18f6ab487ba60acd",
+      "wh0-vorbereitung: QEMU-PID in WSL 1287",
+      "wh0-vorbereitung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "wh1-wiederherstellung: QEMU-PID in WSL 1332",
+      "wh1-wiederherstellung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "geschrieben muster 222298112 512",
+      "wh3-manipuliert: QEMU-PID in WSL 1401",
+      "wh3-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "eingespielt 25165824 Bytes bei 222298112",
+      "wh4-unsigniert: QEMU-PID in WSL 1477",
+      "wh4-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/nachtest-arm64/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/nachtest-arm64/i1-leer.qcow2",
+      "i1-erstinstallation: QEMU-PID in WSL 1552",
+      "i1-erstinstallation: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "i1-wiederherstellung-intern: QEMU-PID in WSL 1607",
+      "i1-wiederherstellung-intern: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/nachtest-arm64/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/nachtest-arm64/i2-leer.qcow2",
+      "i2-medium-unsigniert: QEMU-PID in WSL 1664",
+      "i2-medium-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/nachtest-arm64/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/nachtest-arm64/i3-leer.qcow2",
+      "i3-paket-pruefsumme: QEMU-PID in WSL 1738",
+      "i3-paket-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/nachtest-arm64/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/nachtest-arm64/i3b-leer.qcow2",
+      "i3b-paket-fremd: QEMU-PID in WSL 1813",
+      "i3b-paket-fremd: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/nachtest-arm64/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/nachtest-arm64/i4-leer.qcow2",
+      "i4-vorlage-manipuliert: QEMU-PID in WSL 1883",
+      "i4-vorlage-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/nachtest-arm64/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/nachtest-arm64/i5-leer.qcow2",
+      "zaehlerspeicher /opt/tvsmart/laeufe/nachtest-arm64/i5-leer-sicher.qcow2 zaehler 799",
+      "i5-rueckschritt: QEMU-PID in WSL 1987",
+      "i5-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "disk": "9e431afd5aedf5cf77b947989fc80db70c827cf8c98ac29d1b4f6f639b6a29d2",
+      "rootfs": "22adc63418aab228a4fa01013095690ffc09057926260906fdd303e566c733a1",
+      "firmware": "ee60e6b61b99c70272453d54e5f07d310696f70e2e58a7b927e43dadfa2310f2",
+      "schluessel_dtb": "67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586"
+    },
+    "rechnerlast_beginn": {
+      "gesamt_prozent": 26.5,
+      "kerne": 16,
+      "fremd_prozent": 11.2,
+      "wsl_vm_prozent": 0,
+      "nicht_zuordenbar_prozent": 15.3,
+      "groesste": [
+        "chrome:6.2%",
+        "node:4.4%",
+        "chrome:0.6%"
+      ]
+    },
+    "faehigkeit": {
+      "deckkraft": 1,
+      "unschaerfe": 1,
+      "schatten": 1,
+      "transformation": 1,
+      "hoechste": 3,
+      "probe_deckkraft": "fe7f7f/7e0000",
+      "probe_unschaerfe": 37,
+      "probe_scharf": 255
+    },
+    "latenz": {
+      "fokus": [
+        {
+          "ms": 90,
+          "stufe": 3,
+          "bild_ms": 49,
+          "eingang_ms": 143,
+          "verarbeitung_ms": 41,
+          "gesamt_ms": 233,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 94,
+          "stufe": 3,
+          "bild_ms": 50,
+          "eingang_ms": 32,
+          "verarbeitung_ms": 44,
+          "gesamt_ms": 126,
+          "flaeche_px": 1846742
+        },
+        {
+          "ms": 84,
+          "stufe": 3,
+          "bild_ms": 41,
+          "eingang_ms": 35,
+          "verarbeitung_ms": 43,
+          "gesamt_ms": 119,
+          "flaeche_px": 1677922
+        },
+        {
+          "ms": 111,
+          "stufe": 3,
+          "bild_ms": 62,
+          "eingang_ms": 34,
+          "verarbeitung_ms": 49,
+          "gesamt_ms": 145,
+          "flaeche_px": 1932436
+        },
+        {
+          "ms": 81,
+          "stufe": 3,
+          "bild_ms": 46,
+          "eingang_ms": 32,
+          "verarbeitung_ms": 35,
+          "gesamt_ms": 113,
+          "flaeche_px": 1893124
+        },
+        {
+          "ms": 72,
+          "stufe": 3,
+          "bild_ms": 33,
+          "eingang_ms": 30,
+          "verarbeitung_ms": 39,
+          "gesamt_ms": 102,
+          "flaeche_px": 1588032
+        }
+      ],
+      "wechsel": [
+        {
+          "ms": 176,
+          "stufe": 3,
+          "bild_ms": 44,
+          "eingang_ms": 29,
+          "verarbeitung_ms": 132,
+          "gesamt_ms": 205,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 141,
+          "stufe": 3,
+          "bild_ms": 40,
+          "eingang_ms": 33,
+          "verarbeitung_ms": 101,
+          "gesamt_ms": 174,
+          "flaeche_px": 9003483
+        }
+      ]
+    },
+    "film": {
+      "zustand": "laeuft",
+      "position_ms": 4869,
+      "dauer_ms": 20000,
+      "bilder": 112,
+      "verworfen": 10,
+      "ton_rahmen": 245760,
+      "cpu_prozent": 55,
+      "rss_kb": 17488
+    },
+    "medien_ort": "/opt/tvsmart/laeufe",
+    "daten_ab_werk": "50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b"
+  }
+}

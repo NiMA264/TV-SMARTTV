@@ -1,0 +1,22 @@
+TV-SMARTTV 0.6.0 Testprotokoll 22.11.2026 22:46
+Node v24.14.0, Microsoft Windows NT 10.0.19045.0
+npm test: Exit 0
+ℹ tests 288
+ℹ pass 288
+ℹ fail 0
+ℹ skipped 0
+
+Abnahmen (jeweils letzter Lauf, alle Läufe unter docs/nachweise/0.6.0):
+  android-api23: Ergebnis: 115 PASS, 0 FAIL
+  android-api34: Ergebnis: 115 PASS, 0 FAIL
+  webos-6.0: Ergebnis: 78 PASS, 0 FAIL
+  webos-26: Ergebnis: 78 PASS, 0 FAIL
+  pc-messung: 0 FAIL
+Pakete:
+  6ea61385e2d304f23c395a20efe92950fe2fc935f03baf959cdb3b428794909c  androidtv/tv-smarttv-androidtv-0.6.0.apk
+  86c89a2e5ca2cf7b06d52abbf3e5dd2266024a033f16bd57ea9201ba22cc9146  androidtv/tv-smarttv-androidtv-0.6.0.apk.manifest.json
+  70d51078c1ede67e3f0d79ad24450f37271163ac2a3e005a663f16e2ac2f6a8f  androidtv/tv-smarttv-androidtv-0.6.0.apk.manifest.sig
+  6f6d950a0f4fdb6e084d840f395b030632859305a6466a14b1fba0924d4f2130  webos/tvsmarttv.app_0.6.0_all.ipk
+  2cb9ba88a695f899139e01ab057992526fffe9d05905f023e664a5c5edbea508  webos/tvsmarttv.app_0.6.0_all.ipk.manifest.json
+  558fe369ffc844f80d55f12ed937ae717769d09cdbb97323b18b3860c2d5180f  webos/tvsmarttv.app_0.6.0_all.ipk.manifest.sig
+  33ad779e237558a3cf230d1540242b69c8f0afd014cf334f1471761b758115a2  TV-SMARTTV-0.6.0.zip

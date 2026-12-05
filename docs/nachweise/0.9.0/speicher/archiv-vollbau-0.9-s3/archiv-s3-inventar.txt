@@ -1,0 +1,88 @@
+﻿== Ordner unter /opt/tvsmart/vollbau-0.9-s3
+total 32
+drwxr-xr-x  8 root root 4096 Nov 29 10:33 .
+drwxr-xr-x 20 root root 4096 Nov 28 21:35 ..
+drwxr-xr-x  7 root root 4096 Nov 28 22:04 s3-arm-a3
+drwxr-xr-x  7 root root 4096 Nov 28 22:37 s3-arm-b3
+drwxr-xr-x  7 root root 4096 Nov 28 11:20 s3-x86-a
+drwxr-xr-x  7 root root 4096 Nov 29 10:32 s3-x86-a4
+drwxr-xr-x  7 root root 4096 Nov 28 12:10 s3-x86-b
+drwxr-xr-x  7 root root 4096 Nov 29 11:27 s3-x86-b4
+== absolute Pfade
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-b
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3
+/opt/tvsmart/vollbau-0.9-s3/s3-arm-b3
+== Belegung (du -sk, einzeln)
+12416392	/opt/tvsmart/vollbau-0.9-s3/s3-x86-a
+12416324	/opt/tvsmart/vollbau-0.9-s3/s3-x86-b
+6885576	/opt/tvsmart/vollbau-0.9-s3/s3-arm-a3
+6885568	/opt/tvsmart/vollbau-0.9-s3/s3-arm-b3
+== Belegung der vier zusammen (du -skc, Hardlinks einmal)
+37188936	total
+== Dateisystem /opt und F:
+Filesystem      1K-blocks       Used  Available Use% Mounted on
+/dev/sdd       1055762868  113537880  888521516  12% /
+F:\            3907000316 2656933924 1250066392  69% /mnt/f
+== s3-x86-a
+dateien 762953
+ordner 40626
+symlinks 1351
+sonstige 0
+dateien_mit_mehreren_links 336
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+setuid_setgid_sticky 29
+nicht_root 446534
+dateiliste_zeilen 804930
+== s3-x86-b
+dateien 762953
+ordner 40626
+symlinks 1351
+sonstige 0
+dateien_mit_mehreren_links 336
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+setuid_setgid_sticky 29
+nicht_root 446534
+dateiliste_zeilen 804930
+== s3-arm-a3
+dateien 264495
+ordner 20671
+symlinks 918
+sonstige 0
+dateien_mit_mehreren_links 154
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+setuid_setgid_sticky 2
+nicht_root 31959
+dateiliste_zeilen 286084
+== s3-arm-b3
+dateien 264495
+ordner 20671
+symlinks 918
+sonstige 0
+dateien_mit_mehreren_links 154
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+setuid_setgid_sticky 2
+nicht_root 31959
+dateiliste_zeilen 286084
+== Hardlinks
+980
+inoden_mit_links_ausserhalb_der_vier 217
+bytes_mit_links_ausserhalb 701030812
+== Wo liegen die Gegenstuecke (Ordner, Stichprobe 8 Inoden)
+      4 /opt/tvsmart/bau-0.9-aarch64/legal-info
+      4 /opt/tvsmart/bau-aarch64/legal-info
+      9 /opt/tvsmart/bau/legal-info
+      2 /opt/tvsmart/buildroot-2026.02.3/boot
+      2 /opt/tvsmart/buildroot-2026.02.3/package
+      1 /opt/tvsmart/dl/binutils
+      1 /opt/tvsmart/dl/libopenssl
+      1 /opt/tvsmart/dl/python-flit-core
+      1 /opt/tvsmart/dl/python-pyproject-hooks
+      9 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4
+      9 /opt/tvsmart/vollbau-0.9-s3/s3-x86-b4
+== Verweise von aussen auf die vier (Symlinks, Konfiguration)
+== Verweise der verbleibenden Ordner (s3-x86-a4/b4) auf die vier

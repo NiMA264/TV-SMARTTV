@@ -1,0 +1,16 @@
+PASS P1 q35: U-Boot 2026.01 startet als Firmware (pflash)
+PASS P2 Zaehlerspeicher leer erkannt und beschrieben, dann Neustart
+PASS P3 nach Neustart Zaehlerspeicher gelesen (Schreiben erhalten)
+PASS P4 FIT-Signatur der Konfiguration geprueft (sha256,rsa3072:tvs-start)
+PASS P5 signierte Eigenschaft gelesen: rolle=system
+PASS P6 Linux 6.18.7 startet aus dem FIT (setup.bin + Kernel)
+FAIL P7 Wurzeldateisystem eingehaengt, init gestartet
+PASS P8 Watchdog i6300esb unter Linux erkannt
+PASS P9 keine Kernel-Panik
+PASS P10 neuer QEMU-Start, gleicher Speicher: sofort gelesen, nicht neu geschrieben
+FAIL P11 erneut Linux gestartet
+PASS N1 manipuliertes FIT: kein Linux-Start
+PASS N2 manipuliertes FIT: sicherer Halt (kein_start)
+PASS N3 unsigniertes FIT: kein Linux-Start
+PASS N4 unsigniertes FIT: sicherer Halt (kein_start)
+ergebnis PASS=13 FAIL=2

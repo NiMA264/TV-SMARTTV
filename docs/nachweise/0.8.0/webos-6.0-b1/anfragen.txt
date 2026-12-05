@@ -1,0 +1,3 @@
+2026-11-24T22:48:11.038Z /testbild.png - 200
+2026-11-24T22:48:17.724Z /testton.wav bytes=0- 206
+2026-11-24T22:48:22.918Z /testvideo.mp4 bytes=0- 206

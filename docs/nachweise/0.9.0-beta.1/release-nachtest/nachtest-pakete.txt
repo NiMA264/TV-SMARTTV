@@ -1,0 +1,15 @@
+﻿PASS  androidtv: Testkanal gueltig | als Release: Manifest passt nicht: kanal | andere Plattform: Manifest passt nicht: plattform | veraendert: Prüfsumme stimmt nicht
+      Manifest {"schema":1,"art":"app","plattform":"androidtv","app":"tvsmarttv.app","version":900,"versionsname":"0.9.0","min_sdk":21,"ziel_sdk":35,"kanal":"test","sha256":"923bb7c565481e806abaa3ce65a5097cab5e9f6398ff2bdd6db68314c6e60ad2"}
+PASS  androidtv: Paket im Installer bytegleich mit apps/
+PASS  webos: Testkanal gueltig | als Release: Manifest passt nicht: kanal | andere Plattform: Manifest passt nicht: plattform | veraendert: Prüfsumme stimmt nicht
+      Manifest {"schema":1,"art":"app","plattform":"webos","app":"tvsmarttv.app","version":900,"versionsname":"0.9.0","kanal":"test","sha256":"2849838f76fbed4cc88ae4de29cf0f7879e1b96aa32424faa7fb67944ae12134","inhalt_sha256":"f7294f87927ddd1041271d2e389f935fd21f562fe1e96aa1a2795d1cb58ebe09"}
+PASS  webos: Paket im Installer bytegleich mit apps/
+alle Paketpruefungen bestanden
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Signer #1 certificate DN: CN=TV-SMARTTV Test
+Signer #1 certificate SHA-256 digest: b0abc48a97acd517e7e76f15c98ad2f8c1e1a7a37427f5e6cdc88641caf2be96

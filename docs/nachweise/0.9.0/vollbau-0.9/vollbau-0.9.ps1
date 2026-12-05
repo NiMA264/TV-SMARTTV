@@ -1,0 +1,31 @@
+# Reproduzierbarkeitsnachweis R1 fuer 0.9.0: vier saubere Vollbauten aus dem Export von fc7f0fc, dann Vergleiche.
+# Je Architektur zwei Bauten in VERSCHIEDENEN Ordnern (a, b). Jeder Bau mit Speicherwaechter (werkzeuge/bau.mjs);
+# bricht einer ab, folgt kein weiterer. Nichts wird geloescht.
+$ErrorActionPreference = 'Continue'
+Set-Location F:\Projekte\TV-SMARTTV
+$q = '/opt/tvsmart/quelle-0.9.0-fc7f0fc'
+$v = '/opt/tvsmart/vollbau-0.9'
+$log = 'E:\DevTools\tvsmart-arbeit\vollbau-0.9-konsole.txt'
+function Bau($name, $arch, $medien) {
+  $a = @('werkzeuge/bau.mjs', '--name', $name, '--arch', $arch, '--ausgabe', "$v/$name", '--pruefbau', '--quelle', $q, '--version', '0.9.0')
+  if ($medien) { $a += @('--medien', $medien) }
+  "=== Bau $name $(Get-Date -Format s)" | Out-File -Append -Encoding utf8 $log
+  & node @a 2>&1 | Out-File -Append -Encoding utf8 $log
+  $c = $LASTEXITCODE
+  "=== Bau $name Exitcode $c $(Get-Date -Format s)" | Out-File -Append -Encoding utf8 $log
+  return $c
+}
+"=== start $(Get-Date -Format s)" | Out-File -Encoding utf8 $log
+wsl -d TVSMART-Bau -u root -- sh "$q/os/bauhost/versionen.sh" 2>&1 | Out-File -Append -Encoding utf8 $log
+wsl -d TVSMART-Bau -u root -- sh "$q/os/bauhost/quellen-sperre.sh" pruefe 2>&1 | Out-File -Append -Encoding utf8 $log
+wsl -d TVSMART-Bau -u root -- mkdir -p $v
+if ((Bau 'x86-a' 'x86_64' $null) -ne 0) { "=== ende FEHLER" | Out-File -Append -Encoding utf8 $log; exit 1 }
+if ((Bau 'x86-b' 'x86_64' $null) -ne 0) { "=== ende FEHLER" | Out-File -Append -Encoding utf8 $log; exit 1 }
+if ((Bau 'arm-a' 'aarch64' "$v/x86-a/target/usr/share/tvs/medien") -ne 0) { "=== ende FEHLER" | Out-File -Append -Encoding utf8 $log; exit 1 }
+if ((Bau 'arm-b' 'aarch64' "$v/x86-b/target/usr/share/tvs/medien") -ne 0) { "=== ende FEHLER" | Out-File -Append -Encoding utf8 $log; exit 1 }
+foreach ($p in @(@('x86-a', 'x86-b'), @('arm-a', 'arm-b'))) {
+  "=== Vergleich $($p[0]) gegen $($p[1]) $(Get-Date -Format s)" | Out-File -Append -Encoding utf8 $log
+  wsl -d TVSMART-Bau -u root -- sh "$q/os/bauhost/vergleiche.sh" "$v/$($p[0])" "$v/$($p[1])" 2>&1 | Out-File -Encoding utf8 "E:\DevTools\tvsmart-arbeit\vergleich-0.9-$($p[0])-$($p[1]).txt"
+  "=== Vergleich Exitcode $LASTEXITCODE" | Out-File -Append -Encoding utf8 $log
+}
+"=== ende $(Get-Date -Format s)" | Out-File -Append -Encoding utf8 $log

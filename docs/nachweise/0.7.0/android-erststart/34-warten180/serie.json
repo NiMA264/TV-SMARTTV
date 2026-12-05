@@ -1,0 +1,26 @@
+{
+  "api": 34,
+  "warten_s": 180,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-24T05:01:28.270Z",
+      "boot_ms": 40852,
+      "warten_s": 180,
+      "pass": 118,
+      "fail": 0,
+      "erststart": "Fokus nach 5358 ms, Systemlaufzeit 256.85 s, am start: Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] cmp=tvsmarttv.app/.MainActivity } Warning: Activity not starte",
+      "fails": []
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-24T05:14:30.229Z",
+      "boot_ms": 38234,
+      "warten_s": 180,
+      "pass": 118,
+      "fail": 0,
+      "erststart": "Fokus nach 6094 ms, Systemlaufzeit 251.85 s, am start: Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] cmp=tvsmarttv.app/.MainActivity } Warning: Activity not starte",
+      "fails": []
+    }
+  ]
+}

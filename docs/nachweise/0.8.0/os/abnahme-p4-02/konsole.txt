@@ -1,0 +1,44 @@
+﻿Lauf abnahme-p4-02, Abbild 19c15b19e90c6f2e68a3a66497427433f62b84364dd248820106703422202ccb, RAM 512 MB
+
+== Teil wache
+INFO  w-einfrieren: QEMU-PID in WSL 255
+PASS  W1 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 37, 48, 47 s)
+PASS  W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-ui-startet-nicht: QEMU-PID in WSL 307
+PASS  W2 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 81, 91, 93 s)
+PASS  W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-kein-bereit: QEMU-PID in WSL 360
+PASS  W3 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 80, 91, 91 s)
+PASS  W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-system-a-kaputt: QEMU-PID in WSL 438
+PASS  W4 ohne startfähiges System: GRUB meldet kein_system und startet nichts automatisch (keine Endlosschleife)  (1 Startentscheidung(en) in 90 s)
+INFO  w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil haenger
+INFO  h1-oeffnen-synchron: QEMU-PID in WSL 480
+PASS  H1 Kaltstart: Oberfläche bereit  (Gast 6096 ms seit Kernelstart, 13336 ms seit QEMU-Start)
+FAIL  H1 synchrones Öffnen unter Last: Stillstand der Hauptschleife in medien_oeffnen nachgewiesen (Ursache des Hängers)  (Öffnen 337/121/111/92 ms (Probe 146/18/31/33 ms); Stillstände beim Öffnen keine; größter Stillstand 1245 ms)
+INFO  h1-oeffnen-synchron: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h2-oeffnen-faden: QEMU-PID in WSL 527
+PASS  H2 Kaltstart: Oberfläche bereit  (Gast 6602 ms seit Kernelstart, 16232 ms seit QEMU-Start)
+PASS  H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet  (Öffnen 524/445/225/127 ms (Probe 177/44/18/17 ms); Stillstände beim Öffnen keine; größter Stillstand 0 ms)
+INFO  h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h3-io-last: QEMU-PID in WSL 575
+PASS  H3 Kaltstart: Oberfläche bereit  (Gast 5858 ms seit Kernelstart, 13440 ms seit QEMU-Start)
+PASS  H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert  (kein Stillstand ≥ 1 s)
+INFO  h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h4-stufe-im-spieler: QEMU-PID in WSL 624
+PASS  H4 Kaltstart: Oberfläche bereit  (Gast 5828 ms seit Kernelstart, 13128 ms seit QEMU-Start)
+PASS  H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter  (Stufe 2 -> 1 bei 4254 ms, danach 9054 ms; Start/Ende-Ereignisse 1; Positionen 2697,4829,6984,9054)
+INFO  h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner
+
+20 PASS, 1 FAIL, 1287 s. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\os\abnahme-p4-02\protokoll.json

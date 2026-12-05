@@ -1,0 +1,85 @@
+﻿== Pfadmuster der mehrfach verlinkten Dateien (Ebene 2 im Bauordner)
+    176 x86-b/legal-info/host-sources
+    176 x86-a/legal-info/host-sources
+    117 x86-b/legal-info/sources
+    117 x86-a/legal-info/sources
+     76 arm-b/legal-info/host-sources
+     76 arm-a/legal-info/host-sources
+     35 arm-b/legal-info/sources
+     35 arm-a/legal-info/sources
+     26 x86-b/build/host-e2fsprogs-1.47.3
+     26 x86-a/build/host-e2fsprogs-1.47.3
+     26 arm-b/build/host-e2fsprogs-1.47.3
+     26 arm-a/build/host-e2fsprogs-1.47.3
+     11 x86-b/host/bin
+     11 x86-a/host/bin
+      7 arm-b/host/opt
+      7 arm-a/host/opt
+      4 x86-b/build/host-automake-1.16.5
+      4 x86-a/build/host-automake-1.16.5
+      4 arm-b/host/bin
+      4 arm-b/build/host-automake-1.16.5
+== Linkzahlen
+     96 2
+     12 3
+    114 4
+     18 5
+    324 7
+    396 8
+      6 10
+      6 11
+      8 15
+== Gesamtgroesse der Inoden mit Links ausserhalb (einmal gezaehlt)
+701030812 Bytes 217 Inoden
+== Wo liegen die anderen Links? (Inodensuche ausserhalb vollbau, Stichprobe 5)
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/host-sources/grub2-2.12/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/sources/grub2-2.12/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/host-sources/grub2-2.12/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/sources/grub2-2.12/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+/opt/tvsmart/bau/legal-info/host-sources/grub2-2.12/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+/opt/tvsmart/bau/legal-info/sources/grub2-2.12/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+/opt/tvsmart/buildroot-2026.02.3/boot/grub2/0067-loader-i386-linux-Cast-left-shift-to-grub_uint32_t.patch
+--
+/opt/tvsmart/bau-0.9-aarch64/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+/opt/tvsmart/vollbau-0.9/arm-a/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+/opt/tvsmart/vollbau-0.9/arm-b/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+/opt/tvsmart/bau/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+/opt/tvsmart/dl/python-flit-core/flit_core-3.12.0.tar.gz
+/opt/tvsmart/bau-aarch64/legal-info/host-sources/python-flit-core-3.12.0/flit_core-3.12.0.tar.gz
+--
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/sources/musl-1.2.6/0003-fix-pathological-slowness-incorrect-mappings-in-icon.patch
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/sources/musl-1.2.6/0003-fix-pathological-slowness-incorrect-mappings-in-icon.patch
+/opt/tvsmart/bau/legal-info/sources/musl-1.2.6/0003-fix-pathological-slowness-incorrect-mappings-in-icon.patch
+/opt/tvsmart/buildroot-2026.02.3/package/musl/0003-fix-pathological-slowness-incorrect-mappings-in-icon.patch
+--
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/host-sources/grub2-2.12/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/sources/grub2-2.12/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/host-sources/grub2-2.12/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/sources/grub2-2.12/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+/opt/tvsmart/bau/legal-info/host-sources/grub2-2.12/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+/opt/tvsmart/bau/legal-info/sources/grub2-2.12/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+/opt/tvsmart/buildroot-2026.02.3/boot/grub2/0039-commands-test-Stack-overflow-due-to-unlimited-recurs.patch
+--
+/opt/tvsmart/vollbau-0.9/x86-b/legal-info/host-sources/binutils-2.44/binutils-2.44.tar.xz
+/opt/tvsmart/vollbau-0.9/x86-a/legal-info/host-sources/binutils-2.44/binutils-2.44.tar.xz
+/opt/tvsmart/bau/legal-info/host-sources/binutils-2.44/binutils-2.44.tar.xz
+/opt/tvsmart/dl/binutils/binutils-2.44.tar.xz
+--
+== Kandidaten fuer Downloadordner
+/opt/tvsmart/ansicht
+/opt/tvsmart/bau
+/opt/tvsmart/bau-0.9-aarch64
+/opt/tvsmart/bau-aarch64
+/opt/tvsmart/buildroot-2026.02.3
+/opt/tvsmart/dl
+/opt/tvsmart/laeufe
+/opt/tvsmart/quelle-0.8.0-530841e
+/opt/tvsmart/quelle-0.8.0-8f446bd
+/opt/tvsmart/quelle-0.9.0-fc7f0fc
+/opt/tvsmart/quellen
+/opt/tvsmart/schluessel
+/opt/tvsmart/vollbau-0.8
+/opt/tvsmart/vollbau-0.9
+      4 BR2_DL_DIR="/opt/tvsmart/dl"

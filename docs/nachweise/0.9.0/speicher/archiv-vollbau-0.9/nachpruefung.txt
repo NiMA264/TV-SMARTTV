@@ -1,0 +1,49 @@
+﻿geraet /dev/sdd
+df: 1081101176832 53160292352 972948529152
+--- tune2fs
+Filesystem state:         clean
+Block count:              268435456
+Free blocks:              250962133
+Mount count:              172
+Last checked:             Mon Nov 23 05:53:40 2026
+--- dmesg ext4/EXT4/I/O-Fehler
+anzahl 0
+--- e2fsck -fn (nur lesend; am eingehaengten System sind Abweichungen bei offenen Inoden moeglich)
+e2fsck Exit 0
+
+Free inodes count wrong (65580524, counted=65580522).
+Fix? no
+
+Feature orphan_present is set but orphan file is clean.
+Clear? no
+
+/dev/sdd: 1528340/67108864 files (0.1% non-contiguous), 17473323/268435456 blocks
+--- Inhalt /opt/tvsmart
+ansicht
+bau
+bau-0.9-aarch64
+bau-aarch64
+buildroot-2026.02.3
+dl
+laeufe
+quelle-0.8.0-530841e
+quelle-0.8.0-8f446bd
+quelle-0.9.0-fc7f0fc
+quellen
+s4-proto
+schluessel
+vollbau-0.8
+--- Lesetest aktiver Baeume
+bau dateien=763500 gelesen=11026332682
+bau-aarch64 dateien=264451 gelesen=6159281087
+bau-0.9-aarch64 dateien=264500 gelesen=6501175342
+dl dateien=129 gelesen=726687830
+buildroot-2026.02.3 dateien=14911 gelesen=23453089
+--- Fingerabdruck
+babf914f2e6a1179c563d678f37a350d5155c5e93ce1b966614b38dd5a72e5b5
+--- Toolchains
+x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+/tmp/t-x86: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-musl-x86_64.so.1, with debug_info, not stripped
+/tmp/t-arm: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-musl-aarch64.so.1, not stripped

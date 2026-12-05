@@ -1,0 +1,257 @@
+{
+  "lauf": "haenger-p4-02",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "haenger"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 201,
+  "bestanden": 7,
+  "gescheitert": 1,
+  "pruefungen": [
+    {
+      "name": "H1 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6181 ms seit Kernelstart, 13681 ms seit QEMU-Start"
+    },
+    {
+      "name": "H1 synchrones Öffnen unter Last: Stillstand der Hauptschleife in medien_oeffnen nachgewiesen (Ursache des Hängers)",
+      "ergebnis": "FAIL",
+      "detail": "Öffnen 398/134/113/91 ms (Probe 208/43/40/17 ms); Stillstände beim Öffnen keine; größter Stillstand 1332 ms"
+    },
+    {
+      "name": "H2 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7503 ms seit Kernelstart, 17540 ms seit QEMU-Start"
+    },
+    {
+      "name": "H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet",
+      "ergebnis": "PASS",
+      "detail": "Öffnen 646/121/222/359 ms (Probe 128/17/29/139 ms); Stillstände beim Öffnen keine; größter Stillstand 0 ms"
+    },
+    {
+      "name": "H3 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6408 ms seit Kernelstart, 15834 ms seit QEMU-Start"
+    },
+    {
+      "name": "H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert",
+      "ergebnis": "PASS",
+      "detail": "kein Stillstand ≥ 1 s"
+    },
+    {
+      "name": "H4 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6021 ms seit Kernelstart, 13946 ms seit QEMU-Start"
+    },
+    {
+      "name": "H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter",
+      "ergebnis": "PASS",
+      "detail": "Stufe 3 -> 2 bei 4450 ms, danach 8737 ms; Start/Ende-Ereignisse 1; Positionen 2381,4450,6658,8737"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "h1-oeffnen-synchron: QEMU-PID in WSL 255",
+      "h1-oeffnen-synchron: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h2-oeffnen-faden: QEMU-PID in WSL 292",
+      "h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h3-io-last: QEMU-PID in WSL 340",
+      "h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h4-stufe-im-spieler: QEMU-PID in WSL 392",
+      "h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "f5a1f06d029c6de4d99558bc9fedb2c14acd4d52dc2b8a277ce0cc2d1c45cd51"
+    },
+    "haenger_H1": [
+      {
+        "ms": 398,
+        "cpu_ms": 214,
+        "info_ms": 208,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 134,
+        "cpu_ms": 67,
+        "info_ms": 43,
+        "synchron": 1,
+        "stillstaende": [
+          {
+            "dauer_ms": 1332,
+            "ort": "eingabe",
+            "taetigkeit": "",
+            "luecke": 196,
+            "haupt": {
+              "zustand": "R",
+              "wchan": "0",
+              "syscall": "running"
+            },
+            "io": 0,
+            "leer": 10
+          }
+        ]
+      },
+      {
+        "ms": 113,
+        "cpu_ms": 84,
+        "info_ms": 40,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 91,
+        "cpu_ms": 81,
+        "info_ms": 17,
+        "synchron": 1,
+        "stillstaende": []
+      }
+    ],
+    "haenger_H2": [
+      {
+        "ms": 646,
+        "cpu_ms": 336,
+        "info_ms": 128,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 121,
+        "cpu_ms": 57,
+        "info_ms": 17,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 222,
+        "cpu_ms": 95,
+        "info_ms": 29,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 359,
+        "cpu_ms": 164,
+        "info_ms": 139,
+        "synchron": 0,
+        "stillstaende": []
+      }
+    ],
+    "haenger_H3": {
+      "stillstaende": [],
+      "film": {
+        "zustand": "ende",
+        "position_ms": 20010,
+        "dauer_ms": 20000,
+        "bilder": 217,
+        "verworfen": 31,
+        "ton_rahmen": 515536,
+        "cpu_prozent": 120.2,
+        "rss_kb": 18536
+      }
+    },
+    "haenger_H4": {
+      "wechsel": {
+        "art": "stufe-im-spieler",
+        "position_ms": 4450,
+        "stufe": 3
+      },
+      "darstellung": {
+        "stufe": 2,
+        "name": "milchglas",
+        "quelle": "testeingriff",
+        "p95_ms": 0,
+        "hoechste": 3,
+        "neubau": 0
+      },
+      "positionen": [
+        2381,
+        4450,
+        6658,
+        8737
+      ]
+    },
+    "haenger": {
+      "H1": [
+        {
+          "ms": 398,
+          "cpu_ms": 214,
+          "info_ms": 208,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 134,
+          "cpu_ms": 67,
+          "info_ms": 43,
+          "synchron": 1,
+          "stillstaende": [
+            {
+              "dauer_ms": 1332,
+              "ort": "eingabe",
+              "taetigkeit": "",
+              "luecke": 196,
+              "haupt": {
+                "zustand": "R",
+                "wchan": "0",
+                "syscall": "running"
+              },
+              "io": 0,
+              "leer": 10
+            }
+          ]
+        },
+        {
+          "ms": 113,
+          "cpu_ms": 84,
+          "info_ms": 40,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 91,
+          "cpu_ms": 81,
+          "info_ms": 17,
+          "synchron": 1,
+          "stillstaende": []
+        }
+      ],
+      "H2": [
+        {
+          "ms": 646,
+          "cpu_ms": 336,
+          "info_ms": 128,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 121,
+          "cpu_ms": 57,
+          "info_ms": 17,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 222,
+          "cpu_ms": 95,
+          "info_ms": 29,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 359,
+          "cpu_ms": 164,
+          "info_ms": 139,
+          "synchron": 0,
+          "stillstaende": []
+        }
+      ],
+      "H3": []
+    }
+  }
+}

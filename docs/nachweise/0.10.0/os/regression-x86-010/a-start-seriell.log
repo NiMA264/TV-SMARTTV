@@ -1,0 +1,728 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+tsc: Unable to calibrate against PIT
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.10.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch","empfang":"simuliert"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:senderliste {"ereignis":"geladen","ok":0,"quelle":"keine","sender":0,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:bereit {"uptime_ms":5894,"rss_kb":5052,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":37,"p95_ms":40,"rss_kb":5052,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":40,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:mess {"uptime_ms":6595,"rss_kb":5056,"mem_total_kb":497060,"mem_avail_kb":458148,"last1":0.16,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":105,"bilder":9,"flaeche_kpx":36474,"ansicht":"einrichtung","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"start","ansicht":"einrichtung"}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":267,"stufe":3,"bild_ms":98,"eingang_ms":2,"verarbeitung_ms":169,"gesamt_ms":269,"flaeche_px":9270272}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":84,"stufe":3,"bild_ms":39,"eingang_ms":139,"verarbeitung_ms":45,"gesamt_ms":223,"flaeche_px":1297341}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":85,"stufe":3,"bild_ms":49,"eingang_ms":92,"verarbeitung_ms":36,"gesamt_ms":177,"flaeche_px":1582552}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":119,"stufe":3,"bild_ms":56,"eingang_ms":7,"verarbeitung_ms":63,"gesamt_ms":126,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":113,"stufe":3,"bild_ms":87,"eingang_ms":1,"verarbeitung_ms":26,"gesamt_ms":114,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":154,"stufe":3,"bild_ms":70,"eingang_ms":0,"verarbeitung_ms":84,"gesamt_ms":154,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":162,"stufe":3,"bild_ms":59,"eingang_ms":27,"verarbeitung_ms":103,"gesamt_ms":189,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":99,"stufe":3,"bild_ms":58,"eingang_ms":27,"verarbeitung_ms":41,"gesamt_ms":126,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":92,"stufe":3,"bild_ms":58,"eingang_ms":26,"verarbeitung_ms":34,"gesamt_ms":118,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":128,"stufe":3,"bild_ms":33,"eingang_ms":25,"verarbeitung_ms":95,"gesamt_ms":153,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":170,"stufe":3,"bild_ms":59,"eingang_ms":1,"verarbeitung_ms":111,"gesamt_ms":171,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":124,"stufe":3,"bild_ms":58,"eingang_ms":1,"verarbeitung_ms":66,"gesamt_ms":125,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":102,"stufe":3,"bild_ms":68,"eingang_ms":26,"verarbeitung_ms":34,"gesamt_ms":128,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":112,"stufe":3,"bild_ms":42,"eingang_ms":25,"verarbeitung_ms":70,"gesamt_ms":137,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":151,"stufe":3,"bild_ms":43,"eingang_ms":1,"verarbeitung_ms":108,"gesamt_ms":152,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":118,"stufe":3,"bild_ms":55,"eingang_ms":0,"verarbeitung_ms":63,"gesamt_ms":118,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1013792559 wd_nsec: 1013792960
+TVS:latenz {"ms":173,"stufe":3,"bild_ms":116,"eingang_ms":1,"verarbeitung_ms":57,"gesamt_ms":174,"flaeche_px":1723132}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":137,"stufe":3,"bild_ms":61,"eingang_ms":0,"verarbeitung_ms":76,"gesamt_ms":137,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":151,"stufe":3,"bild_ms":62,"eingang_ms":1,"verarbeitung_ms":89,"gesamt_ms":152,"flaeche_px":9326562}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":113,"stufe":3,"bild_ms":83,"eingang_ms":1,"verarbeitung_ms":30,"gesamt_ms":114,"flaeche_px":1723132}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"rueckfall","p95_ms":173,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":67,"stufe":2,"bild_ms":6,"eingang_ms":92,"verarbeitung_ms":61,"gesamt_ms":159,"flaeche_px":8972963}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":121,"stufe":2,"bild_ms":43,"eingang_ms":0,"verarbeitung_ms":78,"gesamt_ms":121,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":163,"stufe":2,"bild_ms":54,"eingang_ms":29,"verarbeitung_ms":109,"gesamt_ms":192,"flaeche_px":9183943}
+TVS:mess {"uptime_ms":15025,"rss_kb":5104,"mem_total_kb":497060,"mem_avail_kb":458712,"last1":0.15,"stufe":2,"taste_p95_ms":163,"bild_p95_ms":87,"bilder":24,"flaeche_kpx":135059,"ansicht":"start","gast_cpu_prozent":23.3}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":189,"stufe":2,"bild_ms":33,"eingang_ms":0,"verarbeitung_ms":156,"gesamt_ms":189,"flaeche_px":8482243}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":47,"stufe":2,"bild_ms":43,"eingang_ms":35,"verarbeitung_ms":4,"gesamt_ms":82,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":88,"stufe":2,"bild_ms":8,"eingang_ms":0,"verarbeitung_ms":80,"gesamt_ms":88,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Automatisch (Milchglas)"}
+TVS:latenz {"ms":93,"stufe":2,"bild_ms":8,"eingang_ms":0,"verarbeitung_ms":85,"gesamt_ms":93,"flaeche_px":811776}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"flach","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":0,"name":"flach","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Flach"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":113,"stufe":0,"bild_ms":33,"eingang_ms":48,"verarbeitung_ms":80,"gesamt_ms":161,"flaeche_px":14520348}
+TVS:mess {"uptime_ms":25025,"rss_kb":5112,"mem_total_kb":497060,"mem_avail_kb":460568,"last1":0.13,"stufe":0,"taste_p95_ms":113,"bild_p95_ms":83,"bilder":5,"flaeche_kpx":25437,"ansicht":"start","gast_cpu_prozent":2.4}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":73,"stufe":0,"bild_ms":3,"eingang_ms":1,"verarbeitung_ms":70,"gesamt_ms":74,"flaeche_px":371960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":37,"eingang_ms":1,"verarbeitung_ms":28,"gesamt_ms":66,"flaeche_px":401656}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":64,"stufe":0,"bild_ms":2,"eingang_ms":0,"verarbeitung_ms":62,"gesamt_ms":64,"flaeche_px":371960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":61,"stufe":0,"bild_ms":3,"eingang_ms":1,"verarbeitung_ms":58,"gesamt_ms":62,"flaeche_px":342264}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":62,"stufe":0,"bild_ms":3,"eingang_ms":1,"verarbeitung_ms":59,"gesamt_ms":63,"flaeche_px":342264}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":60,"stufe":0,"bild_ms":34,"eingang_ms":0,"verarbeitung_ms":26,"gesamt_ms":60,"flaeche_px":342264}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":67,"stufe":0,"bild_ms":3,"eingang_ms":0,"verarbeitung_ms":64,"gesamt_ms":67,"flaeche_px":371960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":2,"eingang_ms":0,"verarbeitung_ms":63,"gesamt_ms":65,"flaeche_px":401656}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":43,"stufe":0,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":70,"flaeche_px":371960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":39,"stufe":0,"bild_ms":3,"eingang_ms":27,"verarbeitung_ms":36,"gesamt_ms":66,"flaeche_px":342264}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":68,"flaeche_px":342264}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":3,"eingang_ms":26,"verarbeitung_ms":37,"gesamt_ms":66,"flaeche_px":342264}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":73,"flaeche_px":371960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":41,"gesamt_ms":72,"flaeche_px":401656}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":68,"flaeche_px":371960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":38,"stufe":0,"bild_ms":3,"eingang_ms":27,"verarbeitung_ms":35,"gesamt_ms":65,"flaeche_px":342264}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":3,"eingang_ms":26,"verarbeitung_ms":37,"gesamt_ms":66,"flaeche_px":342264}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":41,"stufe":0,"bild_ms":3,"eingang_ms":26,"verarbeitung_ms":38,"gesamt_ms":67,"flaeche_px":342264}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":73,"flaeche_px":371960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":41,"gesamt_ms":72,"flaeche_px":401656}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":69,"flaeche_px":371960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":6,"eingang_ms":26,"verarbeitung_ms":34,"gesamt_ms":66,"flaeche_px":342264}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":39,"stufe":0,"bild_ms":3,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":65,"flaeche_px":342264}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":38,"stufe":0,"bild_ms":3,"eingang_ms":26,"verarbeitung_ms":35,"gesamt_ms":64,"flaeche_px":342264}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":4,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":73,"flaeche_px":371960}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":37,"stufe":0,"bild_ms":3,"eingang_ms":28,"verarbeitung_ms":34,"gesamt_ms":65,"flaeche_px":371960}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":99,"stufe":0,"bild_ms":5,"eingang_ms":26,"verarbeitung_ms":94,"gesamt_ms":125,"flaeche_px":6710177}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":107,"stufe":0,"bild_ms":11,"eingang_ms":29,"verarbeitung_ms":96,"gesamt_ms":136,"flaeche_px":7526921}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:mess {"uptime_ms":35229,"rss_kb":5112,"mem_total_kb":497060,"mem_avail_kb":462960,"last1":0.11,"stufe":0,"taste_p95_ms":99,"bild_p95_ms":6,"bilder":28,"flaeche_kpx":23670,"ansicht":"medien","gast_cpu_prozent":8.3}
+TVS:latenz {"ms":222,"stufe":0,"bild_ms":6,"eingang_ms":25,"verarbeitung_ms":216,"gesamt_ms":247,"flaeche_px":6710177}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":108,"stufe":0,"bild_ms":12,"eingang_ms":27,"verarbeitung_ms":96,"gesamt_ms":135,"flaeche_px":7526921}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":98,"stufe":0,"bild_ms":6,"eingang_ms":25,"verarbeitung_ms":92,"gesamt_ms":123,"flaeche_px":6710177}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":109,"stufe":0,"bild_ms":12,"eingang_ms":28,"verarbeitung_ms":97,"gesamt_ms":137,"flaeche_px":7526921}
+TVS:update {"ereignis":"gesund","art":"kurz","slot":"A"}
+TVS:wache {"ereignis":"gesund","art":"kurz","ergebnis":0}
+TVS:mess {"uptime_ms":45240,"rss_kb":5112,"mem_total_kb":497060,"mem_avail_kb":463180,"last1":0.10,"stufe":0,"taste_p95_ms":109,"bild_p95_ms":12,"bilder":4,"flaeche_kpx":28474,"ansicht":"start","gast_cpu_prozent":4.4}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":118,"stufe":0,"bild_ms":9,"eingang_ms":26,"verarbeitung_ms":109,"gesamt_ms":144,"flaeche_px":6993427}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":54,"stufe":0,"bild_ms":4,"eingang_ms":32,"verarbeitung_ms":50,"gesamt_ms":86,"flaeche_px":685632}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":48,"stufe":0,"bild_ms":4,"eingang_ms":35,"verarbeitung_ms":44,"gesamt_ms":83,"flaeche_px":685632}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Flach"}
+TVS:latenz {"ms":49,"stufe":0,"bild_ms":4,"eingang_ms":31,"verarbeitung_ms":45,"gesamt_ms":80,"flaeche_px":685632}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"glas","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Glas"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":127,"stufe":1,"bild_ms":28,"eingang_ms":84,"verarbeitung_ms":99,"gesamt_ms":211,"flaeche_px":16892430}
+TVS:mess {"uptime_ms":55247,"rss_kb":5112,"mem_total_kb":497060,"mem_avail_kb":463344,"last1":0.08,"stufe":1,"taste_p95_ms":127,"bild_p95_ms":12,"bilder":5,"flaeche_kpx":25942,"ansicht":"start","gast_cpu_prozent":2.0}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":49,"stufe":1,"bild_ms":6,"eingang_ms":28,"verarbeitung_ms":43,"gesamt_ms":77,"flaeche_px":375032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":46,"stufe":1,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":41,"gesamt_ms":73,"flaeche_px":405496}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":43,"stufe":1,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":70,"flaeche_px":375032}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":38,"stufe":1,"bild_ms":5,"eingang_ms":28,"verarbeitung_ms":33,"gesamt_ms":66,"flaeche_px":344568}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":40,"stufe":1,"bild_ms":5,"eingang_ms":26,"verarbeitung_ms":35,"gesamt_ms":66,"flaeche_px":344568}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":41,"stufe":1,"bild_ms":6,"eingang_ms":26,"verarbeitung_ms":35,"gesamt_ms":67,"flaeche_px":344568}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":47,"stufe":1,"bild_ms":5,"eingang_ms":26,"verarbeitung_ms":42,"gesamt_ms":73,"flaeche_px":375032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":45,"stufe":1,"bild_ms":4,"eingang_ms":28,"verarbeitung_ms":41,"gesamt_ms":73,"flaeche_px":405496}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":42,"stufe":1,"bild_ms":5,"eingang_ms":28,"verarbeitung_ms":37,"gesamt_ms":70,"flaeche_px":375032}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":39,"stufe":1,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":34,"gesamt_ms":66,"flaeche_px":344568}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":41,"stufe":1,"bild_ms":5,"eingang_ms":25,"verarbeitung_ms":36,"gesamt_ms":66,"flaeche_px":344568}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":42,"stufe":1,"bild_ms":6,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":68,"flaeche_px":344568}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":47,"stufe":1,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":74,"flaeche_px":375032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":48,"stufe":1,"bild_ms":6,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":75,"flaeche_px":405496}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":68,"stufe":1,"bild_ms":7,"eingang_ms":1,"verarbeitung_ms":61,"gesamt_ms":69,"flaeche_px":375032}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":66,"stufe":1,"bild_ms":6,"eingang_ms":0,"verarbeitung_ms":60,"gesamt_ms":66,"flaeche_px":344568}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":41,"stufe":1,"bild_ms":39,"eingang_ms":27,"verarbeitung_ms":2,"gesamt_ms":68,"flaeche_px":344568}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":7,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":71,"flaeche_px":344568}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":49,"stufe":1,"bild_ms":7,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":76,"flaeche_px":375032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":45,"stufe":1,"bild_ms":5,"eingang_ms":29,"verarbeitung_ms":40,"gesamt_ms":74,"flaeche_px":405496}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":39,"gesamt_ms":71,"flaeche_px":375032}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":38,"stufe":1,"bild_ms":5,"eingang_ms":30,"verarbeitung_ms":33,"gesamt_ms":68,"flaeche_px":344568}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":42,"stufe":1,"bild_ms":5,"eingang_ms":26,"verarbeitung_ms":37,"gesamt_ms":68,"flaeche_px":344568}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":42,"stufe":1,"bild_ms":6,"eingang_ms":25,"verarbeitung_ms":36,"gesamt_ms":67,"flaeche_px":344568}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":47,"stufe":1,"bild_ms":6,"eingang_ms":27,"verarbeitung_ms":41,"gesamt_ms":74,"flaeche_px":375032}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":64,"stufe":1,"bild_ms":37,"eingang_ms":3,"verarbeitung_ms":27,"gesamt_ms":67,"flaeche_px":375032}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":126,"stufe":1,"bild_ms":50,"eingang_ms":0,"verarbeitung_ms":76,"gesamt_ms":126,"flaeche_px":7889141}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":138,"stufe":1,"bild_ms":54,"eingang_ms":1,"verarbeitung_ms":84,"gesamt_ms":139,"flaeche_px":8719787}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":117,"stufe":1,"bild_ms":40,"eingang_ms":1,"verarbeitung_ms":77,"gesamt_ms":118,"flaeche_px":7889141}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":133,"stufe":1,"bild_ms":51,"eingang_ms":1,"verarbeitung_ms":82,"gesamt_ms":134,"flaeche_px":8719787}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:mess {"uptime_ms":65262,"rss_kb":5112,"mem_total_kb":497060,"mem_avail_kb":463364,"last1":0.23,"stufe":1,"taste_p95_ms":133,"bild_p95_ms":51,"bilder":30,"flaeche_kpx":42724,"ansicht":"medien","gast_cpu_prozent":10.8}
+TVS:latenz {"ms":231,"stufe":1,"bild_ms":122,"eingang_ms":1,"verarbeitung_ms":109,"gesamt_ms":232,"flaeche_px":7889141}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":136,"stufe":1,"bild_ms":51,"eingang_ms":0,"verarbeitung_ms":85,"gesamt_ms":136,"flaeche_px":8719787}
+TVS:mess {"uptime_ms":75266,"rss_kb":5112,"mem_total_kb":497060,"mem_avail_kb":463368,"last1":0.35,"stufe":1,"taste_p95_ms":138,"bild_p95_ms":54,"bilder":2,"flaeche_kpx":16608,"ansicht":"start","gast_cpu_prozent":0.6}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":128,"stufe":1,"bild_ms":22,"eingang_ms":26,"verarbeitung_ms":106,"gesamt_ms":154,"flaeche_px":8172643}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":56,"stufe":1,"bild_ms":7,"eingang_ms":31,"verarbeitung_ms":49,"gesamt_ms":87,"flaeche_px":687936}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":52,"stufe":1,"bild_ms":8,"eingang_ms":33,"verarbeitung_ms":44,"gesamt_ms":85,"flaeche_px":687936}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Glas"}
+TVS:latenz {"ms":50,"stufe":1,"bild_ms":7,"eingang_ms":31,"verarbeitung_ms":43,"gesamt_ms":81,"flaeche_px":687936}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"milchglas","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Milchglas"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":140,"stufe":2,"bild_ms":78,"eingang_ms":88,"verarbeitung_ms":62,"gesamt_ms":228,"flaeche_px":17356586}
+TVS:mess {"uptime_ms":85274,"rss_kb":5120,"mem_total_kb":497060,"mem_avail_kb":463400,"last1":0.30,"stufe":2,"taste_p95_ms":140,"bild_p95_ms":78,"bilder":5,"flaeche_kpx":27593,"ansicht":"start","gast_cpu_prozent":2.2}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":79,"stufe":2,"bild_ms":12,"eingang_ms":1,"verarbeitung_ms":67,"gesamt_ms":80,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":73,"stufe":2,"bild_ms":46,"eingang_ms":0,"verarbeitung_ms":27,"gesamt_ms":73,"flaeche_px":489888}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":40,"stufe":2,"bild_ms":35,"eingang_ms":27,"verarbeitung_ms":5,"gesamt_ms":67,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":59,"stufe":2,"bild_ms":31,"eingang_ms":1,"verarbeitung_ms":28,"gesamt_ms":60,"flaeche_px":428960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":9,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":71,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":9,"eingang_ms":25,"verarbeitung_ms":36,"gesamt_ms":70,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":70,"stufe":2,"bild_ms":42,"eingang_ms":0,"verarbeitung_ms":28,"gesamt_ms":70,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":47,"stufe":2,"bild_ms":7,"eingang_ms":27,"verarbeitung_ms":40,"gesamt_ms":74,"flaeche_px":489888}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":43,"stufe":2,"bild_ms":6,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":70,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":40,"stufe":2,"bild_ms":6,"eingang_ms":27,"verarbeitung_ms":34,"gesamt_ms":67,"flaeche_px":428960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":10,"eingang_ms":28,"verarbeitung_ms":35,"gesamt_ms":73,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":69,"stufe":2,"bild_ms":43,"eingang_ms":1,"verarbeitung_ms":26,"gesamt_ms":70,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":76,"stufe":2,"bild_ms":48,"eingang_ms":0,"verarbeitung_ms":28,"gesamt_ms":76,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":72,"stufe":2,"bild_ms":10,"eingang_ms":1,"verarbeitung_ms":62,"gesamt_ms":73,"flaeche_px":489888}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":72,"stufe":2,"bild_ms":8,"eingang_ms":1,"verarbeitung_ms":64,"gesamt_ms":73,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":66,"stufe":2,"bild_ms":8,"eingang_ms":0,"verarbeitung_ms":58,"gesamt_ms":66,"flaeche_px":428960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":47,"stufe":2,"bild_ms":10,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":74,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":46,"stufe":2,"bild_ms":11,"eingang_ms":26,"verarbeitung_ms":35,"gesamt_ms":72,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":56,"stufe":2,"bild_ms":12,"eingang_ms":27,"verarbeitung_ms":44,"gesamt_ms":83,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":73,"stufe":2,"bild_ms":10,"eingang_ms":0,"verarbeitung_ms":63,"gesamt_ms":73,"flaeche_px":489888}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":70,"stufe":2,"bild_ms":10,"eingang_ms":1,"verarbeitung_ms":60,"gesamt_ms":71,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":68,"stufe":2,"bild_ms":11,"eingang_ms":1,"verarbeitung_ms":57,"gesamt_ms":69,"flaeche_px":428960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":66,"stufe":2,"bild_ms":9,"eingang_ms":1,"verarbeitung_ms":57,"gesamt_ms":67,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":68,"stufe":2,"bild_ms":9,"eingang_ms":1,"verarbeitung_ms":59,"gesamt_ms":69,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":53,"stufe":2,"bild_ms":12,"eingang_ms":27,"verarbeitung_ms":41,"gesamt_ms":80,"flaeche_px":459424}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":44,"stufe":2,"bild_ms":10,"eingang_ms":28,"verarbeitung_ms":34,"gesamt_ms":72,"flaeche_px":459424}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":126,"stufe":2,"bild_ms":28,"eingang_ms":27,"verarbeitung_ms":98,"gesamt_ms":153,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":157,"stufe":2,"bild_ms":53,"eingang_ms":29,"verarbeitung_ms":104,"gesamt_ms":186,"flaeche_px":9183943}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":122,"stufe":2,"bild_ms":28,"eingang_ms":24,"verarbeitung_ms":94,"gesamt_ms":146,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:mess {"uptime_ms":95334,"rss_kb":5120,"mem_total_kb":497060,"mem_avail_kb":463412,"last1":0.43,"stufe":2,"taste_p95_ms":126,"bild_p95_ms":48,"bilder":29,"flaeche_kpx":37014,"ansicht":"start","gast_cpu_prozent":10.9}
+TVS:latenz {"ms":277,"stufe":2,"bild_ms":53,"eingang_ms":27,"verarbeitung_ms":224,"gesamt_ms":304,"flaeche_px":9183943}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":124,"stufe":2,"bild_ms":29,"eingang_ms":24,"verarbeitung_ms":95,"gesamt_ms":148,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":155,"stufe":2,"bild_ms":53,"eingang_ms":27,"verarbeitung_ms":102,"gesamt_ms":182,"flaeche_px":9183943}
+TVS:mess {"uptime_ms":105337,"rss_kb":5120,"mem_total_kb":497060,"mem_avail_kb":463416,"last1":0.37,"stufe":2,"taste_p95_ms":157,"bild_p95_ms":53,"bilder":3,"flaeche_kpx":26432,"ansicht":"start","gast_cpu_prozent":1.5}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":148,"stufe":2,"bild_ms":67,"eingang_ms":1,"verarbeitung_ms":81,"gesamt_ms":149,"flaeche_px":8482243}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":87,"stufe":2,"bild_ms":9,"eingang_ms":1,"verarbeitung_ms":78,"gesamt_ms":88,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":56,"stufe":2,"bild_ms":10,"eingang_ms":29,"verarbeitung_ms":46,"gesamt_ms":85,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Milchglas"}
+TVS:latenz {"ms":60,"stufe":2,"bild_ms":10,"eingang_ms":31,"verarbeitung_ms":50,"gesamt_ms":91,"flaeche_px":811776}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"raum","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Räumlich"}
+TVS:latenz {"ms":274,"stufe":3,"bild_ms":49,"eingang_ms":31,"verarbeitung_ms":225,"gesamt_ms":305,"flaeche_px":8768087}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":156,"stufe":3,"bild_ms":66,"eingang_ms":106,"verarbeitung_ms":90,"gesamt_ms":262,"flaeche_px":9270272}
+TVS:mess {"uptime_ms":115337,"rss_kb":5124,"mem_total_kb":497060,"mem_avail_kb":463428,"last1":0.31,"stufe":3,"taste_p95_ms":274,"bild_p95_ms":66,"bilder":6,"flaeche_kpx":28955,"ansicht":"start","gast_cpu_prozent":2.6}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":87,"stufe":3,"bild_ms":44,"eingang_ms":27,"verarbeitung_ms":43,"gesamt_ms":114,"flaeche_px":1297341}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":83,"stufe":3,"bild_ms":45,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":110,"flaeche_px":1488144}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":109,"stufe":3,"bild_ms":49,"eingang_ms":1,"verarbeitung_ms":60,"gesamt_ms":110,"flaeche_px":1505656}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":85,"stufe":3,"bild_ms":53,"eingang_ms":27,"verarbeitung_ms":32,"gesamt_ms":112,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":77,"stufe":3,"bild_ms":43,"eingang_ms":26,"verarbeitung_ms":34,"gesamt_ms":103,"flaeche_px":1537084}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":65,"stufe":3,"bild_ms":30,"eingang_ms":26,"verarbeitung_ms":35,"gesamt_ms":91,"flaeche_px":1250614}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":34,"eingang_ms":26,"verarbeitung_ms":41,"gesamt_ms":101,"flaeche_px":1297341}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":40,"eingang_ms":27,"verarbeitung_ms":39,"gesamt_ms":106,"flaeche_px":1488144}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":42,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":106,"flaeche_px":1505656}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":85,"stufe":3,"bild_ms":54,"eingang_ms":26,"verarbeitung_ms":31,"gesamt_ms":111,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":78,"stufe":3,"bild_ms":43,"eingang_ms":26,"verarbeitung_ms":35,"gesamt_ms":104,"flaeche_px":1537084}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":66,"stufe":3,"bild_ms":30,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":92,"flaeche_px":1250614}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":34,"eingang_ms":28,"verarbeitung_ms":41,"gesamt_ms":103,"flaeche_px":1297341}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":39,"eingang_ms":27,"verarbeitung_ms":40,"gesamt_ms":106,"flaeche_px":1488144}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":82,"stufe":3,"bild_ms":43,"eingang_ms":27,"verarbeitung_ms":39,"gesamt_ms":109,"flaeche_px":1505656}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":88,"stufe":3,"bild_ms":53,"eingang_ms":30,"verarbeitung_ms":35,"gesamt_ms":118,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":43,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":105,"flaeche_px":1537084}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":94,"stufe":3,"bild_ms":69,"eingang_ms":1,"verarbeitung_ms":25,"gesamt_ms":95,"flaeche_px":1250614}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":98,"stufe":3,"bild_ms":71,"eingang_ms":1,"verarbeitung_ms":27,"gesamt_ms":99,"flaeche_px":1297341}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":102,"stufe":3,"bild_ms":57,"eingang_ms":0,"verarbeitung_ms":45,"gesamt_ms":102,"flaeche_px":1488144}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":102,"stufe":3,"bild_ms":93,"eingang_ms":0,"verarbeitung_ms":9,"gesamt_ms":102,"flaeche_px":1505656}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":86,"stufe":3,"bild_ms":52,"eingang_ms":28,"verarbeitung_ms":34,"gesamt_ms":114,"flaeche_px":1723132}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":80,"stufe":3,"bild_ms":43,"eingang_ms":28,"verarbeitung_ms":37,"gesamt_ms":108,"flaeche_px":1537084}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":67,"stufe":3,"bild_ms":31,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":93,"flaeche_px":1250614}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":76,"stufe":3,"bild_ms":34,"eingang_ms":27,"verarbeitung_ms":42,"gesamt_ms":103,"flaeche_px":1297341}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":80,"stufe":3,"bild_ms":46,"eingang_ms":28,"verarbeitung_ms":34,"gesamt_ms":108,"flaeche_px":1582552}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":124,"stufe":3,"bild_ms":31,"eingang_ms":26,"verarbeitung_ms":93,"gesamt_ms":150,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":140,"stufe":3,"bild_ms":42,"eingang_ms":28,"verarbeitung_ms":98,"gesamt_ms":168,"flaeche_px":9326562}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":126,"stufe":3,"bild_ms":32,"eingang_ms":25,"verarbeitung_ms":94,"gesamt_ms":151,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":140,"stufe":3,"bild_ms":42,"eingang_ms":28,"verarbeitung_ms":98,"gesamt_ms":168,"flaeche_px":9326562}
+TVS:mess {"uptime_ms":125425,"rss_kb":5136,"mem_total_kb":497060,"mem_avail_kb":463636,"last1":0.28,"stufe":3,"taste_p95_ms":140,"bild_p95_ms":71,"bilder":30,"flaeche_kpx":73348,"ansicht":"start","gast_cpu_prozent":18.0}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":124,"stufe":3,"bild_ms":31,"eingang_ms":26,"verarbeitung_ms":93,"gesamt_ms":150,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":136,"stufe":3,"bild_ms":41,"eingang_ms":29,"verarbeitung_ms":95,"gesamt_ms":165,"flaeche_px":9326562}
+TVS:mess {"uptime_ms":135433,"rss_kb":5136,"mem_total_kb":497060,"mem_avail_kb":463636,"last1":0.24,"stufe":3,"taste_p95_ms":140,"bild_p95_ms":71,"bilder":2,"flaeche_kpx":17630,"ansicht":"start","gast_cpu_prozent":0.9}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":143,"stufe":3,"bild_ms":42,"eingang_ms":26,"verarbeitung_ms":101,"gesamt_ms":169,"flaeche_px":8744612}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":85,"stufe":3,"bild_ms":38,"eingang_ms":32,"verarbeitung_ms":47,"gesamt_ms":117,"flaeche_px":2022292}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":115,"stufe":3,"bild_ms":40,"eingang_ms":11,"verarbeitung_ms":75,"gesamt_ms":126,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Räumlich"}
+TVS:latenz {"ms":119,"stufe":3,"bild_ms":38,"eingang_ms":73,"verarbeitung_ms":81,"gesamt_ms":192,"flaeche_px":2188570}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"auto","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"auto","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Automatisch (Milchglas)"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":133,"stufe":2,"bild_ms":55,"eingang_ms":1,"verarbeitung_ms":78,"gesamt_ms":134,"flaeche_px":17356586}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":55,"stufe":2,"bild_ms":7,"eingang_ms":28,"verarbeitung_ms":48,"gesamt_ms":83,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":49,"stufe":2,"bild_ms":6,"eingang_ms":26,"verarbeitung_ms":43,"gesamt_ms":75,"flaeche_px":489888}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":46,"stufe":2,"bild_ms":6,"eingang_ms":27,"verarbeitung_ms":40,"gesamt_ms":73,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":61,"stufe":2,"bild_ms":6,"eingang_ms":9,"verarbeitung_ms":55,"gesamt_ms":70,"flaeche_px":428960}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":47,"stufe":2,"bild_ms":7,"eingang_ms":26,"verarbeitung_ms":40,"gesamt_ms":73,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":7,"eingang_ms":26,"verarbeitung_ms":38,"gesamt_ms":71,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":59,"stufe":2,"bild_ms":6,"eingang_ms":18,"verarbeitung_ms":53,"gesamt_ms":77,"flaeche_px":459424}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":38,"stufe":2,"bild_ms":36,"eingang_ms":29,"verarbeitung_ms":2,"gesamt_ms":67,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":44,"stufe":2,"bild_ms":6,"eingang_ms":29,"verarbeitung_ms":38,"gesamt_ms":73,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":69,"stufe":2,"bild_ms":5,"eingang_ms":3,"verarbeitung_ms":64,"gesamt_ms":72,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":76,"stufe":2,"bild_ms":6,"eingang_ms":0,"verarbeitung_ms":70,"gesamt_ms":76,"flaeche_px":489888}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":71,"stufe":2,"bild_ms":7,"eingang_ms":1,"verarbeitung_ms":64,"gesamt_ms":72,"flaeche_px":459424}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":7,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":72,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":44,"stufe":2,"bild_ms":6,"eingang_ms":28,"verarbeitung_ms":38,"gesamt_ms":72,"flaeche_px":428960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":6,"text":"Einstellungen"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":5,"eingang_ms":27,"verarbeitung_ms":40,"gesamt_ms":72,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":49,"stufe":2,"bild_ms":7,"eingang_ms":26,"verarbeitung_ms":42,"gesamt_ms":75,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":89,"stufe":2,"bild_ms":6,"eingang_ms":25,"verarbeitung_ms":83,"gesamt_ms":114,"flaeche_px":489888}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":40,"stufe":2,"bild_ms":6,"eingang_ms":29,"verarbeitung_ms":34,"gesamt_ms":69,"flaeche_px":459424}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Smart-Apps"}
+TVS:latenz {"ms":42,"stufe":2,"bild_ms":6,"eingang_ms":27,"verarbeitung_ms":36,"gesamt_ms":69,"flaeche_px":428960}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":40,"stufe":2,"bild_ms":6,"eingang_ms":26,"verarbeitung_ms":34,"gesamt_ms":66,"flaeche_px":428960}

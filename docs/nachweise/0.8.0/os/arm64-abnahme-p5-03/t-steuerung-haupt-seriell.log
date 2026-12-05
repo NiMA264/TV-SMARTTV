@@ -1,0 +1,160 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> 929e99d78988d7a2f4b8862f3571372dbc8a2195e2e79d71336d5d36167801c0
+sha256 for 47f00000 ... 47f0037f ==> d5ef951c93fb8731c2839be042d6cbb20d4eb1d8d855f9a685159ce4d76fc207
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+13576446 bytes read in 100 ms (129.5 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=sicherung
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d614000, end 000000005d61ffdf ... OK
+Working FDT set to 5d614000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"steuerung_repariert","quelle":"haupt","grub":"sicherung","slot":"A"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":5722,"rss_kb":4900,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":44,"p95_ms":47,"rss_kb":4900,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":47,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"MediBloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> bddb9498cc23c0ee8de887f0f253173e7fe211845998fc7fceef49294c386918
+sha256 for 47f00000 ... 47f0037f ==> de829a4bbab260a3da2bfee62c361080c4819df9550dbcfc4cec9790131217e3
+sha256 for 47f00000 ... 47f0037f ==> de829a4bbab260a3da2bfee62c361080c4819df9550dbcfc4cec9790131217e3
+13576446 bytes read in 100 ms (129.5 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=2 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d614000, end 000000005d61ffdf ... OK
+Working FDT set to 5d614000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"2","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":47,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":4990,"rss_kb":4716,"mem_total_kb":500828,"mem_avail_kb":462716,"last1":0.00,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":5227,"rss_kb":4820,"marke":1}

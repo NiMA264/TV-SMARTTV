@@ -1,0 +1,38 @@
+{
+  "lauf": "ram-128",
+  "version": "0.7.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 128,
+  "dauer_s": 27,
+  "bestanden": 2,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "Start mit 128 MB: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 4748 ms seit Kernelstart, 12794 ms seit QEMU-Start"
+    },
+    {
+      "name": "Start mit 128 MB: Messung",
+      "ergebnis": "PASS",
+      "detail": "RSS 4880 kB, frei 84448 von 110588 kB"
+    }
+  ],
+  "messungen": {
+    "abbild": {
+      "bytes": 117587456,
+      "sha256": "6f42685afc047111902283ba406554cb984b2d58ba363e6318fa3687ad90c30e"
+    },
+    "ram_128": {
+      "bereit_gast_ms": 4748,
+      "wand_ms": 12794,
+      "uptime_ms": 14464,
+      "rss_kb": 4880,
+      "mem_total_kb": 110588,
+      "mem_avail_kb": 84448,
+      "last1": 0
+    }
+  }
+}

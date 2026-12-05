@@ -1,0 +1,304 @@
+✔ adb-Schutz: beschränkter Server
+✔ adb-Schutz: beschränkter neben fremdem Port
+✔ adb-Schutz: ohne USB-Sperre
+✔ adb-Schutz: echtes Gerät freigegeben
+✔ adb-Schutz: zwei Server auf dem Port
+✔ adb-Schutz: nur anderer Port
+✔ adb-Schutz: kein Server
+✔ fremde Umgebungsvariablen lenken adb nicht um
+✔ Programmtasten blättern und bleiben in der Liste
+✔ Systemart nennt in jeder Sprache die App und startet nichts
+✔ webOS ordnet die Programmtasten zu
+✔ ORION ist erfasst, ungeprüft und gesperrt
+✔ ähnliches Modell erbt nichts
+✔ andere Marke mit gleichem Modell ist unbekannt
+✔ Freigabe nur bei exakt passendem Board
+✔ jede einzelne offene Stufe sperrt
+✔ gescheiterte Stufe gilt nur für ihr Board
+✔ T2, T3 und T5 verlangen einen Gerätetest
+✔ Suchauszug und fehlender Beleg entscheiden kein Tor
+✔ T1 verlangt ein Board
+✔ kaputte Datenbank wird abgewiesen
+✔ Kennungen in ASCII und UTF-16, auch versetzt
+✔ Export: keine Geheimnisse, Verknüpfungen nicht verfolgt, nichts verändert
+✔ Auftrag und Dateiname sind gegen fremde Eingaben geschützt
+✔ kompletter Programmlauf
+✔ ORION: kein belegter Weg, fehlende Datenblattangabe heißt nicht "fehlt"
+✔ jede Plattform bewertet alle vier Wege, HDMI installiert nirgends
+✔ dokumentierte Wege je Plattform
+✔ jeder dokumentierte Weg nennt eine vorhandene Quelle
+✔ fehlender und unbekannter Anschluss werden nicht als nutzbar gemeldet
+✔ eigene Angabe geht vor und bleibt erkennbar
+✔ dokumentierter Weg hebt die Sperre nicht auf
+✔ Datenbank weist erfundene Wege, Plattformen und unbelegte Anschlüsse ab
+✔ Eingetipptes gilt nie als Selbstauskunft des Geräts
+✔ jeder Installationsmodus gehört zu genau einer Stufe
+✔ Stufen androidtv: jede Methode genau einmal und richtig
+✔ Stufen androidtv: kein Geräteerfolg und keine Freigabe
+✔ Stufen firetv: jede Methode genau einmal und richtig
+✔ Stufen firetv: kein Geräteerfolg und keine Freigabe
+✔ Stufen legacy: jede Methode genau einmal und richtig
+✔ Stufen legacy: kein Geräteerfolg und keine Freigabe
+✔ Stufen linux-tv: jede Methode genau einmal und richtig
+✔ Stufen linux-tv: kein Geräteerfolg und keine Freigabe
+✔ Stufen proprietaer: jede Methode genau einmal und richtig
+✔ Stufen proprietaer: kein Geräteerfolg und keine Freigabe
+✔ Stufen roku: jede Methode genau einmal und richtig
+✔ Stufen roku: kein Geräteerfolg und keine Freigabe
+✔ Stufen titanos: jede Methode genau einmal und richtig
+✔ Stufen titanos: kein Geräteerfolg und keine Freigabe
+✔ Stufen tizen: jede Methode genau einmal und richtig
+✔ Stufen tizen: kein Geräteerfolg und keine Freigabe
+✔ Stufen vidaa: jede Methode genau einmal und richtig
+✔ Stufen vidaa: kein Geräteerfolg und keine Freigabe
+✔ Stufen webos: jede Methode genau einmal und richtig
+✔ Stufen webos: kein Geräteerfolg und keine Freigabe
+✔ Simulation einer App färbt nicht auf Launcher und Betriebssystem ab
+✔ Programmlauf ohne Installer ist keine simulierte Installation
+✔ voll belegtes Gerät: nur die App, nie das Betriebssystem
+✔ Firmwareweg mit allen Toren bleibt ohne Zusatznachweise gesperrt
+✔ Vertrauen gilt je Merkmal
+✔ Hardwareprofil: ohne Profil
+✔ Hardwareprofil: vollständig belegt
+✔ Hardwareprofil: nur Vermutung
+✔ Hardwareprofil: ohne Netzwerk belegt
+✔ Fähigkeiten im Adapter: gültig und nur mit Installer
+✔ Erkennung importiert keine Installationslogik, die Engine keine Erkennung
+✔ Suchplan entsteht aus den Adaptern
+✔ SSDP und mDNS ergeben Plattformhinweise, keine Freigabe
+✔ Antworten von außerhalb des lokalen Netzes werden verworfen, die Liste ist begrenzt
+✔ Beschreibung nur vom Absender selbst
+✔ Beschreibung: echte HTTP-Abfrage, keine Umleitung, Größengrenze, keine Seriennummer
+✔ kaputte Netzwerkpakete stürzen nicht ab
+✔ Bildschirmkennung wird über Daten einem Hersteller zugeordnet
+✔ Firmware: Kennung und Plattform über Blockgrenzen, nie abgeschnitten
+✔ spezielle Plattform geht vor Linux allgemein
+✔ fünf Geräteklassen sind getrennt, externe gekennzeichnet
+✔ HKC-TV ist weder DYON noch automatisch ein Fernseher
+✔ Plattformhinweis macht aus einem Gerät keinen Fernseher
+✔ eigene Angabe ist erkennbar und nicht belegt
+✔ widersprüchliche Namenshinweise bleiben unbekannt
+✔ generisches Profil: nur Erkanntes, sichere Diagnose, keine Freigabe
+✔ ohne Signale keine erfundenen Fähigkeiten
+✔ vier USB-Arten je Plattform
+✔ kein Menü auf dem TV ohne belegte Plattformunterstützung
+✔ fehlender USB-Anschluss
+✔ Datenträger: nur kopieren, kein Autostart, nichts überschreiben
+✔ Datenträger: gesperrt ohne Weg, Bestätigung oder gültiges Paket
+✔ USB-Manager über den Programmeinstieg
+✔ Installationsbefehl ohne Angaben verändert nichts und meldet Fehler
+✔ Hardwaredaten sind gültig
+✔ Beleg ohne Quelle fällt auf
+✔ Matrix mstar-2013: heute nicht unterstützbar
+✔ Matrix mediatek-mt53: heute nicht unterstützbar
+✔ Matrix lg-lg1k: heute nicht unterstützbar
+✔ Matrix mstar-einfach: heute nicht unterstützbar
+✔ Matrix novatek-nt725: heute nicht unterstützbar
+✔ Matrix realtek-rtd28: heute nicht unterstützbar
+✔ Matrix amlogic-tv: heute nicht unterstützbar
+✔ Matrix hisilicon-tv: heute nicht unterstützbar
+✔ erst wenn jeder Baustein erprobt ist, gilt eine Familie als unterstützbar
+✔ Eignung: nichts bekannt
+✔ Eignung: Scaler mit 16 MB
+✔ Eignung: nur RAM bekannt, zu klein
+✔ Eignung: nur RAM bekannt, groß
+✔ Eignung: mittlere Hardware
+✔ Eignung: große Hardware
+✔ Eignung: ungültige Werte
+✔ SoC-Familie aus Textfund: mstar-2013
+✔ SoC-Familie aus Textfund: mediatek-mt53
+✔ SoC-Familie aus Textfund: lg-lg1k
+✔ SoC-Familie aus Textfund: mstar-einfach
+✔ SoC-Familie aus Textfund: novatek-nt725
+✔ SoC-Familie aus Textfund: realtek-rtd28
+✔ SoC-Familie aus Textfund: amlogic-tv
+✔ SoC-Familie aus Textfund: hisilicon-tv
+✔ ähnliche Zeichenfolgen sind keine SoC-Familie
+✔ Partitionsliste nennt Speicher und Recovery
+✔ kaputte Partitionsliste wird nicht geraten
+✔ GPT mit Prüfsummen, Sektor 512
+✔ veränderte GPT-Tabelle zählt nicht, Sektor 512
+✔ GPT mit Prüfsummen, Sektor 4096
+✔ veränderte GPT-Tabelle zählt nicht, Sektor 4096
+✔ Treiber werden klassifiziert und bleiben Hinweise
+✔ veröffentlichte Matrix entspricht den Daten
+✔ vollständig belegter simulierter Ablauf
+✔ ausgelieferte Adapter können nichts installieren
+✔ schreibt nicht: ohne Schlüssel
+✔ schreibt nicht: fremder Schlüssel
+✔ schreibt nicht: Signatur verändert
+✔ schreibt nicht: Paket verändert
+✔ schreibt nicht: Paket fehlt
+✔ schreibt nicht: keine Zustimmung
+✔ schreibt nicht: unklare Zustimmung
+✔ schreibt nicht: andere Firmware
+✔ schreibt nicht: anderer Transport
+✔ schreibt nicht: bereits abgebrochen
+✔ signiertes Manifest für falsches Ziel: geraet
+✔ signiertes Manifest für falsches Ziel: board
+✔ signiertes Manifest für falsches Ziel: firmware
+✔ signiertes Manifest für falsches Ziel: plattform
+✔ signiertes Manifest für falsches Ziel: methode
+✔ signiertes Manifest für falsches Ziel: transport
+✔ signiertes Manifest für falsches Ziel: sha256
+✔ angeschlossenes Gerät ist ein anderes
+✔ Gerät wird nach der Zustimmung getauscht
+✔ ohne verifizierte Sicherung kein Schreiben
+✔ stellt wieder her: Ausnahme
+✔ stellt wieder her: Ausnahme ohne Objekt
+✔ stellt wieder her: Nachprüfung falsch
+✔ stellt wieder her: Nachprüfung wirft
+✔ Abbruch während des Schreibens stellt wieder her
+✔ gescheiterte Wiederherstellung wird ehrlich gemeldet
+✔ Paketaustausch nach der Prüfung bleibt wirkungslos
+✔ das Profil wählt für jede Schnittstelle eine vorhandene Umsetzung
+✔ jede Tastenzuordnung im Profil nennt eine bekannte Funktion
+✔ der Kern der Oberfläche nennt keine Geräte, Emulatoren oder Treiber
+✔ jeder benutzte Text ist auf Deutsch und Englisch vorhanden
+✔ Abbild: kein Anmelden, keine Shell, System nur lesend
+✔ Testeingriffe nur über das Profil, mit fester Quelle
+✔ jedes heruntergeladene Fremdpaket hat eine Prüfsumme
+✔ Java- und Web-Runtime verhalten sich bei 5.000 Tasten gleich
+✔ ZIP ist unabhängig von der Reihenfolge bytegleich
+✔ Versionscode steigt mit der Version
+✔ App verlangt keine weitreichenden Rechte
+✔ vollständige Releasebedingungen
+✔ Release gesperrt bei: terminal
+✔ Release gesperrt bei: sauber
+✔ Release gesperrt bei: getaggt
+✔ Release gesperrt bei: speicher
+✔ Release gesperrt bei: alias
+✔ Release gesperrt bei: speicherAusserhalb
+✔ Release gesperrt bei: releaseAnker
+✔ Release gesperrt bei: rechte
+✔ Release gesperrt bei: ausgabeVorhanden
+✔ Schlüssel im Projekt wird erkannt
+✔ Projektrechte: nur Besitzer und System
+✔ Projektrechte: andere dürfen lesen
+✔ Projektrechte: Angemeldete dürfen ändern
+✔ Projektrechte: generisches Vererbungsrecht
+✔ Projektrechte: anderes Benutzerkonto
+✔ Projektrechte: keine Angaben
+✔ Kern nennt keine Marke, kein Testgerät und keine Plattform
+✔ Kriterium 1 und 2: neuer Hersteller, neue Plattform und neuer Transport ohne Codeänderung
+✔ ein entfernter Adapter bricht die übrigen nicht
+✔ Kriterium 3: unbekannte Hersteller und beliebige Eingaben stürzen nicht ab
+✔ unbekannter Hersteller über den Programmeinstieg
+✔ fehlerhafte Hardwareprofile werden abgewiesen
+✔ defekte Dateien werden gemeldet, das Programm läuft weiter
+✔ Modellvarianten: Plus, Zusatz und Firmwareversion sind verschieden
+✔ mehrere Varianten: ohne Angabe keine Auswahl, mit Angabe die richtige
+✔ Familie liefert nur einen Hinweis
+✔ Kriterium 4: jede fehlende Freigabebedingung sperrt einzeln
+✔ eigene Angaben und Hinweise erzeugen nie eine Freigabe
+✔ widersprüchliche Hinweise wählen keine Plattform
+✔ Hardwareanforderungen werden verglichen
+✔ Adapter: Suchauszug macht keinen dokumentierten Weg, Installer bleibt im Ordner
+✔ Kriterium 5: ein Anschluss allein ist nie ein Weg
+✔ Kriterium 6: Plattform androidtv über den Programmeinstieg
+✔ Kriterium 6: Plattform tizen über den Programmeinstieg
+✔ Kriterium 6: Plattform webos über den Programmeinstieg
+✔ Kriterium 6: Plattform vidaa über den Programmeinstieg
+✔ Kriterium 6: Plattform roku über den Programmeinstieg
+✔ Kriterium 6: Plattform linux-tv über den Programmeinstieg
+✔ Kriterium 6: Plattform proprietaer über den Programmeinstieg
+✔ Kriterium 6: Plattform legacy über den Programmeinstieg
+✔ Releaseprobe baut APK und IPK im Releasekanal
+✔ Releasepakete gelten nur im Releasekanal
+✔ Releasepakete gelten nicht mit den Ankern des Projekts
+✔ verändertes Releasepaket wird abgelehnt
+✔ Testschlüssel kann keinen Release bauen
+✔ Probe mit Schlüssel im Projekt oder ohne Wegwerfordner ist gesperrt
+✔ ein echter Releaseschlüssel bekommt keine Passwortdatei
+✔ derselbe Schlüssel als Test- und Releaseanker sperrt die Probe
+✔ im Projekt liegt danach weder Probeschlüssel noch Probeausgabe
+✔ Bedienung nur mit Pfeilen, OK und Zurück
+✔ runter erreicht eine kürzere letzte Zeile
+✔ fehlende Funktionen werden nicht vorgetäuscht
+✔ Fehler einer Plattform legen die Oberfläche nicht lahm
+✔ Zurück-Taste je Plattform
+✔ alle Runtime-Skripte laufen in einer echten ES3-Engine
+✔ Bau erzeugt eigenständige Dateien je Web-Plattform
+✔ jeder Kanal nimmt sein eigenes Paket an
+✔ Testschlüssel signiert kein Release
+✔ Releaseschlüssel signiert kein Testpaket
+✔ ohne Kanal gilt nichts
+✔ derselbe Schlüssel in beiden Kanälen sperrt beide
+✔ der Dateiname legt den Kanal fest, andere Dateien zählen nicht
+✔ im Projekt gibt es noch keinen Releaseschlüssel
+✔ Simulation sieht nirgends wie ein Geräteerfolg aus
+✔ Schnittstelle: planen, bestätigen, ausführen, nachprüfen
+✔ Entfernen läuft durch denselben Ablauf
+✔ reale Hardware ist gesperrt (testumgebung=false)
+✔ reale Hardware ist gesperrt (testumgebung=undefined)
+✔ reale Hardware ist gesperrt (testumgebung="true")
+✔ reale Hardware ist gesperrt (testumgebung=1)
+✔ Gerät wechselt nach dem Plan
+✔ Emulator wird während der Bestätigung zu realer Hardware
+✔ ohne genaue Bestätigung kein Zugriff
+✔ anderes Paket als im gezeigten Plan
+✔ ohne Wiederherstellungsweg kein Plan
+✔ fehlgeschlagene Installation stellt wieder her oder meldet es
+✔ Aktualisieren ist eine eigene Fähigkeit
+✔ Fähigkeiten getrennt: installieren über vorhandene App
+✔ Fähigkeiten getrennt: aktualisieren ohne App
+✔ Fähigkeiten getrennt: aktualisieren auf dieselbe Version
+✔ Fähigkeiten getrennt: entfernen ohne App
+✔ Fähigkeiten getrennt: Zustand unlesbar
+✔ nicht genannte Fähigkeit ist gesperrt: installieren
+✔ nicht genannte Fähigkeit ist gesperrt: aktualisieren
+✔ nicht genannte Fähigkeit ist gesperrt: entfernen
+✔ App verschwindet während der Bestätigung: aus dem Update wird keine Installation
+✔ ein kaputter Adapter stört die Zielsuche nicht
+✔ Paketprüfung: andere Plattform
+✔ Paketprüfung: falsche Summe
+✔ Paketprüfung: kein App-Paket
+✔ Paketprüfung: ungültige Version
+✔ Paketprüfung: fremder Schlüssel
+✔ Paketprüfung: Manifest fehlt
+✔ Paketprüfung: zu kurzer RSA-Schlüssel
+✔ Android schreibt nie auf: USB-Gerät
+✔ Android schreibt nie auf: Netzwerkgerät
+✔ Android schreibt nie auf: WLAN-Debugging
+✔ Android schreibt nie auf: Emulatorname ohne qemu
+✔ Android schreibt nie auf: Emulatorname ohne Konsole
+✔ Android: Emulator erkannt, Seriennummer nicht weitergegeben
+✔ Android TV heißt nicht Fernseher
+✔ Android: Ziel kann kein adb-Schalter sein
+✔ Android-Version, Architektur, Leanback und Downgrade
+✔ APK-Verzeichnis
+✔ ADB-Verbindungen werden unterschieden
+✔ kern.js entspricht texte.json
+✔ acht Sprachen, vollständig, reihum umschaltbar
+✔ neue Runtime-Module bleiben ES3
+✔ Stil verzichtet auf das, was alte und schwache Geräte nicht schaffen
+✔ Medienadressen: nur http und https mit bekannter Dateiart
+✔ gemeinsamer Code: Plattformen unterscheiden sich nur im Anbindungsskript
+✔ gemeinsame Runtime nennt keine Plattform
+✔ webOS-Paketangaben erfüllen die dokumentierten Regeln
+✔ U-Boot-Image: Kopf und Daten per CRC belegt
+✔ U-Boot-Image: falsche Kopfsumme ist kein Fund, falsche Datensumme wird gemeldet
+✔ UBI: Blöcke zusammengefasst, Abstand berechnet
+✔ SquashFS: Felder müssen zusammenpassen
+✔ Devicetree liefert Modell und RAM
+✔ CramFS und Android-Boot-Image
+✔ Upgradeskript: Partitionen und geprüfter Fuß, aber keine Signatur
+✔ MediaTek-Paket nur an den belegten Positionen
+✔ Klassen: RTOS, Linux, Linux mit Netz, unbekannt
+✔ Zufallsdaten: kein Format, keine Klasse, alle Bereiche bleiben ehrlich
+✔ abgeschnittene und verfälschte Köpfe bringen den Analysator nicht zum Absturz
+✔ Analysator verändert die Datei nicht und enthält keine Schreibfunktion
+✔ neues Firmwareformat ohne Kernänderung
+✔ echte fremde Firmware: unabhängig nachrechenbare Ergebnisse
+✔ nur erprobte Plattformen zählen als unterstützt
+✔ Assistent beantwortet die sechs Fragen für jede Plattform
+✔ Zuverlässigkeit der Identifikation
+✔ kein Firmwareweg behauptet einen Rückweg
+✔ Browserdaten werden auf bekannte Felder reduziert
+✔ Assistent: nur Loopback, Token, eigener Host und eigene Herkunft
+✔ Assistent: statische Seite ohne Token, aber ohne Geheimnis und mit CSP
+✔ Assistent: Firmwarepfade nur lokal und absolut
+✔ Assistent: Plan gilt einmal, falsche Bestätigung schreibt nicht
+✔ Assistent fügt keine Daten als HTML ein
+✔ Programmpaket enthält kein privates Schlüsselmaterial
+✔ Geheimnissuche findet Namen, PEM und rohes Material

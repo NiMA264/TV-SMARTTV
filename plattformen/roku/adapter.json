@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "roku",
+  "name": "Roku",
+  "quellen": {
+    "dev": {
+      "art": "suchauszug",
+      "fundstelle": "https://developer.roku.com/dev/docs/developer-setup"
+    },
+    "ecp": {
+      "art": "suchauszug",
+      "fundstelle": "https://developer.roku.com/dev/docs/external-control-api"
+    }
+  },
+  "erkennung": {
+    "ssdp_suche": [
+      "roku:ecp"
+    ],
+    "ssdp": [
+      "roku:ecp"
+    ]
+  },
+  "methoden": [
+    {
+      "id": "entwicklermodus",
+      "name": "App per Web-Installer",
+      "modus": "app-befristet",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "nicht-verifiziert",
+      "startbildschirm": "bleibt",
+      "grund": "Entwicklermodus mit Web-Installer, eine Test-App je Gerät. Die Herstellerseite war nicht abrufbar.",
+      "quellen": [
+        "dev"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "nativ",
+    "grund": "Benötigt voraussichtlich eine eigene Roku-Umsetzung, noch nicht implementiert."
+  },
+  "grenzen": [
+    "Keine Roku-App. Herstellerdokumentation nicht abrufbar."
+  ]
+}

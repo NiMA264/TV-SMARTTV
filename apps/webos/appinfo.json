@@ -1,0 +1,12 @@
+{
+  "id": "tvsmarttv.app",
+  "title": "TV-SMARTTV",
+  "type": "web",
+  "main": "index.html",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "vendor": "TV-SMARTTV",
+  "appDescription": "Universal smart TV interface",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

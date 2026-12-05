@@ -1,0 +1,47 @@
+﻿== Abbilder
+GLEICH 16 Dateien
+50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b  ./daten.ext4
+9e431afd5aedf5cf77b947989fc80db70c827cf8c98ac29d1b4f6f639b6a29d2  ./disk.img
+74438bb787ff18d1e7d34b7f6cebc3f7debd07ffaf0e0a797537a7d4714c6116  ./Image
+f3126d7341600aaa0857f5f27411564180a9430171f5009add3b410c87324a1c  ./installation.img
+49eec8faed3c8e7b377a5178a27dfe96c462db3c646748ec2ad0f1bd7f5bbb93  ./installation.werte
+a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a  ./linux.dtb
+0dbf48e0d7279da27382273b5a5e26a566146472e6f9aa7152df566ec2ba801a  ./rootfs.ext2
+e3ee9c42d88a51d138a192671ca98600b0ff461dbd8480e59e20484e30e0eaf7  ./sicher.img
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  ./steuerung.roh
+22adc63418aab228a4fa01013095690ffc09057926260906fdd303e566c733a1  ./system.img
+6f2f770d108997e8b98d12be275edf672ca373b451e9a2520ef3fc7900d83db7  ./system.werte
+756da47dc1eab74378c7e1b62fb2a563e4184df9b7fac913ae2ab6205d295e7e  ./tvs.itb
+67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586  ./tvs-start-schluessel.dtb
+ee60e6b61b99c70272453d54e5f07d310696f70e2e58a7b927e43dadfa2310f2  ./u-boot.bin
+f00824b7c1cbca9c71bb2b54b1104efa77dd0d3bfa971a44a47da0bcc2be23db  ./wiederherstellung.img
+d5d0b75878bfc3dbbf924381c72de4c7da64ba744580e8c81e5403e87371a4b5  ./wiederherstellung.werte
+== Partitionen von disk.img (MBR, ab S3 mit logischen Partitionen) und installation.img, Startdateien
+GLEICH 16 Eintraege
+p1 start=2048 sektoren=2048 typ=0xda 2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e
+p2 start=4096 sektoren=196608 typ=0x83 22adc63418aab228a4fa01013095690ffc09057926260906fdd303e566c733a1
+p3 start=200704 sektoren=196608 typ=0x83 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8
+p5 start=399360 sektoren=32768 typ=0x83 50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b
+p6 start=434176 sektoren=49152 typ=0x83 f00824b7c1cbca9c71bb2b54b1104efa77dd0d3bfa971a44a47da0bcc2be23db
+ebr 397312 fc80e2717bb2d8633b0007f30463863b842ae1d420b97659174837c756713c9e
+ebr 432128 da0eb537cb35a1929f9e9a52262e3ce6e20fb843a03cb0ee36268f57eb96dfc4
+installation:p1 start=2048 sektoren=49152 typ=0x83 f00824b7c1cbca9c71bb2b54b1104efa77dd0d3bfa971a44a47da0bcc2be23db
+installation:p2 start=51200 sektoren=198656 typ=0x83 7c6e66a8734bfe8fa6a8526d5904135b0a7dc16624348245b835b5ffd67f6461
+installation:p3 start=249856 sektoren=53248 typ=0x83 a92e9c5f0a2e3eda722141c0c05fa022e3d5d5ea622ea4c2319007d43eca431c
+u-boot.bin ee60e6b61b99c70272453d54e5f07d310696f70e2e58a7b927e43dadfa2310f2
+tvs-start-schluessel.dtb 67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586
+steuerung.roh 2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e
+Image 74438bb787ff18d1e7d34b7f6cebc3f7debd07ffaf0e0a797537a7d4714c6116
+wiederherstellung.img f00824b7c1cbca9c71bb2b54b1104efa77dd0d3bfa971a44a47da0bcc2be23db
+installation.img f3126d7341600aaa0857f5f27411564180a9430171f5009add3b410c87324a1c
+== Zielsystem Inhalt
+dateien_a 177 dateien_b 177
+GLEICH
+== Zielsystem Metadaten (Art, Rechte, Besitzer, Groesse, Linkziel)
+eintraege_a 555 eintraege_b 555
+GLEICH
+== Lizenzmanifeste
+GLEICH manifest.csv
+GLEICH host-manifest.csv
+== Pfadlaengen 36 und 40: verschieden
+ERGEBNIS: VOLLSTAENDIG GLEICH

@@ -1,0 +1,57 @@
+﻿== 2026-11-28 06:56:52 arm-b: Manifest Original
+  286079 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-b.original.meta
+      18 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-b.original.gruppen
+  264490 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-b.original.sha256
+  550587 total
+== 2026-11-28 06:57:36 arm-b: Archiv erstellen
+tar=0 xz=0
+93b542edb96fd7940fc299585e7ae3d1fe81e7f4ff309a9adcc5afb6da89df6a  arm-b.tar.xz
+-rwxrwxrwx 1 root root 1630751408 Nov 28 07:07 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-b.tar.xz
+== 2026-11-28 07:09:40 arm-b: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-28 07:11:48 arm-b: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-28 07:19:10 arm-b: fertig
+== 2026-11-28 07:19:10 x86-a: Manifest Original
+   804930 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-a.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-a.original.gruppen
+   762953 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-a.original.sha256
+  1567984 total
+== 2026-11-28 07:21:13 x86-a: Archiv erstellen
+tar=0 xz=0
+e3859ba4069244f2bd6456c282fac4f51b17f90d03998ca8c45f77c0168db07f  x86-a.tar.xz
+-rwxrwxrwx 1 root root 2333018732 Nov 28 07:30 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-a.tar.xz
+== 2026-11-28 07:33:21 x86-a: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-28 07:40:29 x86-a: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-28 07:52:48 x86-a: fertig
+== 2026-11-28 07:52:48 x86-b: Manifest Original
+   804930 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-b.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-b.original.gruppen
+   762953 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-b.original.sha256
+  1567984 total
+== 2026-11-28 07:54:34 x86-b: Archiv erstellen
+tar=0 xz=0
+551eb2aa87a4351b6efc42d559c2c6d4c4aa0e37716cffe330f9dd41d97e1cd1  x86-b.tar.xz
+-rwxrwxrwx 1 root root 2333029700 Nov 28 08:02 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/x86-b.tar.xz
+== 2026-11-28 08:03:49 x86-b: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-28 08:47:49 x86-b: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-28 08:58:00 x86-b: fertig
+== 2026-11-28 08:58:00 GESAMT ERG=0
+Filesystem      1K-blocks     Used Available Use% Mounted on
+/dev/sdd       1055762868 88025456 914033940   9% /

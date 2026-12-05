@@ -1,0 +1,49 @@
+{
+  "hinweis": "Entwurfsziele dieses Projekts. Auf keiner TV-Hardware gemessen.",
+  "funktionen": [
+    { "id": "start", "name": "Systemstart", "bausteine": ["bootloader", "kernel", "speicher", "recovery"] },
+    { "id": "oberflaeche", "name": "TV-Oberfläche", "bausteine": ["anzeige", "panel"] },
+    { "id": "netzwerk", "name": "Netzwerk", "bausteine": ["netz"] },
+    { "id": "medien", "name": "Medienwiedergabe", "bausteine": ["decoder", "ton"] },
+    { "id": "fernbedienung", "name": "Fernbedienung", "bausteine": ["eingabe", "standby"] }
+  ],
+  "bausteine": {
+    "bootloader": "Bootloader startet fremden Kernel ohne Umgehung eines Schutzes",
+    "kernel": "Kernel mit SoC-, Takt-, Speicher- und Interrupttreibern",
+    "speicher": "Flash- und RAM-Aufbau samt geschützter Bereiche bekannt",
+    "recovery": "Rückweg, der ohne das neue System funktioniert",
+    "anzeige": "Framebuffer oder DRM/KMS",
+    "panel": "Panel-Timing, Versorgung und Hintergrundlicht",
+    "netz": "Ethernet oder WLAN mit Treiber und Firmware",
+    "decoder": "Videodecoder mit nutzbarer Schnittstelle",
+    "ton": "Audioausgang und Verstärker",
+    "eingabe": "Infrarotempfänger als Eingabegerät",
+    "standby": "Standby-Controller, Aufwecken und Abschalten"
+  },
+  "staende": {
+    "erprobt": "auf dieser Hardware erprobt",
+    "quellcode": "Quellcode vorhanden, nicht erprobt",
+    "grundstuetzung": "nur Grundunterstützung",
+    "eingeschraenkt": "unvollständig oder proprietär",
+    "beschrieben": "nur beschrieben",
+    "unbelegt": "nicht belegt"
+  },
+  "profile": [
+    {
+      "id": "schlank",
+      "name": "Schlankes System mit nativer Oberfläche, ohne Browser",
+      "grad": "entwurf",
+      "ram_mb": 128,
+      "flash_mb": 128,
+      "grund": "Kernel, Basissystem, Oberfläche mit LVGL, Mediendienst. Zwei Systemplätze und Recovery im Flash. Decoderpuffer sind die größte Unbekannte."
+    },
+    {
+      "id": "web",
+      "name": "System mit Web-Runtime",
+      "grad": "entwurf",
+      "ram_mb": 768,
+      "flash_mb": 1024,
+      "grund": "Browser-Engine, GLES 2 und Seitenpuffer. Für Cog empfehlen Digi-Dokumente Sparoptionen ab 1 GiB abwärts."
+    }
+  ]
+}

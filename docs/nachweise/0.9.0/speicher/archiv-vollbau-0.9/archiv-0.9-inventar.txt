@@ -1,0 +1,95 @@
+﻿== Ordner unter /opt/tvsmart/vollbau-0.9
+total 24
+drwxr-xr-x  6 root root 4096 Nov 28 00:22 .
+drwxr-xr-x 16 root root 4096 Nov 27 22:17 ..
+drwxr-xr-x  7 root root 4096 Nov 28 00:21 arm-a
+drwxr-xr-x  7 root root 4096 Nov 28 00:50 arm-b
+drwxr-xr-x  7 root root 4096 Nov 27 23:10 x86-a
+drwxr-xr-x  7 root root 4096 Nov 27 23:54 x86-b
+== Werkzeuge
+/usr/bin/tar
+fehlt: zstd
+/usr/bin/xz
+fehlt: pigz
+/usr/bin/sha256sum
+== Belegung (du -sk, einzeln)
+6691644	/opt/tvsmart/vollbau-0.9/arm-a/
+6691648	/opt/tvsmart/vollbau-0.9/arm-b/
+12413928	/opt/tvsmart/vollbau-0.9/x86-a/
+12413896	/opt/tvsmart/vollbau-0.9/x86-b/
+== Belegung gesamt (du -skc, Hardlinks einmal)
+36796192	total
+== Dateisystem /opt
+Filesystem      1K-blocks     Used Available Use% Mounted on
+/dev/sdd       1055762868 86085468 915973928   9% /
+== arm-a
+dateien 264490
+ordner 20671
+symlinks 918
+sonstige 0
+dateien_mit_mehreren_links 154
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+== arm-b
+dateien 264490
+ordner 20671
+symlinks 918
+sonstige 0
+dateien_mit_mehreren_links 154
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+== x86-a
+dateien 762953
+ordner 40626
+symlinks 1351
+sonstige 0
+dateien_mit_mehreren_links 336
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+== x86-b
+dateien 762953
+ordner 40626
+symlinks 1351
+sonstige 0
+dateien_mit_mehreren_links 336
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+== Hardlink-Gruppen ueber Ordnergrenzen
+980
+inoden_in_mehreren_ordnern 217
+inoden_mit_links_ausserhalb_vollbau 217
+== Verweise von aussen nach vollbau-0.9
+== Absolute Symlinks nach aussen (Ziele)
+== Oberste Ebene je Ordner
+-- /opt/tvsmart/vollbau-0.9/arm-a/
+4899584	/opt/tvsmart/vollbau-0.9/arm-a//build
+885324	/opt/tvsmart/vollbau-0.9/arm-a//host
+533480	/opt/tvsmart/vollbau-0.9/arm-a//legal-info
+336156	/opt/tvsmart/vollbau-0.9/arm-a//images
+36808	/opt/tvsmart/vollbau-0.9/arm-a//target
+4	/opt/tvsmart/vollbau-0.9/arm-a//staging
+4	/opt/tvsmart/vollbau-0.9/arm-a//Makefile
+-- /opt/tvsmart/vollbau-0.9/arm-b/
+4899596	/opt/tvsmart/vollbau-0.9/arm-b//build
+885316	/opt/tvsmart/vollbau-0.9/arm-b//host
+533480	/opt/tvsmart/vollbau-0.9/arm-b//legal-info
+336156	/opt/tvsmart/vollbau-0.9/arm-b//images
+36808	/opt/tvsmart/vollbau-0.9/arm-b//target
+4	/opt/tvsmart/vollbau-0.9/arm-b//staging
+4	/opt/tvsmart/vollbau-0.9/arm-b//Makefile
+-- /opt/tvsmart/vollbau-0.9/x86-a/
+11029108	/opt/tvsmart/vollbau-0.9/x86-a//build
+711564	/opt/tvsmart/vollbau-0.9/x86-a//host
+520996	/opt/tvsmart/vollbau-0.9/x86-a//legal-info
+108276	/opt/tvsmart/vollbau-0.9/x86-a//images
+43680	/opt/tvsmart/vollbau-0.9/x86-a//target
+4	/opt/tvsmart/vollbau-0.9/x86-a//staging
+4	/opt/tvsmart/vollbau-0.9/x86-a//Makefile
+-- /opt/tvsmart/vollbau-0.9/x86-b/
+11029060	/opt/tvsmart/vollbau-0.9/x86-b//build
+711580	/opt/tvsmart/vollbau-0.9/x86-b//host
+520996	/opt/tvsmart/vollbau-0.9/x86-b//legal-info
+108276	/opt/tvsmart/vollbau-0.9/x86-b//images
+43680	/opt/tvsmart/vollbau-0.9/x86-b//target
+4	/opt/tvsmart/vollbau-0.9/x86-b//staging
+4	/opt/tvsmart/vollbau-0.9/x86-b//Makefile

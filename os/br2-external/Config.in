@@ -1,0 +1,5 @@
+menu "TV-SMARTTV"
+source "$BR2_EXTERNAL_TVSMART_PATH/package/lvgl/Config.in"
+source "$BR2_EXTERNAL_TVSMART_PATH/package/tvs-oberflaeche/Config.in"
+source "$BR2_EXTERNAL_TVSMART_PATH/package/tvs-arm-none-eabi-gcc/Config.in.host"
+endmenu

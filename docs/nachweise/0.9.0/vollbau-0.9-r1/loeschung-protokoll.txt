@@ -1,0 +1,23 @@
+2026-11-29T15:03:34Z start Loeschlauf
+2026-11-29T15:03:34Z df vorher: 116262793216 909846028288
+2026-11-29T15:05:10Z gegenstuecke_pfade 1318 inoden 217
+2026-11-29T15:06:38Z vorher alt=f35f97782e847905251612f0dd94bfb5c900aa83d5d512fce0e6eab0c0b09f4c neu=e50facc00db160abb8c5f8e1db7454f50e9223ae781927047aa10d5ce367e493 dl=2156b7c41cac2cece491f03d53eb65c4f3b633f76dbc9451e2249ce4bd1dd3cc gegenstuecke=4bec8a1cd7566486aa2524ddaca23e4ef099da2330cadd40f161c3e2d3a0b860
+2026-11-29T15:06:38Z == Archivpruefung sha256sum -c
+s3-x86-a.tar.xz: OK
+s3-x86-b.tar.xz: OK
+s3-arm-a3.tar.xz: OK
+s3-arm-b3.tar.xz: OK
+2026-11-29T15:35:15Z alle Archive unveraendert
+2026-11-29T15:36:08Z entfernt /opt/tvsmart/vollbau-0.9-s3/s3-x86-a (Exit 0)
+2026-11-29T15:36:59Z entfernt /opt/tvsmart/vollbau-0.9-s3/s3-x86-b (Exit 0)
+2026-11-29T15:37:22Z entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-a3 (Exit 0)
+2026-11-29T15:37:42Z entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-b3 (Exit 0)
+2026-11-29T15:37:42Z df nach Loeschung: 78882848768 947225972736
+2026-11-29T15:37:42Z verbleibend unter /opt/tvsmart/vollbau-0.9-s3: s3-x86-a4 s3-x86-b4 
+2026-11-29T15:40:22Z nachher alt=f35f97782e847905251612f0dd94bfb5c900aa83d5d512fce0e6eab0c0b09f4c neu=e50facc00db160abb8c5f8e1db7454f50e9223ae781927047aa10d5ce367e493 dl=2156b7c41cac2cece491f03d53eb65c4f3b633f76dbc9451e2249ce4bd1dd3cc gegenstuecke=4bec8a1cd7566486aa2524ddaca23e4ef099da2330cadd40f161c3e2d3a0b860
+2026-11-29T15:40:22Z aktive Ordner, dl und Gegenstuecke unveraendert
+2026-11-29T15:40:22Z == fstrim
+/: 930.1 GiB (998636060672 bytes) trimmed
+2026-11-29T15:40:24Z fstrim Exit 0
+2026-11-29T15:40:24Z df nach fstrim: 78882848768 947225972736
+2026-11-29T15:40:24Z ende FEHLER=0

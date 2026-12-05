@@ -1,0 +1,157 @@
+{
+  "lauf": "probe-p3-01",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "sicherheit"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 1026,
+  "bestanden": 12,
+  "gescheitert": 10,
+  "pruefungen": [
+    {
+      "name": "S unsigniert Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6386 ms seit Kernelstart, 14896 ms seit QEMU-Start"
+    },
+    {
+      "name": "S Paket ohne Signatur (altes Format): abgewiesen (update_unsigniert), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-unsigniert; undefined"
+    },
+    {
+      "name": "S unsigniert: Partition B in der Schreibschicht unberührt (kein Byte geschrieben)",
+      "ergebnis": "FAIL",
+      "detail": "84480 Bytes"
+    },
+    {
+      "name": "S manipuliert Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7729 ms seit Kernelstart, 16057 ms seit QEMU-Start"
+    },
+    {
+      "name": "S manipuliert",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:update_phase"
+    },
+    {
+      "name": "S manipuliert: Partition B in der Schreibschicht unberührt (kein Byte geschrieben)",
+      "ergebnis": "FAIL",
+      "detail": "412160 Bytes"
+    },
+    {
+      "name": "S fremd Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 15387 ms seit Kernelstart, 43310 ms seit QEMU-Start"
+    },
+    {
+      "name": "S fremd",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "S fremd: Partition B in der Schreibschicht unberührt (kein Byte geschrieben)",
+      "ergebnis": "FAIL",
+      "detail": "412160 Bytes"
+    },
+    {
+      "name": "S fremd-tarnung Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 12327 ms seit Kernelstart, 30710 ms seit QEMU-Start"
+    },
+    {
+      "name": "S fremder Schlüssel unter der Kennung des zugelassenen: abgewiesen (update_signatur), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-fremd-tarnung; undefined"
+    },
+    {
+      "name": "S fremd-tarnung: Partition B in der Schreibschicht unberührt (kein Byte geschrieben)",
+      "ergebnis": "FAIL",
+      "detail": "84480 Bytes"
+    },
+    {
+      "name": "S rueckschritt Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 8389 ms seit Kernelstart, 22379 ms seit QEMU-Start"
+    },
+    {
+      "name": "S gültig signiert, aber ältere Folgenummer: abgewiesen (update_rueckschritt), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-rueckschritt; undefined"
+    },
+    {
+      "name": "S rueckschritt: Partition B in der Schreibschicht unberührt (kein Byte geschrieben)",
+      "ergebnis": "FAIL",
+      "detail": "84480 Bytes"
+    },
+    {
+      "name": "S anderes-geraet Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 11192 ms seit Kernelstart, 20212 ms seit QEMU-Start"
+    },
+    {
+      "name": "S gültig signiert für ein anderes Gerät: abgewiesen (update_geraet), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-anderes-geraet; undefined"
+    },
+    {
+      "name": "S anderes-geraet: Partition B in der Schreibschicht unberührt (kein Byte geschrieben)",
+      "ergebnis": "FAIL",
+      "detail": "84480 Bytes"
+    },
+    {
+      "name": "T haupt beschädigt: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7348 ms seit Kernelstart, 15735 ms seit QEMU-Start"
+    },
+    {
+      "name": "T Bootsteuerung haupt",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:update"
+    },
+    {
+      "name": "T beide beschädigt: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6455 ms seit Kernelstart, 15479 ms seit QEMU-Start"
+    },
+    {
+      "name": "T Bootsteuerung beide",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:update"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "medium /opt/tvsmart/laeufe/probe-p3-01/medium-unsigniert.img art=unsigniert version=0.8.0-unsigniert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=239bd8d2d1b6022525f6c870647e33e9ce9a678a75286231803fb54aea9b8f29",
+      "s-unsigniert: QEMU-PID in WSL 23888",
+      "s-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/probe-p3-01/medium-manipuliert.img art=manipuliert version=0.8.0-manipuliert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=a58fae02f2551b3a3ee47b551139a798336f63c87df1cc58425400f777fa42e1",
+      "s-manipuliert: QEMU-PID in WSL 26640",
+      "s-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/probe-p3-01/medium-fremd.img art=fremd version=0.8.0-fremd folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=0a5899c117a773b83d5671c7d285ab5e77a376f14e69ff1d66468fd3d4ad9d0d",
+      "s-fremd: QEMU-PID in WSL 132467",
+      "s-fremd: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/probe-p3-01/medium-fremd-tarnung.img art=fremd-tarnung version=0.8.0-fremd-tarnung folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=d7a722c9152bc7cc6717b39b9f6d5ea59a0252ddfb6dea8a58632f5f08779aa9",
+      "s-fremd-tarnung: QEMU-PID in WSL 133484",
+      "s-fremd-tarnung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/probe-p3-01/medium-rueckschritt.img art=rueckschritt version=0.8.0-rueckschritt folge=700 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=68d5e28426e38facad2829658e5c0612d0cf46e054c1e00922355bb528f06f3c",
+      "s-rueckschritt: QEMU-PID in WSL 135191",
+      "s-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/probe-p3-01/medium-anderes-geraet.img art=anderes-geraet version=0.8.0-anderes-geraet folge=801 geraet=tvsmart-anderes-geraet bytes=100663296 sha256=410496174f2838a4c3487dc22ab3eb9fe47792f369f83bf01766544acc5db2fa",
+      "s-anderes-geraet: QEMU-PID in WSL 141106",
+      "s-anderes-geraet: beendet über QMP quit; eigener QEMU übrig keiner",
+      "Bootsteuerung im Abbild: grubenv bei 150016, grubenv.b bei 150016",
+      "t-steuerung-haupt: QEMU-PID in WSL 146636",
+      "t-steuerung-haupt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "t-steuerung-beide: QEMU-PID in WSL 155335",
+      "t-steuerung-beide: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "827d2f85bbddf212415843a2f9f1a103242f57e2f8054ef31f0bde12b61f38cd"
+    }
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "lauf": "abnahme-p4-02",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "wache",
+    "haenger"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 1287,
+  "bestanden": 20,
+  "gescheitert": 1,
+  "pruefungen": [
+    {
+      "name": "W1 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 37, 48, 47 s"
+    },
+    {
+      "name": "W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W2 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 81, 91, 93 s"
+    },
+    {
+      "name": "W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W3 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 80, 91, 91 s"
+    },
+    {
+      "name": "W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W4 ohne startfähiges System: GRUB meldet kein_system und startet nichts automatisch (keine Endlosschleife)",
+      "ergebnis": "PASS",
+      "detail": "1 Startentscheidung(en) in 90 s"
+    },
+    {
+      "name": "H1 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6096 ms seit Kernelstart, 13336 ms seit QEMU-Start"
+    },
+    {
+      "name": "H1 synchrones Öffnen unter Last: Stillstand der Hauptschleife in medien_oeffnen nachgewiesen (Ursache des Hängers)",
+      "ergebnis": "FAIL",
+      "detail": "Öffnen 337/121/111/92 ms (Probe 146/18/31/33 ms); Stillstände beim Öffnen keine; größter Stillstand 1245 ms"
+    },
+    {
+      "name": "H2 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6602 ms seit Kernelstart, 16232 ms seit QEMU-Start"
+    },
+    {
+      "name": "H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet",
+      "ergebnis": "PASS",
+      "detail": "Öffnen 524/445/225/127 ms (Probe 177/44/18/17 ms); Stillstände beim Öffnen keine; größter Stillstand 0 ms"
+    },
+    {
+      "name": "H3 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5858 ms seit Kernelstart, 13440 ms seit QEMU-Start"
+    },
+    {
+      "name": "H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert",
+      "ergebnis": "PASS",
+      "detail": "kein Stillstand ≥ 1 s"
+    },
+    {
+      "name": "H4 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5828 ms seit Kernelstart, 13128 ms seit QEMU-Start"
+    },
+    {
+      "name": "H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter",
+      "ergebnis": "PASS",
+      "detail": "Stufe 2 -> 1 bei 4254 ms, danach 9054 ms; Start/Ende-Ereignisse 1; Positionen 2697,4829,6984,9054"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "w-einfrieren: QEMU-PID in WSL 255",
+      "w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-ui-startet-nicht: QEMU-PID in WSL 307",
+      "w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-kein-bereit: QEMU-PID in WSL 360",
+      "w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-system-a-kaputt: QEMU-PID in WSL 438",
+      "w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h1-oeffnen-synchron: QEMU-PID in WSL 480",
+      "h1-oeffnen-synchron: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h2-oeffnen-faden: QEMU-PID in WSL 527",
+      "h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h3-io-last: QEMU-PID in WSL 575",
+      "h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h4-stufe-im-spieler: QEMU-PID in WSL 624",
+      "h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "19c15b19e90c6f2e68a3a66497427433f62b84364dd248820106703422202ccb"
+    },
+    "wache_W1": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        37,
+        48,
+        47
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.1,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.3,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.3,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W2": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        81,
+        91,
+        93
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.8,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.5,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.6,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W3": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        80,
+        91,
+        91
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.5,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.4,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.5,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "haenger_H1": [
+      {
+        "ms": 337,
+        "cpu_ms": 208,
+        "info_ms": 146,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 121,
+        "cpu_ms": 58,
+        "info_ms": 18,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 111,
+        "cpu_ms": 55,
+        "info_ms": 31,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 92,
+        "cpu_ms": 53,
+        "info_ms": 33,
+        "synchron": 1,
+        "stillstaende": [
+          {
+            "dauer_ms": 1245,
+            "ort": "eingabe",
+            "taetigkeit": "",
+            "luecke": 12,
+            "haupt": {
+              "zustand": "R",
+              "wchan": "0",
+              "syscall": "running"
+            },
+            "io": 0,
+            "leer": 0
+          }
+        ]
+      }
+    ],
+    "haenger_H2": [
+      {
+        "ms": 524,
+        "cpu_ms": 266,
+        "info_ms": 177,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 445,
+        "cpu_ms": 217,
+        "info_ms": 44,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 225,
+        "cpu_ms": 71,
+        "info_ms": 18,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 127,
+        "cpu_ms": 59,
+        "info_ms": 17,
+        "synchron": 0,
+        "stillstaende": []
+      }
+    ],
+    "haenger_H3": {
+      "stillstaende": [],
+      "film": {
+        "zustand": "ende",
+        "position_ms": 20010,
+        "dauer_ms": 20000,
+        "bilder": 228,
+        "verworfen": 27,
+        "ton_rahmen": 531616,
+        "cpu_prozent": 117.6,
+        "rss_kb": 18332
+      }
+    },
+    "haenger_H4": {
+      "wechsel": {
+        "art": "stufe-im-spieler",
+        "position_ms": 4254,
+        "stufe": 2
+      },
+      "darstellung": {
+        "stufe": 1,
+        "name": "glas",
+        "quelle": "testeingriff",
+        "p95_ms": 0,
+        "hoechste": 3,
+        "neubau": 0
+      },
+      "positionen": [
+        2697,
+        4829,
+        6984,
+        9054
+      ]
+    },
+    "haenger": {
+      "H1": [
+        {
+          "ms": 337,
+          "cpu_ms": 208,
+          "info_ms": 146,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 121,
+          "cpu_ms": 58,
+          "info_ms": 18,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 111,
+          "cpu_ms": 55,
+          "info_ms": 31,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 92,
+          "cpu_ms": 53,
+          "info_ms": 33,
+          "synchron": 1,
+          "stillstaende": [
+            {
+              "dauer_ms": 1245,
+              "ort": "eingabe",
+              "taetigkeit": "",
+              "luecke": 12,
+              "haupt": {
+                "zustand": "R",
+                "wchan": "0",
+                "syscall": "running"
+              },
+              "io": 0,
+              "leer": 0
+            }
+          ]
+        }
+      ],
+      "H2": [
+        {
+          "ms": 524,
+          "cpu_ms": 266,
+          "info_ms": 177,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 445,
+          "cpu_ms": 217,
+          "info_ms": 44,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 225,
+          "cpu_ms": 71,
+          "info_ms": 18,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 127,
+          "cpu_ms": 59,
+          "info_ms": 17,
+          "synchron": 0,
+          "stillstaende": []
+        }
+      ],
+      "H3": []
+    }
+  }
+}

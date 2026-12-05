@@ -1,0 +1,37 @@
+﻿== /opt/tvsmart/bau-0.9.1-rp64/target gesamt 36180 KiB
+== /opt/tvsmart/bau-0.9.1-rp64-l9/target gesamt 69964 KiB
+== groesste neue/gewachsene Dateien (KiB, neu gegen alt)
+9508 9508 0 ./lib/udev/hwdb.bin
+3372 3372 0 ./etc/udev/hwdb.d/20-pci-vendor-model.hwdb
+2312 2312 0 ./etc/udev/hwdb.d/20-OUI.hwdb
+2056 2056 0 ./usr/lib/libgio-2.0.so.0.8600.5
+1436 1436 0 ./etc/udev/hwdb.d/20-usb-vendor-model.hwdb
+1392 1392 0 ./usr/lib/libglib-2.0.so.0.8600.5
+1180 1180 0 ./usr/lib/libgstreamer-1.0.so.0.2413.0
+708 708 0 ./usr/lib/libgstvideo-1.0.so.0.2413.0
+624 624 0 ./usr/lib/gstreamer-1.0/libgstnvcodec.so
+616 616 0 ./usr/lib/libgstcodecparsers-1.0.so.0.2413.0
+612 612 0 ./usr/lib/gstreamer-1.0/libgstplayback.so
+472 472 0 ./usr/lib/libgstbase-1.0.so.0.2413.0
+448 448 0 ./usr/lib/libgstaudio-1.0.so.0.2413.0
+428 428 0 ./usr/lib/gstreamer-1.0/libgstcoreelements.so
+416 416 0 ./usr/lib/libgobject-2.0.so.0.8600.5
+392 392 0 ./usr/lib/libpcre2-8.so.0.15.0
+392 392 0 ./lib/libblkid.so.1.1.0
+360 360 0 ./usr/bin/udevadm
+340 340 0 ./sbin/udevd
+264 264 0 ./usr/lib/gstreamer-1.0/libgstvideoparsersbad.so
+252 252 0 ./usr/lib/libgirepository-2.0.so.0.8600.5
+244 244 0 ./usr/lib/libgstpbutils-1.0.so.0.2413.0
+240 240 0 ./usr/lib/libgsttag-1.0.so.0.2413.0
+212 212 0 ./usr/lib/libgstmpegts-1.0.so.0.2413.0
+== Verzeichnisse
+2668	/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/lib/gstreamer-1.0
+7760	/opt/tvsmart/bau-0.9.1-rp64-l9/target/etc/udev
+10472	/opt/tvsmart/bau-0.9.1-rp64-l9/target/lib/udev
+9216	/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/share
+8	/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/lib/gio
+Inode count:              20480
+Block count:              20480
+Free blocks:              2580
+Free inodes:              19689

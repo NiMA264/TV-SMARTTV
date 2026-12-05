@@ -1,0 +1,35 @@
+#!/bin/sh
+# Entfernen der sieben archivierten Originale (Freigabe des Nutzers 2026-11-27: "Ja, alle sieben").
+# Nur die sieben einzeln genannten Pfade. Vorher Archivpruefung; bei jeder Abweichung Abbruch ohne Loeschung.
+Z=/mnt/f/Projekte/TV-SMARTTV-archiv/bauordner-2026-11-27
+P=$Z/loeschung-protokoll.txt
+AKTIV="bau bau-aarch64 bau-0.9-aarch64 dl buildroot-2026.02.3 quellen quelle-0.8.0-530841e quelle-0.8.0-8f446bd schluessel ansicht"
+log() { echo "$(date -u +%FT%TZ) $*" | tee -a $P; }
+fingerabdruck() {
+	cd /opt/tvsmart && for a in $AKTIV; do find "$a" -xdev -printf '%p %y %m %s %T@ %i\n'; done | sort | sha256sum | cut -d' ' -f1
+}
+log "start Loeschlauf"
+log "df vorher: $(df -B1 --output=used,avail / | tail -1)"
+F0=$(fingerabdruck); log "fingerabdruck_aktiv_vorher $F0"
+log "== Archivpruefung sha256sum -c"
+if (cd $Z && sha256sum -c tar.sha256) >> $P 2>&1; then
+	log "alle Archive unveraendert"
+else
+	log "ABBRUCH: Archivpruefung fehlgeschlagen, nichts geloescht"; log "ende FEHLER=1"; exit 1
+fi
+FEHLER=0
+for k in /opt/tvsmart/vollbau-0.8/x86-1 /opt/tvsmart/vollbau-0.8/x86-a /opt/tvsmart/vollbau-0.8/x86-b /opt/tvsmart/vollbau-0.8/arm-a /opt/tvsmart/vollbau-0.8/arm-b /opt/tvsmart/bau-1 /opt/tvsmart/bau-2; do
+	n=$(echo ${k#/opt/tvsmart/} | tr / _)
+	[ -f $Z/$n.tar ] || { log "UEBERSPRUNGEN $k: kein Archiv $n.tar"; FEHLER=1; continue; }
+	rm -rf --one-file-system "$k"; r=$?
+	if [ -e "$k" ]; then log "FEHLER $k noch vorhanden (Exit $r)"; FEHLER=1; else log "entfernt $k (Exit $r)"; fi
+done
+sync
+log "df nach Loeschung: $(df -B1 --output=used,avail / | tail -1)"
+log "rest vollbau-0.8: $(ls -A /opt/tvsmart/vollbau-0.8 | tr '\n' ' ')"
+F1=$(fingerabdruck); log "fingerabdruck_aktiv_nachher $F1"
+[ "$F0" = "$F1" ] && log "aktive Ordner unveraendert" || { log "AKTIVE ORDNER VERAENDERT"; FEHLER=1; }
+log "== fstrim"
+fstrim -v / >> $P 2>&1; log "fstrim Exit $?"
+log "df nach fstrim: $(df -B1 --output=used,avail / | tail -1)"
+log "ende FEHLER=$FEHLER"

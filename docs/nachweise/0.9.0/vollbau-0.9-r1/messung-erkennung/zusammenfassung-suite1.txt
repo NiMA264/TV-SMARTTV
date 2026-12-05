@@ -1,0 +1,9 @@
+﻿suite suite1 exit= 
+proben=15 fehlschlag=0 median=36.3 p90=274.9 max=274.9 ms; import_max=69.7; eventloop_max=126.2
+langsamste 5:
+  2026-11-29T18:42:16.1695071+01:00 erster=39 zweiter=6.7 import=6.5 listen=18.4 loop=18 fehler=
+  2026-11-29T18:41:58.4985930+01:00 erster=43.3 zweiter=6.5 import=7.4 listen=18.7 loop=17.1 fehler=
+  2026-11-29T18:41:51.8368367+01:00 erster=49.8 zweiter=6.4 import=7.4 listen=22.4 loop=29.3 fehler=
+  2026-11-29T18:42:00.7220490+01:00 erster=51.6 zweiter=6.9 import=7.1 listen=22.4 loop=20.4 fehler=
+  2026-11-29T18:41:46.8942480+01:00 erster=274.9 zweiter=15.2 import=69.7 listen=137.1 loop=126.2 fehler=
+test74: ✔ Beschreibung: echte HTTP-Abfrage, keine Umleitung, Größengrenze, keine Seriennummer (197.326ms)

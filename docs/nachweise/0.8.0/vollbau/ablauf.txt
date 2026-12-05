@@ -1,0 +1,43 @@
+== 2026-11-24T23:34:58Z Vorpruefung
+ext4 frei_kb=976307340
+== Quellstand: Oberflaeche im Bau gegen F:
+nur im Bau (Bauausgaben): 19 Eintraege
+Oberflaeche: alle Quelldateien gleich
+/opt/tvsmart/bau/.config:BR2_EXTERNAL_TVSMART_VERSION="-geb33507-dirty"
+/tmp/tmp.lLY3npJlVt/.config:BR2_EXTERNAL_TVSMART_VERSION="-gfac25d3"
+.config gleich bis auf BR2_EXTERNAL_TVSMART_VERSION
+12377688	/opt/tvsmart/bau
+11861524	/opt/tvsmart/bau-2
+252	/opt/tvsmart/dl
+== 2026-11-24T23:36:06Z mv bau -> bau-1 (Rueckweg: mv zurueck)
+== Vollbau in /opt/tvsmart/bau
+ende 2026-11-25T00:25:01Z dauer_s=2934
+0c4d433f8f3545b21ccac1879bdf2cecc6836e133855f757d4589c3c0c34d8cd  disk.img
+44a63c7d717e96fd9cd5c6ab03f4345b845252218907abe18653110a0737012d  bzImage
+23e928c6eaabceee18cdfb4ec57a4536256b523632fea8f3fe8464a76c636c51  rootfs.ext2
+2562f752567df9ece87a468b90849de9c3d0cdd46bf2c8b34b9b0ef64733f33d  daten.ext4
+bauordner_kb 11858248
+== 2026-11-25T00:25:40Z Vergleich bau-1 gegen bau
+== Abbilder
+GLEICH 7 Dateien
+6343b7e9f06388566ea5b6e8a3535fbaec1f695a0b3793caee5386237d4d3450  ./boot.img
+44a63c7d717e96fd9cd5c6ab03f4345b845252218907abe18653110a0737012d  ./bzImage
+2562f752567df9ece87a468b90849de9c3d0cdd46bf2c8b34b9b0ef64733f33d  ./daten.ext4
+0c4d433f8f3545b21ccac1879bdf2cecc6836e133855f757d4589c3c0c34d8cd  ./disk.img
+76f222fc52049f5967f74a98796f9d1a06eceb7c6f97518fe8c17cc79cf550d1  ./grub-eltorito.img
+a1840ff8c241afb8b509b1ccb31e8e25676cde3b275f3c49b583078fff25ccff  ./grub.img
+23e928c6eaabceee18cdfb4ec57a4536256b523632fea8f3fe8464a76c636c51  ./rootfs.ext2
+== Zielsystem Inhalt
+dateien_a 166 dateien_b 166
+GLEICH
+== Zielsystem Metadaten (Art, Rechte, Besitzer, Groesse, Linkziel)
+eintraege_a 544 eintraege_b 544
+GLEICH
+== Lizenzmanifeste
+GLEICH manifest.csv
+GLEICH host-manifest.csv
+ERGEBNIS: VOLLSTAENDIG GLEICH
+vergleich_exit=0
+37612872 964446524
+12377564	/opt/tvsmart/bau
+== 2026-11-25T00:25:43Z Ende

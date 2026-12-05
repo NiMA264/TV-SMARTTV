@@ -1,0 +1,309 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":6788,"rss_kb":4840,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":53,"p95_ms":103,"rss_kb":4840,"ok":0}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:darstellung_mess {"stufe":2,"name":"milchglas","bilder":8,"median_ms":14,"p95_ms":18,"rss_kb":4844,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"messung","p95_ms":18,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":7982,"rss_kb":4844,"mem_total_kb":497072,"mem_avail_kb":458588,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":102,"bilder":18,"flaeche_kpx":48293,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:testeingriff {"art":"einfrieren","uptime_ms":11792}
+TVS:update {"ereignis":"wache","grund":"eingefroren","zaehler":1}
+TVS:wache {"ereignis":"ausloesung","grund":"eingefroren","seit_s":10.0,"helfer":0,"zeit_s":20}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=2 wache=1 steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"2","wache":"1","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":18,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":5853,"rss_kb":4904,"mem_total_kb":497072,"mem_avail_kb":460036,"last1":0.00,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":6078,"rss_kb":4940,"marke":1}
+TVS:testeingriff {"art":"einfrieren","uptime_ms":11086}
+TVS:update {"ereignis":"wache","grund":"eingefroren","zaehler":2}
+TVS:wache {"ereignis":"ausloesung","grund":"eingefroren","seit_s":10.0,"helfer":0,"zeit_s":20}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=3 wache=2 steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"3","wache":"2","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":18,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":6649,"rss_kb":4912,"mem_total_kb":497072,"mem_avail_kb":458908,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":6901,"rss_kb":4948,"marke":1}
+TVS:testeingriff {"art":"einfrieren","uptime_ms":11912}
+TVS:update {"ereignis":"wache","grund":"eingefroren","zaehler":3}
+TVS:wache {"ereignis":"ausloesung","grund":"eingefroren","seit_s":10.0,"helfer":0,"zeit_s":20}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=wiederherstellung zaehler=voll wache=3
+steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"wiederherstellung","zaehler":"voll","wache":"3","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"}
+TVS:wache {"ereignis":"aus","grund":"wiederherstellung"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"wiederherstellung","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":18,"hoechste":3}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:mess {"uptime_ms":7208,"rss_kb":4876,"mem_total_kb":497072,"mem_avail_kb":459796,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":-1.0}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1286172066 wd_nsec: 1286172570
+TVS:bereit {"uptime_ms":7491,"rss_kb":4916,"marke":1}
+TVS:update {"ereignis":"gesund","art":"lang","slot":"A"}
+TVS:mess {"uptime_ms":16627,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":462044,"last1":0.15,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":1,"flaeche_kpx":18607,"ansicht":"wiederherstellung","gast_cpu_prozent":4.0}
+TVS:mess {"uptime_ms":26629,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":462912,"last1":0.13,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":36634,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463324,"last1":0.11,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":46634,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463324,"last1":0.09,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":56640,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":66641,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.06,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":76648,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.21,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":86648,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.33,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":96652,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.28,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":106658,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.24,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":116664,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.35,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":126667,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.30,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":136668,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":146673,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":156683,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.45,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":166683,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.38,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":176683,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.47,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":186695,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.40,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":196694,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463460,"last1":0.49,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":206701,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.57,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":216706,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.48,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":226710,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":236714,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.50,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":246722,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.50,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":256726,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.43,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":266733,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.51,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":276734,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463464,"last1":0.43,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":286738,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463480,"last1":0.45,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":296740,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463480,"last1":0.38,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":306743,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463480,"last1":0.47,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":316749,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463480,"last1":0.40,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":326757,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463480,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":336757,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463496,"last1":0.29,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":346761,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463496,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":356767,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463496,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":366772,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463508,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":376776,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463508,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":386776,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463508,"last1":0.51,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":396776,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463508,"last1":0.58,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":406776,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463524,"last1":0.49,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":416783,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463524,"last1":0.42,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":426792,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463524,"last1":0.51,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":436796,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463524,"last1":0.58,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":446804,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463536,"last1":0.65,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":456807,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463536,"last1":0.70,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":466807,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463536,"last1":0.59,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":476807,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463536,"last1":0.66,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":486807,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463548,"last1":0.56,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":496811,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463548,"last1":0.62,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":506815,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463548,"last1":0.68,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":516821,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463548,"last1":0.58,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":526824,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463556,"last1":0.49,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":536834,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463556,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":546842,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463556,"last1":0.35,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":556844,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463556,"last1":0.29,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":566850,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463580,"last1":0.40,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":576850,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463580,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":586861,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463580,"last1":0.44,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":596865,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463580,"last1":0.37,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":606865,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463596,"last1":0.47,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":616873,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463596,"last1":0.40,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":626877,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463596,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":636877,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463596,"last1":0.28,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":646877,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463608,"last1":0.24,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":656883,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463616,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":666888,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463616,"last1":0.30,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":676893,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463616,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":686896,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463632,"last1":0.35,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":696904,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463632,"last1":0.45,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":706911,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463632,"last1":0.38,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":716920,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463632,"last1":0.32,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":726920,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463644,"last1":0.42,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":736920,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463644,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":746932,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463644,"last1":0.33,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":756940,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463644,"last1":0.28,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":766946,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463660,"last1":0.39,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":776951,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463660,"last1":0.33,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":786951,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463660,"last1":0.28,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":796957,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463660,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":806963,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463672,"last1":0.26,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":816963,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463672,"last1":0.38,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":826965,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463672,"last1":0.32,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":836967,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463672,"last1":0.27,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":846970,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.23,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":856977,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.19,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":866978,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.16,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":876978,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.14,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":886978,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.19,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":896982,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.16,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":906986,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.29,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":916990,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.40,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":926989,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":936995,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":946997,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":957005,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.26,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":967013,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463732,"last1":0.22,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":977021,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463732,"last1":0.18,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":987025,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463732,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":997029,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463732,"last1":0.26,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1007028,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463744,"last1":0.22,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1017032,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463744,"last1":0.19,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1027036,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463744,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1037043,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463744,"last1":0.42,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1047052,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463760,"last1":0.51,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1057052,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463760,"last1":0.43,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":1067052,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463760,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1077064,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463760,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1087074,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463768,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1097083,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463768,"last1":0.50,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1107087,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463768,"last1":0.43,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1117093,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463648,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1127103,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463648,"last1":0.30,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1137111,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463648,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1147111,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463648,"last1":0.35,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1157123,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463648,"last1":0.40,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1167131,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":1177138,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.29,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1187141,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.24,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1197150,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463688,"last1":0.20,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.0}
+TVS:mess {"uptime_ms":1207150,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.33,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1217150,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.28,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1227151,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.39,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2965301654 wd_nsec: 2965302940
+TVS:mess {"uptime_ms":1237151,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463704,"last1":0.48,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1247156,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463708,"last1":0.41,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1257157,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463708,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1267167,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463708,"last1":0.29,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1277175,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463708,"last1":0.25,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":1287184,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":1297189,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.46,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1307197,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.39,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1317199,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463716,"last1":0.44,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1327203,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463724,"last1":0.45,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":1337208,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463724,"last1":0.38,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":1347215,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463724,"last1":0.47,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":1357224,"rss_kb":4916,"mem_total_kb":497072,"mem_avail_kb":463724,"last1":0.55,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":279,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}

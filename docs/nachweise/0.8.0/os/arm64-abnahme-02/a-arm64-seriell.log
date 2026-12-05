@@ -1,0 +1,159 @@
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda2","ziel":"/daten","bestaendig":true}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"kernel-direkt","update":"keins","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}hrtimer: interrupt took 74548624 ns
+
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":4981,"rss_kb":4876,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":47,"p95_ms":56,"rss_kb":4876,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":56,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":5731,"rss_kb":4876,"mem_total_kb":499880,"mem_avail_kb":465300,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":113,"bilder":9,"flaeche_kpx":34843,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":37,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":102,"flaeche_px":9305821}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":86,"stufe":3,"bild_ms":43,"eingang_ms":31,"verarbeitung_ms":43,"gesamt_ms":117,"flaeche_px":1830854}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":83,"stufe":3,"bild_ms":44,"eingang_ms":31,"verarbeitung_ms":39,"gesamt_ms":114,"flaeche_px":2244552}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":86,"stufe":3,"bild_ms":47,"eingang_ms":32,"verarbeitung_ms":39,"gesamt_ms":118,"flaeche_px":1980338}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":81,"stufe":3,"bild_ms":43,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":108,"flaeche_px":1941026}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":66,"stufe":3,"bild_ms":30,"eingang_ms":27,"verarbeitung_ms":36,"gesamt_ms":93,"flaeche_px":1540923}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":175,"stufe":3,"bild_ms":46,"eingang_ms":34,"verarbeitung_ms":129,"gesamt_ms":209,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":144,"stufe":3,"bild_ms":40,"eingang_ms":33,"verarbeitung_ms":104,"gesamt_ms":177,"flaeche_px":9003483}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":253,"stufe":3,"bild_ms":58,"eingang_ms":32,"verarbeitung_ms":195,"gesamt_ms":285,"flaeche_px":8744612}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medicacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 52454048 ns
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda2","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"kernel-direkt","update":"keins","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":56,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":4941,"rss_kb":4900,"mem_total_kb":499880,"mem_avail_kb":461196,"last1":0.00,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":5206,"rss_kb":4932,"marke":1}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Network"}
+TVS:latenz {"ms":82,"stufe":3,"bild_ms":42,"eingang_ms":29,"verarbeitung_ms":40,"gesamt_ms":111,"flaeche_px":9346471}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:netz_schnittstellen {"anzahl":3,"liste":[{"name":"dummy0","art":"ethernet","verbindung":0,"ipv4":"","mac":"c6:43:f1:7b:42:4d"},{"name":"eth0","art":"ethernet","verbindung":1,"ipv4":"10.0.2.15","mac":"52:54:00:12:34:56"},{"name":"sit0","art":"sonstige","verbindung":0,"ipv4":"","mac":"00:00:00:00"}]}
+TVS:netz {"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"}
+TVS:ansicht {"name":"netzwerk","elemente":7,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"netzwerk","index":0,"text":"Addressing: Automatic (DHCP)"}
+TVS:taste {"name":"zurueck","ansicht":"netzwerk"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":1,"text":"Network"}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:latenz {"ms":147,"stufe":3,"bild_ms":44,"eingang_ms":86,"verarbeitung_ms":103,"gesamt_ms":233,"flaeche_px":29755340}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Show picture"}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":1,"text":"Play sound"}
+TVS:latenz {"ms":92,"stufe":3,"bild_ms":48,"eingang_ms":114,"verarbeitung_ms":44,"gesamt_ms":206,"flaeche_px":8594581}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":2,"text":"Media library"}
+TVS:taste {"name":"ok","ansicht":"medien"}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":0,"text":"clip-mjpeg-mp2.avi"}
+TVS:latenz {"ms":388,"stufe":3,"bild_ms":54,"eingang_ms":37,"verarbeitung_ms":334,"gesamt_ms":425,"flaeche_px":10065135}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":1,"text":"defekt-abgeschnitten.mp4"}
+TVS:latenz {"ms":83,"stufe":3,"bild_ms":27,"eingang_ms":35,"verarbeitung_ms":56,"gesamt_ms":118,"flaeche_px":1911741}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:latenz {"ms":84,"stufe":3,"bild_ms":33,"eingang_ms":36,"verarbeitung_ms":51,"gesamt_ms":120,"flaeche_px":2064044}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"en","schrift":"normal","stufe":3}
+TVS:latenz {"ms":579,"stufe":3,"bild_ms":32,"eingang_ms":35,"verarbeitung_ms":547,"gesamt_ms":614,"flaeche_px":10692091}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2066,"dauer_ms":20000,"bilder":49,"verworfen":3,"ton_rahmen":110592,"cpu_prozent":89.7,"rss_kb":17528}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4136,"dauer_ms":20000,"bilder":99,"verworfen":5,"ton_rahmen":209920,"cpu_prozent":50.7,"rss_kb":17552}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"film-mpeg4-aac.mp4","position_ms":5321,"bilder":124,"verworfen":8}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":3,"text":"musik-flac.flac"}
+TVS:latenz {"ms":94,"stufe":3,"bild_ms":43,"eingang_ms":320,"verarbeitung_ms":51,"gesamt_ms":414,"flaeche_px":9448915}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"start","datei":"musik-flac.flac","video":"","ton":"flac","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":10000,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"en","schrift":"normal","stufe":3}
+TVS:mess {"uptime_ms":14719,"rss_kb":11360,"mem_total_kb":499880,"mem_avail_kb":460212,"last1":0.39,"stufe":3,"taste_p95_ms":579,"bild_p95_ms":8,"bilder":133,"flaeche_kpx":123360,"ansicht":"spieler","gast_cpu_prozent":34.1}
+TVS:latenz {"ms":496,"stufe":3,"bild_ms":14,"eingang_ms":34,"verarbeitung_ms":482,"gesamt_ms":530,"flaeche_px":10146385}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":1798,"dauer_ms":10000,"bilder":0,"verworfen":0,"ton_rahmen":96768,"cpu_prozent":45.5,"rss_kb":11388}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":3887,"dauer_ms":10000,"bilder":0,"verworfen":0,"ton_rahmen":198144,"cpu_prozent":9.9,"rss_kb":11416}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"musik-flac.flac","position_ms":4024,"bilder":0,"ve

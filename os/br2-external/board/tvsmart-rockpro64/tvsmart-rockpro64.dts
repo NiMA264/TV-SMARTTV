@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: GPL-2.0+ OR MIT
+/*
+ * TV-SMARTTV auf RockPro64: Devicetree des Kernels (unveraendert rk3399-rockpro64.dts) mit Ergaenzungen:
+ *  - IR-Empfaenger mit Tastenbelegung rc-odroid (NEC; dieselbe Fernbedienung wie beim ODROID-C4)
+ *  - eMMC-Steckplatz (sdhci) und SPI-Flash (spi1) abgeschaltet: Das System greift nie auf Bordspeicher zu
+ * microSD ist sdmmc mit Alias mmc1 aus rk3399-rockpro64.dtsi, also immer /dev/mmcblk1.
+ */
+#include "rockchip/rk3399-rockpro64.dts"
+
+/ {
+	ir-receiver {
+		linux,rc-map-name = "rc-odroid";
+	};
+};
+
+&sdhci {
+	status = "disabled";
+};
+
+&spi1 {
+	status = "disabled";
+};

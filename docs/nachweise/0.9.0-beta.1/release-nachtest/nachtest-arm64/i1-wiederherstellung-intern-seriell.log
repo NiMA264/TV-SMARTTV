@@ -1,0 +1,116 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+sha256 for 47f00000 ... 47f0037f ==> 82dba136bc5fb993eb93002cf0098ed8cea19121ee6cf0abe5ff95b741b7c3df
+sha256 for 47f00000 ... 47f0037f ==> 663b5a64f3583bb34f1fa6e3eef43d1f5b3a0e798839e3d68e563afdf0b891e3
+sha256 for 47f00000 ... 47f0037f ==> 663b5a64f3583bb34f1fa6e3eef43d1f5b3a0e798839e3d68e563afdf0b891e3
+Wrong Image Type for bootm command
+ERROR -91: can't get kernel image!
+TVS-UBOOT kernel_fehlt ziel=A
+sha256 for 47f00000 ... 47f0037f ==> fc6aa0d38cd4b0fea277481565f5a8f49a7c3d805733ef00656628454073ea4f
+sha256 for 47f00000 ... 47f0037f ==> fc6aa0d38cd4b0fea277481565f5a8f49a7c3d805733ef00656628454073ea4f
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT wiederherstellung quelle=intern folge=800 min=0
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d61a000, end 000000005d61ebfd ... OK
+Working FDT set to 5d61a000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+hrtimer: interrupt took 18394336 ns
+
+TV-SMARTTV Wiederherstellung (Quelle: intern)
+TVS:wiederherstellung {"ereignis":"start","quelle":"intern","minfolge":799}
+Eingabe: /dev/input/event0
+TVS:wiederherstellung {"ereignis":"zustand","quelle":"intern","medium":0,"tabelle":"vorhanden","gut_A":"","gut_B":"","minfolge":799,"version":"0.9.0","daten_sha":"cfa75d1d74a138a9f8c7ac482513b261105129c2d0285d76fee5ba62e841b0ca"}
+TVS:wh_menue {"punkte":"werkseinstellungen neustart","auswahl":"werkseinstellung

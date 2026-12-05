@@ -1,0 +1,12 @@
+== 2026-11-24T23:31:17Z Vorpruefung
+ext4 frei_kb=976307340
+== Quellstand: Oberflaeche im Bau gegen F:
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: bau
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0/medien: aus
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.1dsEbyBGOJ
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.DZnYss0q3C
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.GvWwJUMTQC
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.HiTRwtIudR
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.j6CvB6GkZU
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.PvrTTg0u9K
+Only in /opt/tvsmart/bau/build/tvs-oberflaeche-0.7.0: tmp.WqyCwLjYsf

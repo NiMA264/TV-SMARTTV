@@ -1,0 +1,7 @@
+﻿Files /opt/tvsmart/vollbau-0.9-s3/s3-x86-a/target/usr/bin/aserver and /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/bin/aserver differ
+Files /opt/tvsmart/vollbau-0.9-s3/s3-x86-a/target/usr/lib/libatopology.so.2.0.0 and /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/lib/libatopology.so.2.0.0 differ
+diff_exit 1
+=== /usr/bin/aserver
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a/target/usr/bin/aserver /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/bin/aserver differ: byte 6141, line 2
+=== /usr/lib/libatopology.so.2.0.0
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a/target/usr/lib/libatopology.so.2.0.0 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/lib/libatopology.so.2.0.0 differ: byte 11716, line 154

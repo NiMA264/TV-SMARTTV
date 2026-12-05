@@ -1,0 +1,13 @@
+apps/androidtv;3;58617
+apps/vertrauen;1;625
+apps/webos;3;20129
+GESAMT;389;2031963918
+installationsmedium/aarch64;2;155189646
+installer/TV-SMARTTV-0.9.0.zip;1;212569
+installer/TV-SMARTTV-0.9.0.zip.sha256;1;87
+lizenzen/aarch64;118;405645374
+lizenzen/x86_64;231;548134456
+(oberste Ebene);5;32813
+os/aarch64;14;563276328
+os/start;2;4544
+os/x86_64;8;359388730

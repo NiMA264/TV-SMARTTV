@@ -1,0 +1,96 @@
+{
+  "klassen": [
+    {
+      "id": "L0",
+      "name": "Analog oder Scaler-Mikrocontroller",
+      "app": "nein",
+      "anpassung": "nein, kein belegter sicherer Weg",
+      "austausch": "nein",
+      "grund": "Kein Betriebssystem für Programme, meist kein Netzwerk."
+    },
+    {
+      "id": "L1",
+      "name": "Digital-TV mit Echtzeitbetriebssystem",
+      "app": "nein",
+      "anpassung": "höchstens mit Herstellerquellen",
+      "austausch": "nein, kein belegtes Ersatzsystem",
+      "grund": "Eine einzige Firmware ohne Programmlader."
+    },
+    {
+      "id": "L2",
+      "name": "Linux-Fernseher ohne belegtes Netzwerk",
+      "app": "nein, keine App-Schnittstelle",
+      "anpassung": "nur bei unsignierten Updates und belegtem Rückweg",
+      "austausch": "nicht belegt",
+      "grund": "Linux allein bringt weder Netzwerk noch offene Anzeige- und Tunertreiber."
+    },
+    {
+      "id": "L3",
+      "name": "Linux-Fernseher mit Netzwerkmerkmalen",
+      "app": "nur mit Schnittstelle des Herstellers",
+      "anpassung": "Einzelfallprüfung",
+      "austausch": "nicht belegt",
+      "grund": "Treibertexte beweisen keine verbaute Hardware."
+    },
+    {
+      "id": "L4",
+      "name": "Ältere App-Plattform",
+      "app": "über das Verfahren der Plattform",
+      "anpassung": "unnötig für eine App",
+      "austausch": "nicht belegt",
+      "grund": "Gehört in einen Plattformadapter, nicht in den Firmwareweg."
+    },
+    {
+      "id": "U",
+      "name": "Nicht bestimmbar",
+      "app": "unbekannt",
+      "anpassung": "gesperrt",
+      "austausch": "gesperrt",
+      "grund": "Zu wenig Belege."
+    }
+  ],
+  "zuordnung": [
+    {
+      "klasse": "L4",
+      "alle": [
+        [
+          "android"
+        ]
+      ],
+      "begruendung": "Android-Merkmale in der Datei."
+    },
+    {
+      "klasse": "L3",
+      "alle": [
+        [
+          "linux",
+          "busybox"
+        ],
+        [
+          "ethernet",
+          "wlan"
+        ]
+      ],
+      "begruendung": "Linux- und Netzwerktreibermerkmale."
+    },
+    {
+      "klasse": "L2",
+      "alle": [
+        [
+          "linux",
+          "busybox"
+        ]
+      ],
+      "begruendung": "Linux-Merkmale, keine Netzwerktreiber im Klartext. Sie können komprimiert vorliegen."
+    },
+    {
+      "klasse": "L1",
+      "alle": [
+        [
+          "rtos"
+        ]
+      ],
+      "begruendung": "Kennung eines Echtzeitbetriebssystems."
+    }
+  ]
+}

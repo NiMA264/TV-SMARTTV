@@ -1,0 +1,31 @@
+﻿== Abbilder
+GLEICH 8 Dateien
+6343b7e9f06388566ea5b6e8a3535fbaec1f695a0b3793caee5386237d4d3450  ./boot.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  ./bzImage
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  ./daten.ext4
+5ce0f80a593f29c4ff3e624940153ffec09c7470eaaa471c2100d93599faa342  ./disk.img
+55e619417ec806e5b93650193921803493ac7974c69b9b5cec2a4d9def340e80  ./grub-eltorito.img
+b74adb1c5f5721d0f67f040a730d78f0785dac34b04faa06a7ba853448a4d3ca  ./grub.img
+0cca0c02512aed2cce9b03b717ddefe762be8b7d6c4e12782a123b2be1e93efe  ./rootfs.ext2
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  ./steuerung.ext4
+== Partitionen von disk.img (MBR, ab S3 mit logischen Partitionen) und installation.img, Startdateien
+GLEICH 8 Eintraege
+p1 start=293 sektoren=16384 typ=0x83 24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86
+p2 start=16677 sektoren=196608 typ=0x83 0cca0c02512aed2cce9b03b717ddefe762be8b7d6c4e12782a123b2be1e93efe
+p3 start=213285 sektoren=196608 typ=0x83 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8
+p4 start=409893 sektoren=32768 typ=0x83 c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d
+boot.img 6343b7e9f06388566ea5b6e8a3535fbaec1f695a0b3793caee5386237d4d3450
+steuerung.ext4 24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86
+bzImage 0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086
+rootfs:/boot/bzImage 0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086
+== Zielsystem Inhalt
+dateien_a 176 dateien_b 176
+GLEICH
+== Zielsystem Metadaten (Art, Rechte, Besitzer, Groesse, Linkziel)
+eintraege_a 553 eintraege_b 553
+GLEICH
+== Lizenzmanifeste
+GLEICH manifest.csv
+GLEICH host-manifest.csv
+== Pfadlaengen 36 und 40: verschieden
+ERGEBNIS: VOLLSTAENDIG GLEICH

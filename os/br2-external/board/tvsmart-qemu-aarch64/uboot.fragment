@@ -1,0 +1,30 @@
+# U-Boot als Firmware des Emulatorprofils qemu-aarch64 (Ergaenzung zu qemu_arm64_defconfig).
+# Verifizierter Start: Nur ein FIT-Abbild mit gueltiger Signatur (Schluessel im Devicetree der Firmware) wird gestartet.
+CONFIG_FIT=y
+CONFIG_FIT_SIGNATURE=y
+CONFIG_RSA=y
+CONFIG_FIT_VERBOSE=y
+# Alte, unsignierte Abbildformate abschalten
+# CONFIG_LEGACY_IMAGE_FORMAT is not set
+# Umgebung nur aus dem U-Boot-Abbild, nie vom Flash oder Datentraeger
+# CONFIG_ENV_IS_IN_FLASH is not set
+CONFIG_ENV_IS_NOWHERE=y
+CONFIG_ENV_SOURCE_FILE="tvsmart"
+# Ohne Wartezeit und ohne Abbruch per Taste starten
+CONFIG_BOOTDELAY=-2
+CONFIG_USE_BOOTCOMMAND=y
+CONFIG_BOOTCOMMAND="run tvs_start"
+# CONFIG_USE_PREBOOT is not set
+# Befehle des Startskripts
+CONFIG_CMD_HASH=y
+CONFIG_SHA256=y
+CONFIG_CMD_READ=y
+CONFIG_CMD_WRITE=y
+CONFIG_CMD_EXT4=y
+CONFIG_CMD_FS_GENERIC=y
+CONFIG_CMD_SETEXPR=y
+CONFIG_CMD_IMPORTENV=y
+CONFIG_CMD_EXPORTENV=y
+CONFIG_CMD_VIRTIO=y
+# Werkzeug fuer EFI-Kapseln braucht GnuTLS; hier nicht benoetigt
+# CONFIG_TOOLS_MKEFICAPSULE is not set

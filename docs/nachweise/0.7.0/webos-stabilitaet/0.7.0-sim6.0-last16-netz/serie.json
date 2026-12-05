@@ -1,0 +1,47 @@
+{
+  "stand": "0.7.0",
+  "sim": "6.0",
+  "last": 16,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-24T05:29:26.234Z",
+      "ende": "2026-11-24T05:35:00.495Z",
+      "pass": 34,
+      "fail": 29,
+      "erster_fail": "Bildadresse gespeichert"
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-24T05:35:03.514Z",
+      "ende": "2026-11-24T05:37:11.392Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-24T05:37:14.425Z",
+      "ende": "2026-11-24T05:39:24.111Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-24T05:39:27.134Z",
+      "ende": "2026-11-24T05:41:30.813Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-24T05:41:33.836Z",
+      "ende": "2026-11-24T05:43:33.097Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    }
+  ]
+}

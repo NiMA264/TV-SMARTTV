@@ -1,0 +1,720 @@
+﻿
+===== node src/cli.js validieren
+10 Adapter, 4 Transportwege, 23 Hersteller, 1 Geräteprofile, 0 Fehler
+exit 0
+===== node src/cli.js plattformen
+androidtv      Android TV / Google TV (Runtime: nativ)
+firetv         Fire OS (Fire TV) (Runtime: nativ)
+legacy         Legacy-TV ohne Smart-Funktionen (Runtime: keine)
+linux-tv       Linux-basierter Fernseher (Runtime: unbekannt)
+proprietaer    Proprietäres TV-System (Runtime: unbekannt)
+roku           Roku (Runtime: nativ)
+titanos        Titan OS (Runtime: unbekannt)
+tizen          Samsung Tizen (Runtime: web)
+vidaa          VIDAA (Runtime: unbekannt)
+webos          LG webOS (Runtime: web)
+exit 0
+===== node src/cli.js ziele
+Hinweis: adb fehlt. werkzeuge/toolchain-einrichten.ps1 richtet es ein.
+Kein Installationsziel verbunden.
+exit 0
+===== node src/cli.js pruefen --marke LG --modell OLED55C1 --json
+{
+  "geraet": {
+    "klasse": {
+      "id": "unbekannt",
+      "name": "Unbekannte Geräteklasse",
+      "extern": null,
+      "herkunft": "keine Angabe",
+      "belegt": false
+    },
+    "faehigkeiten": [],
+    "diagnose": [
+      {
+        "id": "typenschild",
+        "text": "Typenschild fotografieren, Seriennummer abdecken."
+      },
+      {
+        "id": "version",
+        "text": "Softwareversion im Menü ablesen, nichts ändern."
+      },
+      {
+        "id": "suche",
+        "text": "Suche am PC und im Netzwerk wiederholen, sie liest nur."
+      },
+      {
+        "id": "datei",
+        "text": "Originale Firmware- oder Exportdatei am PC untersuchen, nie importieren."
+      }
+    ]
+  },
+  "erprobung": [],
+  "erkennung": {
+    "stufe": "UNBEKANNT",
+    "familie": null
+  },
+  "profil": null,
+  "plattform": {
+    "id": null,
+    "name": "Unbekannt",
+    "herkunft": "keine Angabe",
+    "belegt": false,
+    "konflikt": false,
+    "hinweise": []
+  },
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Plattform unbekannt."
+  },
+  "status": "UNBEKANNT",
+  "grund": "Das Modell steht nicht in der Datenbank.",
+  "wege": [
+    {
+      "transport": "usb",
+      "name": "USB",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "hdmi",
+      "name": "HDMI",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "NICHT VORGESEHEN",
+      "grund": "HDMI überträgt Bild und Ton, CEC nur Steuerbefehle (höchstens 36 Byte/s). Service-Zugänge über DDC sind chipabhängig und kein allgemeiner Installationsweg.",
+      "quellen": [
+        "https://docs.kernel.org/6.9/userspace-api/media/cec/cec-intro.html",
+        "https://manpages.debian.org/bookworm/flashrom/flashrom.8.en.html"
+      ],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "lan",
+      "name": "LAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "wlan",
+      "name": "WLAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    }
+  ],
+  "vorschlag": null,
+  "freigegeben": false
+}
+exit 0
+===== node src/cli.js pruefen --marke Samsung --modell UE55TU7090 --json
+{
+  "geraet": {
+    "klasse": {
+      "id": "unbekannt",
+      "name": "Unbekannte Geräteklasse",
+      "extern": null,
+      "herkunft": "keine Angabe",
+      "belegt": false
+    },
+    "faehigkeiten": [],
+    "diagnose": [
+      {
+        "id": "typenschild",
+        "text": "Typenschild fotografieren, Seriennummer abdecken."
+      },
+      {
+        "id": "version",
+        "text": "Softwareversion im Menü ablesen, nichts ändern."
+      },
+      {
+        "id": "suche",
+        "text": "Suche am PC und im Netzwerk wiederholen, sie liest nur."
+      },
+      {
+        "id": "datei",
+        "text": "Originale Firmware- oder Exportdatei am PC untersuchen, nie importieren."
+      }
+    ]
+  },
+  "erprobung": [],
+  "erkennung": {
+    "stufe": "UNBEKANNT",
+    "familie": null
+  },
+  "profil": null,
+  "plattform": {
+    "id": null,
+    "name": "Unbekannt",
+    "herkunft": "keine Angabe",
+    "belegt": false,
+    "konflikt": false,
+    "hinweise": []
+  },
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Plattform unbekannt."
+  },
+  "status": "UNBEKANNT",
+  "grund": "Das Modell steht nicht in der Datenbank.",
+  "wege": [
+    {
+      "transport": "usb",
+      "name": "USB",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "hdmi",
+      "name": "HDMI",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "NICHT VORGESEHEN",
+      "grund": "HDMI überträgt Bild und Ton, CEC nur Steuerbefehle (höchstens 36 Byte/s). Service-Zugänge über DDC sind chipabhängig und kein allgemeiner Installationsweg.",
+      "quellen": [
+        "https://docs.kernel.org/6.9/userspace-api/media/cec/cec-intro.html",
+        "https://manpages.debian.org/bookworm/flashrom/flashrom.8.en.html"
+      ],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "lan",
+      "name": "LAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "wlan",
+      "name": "WLAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    }
+  ],
+  "vorschlag": null,
+  "freigegeben": false
+}
+exit 0
+===== node src/cli.js pruefen --marke ORION --modell CLB32B2100 --json
+{
+  "geraet": {
+    "klasse": {
+      "id": "unbekannt",
+      "name": "Unbekannte Geräteklasse",
+      "extern": null,
+      "herkunft": "keine Angabe",
+      "belegt": false
+    },
+    "faehigkeiten": [],
+    "diagnose": [
+      {
+        "id": "typenschild",
+        "text": "Typenschild fotografieren, Seriennummer abdecken."
+      },
+      {
+        "id": "version",
+        "text": "Softwareversion im Menü ablesen, nichts ändern."
+      },
+      {
+        "id": "suche",
+        "text": "Suche am PC und im Netzwerk wiederholen, sie liest nur."
+      },
+      {
+        "id": "datei",
+        "text": "Originale Firmware- oder Exportdatei am PC untersuchen, nie importieren."
+      }
+    ]
+  },
+  "erprobung": [],
+  "erkennung": {
+    "stufe": "UNBEKANNT",
+    "familie": null
+  },
+  "profil": null,
+  "plattform": {
+    "id": null,
+    "name": "Unbekannt",
+    "herkunft": "keine Angabe",
+    "belegt": false,
+    "konflikt": false,
+    "hinweise": []
+  },
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Plattform unbekannt."
+  },
+  "status": "UNBEKANNT",
+  "grund": "Das Modell steht nicht in der Datenbank. Ähnlich, aber nicht übertragbar: CLB32B700.",
+  "wege": [
+    {
+      "transport": "usb",
+      "name": "USB",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "hdmi",
+      "name": "HDMI",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "NICHT VORGESEHEN",
+      "grund": "HDMI überträgt Bild und Ton, CEC nur Steuerbefehle (höchstens 36 Byte/s). Service-Zugänge über DDC sind chipabhängig und kein allgemeiner Installationsweg.",
+      "quellen": [
+        "https://docs.kernel.org/6.9/userspace-api/media/cec/cec-intro.html",
+        "https://manpages.debian.org/bookworm/flashrom/flashrom.8.en.html"
+      ],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "lan",
+      "name": "LAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "wlan",
+      "name": "WLAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    }
+  ],
+  "vorschlag": null,
+  "freigegeben": false
+}
+exit 0
+===== node src/cli.js pruefen --marke Unbekannt --modell X1 --json
+{
+  "geraet": {
+    "klasse": {
+      "id": "unbekannt",
+      "name": "Unbekannte Geräteklasse",
+      "extern": null,
+      "herkunft": "keine Angabe",
+      "belegt": false
+    },
+    "faehigkeiten": [],
+    "diagnose": [
+      {
+        "id": "typenschild",
+        "text": "Typenschild fotografieren, Seriennummer abdecken."
+      },
+      {
+        "id": "version",
+        "text": "Softwareversion im Menü ablesen, nichts ändern."
+      },
+      {
+        "id": "suche",
+        "text": "Suche am PC und im Netzwerk wiederholen, sie liest nur."
+      },
+      {
+        "id": "datei",
+        "text": "Originale Firmware- oder Exportdatei am PC untersuchen, nie importieren."
+      }
+    ]
+  },
+  "erprobung": [],
+  "erkennung": {
+    "stufe": "UNBEKANNT",
+    "familie": null
+  },
+  "profil": null,
+  "plattform": {
+    "id": null,
+    "name": "Unbekannt",
+    "herkunft": "keine Angabe",
+    "belegt": false,
+    "konflikt": false,
+    "hinweise": []
+  },
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Plattform unbekannt."
+  },
+  "status": "UNBEKANNT",
+  "grund": "Das Modell steht nicht in der Datenbank.",
+  "wege": [
+    {
+      "transport": "usb",
+      "name": "USB",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "hdmi",
+      "name": "HDMI",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "NICHT VORGESEHEN",
+      "grund": "HDMI überträgt Bild und Ton, CEC nur Steuerbefehle (höchstens 36 Byte/s). Service-Zugänge über DDC sind chipabhängig und kein allgemeiner Installationsweg.",
+      "quellen": [
+        "https://docs.kernel.org/6.9/userspace-api/media/cec/cec-intro.html",
+        "https://manpages.debian.org/bookworm/flashrom/flashrom.8.en.html"
+      ],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "lan",
+      "name": "LAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    },
+    {
+      "transport": "wlan",
+      "name": "WLAN",
+      "plattform": null,
+      "methode": null,
+      "methodenname": null,
+      "modus": null,
+      "startbildschirm": null,
+      "anschluss": {
+        "status": "unbekannt",
+        "herkunft": "keine Angabe",
+        "belegt": false
+      },
+      "technisch": "UNGEKLÄRT",
+      "grund": "Zuerst muss die Plattform des Fernsehers feststehen.",
+      "quellen": [],
+      "implementierung": "NICHT IMPLEMENTIERT",
+      "test": "NICHT GETESTET",
+      "sperren": [
+        "Modell, Mainboard und Firmware stimmen nicht exakt mit einem Profil überein",
+        "Plattform ist nicht belastbar belegt",
+        "Weg ist nicht dokumentiert nutzbar",
+        "Anschluss ist nicht belastbar belegt",
+        "Installer ist nicht implementiert",
+        "Prüfstufen offen: T1, T2, T3, T4, T5",
+        "Dieser Weg ist an diesem Gerät nicht erfolgreich getestet"
+      ],
+      "freigabe": false
+    }
+  ],
+  "vorschlag": null,
+  "freigegeben": false
+}
+exit 0

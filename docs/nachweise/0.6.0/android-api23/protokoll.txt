@@ -1,0 +1,126 @@
+Abnahme TV-SMARTTV 0.6.0
+Zeit: 2026-11-22T21:29:41.827Z
+Ziel: emulator-5582, unknown sdk_google_atv_x86, Android 6.0, API 23, CPU x86
+Firmware: generic_x86/sdk_google_atv_x86/generic_x86:6.0/MASTER/6695544:userdebug/test-keys
+
+Paket 0.6.0: SHA-256 6ea61385e2d304f23c395a20efe92950fe2fc935f03baf959cdb3b428794909c
+Paket 0.6.1: SHA-256 f1c581ab1119cca848732244405a5d13cd8ab4d16d5dc0715bb36f5c3d80d413
+PASS  Ausgangszustand: App nicht installiert
+PASS  Gerät meldet TV-Oberfläche
+PASS  ohne genaue Bestätigung keine Installation
+PASS  verändertes Paket abgewiesen
+PASS  Installation über den Programmeinstieg
+PASS  Ergebnis ist als Simulation gekennzeichnet
+PASS  installierte Version stimmt
+PASS  App läuft nach der Installation im Vordergrund
+PASS  App ist beim TV-Launcher angemeldet
+PASS  Gegenprobe: fremde Kategorie findet die App nicht
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung steht auf dem ersten Bereich
+PASS  alle Kacheln gleich breit (Messgenauigkeit 2 px)
+PASS  Bildschirmfoto 01-start
+PASS  Taste rechts
+PASS  Taste rechts, zweite Stelle
+PASS  Taste links
+PASS  Taste runter
+PASS  Taste hoch
+PASS  OK öffnet Medien, ohne Erlaubnis nur die Bitte um Zugriff
+PASS  Zurück führt zum Start mit alter Markierung
+PASS  Apps zeigt installierte TV-Apps
+PASS  Bildschirmfoto 02-apps
+PASS  Zielkachel in der App-Liste markiert
+PASS  OK startet eine andere App
+PASS  zurück aus der anderen App, Markierung erhalten
+PASS  Zurück aus Apps
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 03-netzwerk
+PASS  Updates zeigt installierte Version
+PASS  Einstellungen öffnen
+PASS  Sprache fr
+PASS  Sprache es
+PASS  Sprache it
+PASS  Sprache pt
+PASS  Sprache tr
+PASS  Sprache pl
+PASS  Sprache de
+PASS  Sprache en
+PASS  Sprache fr
+PASS  Schriftgröße umschalten
+PASS  Bildschirmfoto 04-einstellungen
+PASS  Systemart nennt die App
+PASS  Bildschirmfoto 04b-systemart
+PASS  Systemart ist nur Auskunft
+PASS  zurück auf Schriftgröße, unverändert
+PASS  Zurück am Start schließt die App
+PASS  erneut öffnen, Sprache ist gespeichert
+PASS  Zurück verlässt die App (2/8)
+PASS  erneut öffnen mit vollständigem Baum (2/8)
+PASS  Zurück verlässt die App (3/8)
+PASS  erneut öffnen mit vollständigem Baum (3/8)
+PASS  Zurück verlässt die App (4/8)
+PASS  erneut öffnen mit vollständigem Baum (4/8)
+PASS  Zurück verlässt die App (5/8)
+PASS  erneut öffnen mit vollständigem Baum (5/8)
+PASS  Zurück verlässt die App (6/8)
+PASS  erneut öffnen mit vollständigem Baum (6/8)
+PASS  Zurück verlässt die App (7/8)
+PASS  erneut öffnen mit vollständigem Baum (7/8)
+PASS  Zurück verlässt die App (8/8)
+PASS  erneut öffnen mit vollständigem Baum (8/8)
+PASS  Kaltstart nach Prozessende
+PASS  Bildschirmfoto 05-neu-geoeffnet
+PASS  Installieren ersetzt keine vorhandene App
+PASS  Update über den Programmeinstieg
+PASS  neue Version installiert
+PASS  Einstellungen überleben das Update
+PASS  App zeigt die neue Version
+PASS  Bildschirmfoto 06-nach-update
+PASS  Downgrade abgewiesen
+PASS  echte Vorversion 0.4.0 installiert
+PASS  Sprache in 0.4.0 umgestellt
+PASS  Update von echter 0.4.0 auf diese Version
+PASS  Einstellung aus 0.4.0 bleibt erhalten
+PASS  echte Vorversion 0.5.0 installiert
+PASS  Update von echter 0.5.0 auf diese Version
+PASS  App läuft nach dem Update von 0.5.0
+PASS  Start vor dem Medientest
+PASS  Medienbibliothek enthält tvs-video.mp4
+PASS  Kachel "tvs-video.mp4" markiert
+PASS  Wiedergabe video im eigenen Spieler
+PASS  Bildschirmfoto 09-video
+PASS  Spieler video bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (video)
+PASS  zurück am Start
+PASS  Medienbibliothek enthält tvs-ton.wav
+PASS  Kachel "tvs-ton.wav" markiert
+PASS  Wiedergabe musik im eigenen Spieler
+PASS  Spieler musik bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (musik)
+PASS  zurück am Start
+PASS  Medienbibliothek enthält tvs-bild.png
+PASS  Kachel "tvs-bild.png" markiert
+PASS  Wiedergabe bild im eigenen Spieler
+PASS  Spieler bild bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (bild)
+PASS  Bildschirmfoto 10-medien
+PASS  zurück am Start
+PASS  lange Medienliste
+PASS  Programm runter blättert vor
+PASS  Programm hoch blättert zurück
+PASS  zurück nach dem Blättern
+PASS  Standard ist die gemeinsame Web-Runtime
+PASS  nativer Rückfall lässt sich nutzen
+PASS  nativer Rückfall zeigt dieselben Bereiche
+PASS  nativer Rückfall: Kacheln gleich breit
+PASS  nativer Rückfall: Fernbedienung
+PASS  Bildschirmfoto 11-nativer-rueckfall
+INFO  Kaltstart Web 435 ms, nativ 455 ms. Speicher (PSS) Web 43157 KB, nativ 6763 KB
+PASS  Rückweg einer Erstinstallation stellt Ausgangszustand her
+PASS  Rückweg eines Updates stellt alte APK her
+PASS  Deinstallation über den Programmeinstieg
+PASS  App ist entfernt
+PASS  Neuinstallation nach Deinstallation
+PASS  Neuinstallation beginnt ohne alte Einstellungen
+
+Ergebnis: 115 PASS, 0 FAIL
+Skript SHA-256: 8a391052407e51e24c20bbb062a6722ec78f7ba48fb689338b34cdc707e67c41

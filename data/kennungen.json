@@ -1,0 +1,46 @@
+{
+  "muster": [
+    {
+      "art": "Board",
+      "regex": "(?<![A-Z0-9])TP\\.[A-Z]{0,4}\\d{2,5}[A-Z]{0,3}(?:\\.P[A-Z]?\\d{2,4})?"
+    },
+    {
+      "art": "Board",
+      "regex": "(?<![A-Z0-9])17MB\\d{2,3}[A-Z]?(?![A-Za-z0-9])"
+    },
+    {
+      "art": "Chip",
+      "regex": "(?<![A-Z0-9])(?:MSD\\d[A-Z0-9]{4,10}|RTD2[0-9]{3}[A-Z]{0,3}|MT55\\d{2})(?![A-Za-z0-9])"
+    },
+    {
+      "art": "Chiphersteller",
+      "regex": "\\b(?:MStar|MSTAR|MediaTek|MEDIATEK|Realtek|REALTEK|Amlogic|AMLOGIC|HiSilicon)\\b"
+    }
+  ],
+  "formate": [
+    {
+      "name": "U-Boot-Image",
+      "hex": "27051956",
+      "nur_am_anfang": true
+    },
+    {
+      "name": "ELF-Programm",
+      "hex": "7f454c46",
+      "nur_am_anfang": true
+    },
+    {
+      "name": "SquashFS",
+      "hex": "68737173",
+      "nur_am_anfang": true
+    },
+    {
+      "name": "UBI-Abbild",
+      "hex": "55424923",
+      "nur_am_anfang": true
+    },
+    {
+      "name": "Android-Boot-Image",
+      "hex": "414e44524f494421"
+    }
+  ]
+}

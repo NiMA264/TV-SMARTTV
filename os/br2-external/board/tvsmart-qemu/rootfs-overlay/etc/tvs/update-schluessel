@@ -1,0 +1,6 @@
+# Pruefschluessel fuer Aktualisierungspakete (Ed25519, oeffentlicher Teil, 32 Bytes hex).
+# TESTSCHLUESSEL fuer das Emulatorprofil qemu-x86_64, angelegt mit os/bauhost/testschluessel.sh.
+# Der private Teil liegt nur in der Bau-Distribution (/opt/tvsmart/schluessel/test-update.key), nicht im Projekt.
+# Kein produktiver Schluessel; fuer Geraete braucht es einen eigenen, freigegebenen Schluessel.
+schluessel=511ddf32c9e49a6c4dad9c208212e73c1bc9de9eecc398a6792b8d0380dfe109
+kennung=8d229a5c82f4e392

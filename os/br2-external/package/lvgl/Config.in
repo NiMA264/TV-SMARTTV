@@ -1,0 +1,7 @@
+config BR2_PACKAGE_LVGL
+	bool "lvgl (Quellen)"
+	help
+	  LVGL-Quellen fuer Programme, die LVGL mit eigener lv_conf.h
+	  uebersetzen. Installiert nur Quelltext in das Staging-Verzeichnis.
+
+	  https://lvgl.io

@@ -1,0 +1,25 @@
+﻿== 1. Hilfswerkzeuge (Buildroot, nur Host-Pakete) in /opt/tvsmart/s4-proto/br
+  GEN     /opt/tvsmart/s4-proto/br/Makefile
+#
+# configuration written to /opt/tvsmart/s4-proto/br/.config
+#
+  GEN     /opt/tvsmart/s4-proto/br/Makefile
+neu im Downloadordner:
+== 2. U-Boot-Quelle
+== 3. Devicetree-Ergaenzung: Startschluessel und Zaehlerspeicher
+== 4. Konfiguration
+== 5. Bauen
+-rw-r--r-- 1 root root 2097152 Nov 28 07:18 /opt/tvsmart/s4-proto/uboot-bau/u-boot.rom
+== 6. Test-FIT-Abbilder
+vmlinux.bin = Ende von bzImage: ja
+fit_check_sign gut: OK
+fit_check_sign manipuliert: abgewiesen (Versatz 1048576)
+== 7. Datentraeger (MBR wie qemu-aarch64: Partition 2 traegt das FIT ab Sektor 0)
+-rw-r--r-- 1 root root 41943040 Nov 28 07:18 /opt/tvsmart/s4-proto/abbilder/disk-gut.img
+-rw-r--r-- 1 root root 41943040 Nov 28 07:18 /opt/tvsmart/s4-proto/abbilder/disk-manipuliert.img
+-rw-r--r-- 1 root root 41943040 Nov 28 07:18 /opt/tvsmart/s4-proto/abbilder/disk-unsigniert.img
+-rw-r--r-- 1 root root  6616692 Nov 28 07:18 /opt/tvsmart/s4-proto/abbilder/gut.itb
+-rw-r--r-- 1 root root  6616692 Nov 28 07:18 /opt/tvsmart/s4-proto/abbilder/manipuliert.itb
+-rw-r--r-- 1 root root  6615542 Nov 28 07:18 /opt/tvsmart/s4-proto/abbilder/unsigniert.itb
+-rw-r--r-- 1 root root  2097152 Nov 28 07:18 /opt/tvsmart/s4-proto/uboot-bau/u-boot.rom
+1914508	/opt/tvsmart/s4-proto

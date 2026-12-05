@@ -1,0 +1,168 @@
+baum=/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14/
+== Herkunft (Download-Protokoll)
+--2026-12-01 18:30:31--  https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.24.13.tar.xz
+--2026-12-01 18:30:46--  https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.24.13.tar.xz
+--2026-12-01 18:31:02--  https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-1.24.13.tar.xz
+--2026-12-01 18:31:21--  https://download.gnome.org/sources/glib/2.86/glib-2.86.5.tar.xz
+--2026-12-01 18:31:38--  https://github.com/eudev-project/eudev/releases/download/v3.2.14/eudev-3.2.14.tar.gz
+--2026-12-01 18:31:39--  https://release-assets.githubusercontent.com/github-production-release-asset/6661519/4c70149e-e676-456f-a74f-498a5d9229ad?[signierte Abfrage entfernt]
+--2026-12-01 18:31:54--  https://download.gnome.org/sources/libgudev/238/libgudev-238.tar.xz
+--2026-12-01 18:32:07--  https://ftpmirror.gnu.org/gperf/gperf-3.3.tar.gz
+--2026-12-01 18:32:08--  https://ftp.fau.de/gnu//gperf/gperf-3.3.tar.gz
+--2026-12-01 18:32:24--  https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz
+--2026-12-01 18:32:24--  https://release-assets.githubusercontent.com/github-production-release-asset/35503965/89a5b9f1-6f53-442c-ae64-42bafed309fd?[signierte Abfrage entfernt]
+From https://git.trustedfirmware.org/TF-A/trusted-firmware-a
+GIT_DIR=/opt/tvsmart/dl/arm-trusted-firmware/git/.git git remote add origin 'https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git' 
+GIT_DIR=/opt/tvsmart/dl/arm-trusted-firmware/git/.git git remote set-url origin 'https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git' 
+Location: https://ftp.fau.de/gnu//gperf/gperf-3.3.tar.gz [following]
+Location: https://release-assets.githubusercontent.com/github-production-release-asset/35503965/89a5b9f1-6f53-442c-ae64-42bafed309fd?[signierte Abfrage entfernt] [following]
+Location: https://release-assets.githubusercontent.com/github-production-release-asset/6661519/4c70149e-e676-456f-a74f-498a5d9229ad?[signierte Abfrage entfernt] [following]
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.eudev-3.2.14.tar.gz.l8qHp1/output' 'https://github.com/eudev-project/eudev/releases/download/v3.2.14/eudev-3.2.14.tar.gz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.glib-2.86.5.tar.xz.GKXnIe/output' 'https://download.gnome.org/sources/glib/2.86/glib-2.86.5.tar.xz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.gperf-3.3.tar.gz.rMLWJq/output' 'https://ftpmirror.gnu.org/gperf/gperf-3.3.tar.gz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.gst-plugins-bad-1.24.13.tar.xz.fWnC6G/output' 'https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-1.24.13.tar.xz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.gst-plugins-base-1.24.13.tar.xz.ccIeBv/output' 'https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.24.13.tar.xz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.gstreamer-1.24.13.tar.xz.oF89MT/output' 'https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.24.13.tar.xz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.libgudev-238.tar.xz.Pr8kzq/output' 'https://download.gnome.org/sources/libgudev/238/libgudev-238.tar.xz' 
+wget -nd -t 3 --connect-timeout=10 -O '/mnt/e/DevTools/tvsmart-arbeit/rp64-fertig/info/build/.libxcrypt-4.5.2.tar.xz.BeAW5r/output' 'https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz' 
+== Version
+VERSION_MAJOR			:= 2
+VERSION_MINOR			:= 14
+VERSION_PATCH			:= 0
+== docs/license.rst (Anfang)
+License
+=======
+
+The software is provided under a BSD-3-Clause license (below). Contributions to
+this project are accepted under the same license with developer sign-off as
+described in the :ref:`Contributor's Guide`.
+
+::
+
+    Copyright (c) [XXXX-]YYYY, <OWNER>. All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without modification,
+    are permitted provided that the following conditions are met:
+
+    -  Redistributions of source code must retain the above copyright notice, this
+    list of conditions and the following disclaimer.
+
+    -  Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+
+    -  Neither the name of Arm nor the names of its contributors may be used to
+    endorse or promote products derived from this software without specific
+    prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+    ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+    WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+    DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+    ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+    (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+    LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+    ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+    (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+SPDX Identifiers
+----------------
+
+Individual files contain the following tag instead of the full license text.
+== Lizenzkennungen in plat/rockchip (SPDX, gezaehlt)
+    181 SPDX-License-Identifier: BSD-3-Clause
+== Nicht-Textdateien im gesamten Baum (ohne .git)
+63
+864	plat/rockchip/rk3399/drivers/dp/hdcp.bin
+== davon unter plat/rockchip
+864	plat/rockchip/rk3399/drivers/dp/hdcp.bin
+== HDCP-Bezug rk3399
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/platform.mk:92:ifdef PLAT_RK_DP_HDCP
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/platform.mk:95:HDCPFW=${RK_PLAT_SOC}/drivers/dp/hdcp.bin
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/platform.mk:96:$(eval $(call add_define_val,HDCPFW,\"$(HDCPFW)\"))
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/platform.mk:98:${BUILD_PLAT}/bl31/cdn_dp.o: CCACHE_EXTRAFILES=$(HDCPFW)
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/platform.mk:99:${RK_PLAT_SOC}/drivers/dp/cdn_dp.c: $(HDCPFW)
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:13:	CDN_DP_HDCP_1X_KSV_LEN = 5,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:14:	CDN_DP_HDCP_KSV_LEN = 8,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:15:	CDN_DP_HDCP_RESERVED_LEN = 10,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:16:	CDN_DP_HDCP_UID_LEN = 16,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:17:	CDN_DP_HDCP_SHA_LEN = 20,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:18:	CDN_DP_HDCP_DPK_LEN = 280,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:19:	CDN_DP_HDCP_1X_KEYS_LEN	= 285,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:20:	CDN_DP_HDCP_KEY_LEN = 326,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:23:struct cdn_dp_hdcp_key_1x {
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:24:	uint8_t ksv[CDN_DP_HDCP_KSV_LEN];
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:25:	uint8_t device_key[CDN_DP_HDCP_DPK_LEN];
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:26:	uint8_t sha1[CDN_DP_HDCP_SHA_LEN];
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:27:	uint8_t uid[CDN_DP_HDCP_UID_LEN];
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:29:	uint8_t reserved[CDN_DP_HDCP_RESERVED_LEN];
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:32:#define HDCP_KEY_DATA_START_TRANSFER	0
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:33:#define HDCP_KEY_DATA_START_DECRYPT	1
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:34:#define HDCP_KEY_1X_STORE_DATA_ALIGN_SIZE	(6 * 64) / 8
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:36:/* Checks the cdn_dp_hdcp_key_1x must be aligned on 6 x 64-bit word boundary */
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:37:CASSERT(sizeof(struct cdn_dp_hdcp_key_1x) % HDCP_KEY_1X_STORE_DATA_ALIGN_SIZE,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:38:	assert_hdcp_key_1x_store_data_align_size_mismatch);
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:40:uint64_t dp_hdcp_ctrl(uint64_t type);
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.h:42:uint64_t dp_hdcp_store_key(uint64_t x1,
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.c:17:	".pushsection .text.hdcp_handler, \"ax\", %progbits\n"
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.c:18:	".global hdcp_handler\n"
+/opt/tvsmart/pruef-tfa-2.14/arm-trusted-firmware-v2.14//plat/rockchip/rk3399/drivers/dp/cdn_dp.c:20:	"hdcp_handler:\n"
+total 20
+drwxr-xr-x  2 root root 4096 Dec  1 19:32 .
+drwxr-xr-x 10 root root 4096 Dec  1 19:32 ..
+-rw-r--r--  1 root root 1468 Nov 24  2025 cdn_dp.c
+-rw-r--r--  1 root root 1213 Nov 24  2025 cdn_dp.h
+-rw-r--r--  1 root root  864 Nov 24  2025 hdcp.bin
+== M0-Firmware: Makefile (Compiler, Bibliotheken)
+28:COMMON_FLAGS		:= -g -mcpu=cortex-m0 -mthumb -Wall -O3 -nostdlib -mfloat-abi=soft
+29:CFLAGS			:= -ffunction-sections -fdata-sections -fomit-frame-pointer -fno-common
+31:CFLAGS			+= $(call cc_option, --param=min-pagesize=0)
+32:ASFLAGS			:= -Wa,--gdwarf-2 -Wa,--fatal-warnings
+33:LDFLAGS			:= -Wl,--gc-sections -Wl,--build-id=none -Wl,--fatal-warnings -z noexecstack
+34:LDFLAGS			+= $(call ld_option,--no-warn-rwx-segments)
+47:OBJS_COMMON		:= $(addprefix $(BUILD)/,$(call SOURCES_TO_OBJS,$(SOURCES_COMMON)))
+48:OBJS 			:= $(addprefix $(BUILD)/,$(call SOURCES_TO_OBJS,$(SOURCES)))
+49:OBJS_PMU 		:= $(addprefix $(BUILD)/,$(call SOURCES_TO_OBJS,$(SOURCES_PMU)))
+50:LINKERFILE		:= $(BUILD)/$(PLAT_M0).ld
+51:MAPFILE			:= $(BUILD)/$(PLAT_M0).map
+52:MAPFILE_PMU		:= $(BUILD)/$(PLAT_M0_PMU).map
+53:ELF 			:= $(BUILD)/$(PLAT_M0).elf
+54:ELF_PMU			:= $(BUILD)/$(PLAT_M0_PMU).elf
+55:BIN 			:= $(BUILD)/$(PLAT_M0).bin
+56:BIN_PMU			:= $(BUILD)/$(PLAT_M0_PMU).bin
+65:	$(s)echo "  CC      $$<"
+66:	$$(q)$($(ARCH)-cc) $$(COMMON_FLAGS) $$(CFLAGS) $$(INCLUDES) -MMD -MT $$@ -c $$< -o $$@
+74:	$$(q)$($(ARCH)-as) -x assembler-with-cpp $$(COMMON_FLAGS) $$(ASFLAGS) -c $$< -o $$@
+99:	$(s)echo "  LD      $@"
+100:	$(q)$($(ARCH)-ld) -o $@ $(COMMON_FLAGS) $(LDFLAGS) -Wl,-Map=$(MAPFILE) -Wl,-T$(LINKERFILE) $(OBJS) $(OBJS_COMMON)
+107:	$(s)echo "  LD      $@"
+108:	$(q)$($(ARCH)-ld) -o $@ $(COMMON_FLAGS) $(LDFLAGS) -Wl,-Map=$(MAPFILE_PMU) -Wl,-T$(LINKERFILE) $(OBJS_PMU) $(OBJS_COMMON)
+110:$(eval $(call MAKE_OBJS,$(BUILD),$(SOURCES_COMMON),$(1)))
+111:$(eval $(call MAKE_OBJS,$(BUILD),$(SOURCES),$(1)))
+112:$(eval $(call MAKE_OBJS,$(BUILD),$(SOURCES_PMU),$(1)))
+== M0 Includes
+      1 #include <addressmap.h>
+      1 #include <addressmap_shared.h>
+      1 #include <dram_regs.h>
+      3 #include <m0_param.h>
+      1 #include <pmu_bits.h>
+      2 #include <pmu_regs.h>
+== platform.mk: M0, PLAT_RK_DP_HDCP
+82:# M0 source build
+83:PLAT_M0                 :=      ${PLAT}m0
+84:BUILD_M0		:=	${BUILD_PLAT}/m0
+86:RK3399M0FW=${BUILD_M0}/${PLAT_M0}.bin
+87:$(eval $(call add_define_val,RK3399M0FW,\"$(RK3399M0FW)\"))
+89:RK3399M0PMUFW=${BUILD_M0}/${PLAT_M0}pmu.bin
+90:$(eval $(call add_define_val,RK3399M0PMUFW,\"$(RK3399M0PMUFW)\"))
+92:ifdef PLAT_RK_DP_HDCP
+95:HDCPFW=${RK_PLAT_SOC}/drivers/dp/hdcp.bin
+96:$(eval $(call add_define_val,HDCPFW,\"$(HDCPFW)\"))
+98:${BUILD_PLAT}/bl31/cdn_dp.o: CCACHE_EXTRAFILES=$(HDCPFW)
+99:${RK_PLAT_SOC}/drivers/dp/cdn_dp.c: $(HDCPFW)
+102:# CCACHE_EXTRAFILES is needed because ccache doesn't handle .incbin
+104:${BUILD_PLAT}/bl31/pmu_fw.o: CCACHE_EXTRAFILES=$(RK3399M0FW):$(RK3399M0PMUFW)
+105:${RK_PLAT_SOC}/drivers/pmu/pmu_fw.S: $(RK3399M0FW)
+107:.PHONY: $(RK3399M0FW)
+108:$(RK3399M0FW): | $$(@D)/

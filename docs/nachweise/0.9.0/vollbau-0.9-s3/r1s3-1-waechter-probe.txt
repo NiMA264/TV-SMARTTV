@@ -1,0 +1,13 @@
+﻿s3-x86-a4 Treffer:
+  /usr/bin/aserver
+  /usr/lib/libatopology.so.2.0.0
+s3-x86-a4 ohne aserver/libatopology: 0
+s3-x86-a4 Verwender von libatopology/aserver im Zielsystem: 0
+s3-arm-a3 Treffer:
+  /usr/bin/aserver
+  /usr/lib/libatopology.so.2.0.0
+s3-arm-a3 ohne aserver/libatopology: 0
+s3-arm-a3 Verwender von libatopology/aserver im Zielsystem: 0
+x86 post-build Syntax ok
+arm post-build Syntax ok
+vergleiche Syntax ok

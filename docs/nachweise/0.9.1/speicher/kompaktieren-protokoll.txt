@@ -1,0 +1,13 @@
+﻿start 2026-12-01T17:04:34.2657755+01:00
+admin True
+vorher 119059513344
+  NAME           STATE           VERSION
+
+* TVSMART-Bau    Stopped         2
+
+
+
+datei_frei True nach 40 s
+Optimize-VHD ok
+nachher 49250566144
+ende 2026-12-01T17:06:15.4288883+01:00

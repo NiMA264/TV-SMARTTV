@@ -1,0 +1,1 @@
+﻿Lauf im Git-Worktree von 530841e (F:\Projekte\TV-SMARTTV-abnahme-530841e) mit den 0.8.0-Abbildern aus dist/os/0.8.0/aarch64 (disk 76a8adc8...), damit Werkzeuge und Bauskripte genau dem abgenommenen Stand entsprechen. Ordner danach hierher kopiert.

@@ -1,0 +1,18 @@
+﻿s3-x86-a usr/bin/aserver runpath=[] x_laengen=69 
+s3-x86-a usr/lib/libatopology.so.2.0.0 runpath=[] x_laengen=69 
+s3-x86-b usr/bin/aserver runpath=[] x_laengen=69 
+s3-x86-b usr/lib/libatopology.so.2.0.0 runpath=[] x_laengen=69 
+s3-x86-a4 usr/bin/aserver runpath=[] x_laengen=70 
+s3-x86-a4 usr/lib/libatopology.so.2.0.0 runpath=[] x_laengen=70 
+s3-x86-b4 usr/bin/aserver runpath=[] x_laengen=70 
+s3-x86-b4 usr/lib/libatopology.so.2.0.0 runpath=[] x_laengen=70 
+--- Pfadlaengen
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a 36
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4 37
+--- weitere X-Reste im Zielsystem (alle Bauten, Anzahl Dateien)
+  s3-x86-a4 /usr/bin/aserver
+  s3-x86-a4 /usr/lib/libatopology.so.2.0.0
+s3-x86-a4 dateien_mit_x_rest 2
+  s3-arm-a3 /usr/bin/aserver
+  s3-arm-a3 /usr/lib/libatopology.so.2.0.0
+s3-arm-a3 dateien_mit_x_rest 2

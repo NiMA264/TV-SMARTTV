@@ -1,0 +1,71 @@
+{
+  "stand": "0.7.0",
+  "sim": "6.0",
+  "last": 16,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-24T06:02:04.072Z",
+      "ende": "2026-11-24T06:04:27.371Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-24T06:04:30.398Z",
+      "ende": "2026-11-24T06:06:40.607Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-24T06:06:43.630Z",
+      "ende": "2026-11-24T06:08:56.697Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-24T06:08:59.730Z",
+      "ende": "2026-11-24T06:11:20.498Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-24T06:11:23.518Z",
+      "ende": "2026-11-24T06:13:44.024Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 6,
+      "beginn": "2026-11-24T06:13:47.046Z",
+      "ende": "2026-11-24T06:16:05.683Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 7,
+      "beginn": "2026-11-24T06:16:08.733Z",
+      "ende": "2026-11-24T06:18:28.935Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 8,
+      "beginn": "2026-11-24T06:18:31.952Z",
+      "ende": "2026-11-24T06:21:00.065Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    }
+  ]
+}

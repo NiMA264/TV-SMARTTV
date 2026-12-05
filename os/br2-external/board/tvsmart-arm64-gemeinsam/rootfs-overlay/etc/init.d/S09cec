@@ -1,0 +1,12 @@
+#!/bin/sh
+# HDMI-CEC als Wiedergabegeraet einrichten, damit die Fernseher-Fernbedienung ueber CEC Tasten liefert.
+# Sendet keine Befehle an den Fernseher. Eine Zeile TVS:cec fuer die Pruefung (Hardwaretest I3).
+case "$1" in
+	start)
+		for c in /dev/cec*; do
+			[ -c "$c" ] || continue
+			/usr/bin/tvs-cec --geraet "$c" --name TV-SMARTTV
+		done
+		;;
+esac
+exit 0

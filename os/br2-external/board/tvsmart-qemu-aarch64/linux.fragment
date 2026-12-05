@@ -1,0 +1,37 @@
+# Ergaenzt board/qemu/aarch64-virt/linux.config fuer das TV-System im Emulatorprofil qemu-aarch64 (virt).
+# Anzeige ueber DRM/KMS mit virtio-gpu, keine Textkonsole auf dem Bildschirm.
+CONFIG_DRM=y
+CONFIG_DRM_VIRTIO_GPU=y
+# CONFIG_DRM_FBDEV_EMULATION is not set
+# CONFIG_FRAMEBUFFER_CONSOLE is not set
+# CONFIG_VT is not set
+# CONFIG_LOGO is not set
+# Eingabe: virtio-Tastatur steht fuer die Fernbedienung, ausgewertet ueber evdev.
+CONFIG_INPUT=y
+CONFIG_INPUT_EVDEV=y
+CONFIG_VIRTIO_INPUT=y
+# Ton: Intel HDA am PCI-Bus der virt-Maschine
+CONFIG_SOUND=y
+CONFIG_SND=y
+CONFIG_SND_HDA_INTEL=y
+CONFIG_SND_HDA_GENERIC=y
+# Testeingriffe des Emulators
+CONFIG_FW_CFG_SYSFS=y
+CONFIG_EXT4_FS=y
+# System-Watchdog: Intel 6300ESB am PCI-Bus der virt-Maschine ("-device i6300esb"), wie bei qemu-x86_64.
+# Ohne nowayout, damit die Wiederherstellung ohne Watchdog laufen kann.
+CONFIG_WATCHDOG=y
+CONFIG_WATCHDOG_CORE=y
+# CONFIG_WATCHDOG_NOWAYOUT is not set
+CONFIG_I6300ESB_WDT=y
+# Druckwerte (PSI) fuer die Fehlersuche: Warten auf Rechenzeit und E/A (/proc/pressure)
+CONFIG_PSI=y
+# Wurzeldateisystem ueber dm-verity (ab 0.9.0-Entwicklung): dm-mod.create in der Befehlszeile, die U-Boot aus den
+# signierten Angaben des FIT zusammensetzt. Kein initramfs.
+CONFIG_MD=y
+CONFIG_BLK_DEV_DM=y
+CONFIG_DM_INIT=y
+CONFIG_DM_VERITY=y
+CONFIG_CRYPTO_SHA256=y
+# Kein Zugriff auf physischen Speicher aus dem System (u. a. auf den Zaehlerspeicher in der Flash-Bank)
+# CONFIG_DEVMEM is not set

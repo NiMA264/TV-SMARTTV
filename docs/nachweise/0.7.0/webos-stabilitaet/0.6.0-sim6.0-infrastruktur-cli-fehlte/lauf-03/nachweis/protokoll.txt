@@ -1,0 +1,8 @@
+FAIL  Ablauf ohne Ausnahme
+      Error: webOS CLI fehlt: node werkzeuge/toolchain-webos.mjs cli
+    at baue (file:///F:/Projekte/TV-SMARTTV/.toolchain/pruefung-0.6.0/werkzeuge/webos-bauen.mjs:51:31)
+    at file:///F:/Projekte/TV-SMARTTV/.toolchain/pruefung-0.6.0/werkzeuge/webos-abnahme.mjs:215:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Ergebnis: 0 PASS, 1 FAIL
+Skript SHA-256: ea688a61a102e0bb2b03a5155b05f982398f27f51324af49dfb4b17c8089f63b

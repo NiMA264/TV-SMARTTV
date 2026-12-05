@@ -1,0 +1,16 @@
+2026-11-29T18:06:53Z start Loeschlauf /opt/tvsmart/vollbau-0.9-s3/s3-x86-b4
+2026-11-29T18:06:56Z benutzung 0, mounts 0
+2026-11-29T18:06:56Z df vorher: 79302721536 946806099968
+2026-11-29T18:08:18Z gegenstuecke_pfade 998 inoden 208
+2026-11-29T18:09:22Z vorher alt=f35f97782e847905251612f0dd94bfb5c900aa83d5d512fce0e6eab0c0b09f4c neu=6def0c5f277d2a4eb1ae7b90d76bfc3a981135bdadaaf23ddcdd3fdcba390c23 dl=2156b7c41cac2cece491f03d53eb65c4f3b633f76dbc9451e2249ce4bd1dd3cc gegenstuecke=09040537035dffb6ed9813ba958182c92366ff6b4c15719bf3b24aee7760a669
+s3-x86-b4.tar.xz: OK
+2026-11-29T18:10:09Z Archiv unveraendert
+2026-11-29T18:10:52Z entfernt /opt/tvsmart/vollbau-0.9-s3/s3-x86-b4 (Exit 0)
+2026-11-29T18:10:52Z df nach Loeschung: 67118452736 958990368768
+2026-11-29T18:10:52Z verbleibend unter vollbau-0.9-s3: s3-x86-a4 
+2026-11-29T18:11:54Z nachher alt=f35f97782e847905251612f0dd94bfb5c900aa83d5d512fce0e6eab0c0b09f4c neu=6def0c5f277d2a4eb1ae7b90d76bfc3a981135bdadaaf23ddcdd3fdcba390c23 dl=2156b7c41cac2cece491f03d53eb65c4f3b633f76dbc9451e2249ce4bd1dd3cc gegenstuecke=09040537035dffb6ed9813ba958182c92366ff6b4c15719bf3b24aee7760a669
+2026-11-29T18:11:54Z aktive Ordner, dl und Gegenstuecke unveraendert
+/: 941.8 GiB (1011231694848 bytes) trimmed
+2026-11-29T18:11:55Z fstrim Exit 0
+2026-11-29T18:11:55Z df nach fstrim: 67118452736 958990368768
+2026-11-29T18:11:55Z ende FEHLER=0

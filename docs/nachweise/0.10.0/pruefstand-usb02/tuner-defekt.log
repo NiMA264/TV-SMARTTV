@@ -1,0 +1,26 @@
+TVS:senderliste {"ereignis":"geladen","ok":0,"quelle":"keine","sender":0,"empfang":"","tuner":"","systeme":0}
+TVS:einrichtung {"ereignis":"anzeige","tuner":0,"wege":[]}
+TVS:ansicht {"name":"einrichtung","elemente":1,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Weiter"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"fertig","wie":"ohne_tuner"}
+TVS:einrichtung {"ereignis":"anzeige","tuner":0,"wege":[]}
+TVS:ansicht {"name":"einrichtung","elemente":1,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Weiter"}
+TVS:mess {"uptime_ms":117435,"rss_kb":0,"mem_total_kb":16338812,"mem_avail_kb":15711320,"last1":0.53,"stufe":1,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"einrichtung","gast_cpu_prozent":-1.0}
+PRUEF:ok einrichtung "ereignis":"anzeige","tuner":0,"wege":[]
+TVS:taste {"name":"ok","ansicht":"einrichtung"}
+TVS:einrichtung {"ereignis":"fertig","wie":"ohne_tuner"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":10,"stufe":1,"bild_ms":4,"eingang_ms":-1,"verarbeitung_ms":6,"gesamt_ms":-1,"flaeche_px":8719787}
+PRUEF:ok einrichtung "ereignis":"fertig","wie":"ohne_tuner"
+PRUEF:ok ansicht "name":"start","elemente":11
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:fernsehen {"bereit":0,"grund":"empfang_testanlage_fehlerhaft"}
+TVS:ansicht {"name":"fernsehen","elemente":0,"sprache":"de","schrift":"normal","stufe":1}
+TVS:latenz {"ms":7,"stufe":1,"bild_ms":2,"eingang_ms":-1,"verarbeitung_ms":5,"gesamt_ms":-1,"flaeche_px":9604231}
+PRUEF:ok fernsehen "bereit":0,"grund":"empfang_testanlage_fehlerhaft"
+PRUEF:bild 22-tuner-defekt ok
+PRUEF:ende bestanden

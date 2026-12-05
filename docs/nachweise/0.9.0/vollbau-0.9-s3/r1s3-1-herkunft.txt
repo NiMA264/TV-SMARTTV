@@ -1,0 +1,70 @@
+﻿--- Kontext der X-Folge (strings -t x)
+   178d __libc_start_main
+   179f libasound.so.2
+   17ae libc.so
+   17b7 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+   3695 AWAVAUATA
+   36e9 ht5H
+   3716 [A\A]A^A_]
+--- Abschnitt, in dem die X-Folge liegt
+offset 0x17b7
+Name Off Size
+0] 000000 000000
+1] 00000000000002e0 0002e0
+2] 0000000000000300 000300
+3] 0000000000000330 000330
+4] 0000000000000678 000678
+5] 00000000000006b8 0006b8
+6] 0000000000001120 001120
+7] 0000000000001800 001800
+8] 0000000000001a10 001a10
+9] 0000000000003000 003000
+.plt 003010 000650
+.plt.got 003660 000018
+.text 003680 002a5c
+.fini 0060dc 000003
+.rodata 007000 000561
+.eh_frame_hdr 007564 0000c4
+.eh_frame 007628 0003d4
+.init_array 007a50 000008
+.fini_array 007a58 000008
+.data.rel.ro 007a60 000048
+.dynamic 007aa8 0001f0
+.got 007c98 000360
+.data 008000 000070
+.bss 008070 000090
+.shstrtab 008070 0000c8
+--- Bauordner von alsa-lib
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3
+--- Dateien im Bauordner mit X-Folge
+--- Dateien im Bauordner mit Bauordnerpfad (Auszug)
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/src/topology/.libs/libatopology.so.2.0.0
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/src/.libs
+ 0x000000000000000f (RPATH)              Library rpath: [/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/src/.libs]
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/aserver
+wsl : strings: Warning: '/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/aserver' is a directory
+In Zeile:1 Zeichen:302
++ ... tch {} } }; wsl -d TVSMART-Bau -u root -- sh /mnt/e/DevTools/tvsmart- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (strings: Warnin... is a directory:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/aserver/aserver
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/src/.libs
+ 0x000000000000000f (RPATH)              Library rpath: [/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/alsa-lib-1.2.15.3/src/.libs]
+--- staging/host Kopien
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/staging/usr/bin/aserver
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+ 0x000000000000001d (RUNPATH)            Library runpath: []
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/staging/usr/lib/libatopology.so.2.0.0
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+ 0x000000000000001d (RUNPATH)            Library runpath: []
+--- alsa-lib Paket in Buildroot
+0001-Don-t-use-fork-on-noMMU-platforms.patch
+alsa-lib.hash
+alsa-lib.mk
+Config.in
+37:ifneq ($(BR2_PACKAGE_ALSA_LIB_MIXER),y)
+/opt/tvsmart/buildroot-2026.02.3/support/scripts/fix-rpath:139:            # we always want $ORIGIN-based rpaths to make it relocatable.
+/opt/tvsmart/buildroot-2026.02.3/support/scripts/fix-rpath:162:            # we don't want $ORIGIN-based rpaths but absolute paths without rootdir.
+/opt/tvsmart/buildroot-2026.02.3/support/scripts/fix-rpath:173:    work=$(mktemp --tmpdir -d fix-rpath.XXXXXXXX)

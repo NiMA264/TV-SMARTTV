@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "linux-tv",
+  "name": "Linux-basierter Fernseher",
+  "allgemein": true,
+  "erkennung": {
+    "dateien": [
+      "Linux version ",
+      "BusyBox v"
+    ]
+  },
+  "methoden": [
+    {
+      "id": "firmware",
+      "name": "Herstellerfreigegebenes Firmwareverfahren",
+      "modus": "firmware",
+      "transporte": [
+        "usb",
+        "lan",
+        "wlan"
+      ],
+      "beleg": "ungeklaert",
+      "startbildschirm": "unbekannt",
+      "grund": "Nur bei zugänglicher, vom Hersteller freigegebener Firmware. Linux allein belegt keinen Zugang.",
+      "quellen": []
+    }
+  ],
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Hängt von Grafik- und Browserkomponenten der Firmware ab."
+  }
+}

@@ -1,0 +1,699 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+tsc: Unable to calibrate against PIT
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1197830341 wd_nsec: 1197859930
+udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":11214,"rss_kb":4860,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":51,"p95_ms":56,"rss_kb":4860,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":56,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":12105,"rss_kb":4924,"mem_total_kb":497060,"mem_avail_kb":460200,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":105,"bilder":9,"flaeche_kpx":34843,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:stillstand {"dauer_ms":2628,"ort":"eingabe","taetigkeit":"ansicht_aufbau:start","waechter_luecke_ms":922,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":1580},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":0,"system":20,"leerlauf":20,"io_warten":0,"steal":0},"blockiert":0,"last1":0.08,"psi_cpu":"12.17","psi_io":"0.48","wiedergabe":null}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 4738219644 wd_nsec: 4738217830
+TVS:latenz {"ms":2793,"stufe":3,"bild_ms":1804,"eingang_ms":873,"verarbeitung_ms":989,"gesamt_ms":3666,"flaeche_px":9305821}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:stillstand {"dauer_ms":1895,"ort":"lvgl","taetigkeit":"","waechter_luecke_ms":1029,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":2910},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":40,"system":80,"leerlauf":90,"io_warten":0,"steal":0},"blockiert":0,"last1":0.08,"psi_cpu":"12.69","psi_io":"0.32","wiedergabe":null}
+TVS:mess {"uptime_ms":21244,"rss_kb":4944,"mem_total_kb":497060,"mem_avail_kb":460212,"last1":0.08,"stufe":3,"taste_p95_ms":2793,"bild_p95_ms":1804,"bilder":2,"flaeche_kpx":18309,"ansicht":"start","gast_cpu_prozent":4.1}
+TVS:latenz {"ms":4375,"stufe":3,"bild_ms":40,"eingang_ms":10,"verarbeitung_ms":4335,"gesamt_ms":4385,"flaeche_px":1111521}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:stillstand {"dauer_ms":3489,"ort":"takt","taetigkeit":"","waechter_luecke_ms":3093,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":200},{"n":"tvs-waechter","z":"R","ms":40}],"cpu_ms":{"nutzer":50,"system":20,"leerlauf":120,"io_warten":0,"steal":0},"blockiert":0,"last1":0.08,"psi_cpu":"23.61","psi_io":"0.26","wiedergabe":null}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:wache {"ereignis":"luecke","luecke_s":2.6,"summe_s":2.6}
+TVS:latenz {"ms":4131,"stufe":3,"bild_ms":45,"eingang_ms":28,"verarbeitung_ms":4086,"gesamt_ms":4159,"flaeche_px":8303589}
+TVS:stillstand {"dauer_ms":4114,"ort":"eingabe","taetigkeit":"ansicht_aufbau:medien","waechter_luecke_ms":2993,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":2290},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":40,"system":50,"leerlauf":50,"io_warten":0,"steal":0},"blockiert":0,"last1":0.15,"psi_cpu":"43.56","psi_io":"0.11","wiedergabe":null}clocksource: Long readout interval, skipping watchdog check: cs_nsec: 12307492022 wd_nsec: 12307489250
+
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":32673,"rss_kb":4952,"mem_total_kb":497060,"mem_avail_kb":460212,"last1":0.15,"stufe":3,"taste_p95_ms":4375,"bild_p95_ms":1804,"bilder":2,"flaeche_kpx":9415,"ansicht":"start","gast_cpu_prozent":60.8}
+TVS:latenz {"ms":521,"stufe":3,"bild_ms":49,"eingang_ms":14,"verarbeitung_ms":472,"gesamt_ms":535,"flaeche_px":9003483}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":100,"stufe":3,"bild_ms":60,"eingang_ms":10,"verarbeitung_ms":40,"gesamt_ms":110,"flaeche_px":1837813}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":92,"stufe":3,"bild_ms":42,"eingang_ms":11,"verarbeitung_ms":50,"gesamt_ms":103,"flaeche_px":1811330}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":187,"stufe":3,"bild_ms":67,"eingang_ms":26,"verarbeitung_ms":120,"gesamt_ms":213,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":124,"stufe":3,"bild_ms":36,"eingang_ms":30,"verarbeitung_ms":88,"gesamt_ms":154,"flaeche_px":9003483}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":82,"stufe":3,"bild_ms":59,"eingang_ms":30,"verarbeitung_ms":23,"gesamt_ms":112,"flaeche_px":1837813}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":39,"eingang_ms":28,"verarbeitung_ms":36,"gesamt_ms":103,"flaeche_px":1811330}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":2291,"stufe":3,"bild_ms":30,"eingang_ms":27,"verarbeitung_ms":2261,"gesamt_ms":2318,"flaeche_px":8303589}
+TVS:stillstand {"dauer_ms":2417,"ort":"eingabe","taetigkeit":"ansicht_aufbau:medien","waechter_luecke_ms":2063,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":170},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":20,"system":70,"leerlauf":100,"io_warten":0,"steal":0},"blockiert":0,"last1":0.15,"psi_cpu":"28.82","psi_io":"14.73","wiedergabe":null}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":2506,"stufe":3,"bild_ms":55,"eingang_ms":30,"verarbeitung_ms":2451,"gesamt_ms":2536,"flaeche_px":9003483}
+TVS:stillstand {"dauer_ms":2750,"ort":"eingabe","taetigkeit":"ansicht_aufbau:start","waechter_luecke_ms":3063,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":1350},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":60,"system":70,"leerlauf":60,"io_warten":0,"steal":0},"blockiert":0,"last1":0.15,"psi_cpu":"22.21","psi_io":"9.88","wiedergabe":null}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":91,"stufe":3,"bild_ms":46,"eingang_ms":40,"verarbeitung_ms":45,"gesamt_ms":131,"flaeche_px":1837813}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":42756,"rss_kb":4944,"mem_total_kb":497060,"mem_avail_kb":460224,"last1":0.15,"stufe":3,"taste_p95_ms":4375,"bild_p95_ms":67,"bilder":10,"flaeche_kpx":52753,"ansicht":"start","gast_cpu_prozent":46.9}
+TVS:latenz {"ms":731,"stufe":3,"bild_ms":123,"eingang_ms":33,"verarbeitung_ms":608,"gesamt_ms":764,"flaeche_px":1811330}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:stillstand {"dauer_ms":1925,"ort":"eingabe","taetigkeit":"ansicht_aufbau:medien","waechter_luecke_ms":307,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":450},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":20,"system":50,"leerlauf":0,"io_warten":0,"steal":0},"blockiert":0,"last1":0.15,"psi_cpu":"19.01","psi_io":"6.62","wiedergabe":null}
+TVS:latenz {"ms":3943,"stufe":3,"bild_ms":2965,"eingang_ms":948,"verarbeitung_ms":978,"gesamt_ms":4891,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":174,"stufe":3,"bild_ms":66,"eingang_ms":98,"verarbeitung_ms":108,"gesamt_ms":272,"flaeche_px":9003483}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":107,"stufe":3,"bild_ms":66,"eingang_ms":31,"verarbeitung_ms":41,"gesamt_ms":138,"flaeche_px":1837813}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":112,"stufe":3,"bild_ms":45,"eingang_ms":28,"verarbeitung_ms":67,"gesamt_ms":140,"flaeche_px":1811330}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":134,"stufe":3,"bild_ms":64,"eingang_ms":27,"verarbeitung_ms":70,"gesamt_ms":161,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":137,"stufe":3,"bild_ms":63,"eingang_ms":141,"verarbeitung_ms":74,"gesamt_ms":278,"flaeche_px":9003483}
+TVS:update {"ereignis":"gesund","art":"kurz","slot":"A"}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:wache {"ereignis":"gesund","art":"kurz","ergebnis":0}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"rueckfall","p95_ms":4131,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:wache {"ereignis":"luecke","luecke_s":6.2,"summe_s":8.8}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":196,"stufe":2,"bild_ms":41,"eingang_ms":29,"verarbeitung_ms":155,"gesamt_ms":225,"flaeche_px":16892316}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":60,"stufe":2,"bild_ms":9,"eingang_ms":111,"verarbeitung_ms":51,"gesamt_ms":171,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":59,"stufe":2,"bild_ms":11,"eingang_ms":36,"verarbeitung_ms":48,"gesamt_ms":95,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Automatisch (Milchglas)"}
+TVS:latenz {"ms":97,"stufe":2,"bild_ms":11,"eingang_ms":11,"verarbeitung_ms":86,"gesamt_ms":108,"flaeche_px":811776}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"flach","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":0,"name":"flach","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Flach"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":53178,"rss_kb":4980,"mem_total_kb":497060,"mem_avail_kb":459864,"last1":0.15,"stufe":0,"taste_p95_ms":0,"bild_p95_ms":123,"bilder":11,"flaeche_kpx":59402,"ansicht":"start","gast_cpu_prozent":42.6}
+TVS:latenz {"ms":292,"stufe":0,"bild_ms":9,"eingang_ms":81,"verarbeitung_ms":283,"gesamt_ms":373,"flaeche_px":14218704}
+TVS:mess {"uptime_ms":63186,"rss_kb":4980,"mem_total_kb":497060,"mem_avail_kb":462660,"last1":0.28,"stufe":0,"taste_p95_ms":292,"bild_p95_ms":123,"bilder":1,"flaeche_kpx":14218,"ansicht":"start","gast_cpu_prozent":0.4}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":43,"verarbeitung_ms":41,"gesamt_ms":88,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":50,"stufe":0,"bild_ms":3,"eingang_ms":45,"verarbeitung_ms":47,"gesamt_ms":95,"flaeche_px":466848}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":56,"stufe":0,"bild_ms":8,"eingang_ms":36,"verarbeitung_ms":48,"gesamt_ms":92,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":42,"gesamt_ms":75,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":3,"eingang_ms":34,"verarbeitung_ms":42,"gesamt_ms":79,"flaeche_px":466848}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":3,"eingang_ms":30,"verarbeitung_ms":39,"gesamt_ms":72,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":3,"eingang_ms":33,"verarbeitung_ms":39,"gesamt_ms":75,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":3,"eingang_ms":30,"verarbeitung_ms":43,"gesamt_ms":76,"flaeche_px":466848}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":170,"verarbeitung_ms":41,"gesamt_ms":215,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":44,"stufe":0,"bild_ms":3,"eingang_ms":31,"verarbeitung_ms":41,"gesamt_ms":75,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":86,"stufe":0,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":82,"gesamt_ms":115,"flaeche_px":466848}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":38,"gesamt_ms":71,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":60,"stufe":0,"bild_ms":3,"eingang_ms":11,"verarbeitung_ms":57,"gesamt_ms":71,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":56,"stufe":0,"bild_ms":5,"eingang_ms":181,"verarbeitung_ms":51,"gesamt_ms":237,"flaeche_px":466848}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":4,"eingang_ms":37,"verarbeitung_ms":41,"gesamt_ms":82,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":46,"stufe":0,"bild_ms":5,"eingang_ms":30,"verarbeitung_ms":41,"gesamt_ms":76,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":60,"stufe":0,"bild_ms":4,"eingang_ms":11,"verarbeitung_ms":56,"gesamt_ms":71,"flaeche_px":466848}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":27,"eingang_ms":29,"verarbeitung_ms":13,"gesamt_ms":69,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":44,"stufe":0,"bild_ms":4,"eingang_ms":67,"verarbeitung_ms":40,"gesamt_ms":111,"flaeche_px":466848}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":45,"stufe":0,"bild_ms":3,"eingang_ms":31,"verarbeitung_ms":42,"gesamt_ms":76,"flaeche_px":466848}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":66,"stufe":0,"bild_ms":4,"eingang_ms":101,"verarbeitung_ms":62,"gesamt_ms":167,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":42,"stufe":0,"bild_ms":30,"eingang_ms":52,"verarbeitung_ms":12,"gesamt_ms":94,"flaeche_px":466848}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":38,"stufe":0,"bild_ms":25,"eingang_ms":56,"verarbeitung_ms":13,"gesamt_ms":94,"flaeche_px":466848}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":51,"stufe":0,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":47,"gesamt_ms":80,"flaeche_px":466848}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":165,"stufe":0,"bild_ms":29,"eingang_ms":26,"verarbeitung_ms":136,"gesamt_ms":191,"flaeche_px":6710177}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":114,"stufe":0,"bild_ms":24,"eingang_ms":30,"verarbeitung_ms":90,"gesamt_ms":144,"flaeche_px":7225277}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":97,"stufe":0,"bild_ms":6,"eingang_ms":26,"verarbeitung_ms":91,"gesamt_ms":123,"flaeche_px":6710177}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":95,"stufe":0,"bild_ms":26,"eingang_ms":31,"verarbeitung_ms":69,"gesamt_ms":126,"flaeche_px":7225277}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":109,"stufe":0,"bild_ms":6,"eingang_ms":82,"verarbeitung_ms":103,"gesamt_ms":191,"flaeche_px":6710177}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":73326,"rss_kb":4980,"mem_total_kb":497060,"mem_avail_kb":463460,"last1":0.34,"stufe":0,"taste_p95_ms":114,"bild_p95_ms":29,"bilder":29,"flaeche_kpx":45785,"ansicht":"start","gast_cpu_prozent":27.9}
+TVS:latenz {"ms":249,"stufe":0,"bild_ms":123,"eingang_ms":29,"verarbeitung_ms":126,"gesamt_ms":278,"flaeche_px":7225277}
+TVS:mess {"uptime_ms":83338,"rss_kb":4980,"mem_total_kb":497060,"mem_avail_kb":463484,"last1":0.29,"stufe":0,"taste_p95_ms":165,"bild_p95_ms":30,"bilder":1,"flaeche_kpx":7225,"ansicht":"start","gast_cpu_prozent":0.3}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":465,"stufe":0,"bild_ms":9,"eingang_ms":10,"verarbeitung_ms":456,"gesamt_ms":475,"flaeche_px":6993427}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":446,"stufe":0,"bild_ms":3,"eingang_ms":10,"verarbeitung_ms":443,"gesamt_ms":456,"flaeche_px":685632}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":54,"stufe":0,"bild_ms":4,"eingang_ms":34,"verarbeitung_ms":50,"gesamt_ms":88,"flaeche_px":685632}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Flach"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":3,"eingang_ms":20,"verarbeitung_ms":62,"gesamt_ms":85,"flaeche_px":685632}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"glas","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Glas"}
+TVS:latenz {"ms":716,"stufe":1,"bild_ms":27,"eingang_ms":31,"verarbeitung_ms":689,"gesamt_ms":747,"flaeche_px":8172643}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":148,"stufe":1,"bild_ms":20,"eingang_ms":101,"verarbeitung_ms":128,"gesamt_ms":249,"flaeche_px":8410073}
+TVS:mess {"uptime_ms":93348,"rss_kb":4984,"mem_total_kb":497060,"mem_avail_kb":463504,"last1":0.24,"stufe":1,"taste_p95_ms":716,"bild_p95_ms":30,"bilder":6,"flaeche_kpx":25633,"ansicht":"start","gast_cpu_prozent":3.8}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:stillstand {"dauer_ms":1858,"ort":"takt","taetigkeit":"","waechter_luecke_ms":1192,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":680},{"n":"tvs-waechter","z":"R","ms":10}],"cpu_ms":{"nutzer":0,"system":20,"leerlauf":0,"io_warten":0,"steal":0},"blockiert":0,"last1":0.24,"psi_cpu":"16.82","psi_io":"0.05","wiedergabe":null}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":855,"stufe":1,"bild_ms":7,"eingang_ms":1254,"verarbeitung_ms":848,"gesamt_ms":2109,"flaeche_px":469152}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":69,"stufe":1,"bild_ms":6,"eingang_ms":36,"verarbeitung_ms":63,"gesamt_ms":105,"flaeche_px":469152}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":57,"stufe":1,"bild_ms":7,"eingang_ms":148,"verarbeitung_ms":50,"gesamt_ms":205,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":78,"stufe":1,"bild_ms":8,"eingang_ms":12,"verarbeitung_ms":70,"gesamt_ms":90,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":51,"stufe":1,"bild_ms":6,"eingang_ms":29,"verarbeitung_ms":45,"gesamt_ms":80,"flaeche_px":469152}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":122,"stufe":1,"bild_ms":110,"eingang_ms":70,"verarbeitung_ms":12,"gesamt_ms":192,"flaeche_px":469152}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":842,"stufe":1,"bild_ms":6,"eingang_ms":2323,"verarbeitung_ms":836,"gesamt_ms":3165,"flaeche_px":469152}
+TVS:stillstand {"dauer_ms":4077,"ort":"eingabe","taetigkeit":"","waechter_luecke_ms":2181,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":1750},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":10,"system":50,"leerlauf":10,"io_warten":0,"steal":0},"blockiert":0,"last1":0.24,"psi_cpu":"17.94","psi_io":"0.02","wiedergabe":null}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:mess {"uptime_ms":105325,"rss_kb":4984,"mem_total_kb":497060,"mem_avail_kb":463504,"last1":0.24,"stufe":1,"taste_p95_ms":855,"bild_p95_ms":110,"bilder":7,"flaeche_kpx":3284,"ansicht":"start","gast_cpu_prozent":38.9}
+TVS:latenz {"ms":171,"stufe":1,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":167,"gesamt_ms":200,"flaeche_px":469152}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":51,"stufe":1,"bild_ms":11,"eingang_ms":32,"verarbeitung_ms":40,"gesamt_ms":83,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":7,"eingang_ms":26,"verarbeitung_ms":37,"gesamt_ms":70,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":43,"stufe":1,"bild_ms":6,"eingang_ms":31,"verarbeitung_ms":37,"gesamt_ms":74,"flaeche_px":469152}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":43,"stufe":1,"bild_ms":7,"eingang_ms":28,"verarbeitung_ms":36,"gesamt_ms":71,"flaeche_px":469152}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":7,"eingang_ms":27,"verarbeitung_ms":37,"gesamt_ms":71,"flaeche_px":469152}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":5,"eingang_ms":29,"verarbeitung_ms":39,"gesamt_ms":73,"flaeche_px":469152}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":142,"stufe":1,"bild_ms":7,"eingang_ms":10,"verarbeitung_ms":135,"gesamt_ms":152,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":56,"stufe":1,"bild_ms":9,"eingang_ms":21,"verarbeitung_ms":47,"gesamt_ms":77,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":43,"stufe":1,"bild_ms":25,"eingang_ms":40,"verarbeitung_ms":18,"gesamt_ms":83,"flaeche_px":469152}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":56,"stufe":1,"bild_ms":30,"eingang_ms":11,"verarbeitung_ms":26,"gesamt_ms":67,"flaeche_px":469152}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":153,"stufe":1,"bild_ms":11,"eingang_ms":20,"verarbeitung_ms":142,"gesamt_ms":173,"flaeche_px":469152}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":33,"eingang_ms":211,"verarbeitung_ms":11,"gesamt_ms":255,"flaeche_px":469152}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":7,"eingang_ms":68,"verarbeitung_ms":37,"gesamt_ms":112,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":57,"stufe":1,"bild_ms":7,"eingang_ms":28,"verarbeitung_ms":50,"gesamt_ms":85,"flaeche_px":469152}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":60,"stufe":1,"bild_ms":6,"eingang_ms":10,"verarbeitung_ms":54,"gesamt_ms":70,"flaeche_px":469152}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":36,"stufe":1,"bild_ms":23,"eingang_ms":26,"verarbeitung_ms":13,"gesamt_ms":62,"flaeche_px":469152}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":262,"stufe":1,"bild_ms":17,"eingang_ms":27,"verarbeitung_ms":245,"gesamt_ms":289,"flaeche_px":7889141}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":115,"stufe":1,"bild_ms":20,"eingang_ms":31,"verarbeitung_ms":95,"gesamt_ms":146,"flaeche_px":8410073}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":119,"stufe":1,"bild_ms":24,"eingang_ms":126,"verarbeitung_ms":95,"gesamt_ms":245,"flaeche_px":7889141}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":127,"stufe":1,"bild_ms":21,"eingang_ms":10,"verarbeitung_ms":106,"gesamt_ms":137,"flaeche_px":8410073}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":260,"stufe":1,"bild_ms":15,"eingang_ms":27,"verarbeitung_ms":245,"gesamt_ms":287,"flaeche_px":7889141}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":119,"stufe":1,"bild_ms":43,"eingang_ms":28,"verarbeitung_ms":76,"gesamt_ms":147,"flaeche_px":8410073}
+TVS:mess {"uptime_ms":115325,"rss_kb":4984,"mem_total_kb":497060,"mem_avail_kb":463528,"last1":0.22,"stufe":1,"taste_p95_ms":260,"bild_p95_ms":33,"bilder":23,"flaeche_kpx":56873,"ansicht":"start","gast_cpu_prozent":12.9}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":169,"stufe":1,"bild_ms":27,"eingang_ms":84,"verarbeitung_ms":142,"gesamt_ms":253,"flaeche_px":8172643}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":72,"stufe":1,"bild_ms":10,"eingang_ms":39,"verarbeitung_ms":62,"gesamt_ms":111,"flaeche_px":687936}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":58,"stufe":1,"bild_ms":9,"eingang_ms":44,"verarbeitung_ms":49,"gesamt_ms":102,"flaeche_px":687936}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Glas"}
+TVS:latenz {"ms":64,"stufe":1,"bild_ms":8,"eingang_ms":37,"verarbeitung_ms":56,"gesamt_ms":101,"flaeche_px":687936}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"milchglas","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Milchglas"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":398,"stufe":2,"bild_ms":126,"eingang_ms":193,"verarbeitung_ms":272,"gesamt_ms":591,"flaeche_px":16933596}
+TVS:stillstand {"dauer_ms":1218,"ort":"eingabe","taetigkeit":"ansicht_aufbau:start","waechter_luecke_ms":39,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":330},{"n":"tvs-waechter","z":"R","ms":100}],"cpu_ms":{"nutzer":120,"system":50,"leerlauf":130,"io_warten":0,"steal":0},"blockiert":0,"last1":0.22,"psi_cpu":"6.93","psi_io":"0.00","wiedergabe":null}
+TVS:mess {"uptime_ms":125335,"rss_kb":4988,"mem_total_kb":497060,"mem_avail_kb":463532,"last1":0.19,"stufe":2,"taste_p95_ms":398,"bild_p95_ms":43,"bilder":5,"flaeche_kpx":27170,"ansicht":"start","gast_cpu_prozent":5.6}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":805,"stufe":2,"bild_ms":12,"eingang_ms":114,"verarbeitung_ms":793,"gesamt_ms":919,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":342,"stufe":2,"bild_ms":7,"eingang_ms":11,"verarbeitung_ms":335,"gesamt_ms":353,"flaeche_px":586112}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":36,"stufe":2,"bild_ms":25,"eingang_ms":29,"verarbeitung_ms":11,"gesamt_ms":65,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":103,"stufe":2,"bild_ms":40,"eingang_ms":29,"verarbeitung_ms":63,"gesamt_ms":132,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":43,"stufe":2,"bild_ms":7,"eingang_ms":28,"verarbeitung_ms":36,"gesamt_ms":71,"flaeche_px":586112}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":102,"stufe":2,"bild_ms":31,"eingang_ms":27,"verarbeitung_ms":71,"gesamt_ms":129,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":51,"stufe":2,"bild_ms":8,"eingang_ms":19,"verarbeitung_ms":43,"gesamt_ms":70,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":47,"stufe":2,"bild_ms":6,"eingang_ms":28,"verarbeitung_ms":41,"gesamt_ms":75,"flaeche_px":586112}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":57,"stufe":2,"bild_ms":18,"eingang_ms":28,"verarbeitung_ms":39,"gesamt_ms":85,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":71,"stufe":2,"bild_ms":13,"eingang_ms":30,"verarbeitung_ms":58,"gesamt_ms":101,"flaeche_px":586112}
+TVS:stillstand {"dauer_ms":1270,"ort":"lvgl","taetigkeit":"","waechter_luecke_ms":476,"haupt":{"zustand":"S","wchan":"do_sys_poll","syscall":"7"},"faeden":[{"n":"tvs-oberflaeche","z":"S","ms":170},{"n":"tvs-waechter","z":"R","ms":10}],"cpu_ms":{"nutzer":20,"system":50,"leerlauf":140,"io_warten":0,"steal":0},"blockiert":0,"last1":0.19,"psi_cpu":"4.12","psi_io":"0.00","wiedergabe":null}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":51,"stufe":2,"bild_ms":8,"eingang_ms":27,"verarbeitung_ms":43,"gesamt_ms":78,"flaeche_px":586112}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":44,"stufe":2,"bild_ms":8,"eingang_ms":30,"verarbeitung_ms":36,"gesamt_ms":74,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":44,"stufe":2,"bild_ms":9,"eingang_ms":90,"verarbeitung_ms":35,"gesamt_ms":134,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":55,"stufe":2,"bild_ms":7,"eingang_ms":32,"verarbeitung_ms":48,"gesamt_ms":87,"flaeche_px":586112}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":52,"stufe":2,"bild_ms":9,"eingang_ms":33,"verarbeitung_ms":43,"gesamt_ms":85,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":54,"stufe":2,"bild_ms":11,"eingang_ms":33,"verarbeitung_ms":43,"gesamt_ms":87,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":62,"stufe":2,"bild_ms":11,"eingang_ms":36,"verarbeitung_ms":51,"gesamt_ms":98,"flaeche_px":586112}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":67,"stufe":2,"bild_ms":11,"eingang_ms":46,"verarbeitung_ms":56,"gesamt_ms":113,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":45,"stufe":2,"bild_ms":8,"eingang_ms":30,"verarbeitung_ms":37,"gesamt_ms":75,"flaeche_px":586112}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":48,"stufe":2,"bild_ms":8,"eingang_ms":29,"verarbeitung_ms":40,"gesamt_ms":77,"flaeche_px":586112}
+TVS:mess {"uptime_ms":135428,"rss_kb":4988,"mem_total_kb":497060,"mem_avail_kb":463552,"last1":0.19,"stufe":2,"taste_p95_ms":342,"bild_p95_ms":31,"bilder":20,"flaeche_kpx":11722,"ansicht":"start","gast_cpu_prozent":28.0}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":105,"stufe":2,"bild_ms":21,"eingang_ms":72,"verarbeitung_ms":84,"gesamt_ms":177,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":103,"stufe":2,"bild_ms":24,"eingang_ms":105,"verarbeitung_ms":79,"gesamt_ms":208,"flaeche_px":586112}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":105,"stufe":2,"bild_ms":20,"eingang_ms":56,"verarbeitung_ms":85,"gesamt_ms":161,"flaeche_px":586112}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":94,"stufe":2,"bild_ms":23,"eingang_ms":56,"verarbeitung_ms":71,"gesamt_ms":150,"flaeche_px":586112}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":212,"stufe":2,"bild_ms":30,"eingang_ms":51,"verarbeitung_ms":182,"gesamt_ms":263,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":270,"stufe":2,"bild_ms":33,"eingang_ms":38,"verarbeitung_ms":237,"gesamt_ms":308,"flaeche_px":8760953}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":155,"stufe":2,"bild_ms":18,"eingang_ms":34,"verarbeitung_ms":137,"gesamt_ms":189,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":126,"stufe":2,"bild_ms":26,"eingang_ms":29,"verarbeitung_ms":100,"gesamt_ms":155,"flaeche_px":8760953}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":116,"stufe":2,"bild_ms":18,"eingang_ms":27,"verarbeitung_ms":98,"gesamt_ms":143,"flaeche_px":8064581}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":211,"stufe":2,"bild_ms":26,"eingang_ms":28,"verarbeitung_ms":185,"gesamt_ms":239,"flaeche_px":8760953}
+TVS:mess {"uptime_ms":145434,"rss_kb":4988,"mem_total_kb":497060,"mem_avail_kb":463556,"last1":0.16,"stufe":2,"taste_p95_ms":212,"bild_p95_ms":30,"bilder":10,"flaeche_kpx":52821,"ansicht":"start","gast_cpu_prozent":6.5}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":136,"stufe":2,"bild_ms":60,"eingang_ms":28,"verarbeitung_ms":76,"gesamt_ms":164,"flaeche_px":8482243}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":65,"stufe":2,"bild_ms":11,"eingang_ms":34,"verarbeitung_ms":54,"gesamt_ms":99,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":61,"stufe":2,"bild_ms":10,"eingang_ms":33,"verarbeitung_ms":51,"gesamt_ms":94,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Milchglas"}
+TVS:latenz {"ms":66,"stufe":2,"bild_ms":14,"eingang_ms":100,"verarbeitung_ms":52,"gesamt_ms":166,"flaeche_px":811776}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"raum","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Räumlich"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":150,"stufe":3,"bild_ms":39,"eingang_ms":10,"verarbeitung_ms":111,"gesamt_ms":160,"flaeche_px":17384918}
+TVS:mess {"uptime_ms":155438,"rss_kb":4992,"mem_total_kb":497060,"mem_avail_kb":463460,"last1":0.15,"stufe":3,"taste_p95_ms":150,"bild_p95_ms":39,"bilder":5,"flaeche_kpx":28302,"ansicht":"start","gast_cpu_prozent":3.5}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":502,"stufe":3,"bild_ms":42,"eingang_ms":28,"verarbeitung_ms":460,"gesamt_ms":530,"flaeche_px":1837813}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:stillstand {"dauer_ms":5092,"ort":"takt","taetigkeit":"","waechter_luecke_ms":2683,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":2850},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":60,"system":60,"leerlauf":40,"io_warten":0,"steal":0},"blockiert":0,"last1":0.15,"psi_cpu":"19.67","psi_io":"0.00","wiedergabe":null}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":101,"stufe":3,"bild_ms":39,"eingang_ms":296,"verarbeitung_ms":62,"gesamt_ms":397,"flaeche_px":1846742}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":41,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":106,"flaeche_px":1677922}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":76,"stufe":3,"bild_ms":65,"eingang_ms":28,"verarbeitung_ms":11,"gesamt_ms":104,"flaeche_px":1932436}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":41,"eingang_ms":27,"verarbeitung_ms":34,"gesamt_ms":102,"flaeche_px":1893124}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":87,"stufe":3,"bild_ms":46,"eingang_ms":21,"verarbeitung_ms":41,"gesamt_ms":108,"flaeche_px":1588032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":84,"stufe":3,"bild_ms":64,"eingang_ms":29,"verarbeitung_ms":20,"gesamt_ms":113,"flaeche_px":1837813}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":86,"stufe":3,"bild_ms":55,"eingang_ms":29,"verarbeitung_ms":31,"gesamt_ms":115,"flaeche_px":1846742}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":66,"stufe":3,"bild_ms":56,"eingang_ms":28,"verarbeitung_ms":10,"gesamt_ms":94,"flaeche_px":1677922}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":77,"stufe":3,"bild_ms":48,"eingang_ms":28,"verarbeitung_ms":29,"gesamt_ms":105,"flaeche_px":1932436}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":76,"stufe":3,"bild_ms":42,"eingang_ms":27,"verarbeitung_ms":34,"gesamt_ms":103,"flaeche_px":1893124}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":63,"stufe":3,"bild_ms":53,"eingang_ms":29,"verarbeitung_ms":10,"gesamt_ms":92,"flaeche_px":1588032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":87,"stufe":3,"bild_ms":43,"eingang_ms":21,"verarbeitung_ms":44,"gesamt_ms":108,"flaeche_px":1837813}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":93,"stufe":3,"bild_ms":37,"eingang_ms":10,"verarbeitung_ms":56,"gesamt_ms":103,"flaeche_px":1846742}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:latenz {"ms":60,"stufe":3,"bild_ms":50,"eingang_ms":29,"verarbeitung_ms":10,"gesamt_ms":89,"flaeche_px":1677922}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":76,"stufe":3,"bild_ms":55,"eingang_ms":28,"verarbeitung_ms":21,"gesamt_ms":104,"flaeche_px":1932436}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":40,"eingang_ms":29,"verarbeitung_ms":35,"gesamt_ms":104,"flaeche_px":1893124}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":66,"stufe":3,"bild_ms":28,"eingang_ms":27,"verarbeitung_ms":38,"gesamt_ms":93,"flaeche_px":1588032}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":95,"stufe":3,"bild_ms":60,"eingang_ms":11,"verarbeitung_ms":35,"gesamt_ms":106,"flaeche_px":1837813}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":73,"stufe":3,"bild_ms":44,"eingang_ms":29,"verarbeitung_ms":29,"gesamt_ms":102,"flaeche_px":1846742}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:mess {"uptime_ms":165467,"rss_kb":4988,"mem_total_kb":497060,"mem_avail_kb":463472,"last1":0.37,"stufe":3,"taste_p95_ms":101,"bild_p95_ms":64,"bilder":20,"flaeche_kpx":36012,"ansicht":"start","gast_cpu_prozent":40.6}
+TVS:latenz {"ms":214,"stufe":3,"bild_ms":34,"eingang_ms":10,"verarbeitung_ms":180,"gesamt_ms":224,"flaeche_px":1677922}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":97,"stufe":3,"bild_ms":42,"eingang_ms":11,"verarbeitung_ms":55,"gesamt_ms":108,"flaeche_px":1932436}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":76,"stufe":3,"bild_ms":39,"eingang_ms":28,"verarbeitung_ms":37,"gesamt_ms":104,"flaeche_px":1893124}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":63,"stufe":3,"bild_ms":29,"eingang_ms":26,"verarbeitung_ms":34,"gesamt_ms":89,"flaeche_px":1588032}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":131,"stufe":3,"bild_ms":54,"eingang_ms":11,"verarbeitung_ms":77,"gesamt_ms":142,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":137,"stufe":3,"bild_ms":37,"eingang_ms":29,"verarbeitung_ms":100,"gesamt_ms":166,"flaeche_px":9003483}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":127,"stufe":3,"bild_ms":29,"eingang_ms":26,"verarbeitung_ms":98,"gesamt_ms":153,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":126,"stufe":3,"bild_ms":35,"eingang_ms":30,"verarbeitung_ms":91,"gesamt_ms":156,"flaeche_px":9003483}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":348,"stufe":3,"bild_ms":56,"eingang_ms":10,"verarbeitung_ms":292,"gesamt_ms":358,"flaeche_px":8303589}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":174,"stufe":3,"bild_ms":52,"eingang_ms":11,"verarbeitung_ms":122,"gesamt_ms":185,"flaeche_px":9003483}
+TVS:mess {"uptime_ms":175475,"rss_kb":5000,"mem_total_kb":497060,"mem_avail_kb":463472,"last1":0.32,"stufe":3,"taste_p95_ms":214,"bild_p95_ms":56,"bilder":10,"flaeche_kpx":59012,"ansicht":"start","gast_cpu_prozent":6.2}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":317,"stufe":3,"bild_ms":43,"eingang_ms":111,"verarbeitung_ms":274,"gesamt_ms":428,"flaeche_px":8744612}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":175,"stufe":3,"bild_ms":30,"eingang_ms":115,"verarbeitung_ms":145,"gesamt_ms":290,"flaeche_px":2022292}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":222,"stufe":3,"bild_ms":34,"eingang_ms":895,"verarbeitung_ms":188,"gesamt_ms":1117,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Räumlich"}
+TVS:latenz {"ms":96,"stufe":3,"bild_ms":44,"eingang_ms":36,"verarbeitung_ms":52,"gesamt_ms":132,"flaeche_px":2188570}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"darstellung","wert":"auto","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"auto","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Automatisch (Milchglas)"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":122,"stufe":2,"bild_ms":26,"eingang_ms":96,"verarbeitung_ms":96,"gesamt_ms":218,"flaeche_px":16933596}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":54,"stufe":2,"bild_ms":11,"eingang_ms":62,"verarbeitung_ms":43,"gesamt_ms":116,"flaeche_px":1113744}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:latenz {"ms":76,"stufe":2,"bild_ms":22,"eingang_ms":136,"verarbeitung_ms":54,"gesamt_ms":212,"flaeche_px":2696640}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:stillstand {"dauer_ms":1733,"ort":"eingabe","taetigkeit":"","waechter_luecke_ms":215,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":230},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":30,"system":100,"leerlauf":20,"io_warten":0,"steal":0},"blockiert":0,"last1":0.32,"psi_cpu":"17.26","psi_io":"0.00","wiedergabe":null}
+TVS:latenz {"ms":287,"stufe":2,"bild_ms":13,"eingang_ms":19,"verarbeitung_ms":274,"gesamt_ms":306,"flaeche_px":1113744}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":90,"stufe":2,"bild_ms":47,"eingang_ms":33,"verarbeitung_ms":43,"gesamt_ms":123,"flaeche_px":2696640}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Ausschalten"}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:latenz {"ms":66,"stufe":2,"bild_ms":21,"eingang_ms":29,"verarbeitung_ms":45,"gesamt_ms":95,"flaeche_px":1113744}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:latenz {"ms":61,"stufe":2,"bild_ms":20,"eingang_ms":30,"verarbeitung_ms":41,"gesamt_ms":91,"flaeche_px":1113744}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:latenz {"ms":50,"stufe":2,"bild_ms":14,"eingang_ms":31,"verarbeitung_ms":36,"gesamt_ms":81,"flaeche_px":586112}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":67,"stufe":2,"bild_ms":25,"eingang_ms":31,"verarbeitung_ms":42,"gesamt_ms":98,"flaeche_px":586112}

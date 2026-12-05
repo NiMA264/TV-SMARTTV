@@ -1,0 +1,38 @@
+== Kernel .config: Video
+CONFIG_MEDIA_CONTROLLER=y
+CONFIG_V4L2_H264=y
+CONFIG_V4L2_VP9=y
+CONFIG_V4L2_MEM2MEM_DEV=y
+CONFIG_VIDEO_ROCKCHIP_VDEC=y
+CONFIG_VIDEO_HANTRO=y
+CONFIG_VIDEO_HANTRO_ROCKCHIP=y
+== Devicetree: Dekoder, IR, Ton, eMMC/SPI
+1790:		compatible = "rockchip,rk3399-vpu";
+1791-		reg = <0x00 0xff650000 0x00 0x800>;
+1792-		interrupts = <0x00 0x72 0x04 0x00 0x00 0x71 0x04 0x00>;
+--
+1812:		compatible = "rockchip,rk3399-vdec";
+1813-		reg = <0x00 0xff660000 0x00 0x480>;
+1814-		interrupts = <0x00 0x74 0x04 0x00>;
+--
+2393:		simple-audio-card,name = "hdmi-sound";
+2394-		status = "okay";
+2395-
+--
+3595:		compatible = "gpio-ir-receiver";
+3596-		gpios = <0x2b 0x06 0x01>;
+3597-		pinctrl-0 = <0xcd>;
+		status = "disabled";
+		status = "disabled";
+== Profil
+name=rockpro64
+klasse=referenzhardware
+audio.geraet=plughw:CARD=hdmisound,DEV=0
+speicher.geraet=/dev/mmcblk1p5
+video=ffmpeg-software
+video.dekoder=software
+== Programme
+-rwxr-xr-x 1 root root   360 Dec  1 08:18 /opt/tvsmart/bau-0.9.1-rp64/target/etc/init.d/S09cec
+-rwxr-xr-x 1 root root  9776 Dec  1 08:30 /opt/tvsmart/bau-0.9.1-rp64/target/usr/bin/tvs-cec
+-rwxr-xr-x 1 root root 18120 Dec  1 08:30 /opt/tvsmart/bau-0.9.1-rp64/target/usr/bin/tvs-vdec-pruefung
+-rwxr-xr-x 1 root root  1691 Dec  1 08:18 /opt/tvsmart/bau-0.9.1-rp64/target/usr/libexec/tvs-hw-bericht

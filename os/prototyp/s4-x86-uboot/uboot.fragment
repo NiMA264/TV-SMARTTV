@@ -1,0 +1,42 @@
+# S4-Prototyp (isoliert): U-Boot als Firmware fuer qemu-x86_64 (Ergaenzung zu qemu-x86_64_defconfig).
+# Gleiche Grundsaetze wie board/tvsmart-qemu-aarch64/uboot.fragment: nur signierte FIT-Abbilder, Umgebung nur
+# aus dem U-Boot-Abbild, kein Abbruch per Taste.
+CONFIG_FIT=y
+CONFIG_FIT_SIGNATURE=y
+CONFIG_RSA=y
+CONFIG_FIT_VERBOSE=y
+# CONFIG_LEGACY_IMAGE_FORMAT is not set
+# Umgebung nur aus dem U-Boot-Abbild (Vorgabe von qemu-x86_64 waere FAT auf virtio 0:1)
+# CONFIG_ENV_IS_IN_FAT is not set
+CONFIG_ENV_IS_NOWHERE=y
+CONFIG_ENV_SOURCE_FILE="tvsproto"
+CONFIG_BOOTDELAY=-2
+CONFIG_USE_BOOTCOMMAND=y
+CONFIG_BOOTCOMMAND="run tvs_proto"
+# CONFIG_USE_PREBOOT is not set
+# Oeffentlicher Startschluessel (derselbe Testschluessel wie qemu-aarch64) und Zaehlerspeicher (zweite Flash-Bank)
+# fest im Devicetree der Firmware; x86 kann keinen Devicetree von QEMU uebergeben bekommen.
+CONFIG_DEVICE_TREE_INCLUDES="/opt/tvsmart/s4-proto/schluessel/tvs-proto.dtsi"
+# Befehle des Startskripts (wie qemu-aarch64)
+CONFIG_CMD_HASH=y
+CONFIG_SHA256=y
+CONFIG_CMD_READ=y
+CONFIG_CMD_WRITE=y
+CONFIG_CMD_SETEXPR=y
+CONFIG_CMD_IMPORTENV=y
+CONFIG_CMD_EXPORTENV=y
+CONFIG_CMD_VIRTIO=y
+CONFIG_CMD_FDT=y
+# Maschine q35 wie das Produktprofil (Vorgabe von qemu-x86_64_defconfig ist i440fx; Befund s4-proto-01: mit dem
+# i440fx-Devicetree bricht SPL auf q35 mit "Failed to set up video" ab)
+CONFIG_DEFAULT_DEVICE_TREE="qemu-x86_q35"
+CONFIG_SYS_BOOTM_LEN=0x8000000
+# Zaehlerspeicher: CFI-Flash (QEMU pflash, zweite Bank), wie qemu-aarch64
+CONFIG_MTD=y
+CONFIG_DM_MTD=y
+CONFIG_MTD_NOR_FLASH=y
+CONFIG_CFI_FLASH=y
+CONFIG_SYS_FLASH_CFI=y
+CONFIG_CMD_FLASH=y
+# Werkzeug fuer EFI-Kapseln braucht GnuTLS; hier nicht benoetigt
+# CONFIG_TOOLS_MKEFICAPSULE is not set

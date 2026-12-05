@@ -1,0 +1,39 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> f8814f96f268316b37cd72caa16522096aa6198607ba6517c05f14c737d3b9e9
+sha256 for 47f00000 ... 47f0037f ==> d5ef951c93fb8731c2839be042d6cbb20d4eb1d8d855f9a685159ce4d76fc207
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+Wrong Image Type for bootm command
+ERROR -91: can't get kernel image!
+TVS-UBOOT kernel_fehlt ziel=A
+sha256 for 47f00000 ... 47f0037f ==> 9e30d52f8cdb9b76967cce87e09a3fcf00bddff8b11c8372a84307a070c2e647
+sha256 for 47f00000 ... 47f0037f ==> 9e30d52f8cdb9b76967cce87e09a3fcf00bddff8b11c8372a84307a070c2e647
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ...  error!
+No 'signature' subnode found for '<NULL>' hash node in 'tvs' config node
+Failed to verify required signature 'key-tvs-start'
+Bad Data Hash
+ERROR -2: can't get kernel image!
+TVS-UBOOT wh_fehlt quelle=intern
+** Bad device specification virtio 1 **
+Couldn't find partition virtio 1:1
+TVS-UBOOT wh_fehlt quelle=medium
+TVS-UBOOT kein_system

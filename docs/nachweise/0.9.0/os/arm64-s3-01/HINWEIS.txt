@@ -1,0 +1,8 @@
+arm64-s3-01: ungueltiger, abgebrochener Lauf (2026-11-28), nur Teil "installation", Bau s3-1-aarch64.
+
+Befund: U-Boot startete die signierte Wiederherstellung von Partition 6 (wh1-wiederherstellung-seriell.log:
+"TVS-UBOOT wiederherstellung quelle=intern"), tvs-wiederherstellung lief als init, fand aber kein
+Eingabegeraet ("keine_eingabe"). Ursache: Pfad /dev/eventN statt /dev/input/eventN in ev_finden().
+Der Lauf wurde von Hand beendet (eigener Prozess, kein QEMU blieb uebrig), weil alle weiteren Schritte nur
+noch auf Zeitgrenzen gewartet haetten. Kein protokoll.json, kein Ergebnis. Korrektur im Bau s3-2-aarch64,
+Wiederholung als arm64-s3-02.

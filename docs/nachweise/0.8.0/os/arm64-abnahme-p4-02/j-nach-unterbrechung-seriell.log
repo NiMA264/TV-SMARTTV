@@ -1,0 +1,219 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> d8a3b0acfdf777eb9cdbc7d0cbb1ccd6d2adb96bae8b1177b70e3162e787b400
+sha256 for 47f00000 ... 47f0037f ==> de829a4bbab260a3da2bfee62c361080c4819df9550dbcfc4cec9790131217e3
+sha256 for 47f00000 ... 47f0037f ==> de829a4bbab260a3da2bfee62c361080c4819df9550dbcfc4cec9790131217e3
+13574398 bytes read in 138 ms (93.8 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=2 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13572608 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   2580605731081650bfcbc75e2493b97e2b7a521e390eeedf71462cc2b052427d
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+hrtimer: interrupt took 13626176 ns
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"2","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":51,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":9317,"rss_kb":4836,"mem_total_kb":500828,"mem_avail_kb":459220,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":9793,"rss_kb":4868,"marke":1}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":230,"stufe":3,"bild_ms":77,"eingang_ms":48,"verarbeitung_ms":153,"gesamt_ms":278,"flaeche_px":9003483}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":469,"stufe":3,"bild_ms":140,"eingang_ms":212,"verarbeitung_ms":329,"gesamt_ms":681,"flaeche_px":8744612}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Schriftgröße: Normal"}
+TVS:latenz {"ms":127,"stufe":3,"bild_ms":44,"eingang_ms":307,"verarbeitung_ms":83,"gesamt_ms":434,"flaeche_px":2022292}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Lautstärke: 70 %"}
+TVS:latenz {"ms":129,"stufe":3,"bild_ms":56,"eingang_ms":50,"verarbeitung_ms":73,"gesamt_ms":179,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Darstellung: Automatisch (Räumlich)"}
+TVS:latenz {"ms":165,"stufe":3,"bild_ms":62,"eingang_ms":214,"verarbeitung_ms":103,"gesamt_ms":379,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Aktualisierung"}
+TVS:latenz {"ms":128,"stufe":3,"bild_ms":48,"eingang_ms":315,"verarbeitung_ms":80,"gesamt_ms":443,"flaeche_px":2064730}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-u1"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Aktualisierung installieren"}
+TVS:latenz {"ms":477,"stufe":3,"bild_ms":89,"eingang_ms":204,"verarbeitung_ms":388,"gesamt_ms":681,"flaeche_px":10424675}
+TVS:taste {"name":"ok","ansicht":"aktualisierung"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"frage","index":0,"text":"Nein"}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Ja"}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:update_start {"gestartet":1}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-u1"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Aktualisierung installieren"}
+TVS:latenz {"ms":482,"stufe":3,"bild_ms":98,"eingang_ms":47,"verarbeitung_ms":384,"gesamt_ms":529,"flaeche_px":19150082}
+TVS:update_phase {"phase":"pruefen","fortschritt":0,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:mess {"uptime_ms":18389,"rss_kb":4912,"mem_total_kb":500828,"mem_avail_kb":461668,"last1":0.30,"stufe":3,"taste_p95_ms":482,"bild_p95_ms":242,"bilder":10,"flaeche_kpx":76063,"ansicht":"aktualisierung","gast_cpu_prozent":60.6}
+TVS:update_phase {"phase":"schreiben","fortschritt":8,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:update_phase {"phase":"kontrolle","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:mess {"uptime_ms":28389,"rss_kb":4916,"mem_total_kb":500828,"mem_avail_kb":466412,"last1":0.40,"stufe":3,"taste_p95_ms":482,"bild_p95_ms":242,"bilder":5,"flaeche_kpx":1808,"ansicht":"aktualisierung","gast_cpu_prozent":69.8}
+TVS:update_phase {"phase":"fertig","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-u1"}
+TVS:mess {"uptime_ms":38397,"rss_kb":4920,"mem_total_kb":500828,"mem_avail_kb":466036,"last1":0.82,"stufe":3,"taste_p95_ms":482,"bild_p95_ms":242,"bilder":1,"flaeche_kpx":494,"ansicht":"aktualisierung","gast_cpu_prozent":48.0}
+TVS:herunterfahren {"art":"neustart"}
+TVS:beendet {"uptime_ms":38934}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 213)
+OK
+Stopping network: OK
+watchdog: watchdog0: watchdog did not stop!
+Stopping klogd: stopped /sbin/klogd (pid 60)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 56)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> 231e643f755d15f80ac997787a961970136c5e6452f82357026b6280bec90974
+sha256 for 47f00000 ... 47f0037f ==> 6969dc29c26e245d4f4bab7f160c0d685d8ee108acd8ced7be3da32d293a1e4c
+sha256 for 47f00000 ... 47f0037f ==> 6969dc29c26e245d4f4bab7f160c0d685d8ee108acd8ced7be3da32d293a1e4c
+13574398 bytes read in 40 ms (323.6 MiB/s)
+TVS-UBOOT ziel=B probe=B rest=2 modus=normal zaehler=2 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13572608 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   2580605731081650bfcbc75e2493b97e2b7a521e390eeedf71462cc2b052427d
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+hrtimer: interrupt took 25780832 ns
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"2","version":"0.8.0-u1","folge":801,"modus":"normal","zaehler":"2","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"2","warte_s":90}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":51,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":9014,"rss_kb":4824,"mem_total_kb":500828,"mem_avail_kb":463164,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":9396,"rss_kb":4856,"marke":1}
+TVS:update {"ereignis":"bestaetigt","slot":"B","version":"0.8.0-u1","min_folge":801}

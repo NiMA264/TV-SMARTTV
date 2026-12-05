@@ -1,0 +1,186 @@
+﻿== GStreamer-Plugins im Abbild
+libgstapp.so
+libgstaudioconvert.so
+libgstaudioresample.so
+libgstbasedebug.so
+libgstcodectimestamper.so
+libgstcoreelements.so
+libgstcoretracers.so
+libgstdsd.so
+libgstipcpipeline.so
+libgstnvcodec.so
+libgstpbtypes.so
+libgstplayback.so
+libgsttypefindfunctions.so
+libgstv4l2codecs.so
+libgstvideoconvertscale.so
+libgstvideoparsersbad.so
+libgstvolume.so
+== v4l2codecs-Elemente (Quelltext der Registrierung, Geraete erst am Board)
+v4l2sl%sav1dec
+v4l2sl%sh264dec
+v4l2sl%sh265dec
+v4l2sl%smpeg2dec
+v4l2sl%svp8dec
+v4l2sl%svp9dec
+== Oberflaeche: benoetigte Bibliotheken
+ 0x0000000000000001 (NEEDED)             Shared library: [libdrm.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libasound.so.2]
+ 0x0000000000000001 (NEEDED)             Shared library: [libavformat.so.60]
+ 0x0000000000000001 (NEEDED)             Shared library: [libavcodec.so.60]
+ 0x0000000000000001 (NEEDED)             Shared library: [libavutil.so.58]
+ 0x0000000000000001 (NEEDED)             Shared library: [libswscale.so.7]
+ 0x0000000000000001 (NEEDED)             Shared library: [libswresample.so.4]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgstapp-1.0.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgstvideo-1.0.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgstbase-1.0.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgstreamer-1.0.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgobject-2.0.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libglib-2.0.so.0]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so]
+== Symbol des Adapters
+gstreamer-v4l2request
+software-ersatz
+v4l2request
+v4l2sl
+== Warnungen beim Uebersetzen der Oberflaeche (vdec_gst.c, video_ffmpeg.c, hal.c)
+anzahl=0
+== Uebersetzt mit TVS_GSTREAMER?
+501
+== udev im Abbild
+ls: cannot access '/opt/tvsmart/bau-0.9.1-rp64-l9/target/etc/init.d/S10udev': No such file or directory
+/opt/tvsmart/bau-0.9.1-rp64-l9/target/sbin/udevd
+/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/lib/libgudev-1.0.so
+/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/lib/libgudev-1.0.so.0
+/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/lib/libgudev-1.0.so.0.3.0
+/opt/tvsmart/bau-0.9.1-rp64-l9/target/usr/lib/libudev.so
+rcK rcS S01seedrng S01syslogd S01wurzel S02klogd S02sysctl S05daten S07update S08wache S09cec S10udevd S11modules S40network S50crond 
+== Profil
+video=gstreamer-v4l2request
+video.dekoder=v4l2request
+video.max_breite=1920
+video.max_hoehe=1080
+== Groessen
+ 
+288072 bl31.elf
+2798 bootkette.werte
+16777216 daten.ext4
+263192576 disk.img
+413 disk.werte
+194560 idbloader.img
+23097352 Image
+155189248 installation.img
+176 installation.werte
+52 kernel.werte
+64845 linux.dtb
+83886080 rootfs.ext2
+11 rootfs.ext4
+1024 sicher.block
+1048576 steuerung.roh
+100663296 system.img
+226 system.werte
+8940914 tvs.itb
+64845 tvsmart-rockpro64.dtb
+1035240 u-boot.bin
+1199104 u-boot.itb
+25165824 wiederherstellung.img
+250 wiederherstellung.werte
+Block count:              20480
+Free blocks:              2580
+Block size:               4096
+gstreamer_glib_bytes=12666786
+datenbloecke=20480
+hash_start=20480
+hash_bloecke=163
+wurzel=477d833b4abfcc4d00139dc10739298381210217d9d9c57bd33cc170f374060f
+salz=efd39c7d2fe71c0994161809277bb6c8580812d6d8ed335ffb834e29ace263bb
+== Bootkette
+tpl=U-Boot TPL aus Quellen (RAM_ROCKCHIP_LPDDR4), ROCKCHIP_EXTERNAL_TPL aus
+spl=U-Boot SPL aus Quellen
+bl31=aus TF-A-Quellbau v2.14, in u-boot.itb geprueft (4 Segmente), ohne HDCP, sha256 eb86d98e774a1f1333677a75389744bb52dcb81cda3a84c73d4a012cf3a4f2f9
+u_boot_itb_sektor=0x4000
+idbloader_sha256=678e08a6f7b29ee98aef01a36693c4b3ce09e7b6a35fc10cdfdbc99339b1fb28
+u_boot_itb_sha256=5507f816d0532a60f80ca4c002f3853017de9e203575332728e4e9397180d6ef
+== bl31
+segment=0x40000 bytes=143360 in_u_boot_itb=ja
+segment=0x63000 bytes=81 in_u_boot_itb=ja
+segment=0xff3b0000 bytes=8024 in_u_boot_itb=ja
+segment=0xff8c0000 bytes=8192 in_u_boot_itb=ja
+bl31_segmente=4
+== u-boot.itb
+FIT description: FIT image for U-Boot with bl31 (TF-A)
+Created:         Wed Nov 25 00:00:00 2026
+ Image 0 (u-boot)
+  Description:  U-Boot
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Standalone Program
+  Compression:  uncompressed
+  Data Size:    935240 Bytes = 913.32 KiB = 0.89 MiB
+  Architecture: AArch64
+  Load Address: 0x00800000
+  Entry Point:  0x00800000
+  Hash algo:    sha256
+  Hash value:   7574adf52438413482d5ee855fb5b18c329977659a4ac91d2f064d6ee0f61b60
+ Image 1 (atf-1)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    143360 Bytes = 140.00 KiB = 0.14 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0x00040000
+  Hash algo:    sha256
+  Hash value:   c2029b2b126a996aa258d00d5df37baa2269d0def600d2a7fd2880482a75db58
+ Image 2 (atf-2)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    81 Bytes = 0.08 KiB = 0.00 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0x00063000
+  Hash algo:    sha256
+  Hash value:   7380684a38dedb22d648d835934ef573c3e32a15e4b81cbc4ec158d17cb707ea
+ Image 3 (atf-3)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    8024 Bytes = 7.84 KiB = 0.01 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0xff3b0000
+  Hash algo:    sha256
+  Hash value:   7f87297e7a0a4026d007270bda4adb5c6605d2488463be403efb22a7ba3bfa98
+ Image 4 (atf-4)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+  Type:         Firmware
+  Compression:  uncompressed
+  Data Size:    8192 Bytes = 8.00 KiB = 0.01 MiB
+  Architecture: AArch64
+  OS:           ARM Trusted Firmware
+  Load Address: 0xff8c0000
+  Hash algo:    sha256
+  Hash value:   67bf4dd100c6c99dbbf76c0b19072e6e9756383925795d94ced000c2a7cf3b9e
+ Image 5 (atf-5)
+  Description:  ARM Trusted Firmware
+  Created:      Wed Nov 25 00:00:00 2026
+== Lizenzen (Buildroot show-info)
+arm-trusted-firmware | v2.14 | BSD-3-Clause
+host-tvs-arm-none-eabi-gcc | 14.3.0 | GPL-3.0+, GCC-exception-3.1
+host-tvs-arm-none-eabi-binutils | 2.44 | GPL-3.0+, libiberty LGPL-2.1+
+gstreamer1 | 1.24.13 | LGPL-2.1+
+gst1-plugins-base | 1.24.13 | LGPL-2.1+
+gst1-plugins-bad | 1.24.13 | LGPL-2.0+
+libglib2 | 2.86.5 | LGPL-2.1+
+eudev | 3.2.14 | GPL-2.0+ (programs), LGPL-2.1+ (libraries)
+libgudev | 238 | LGPL-2.1+
+host-gperf | 3.3 | GPL-3.0+
+host-libxcrypt | 4.5.2 | LGPL-2.1+
+host-gmp | 6.3.0 | LGPL-3.0+ or GPL-2.0+
+host-mpfr | 4.1.1 | LGPL-3.0+
+host-mpc | 1.3.1 | LGPL-3.0+
+host-arm-gnu-toolchain | - | NICHT IM BAU

@@ -1,0 +1,9 @@
+arm64-s3-02: gescheiterter Lauf (11 PASS, 9 FAIL), Teil "installation", Bau s3-2-aarch64. Bleibt unveraendert erhalten.
+
+Bestanden: WH1 (Start der signierten Wiederherstellung von Partition 6, Zustand), WH3 (dm-verity haelt an),
+WH4 (unsigniert, kein_system), I1 Start vom Medium, I2, und fuer I3, I3b, I4, I5 "nichts geschrieben".
+Gescheitert: alle Faelle, die eine zweite Taste brauchen (F1, F2, WH2, I1, I3-I5 Abweisung).
+Ursache (Produktfehler in tvs-wiederherstellung): Das Eingabegeraet wurde je Taste neu geoeffnet (dd if=...).
+evdev stellt Ereignisse nur geoeffneten Lesern zu; die naechste Taste kam unter TCG regelmaessig, bevor dd das
+Geraet wieder offen hatte, und ging verloren (Protokolle: erste Taste "TVS:taste" vorhanden, zweite fehlt).
+Korrektur: Geraet dauerhaft ueber Deskriptor 3 offen (Bau s3-3-aarch64), Wiederholung als arm64-s3-03.

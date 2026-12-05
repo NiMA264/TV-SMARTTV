@@ -1,0 +1,46 @@
+﻿===== entfernen
+
+SIMULATION. Kein Nachweis für eine Installation auf einem echten Fernseher
+
+INSTALLATIONSPLAN: entfernen auf emulator-5580 (Android TV / Google TV)
+Gerät:     Google AOSP TV on x86, Version 14, API 34, CPU x86/armeabi-v7a/armeabi
+Klasse:    Emulator (Testumgebung)
+App:       tvsmarttv.app
+Grenze:    Schreibt nur in Emulatoren, reale Geräte bleiben gesperrt.
+Grenze:    Per USB angeschlossene Geräte spricht adb in diesem Projekt gar nicht an.
+Grenze:    Installiert eine App. Betriebssystem und Original-Startbildschirm bleiben unverändert.
+Grenze:    ADB verlangt Entwickleroptionen und eine Bestätigung am Gerät. Manche Hersteller sperren beides.
+Grenze:    Ob ein Gerät Fernseher, Box oder Stick ist, lässt sich über ADB nicht feststellen.
+Grenze:    App-Daten werden nicht gesichert. Android verweigert Downgrades teilweise.
+Grenze:    Verbindungen zu Netzwerkgeräten stellt der Adapter nicht selbst her.
+GESPERRT:  App ist nicht installiert, "entfernen" ist nicht möglich
+
+[exit 1]
+===== installieren
+
+SIMULATION. Kein Nachweis für eine Installation auf einem echten Fernseher
+
+INSTALLATIONSPLAN: installieren auf emulator-5580 (Android TV / Google TV)
+Gerät:     Google AOSP TV on x86, Version 14, API 34, CPU x86/armeabi-v7a/armeabi
+Klasse:    Emulator (Testumgebung)
+App:       tvsmarttv.app, Version 900
+  1. Festhalten, dass die App nicht installiert ist
+  2. Installation auf Version 900 per ADB
+  3. APK vom Gerät zurücklesen und vergleichen
+  4. App starten und Vordergrund prüfen
+Rückweg:   App deinstallieren, der Ausgangszustand ist damit vollständig wiederhergestellt.
+Grenze:    Schreibt nur in Emulatoren, reale Geräte bleiben gesperrt.
+Grenze:    Per USB angeschlossene Geräte spricht adb in diesem Projekt gar nicht an.
+Grenze:    Installiert eine App. Betriebssystem und Original-Startbildschirm bleiben unverändert.
+Grenze:    ADB verlangt Entwickleroptionen und eine Bestätigung am Gerät. Manche Hersteller sperren beides.
+Grenze:    Ob ein Gerät Fernseher, Box oder Stick ist, lässt sich über ADB nicht feststellen.
+Grenze:    App-Daten werden nicht gesichert. Android verweigert Downgrades teilweise.
+Grenze:    Verbindungen zu Netzwerkgeräten stellt der Adapter nicht selbst her.
+
+Zum Bestätigen genau eingeben: INSTALLIEREN androidtv emulator-5580 tvsmarttv.app 900
+Bestätigung (leer = abbrechen): 
+Ergebnis: INSTALLIERT. Ergebnis am Gerät nachgeprüft
+Geltung: SIMULATION. Kein Nachweis für eine Installation auf einem echten Fernseher
+Ablauf: plan geprüft > gerät bestätigt > zustimmung erteilt > gesichert > schreiben begonnen > nachgeprüft
+
+[exit 0]

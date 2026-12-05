@@ -1,0 +1,51 @@
+﻿GLEICH .br2-external.in.init
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.jpeg
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.linux
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.menus
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.openssl
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.paths
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.skeleton
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.in.toolchains
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+GLEICH .br2-external.mk
+  b4 mtime 2026-11-29 11:27:15.704352485 +0100
+verschieden=0
+== /opt/tvsmart/bau/.br2-external.mk
+#
+# Automatically generated file; DO NOT EDIT.
+#
+
+BR2_EXTERNAL ?= /mnt/f/Projekte/TV-SMARTTV/os/br2-external
+export BR2_EXTERNAL_NAMES = 
+BR2_EXTERNAL_DIRS = 
+BR2_EXTERNAL_MKS = 
+
+BR2_EXTERNAL_NAMES += TVSMART
+BR2_EXTERNAL_DIRS += /mnt/f/Projekte/TV-SMARTTV/os/br2-external
+BR2_EXTERNAL_MKS += /mnt/f/Projekte/TV-SMARTTV/os/br2-external/external.mk
+export BR2_EXTERNAL_TVSMART_PATH = /mnt/f/Projekte/TV-SMARTTV/os/br2-external
+export BR2_EXTERNAL_TVSMART_DESC = TV-SMARTTV Legacy-System (eigenes schlankes Linux mit TV-Oberflaeche)
+export BR2_EXTERNAL_TVSMART_VERSION = -g6612b5d
+== /opt/tvsmart/bau-0.9-aarch64/.br2-external.mk
+#
+# Automatically generated file; DO NOT EDIT.
+#
+
+BR2_EXTERNAL ?= /mnt/f/Projekte/TV-SMARTTV/os/br2-external
+export BR2_EXTERNAL_NAMES = 
+BR2_EXTERNAL_DIRS = 
+BR2_EXTERNAL_MKS = 
+
+BR2_EXTERNAL_NAMES += TVSMART
+BR2_EXTERNAL_DIRS += /mnt/f/Projekte/TV-SMARTTV/os/br2-external
+BR2_EXTERNAL_MKS += /mnt/f/Projekte/TV-SMARTTV/os/br2-external/external.mk
+export BR2_EXTERNAL_TVSMART_PATH = /mnt/f/Projekte/TV-SMARTTV/os/br2-external
+export BR2_EXTERNAL_TVSMART_DESC = TV-SMARTTV Legacy-System (eigenes schlankes Linux mit TV-Oberflaeche)
+export BR2_EXTERNAL_TVSMART_VERSION = -g6612b5d

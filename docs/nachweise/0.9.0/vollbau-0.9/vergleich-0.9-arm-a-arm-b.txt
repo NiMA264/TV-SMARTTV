@@ -1,0 +1,34 @@
+﻿== Abbilder
+GLEICH 12 Dateien
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  ./daten.ext4
+c81172728e21a14bcdb88d9497e3159597fd847bf5ee32fd636cf0e9d367dab8  ./disk.img
+74438bb787ff18d1e7d34b7f6cebc3f7debd07ffaf0e0a797537a7d4714c6116  ./Image
+a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a  ./linux.dtb
+2b8a64a662323766a5b5982ce4d3ba2e9edb8df3a6204623aafbb723341c7fd9  ./rootfs.ext2
+716e9b5288e573dbebe871b6a449b9dcd77af3eb8f434052d5ac0e446b21bb70  ./sicher.img
+2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e  ./steuerung.roh
+cc0507518952b6ce648c7dce45caf6c25309a41e5873729407dd115c0aa333d8  ./system.img
+da4e5230f8bd6051bd97c8451b31a069f3f4392dd7f433693444dcabd6b530ae  ./system.werte
+a7a6a4d3a41faae14c89d9619cdf876616491c539be39f5b6a4670b9a6f45ef5  ./tvs.itb
+67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586  ./tvs-start-schluessel.dtb
+c837b677a56720ac9b3ecde0f357736c2e5fe686f1ac9c63f2de6a1dea435cd7  ./u-boot.bin
+== Partitionen von disk.img (MBR: Steuerung, System A, System B, Daten) und Startdateien
+GLEICH 8 Eintraege
+p1 start=2048 sektoren=2048 2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e
+p2 start=4096 sektoren=196608 cc0507518952b6ce648c7dce45caf6c25309a41e5873729407dd115c0aa333d8
+p3 start=200704 sektoren=196608 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8
+p4 start=397312 sektoren=32768 c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d
+u-boot.bin c837b677a56720ac9b3ecde0f357736c2e5fe686f1ac9c63f2de6a1dea435cd7
+tvs-start-schluessel.dtb 67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586
+steuerung.roh 2d3ec1f2d7d1ecb77d360b2ebfcd551cb0770116db344bd641e1b0031e129d0e
+Image 74438bb787ff18d1e7d34b7f6cebc3f7debd07ffaf0e0a797537a7d4714c6116
+== Zielsystem Inhalt
+dateien_a 178 dateien_b 178
+GLEICH
+== Zielsystem Metadaten (Art, Rechte, Besitzer, Groesse, Linkziel)
+eintraege_a 558 eintraege_b 558
+GLEICH
+== Lizenzmanifeste
+GLEICH manifest.csv
+GLEICH host-manifest.csv
+ERGEBNIS: VOLLSTAENDIG GLEICH

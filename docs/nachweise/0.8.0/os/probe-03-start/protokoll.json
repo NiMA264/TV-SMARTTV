@@ -1,0 +1,300 @@
+{
+  "lauf": "probe-03-start",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "start"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 68,
+  "bestanden": 16,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "A Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5329 ms seit Kernelstart, 12751 ms seit QEMU-Start"
+    },
+    {
+      "name": "A alle neun Schnittstellen bereit, Aktualisierung A/B aktiv",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"grub-bios\",\"update\":\"ab-grub\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A GRUB startet System A ohne Probestart",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Bootsteuerung gelesen: Partition A, Version 0.8.0",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.8.0\"}"
+    },
+    {
+      "name": "A Datenpartition (Partition 4) eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Kernel ohne Panik und ohne Speicherzugriffsfehler",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Fähigkeiten der Grafik-Engine per Probezeichnung bestimmt",
+      "ergebnis": "PASS",
+      "detail": "{\"deckkraft\":1,\"unschaerfe\":1,\"schatten\":1,\"transformation\":1,\"hoechste\":3,\"probe_deckkraft\":\"fe7f7f/7e0000\",\"probe_unschaerfe\":37,\"probe_scharf\":255}"
+    },
+    {
+      "name": "A Darstellungsstufe nach Messung gewählt",
+      "ergebnis": "PASS",
+      "detail": "gewählt 3 (raum), höchste mögliche 3; raum p95 53 ms"
+    },
+    {
+      "name": "A Startbildschirm sichtbar, 1280x720",
+      "ergebnis": "PASS",
+      "detail": "99.9 % Inhalt"
+    },
+    {
+      "name": "B0 Rückfall nur bei gemessenem p95 ab 100 ms",
+      "ergebnis": "PASS",
+      "detail": "1 Rückfälle (auf milchglas nach p95 135 ms), Endstufe milchglas"
+    },
+    {
+      "name": "B0 jeder Rückfall wird beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "1 gespeichert"
+    },
+    {
+      "name": "B jede freigegebene Stufe einstellbar, gemessen, ohne Absturz",
+      "ergebnis": "PASS",
+      "detail": "flach: Fokus p95 51 ms, Wechsel p95 99 ms, 4928 kB; glas: Fokus p95 61 ms, Wechsel p95 116 ms, 4932 kB; milchglas: Fokus p95 60 ms, Wechsel p95 117 ms, 4940 kB; raum: Fokus p95 103 ms, Wechsel p95 174 ms, 4940 kB"
+    },
+    {
+      "name": "B flache Darstellung: Fokuswechsel unter der Grenze",
+      "ergebnis": "PASS",
+      "detail": "p95 51 ms"
+    },
+    {
+      "name": "B zurück auf automatische Wahl",
+      "ergebnis": "PASS",
+      "detail": "{\"stufe\":2,\"name\":\"milchglas\",\"quelle\":\"auto\",\"p95_ms\":0,\"hoechste\":3}"
+    },
+    {
+      "name": "C 20 Tasten schnell hintereinander: keine verloren, Ziel erreicht",
+      "ergebnis": "PASS",
+      "detail": "20 Tasten in 22 ms gesendet, Ziel 0 (erwartet 0)"
+    },
+    {
+      "name": "C kein Absturz der Oberfläche",
+      "ergebnis": "PASS",
+      "detail": ""
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-start: QEMU-PID in WSL 291",
+      "Stufe 0 flach: Fokus Taste bis Bild p95 51 ms (Bildaufbau 8 ms), Ansichtswechsel p95 99 ms (Bildaufbau 29 ms), RSS 4928 kB",
+      "Stufe 1 glas: Fokus Taste bis Bild p95 61 ms (Bildaufbau 27 ms), Ansichtswechsel p95 116 ms (Bildaufbau 42 ms), RSS 4932 kB",
+      "Stufe 2 milchglas: Fokus Taste bis Bild p95 60 ms (Bildaufbau 27 ms), Ansichtswechsel p95 117 ms (Bildaufbau 24 ms), RSS 4940 kB",
+      "Stufe 3 raum: Fokus Taste bis Bild p95 103 ms (Bildaufbau 47 ms), Ansichtswechsel p95 174 ms (Bildaufbau 61 ms), RSS 4940 kB",
+      "a-start: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "e11badef240535a42f6aab62ac23b399560dd522b4310fbb5ffe0c74130235d8"
+    },
+    "faehigkeit": {
+      "deckkraft": 1,
+      "unschaerfe": 1,
+      "schatten": 1,
+      "transformation": 1,
+      "hoechste": 3,
+      "probe_deckkraft": "fe7f7f/7e0000",
+      "probe_unschaerfe": 37,
+      "probe_scharf": 255
+    },
+    "startmessung": [
+      {
+        "stufe": 3,
+        "name": "raum",
+        "bilder": 8,
+        "median_ms": 49,
+        "p95_ms": 53,
+        "rss_kb": 4888,
+        "ok": 1
+      }
+    ],
+    "betrieb_auto": {
+      "rueckfaelle": [
+        {
+          "stufe": 2,
+          "name": "milchglas",
+          "quelle": "rueckfall",
+          "p95_ms": 135,
+          "hoechste": 3
+        }
+      ],
+      "latenz": [
+        {
+          "ms": 133,
+          "stufe": 3,
+          "bild_ms": 40
+        },
+        {
+          "ms": 78,
+          "stufe": 3,
+          "bild_ms": 42
+        },
+        {
+          "ms": 83,
+          "stufe": 3,
+          "bild_ms": 50
+        },
+        {
+          "ms": 135,
+          "stufe": 3,
+          "bild_ms": 33
+        },
+        {
+          "ms": 127,
+          "stufe": 3,
+          "bild_ms": 36
+        },
+        {
+          "ms": 83,
+          "stufe": 3,
+          "bild_ms": 43
+        },
+        {
+          "ms": 71,
+          "stufe": 3,
+          "bild_ms": 38
+        },
+        {
+          "ms": 125,
+          "stufe": 3,
+          "bild_ms": 30
+        },
+        {
+          "ms": 187,
+          "stufe": 3,
+          "bild_ms": 34
+        },
+        {
+          "ms": 77,
+          "stufe": 3,
+          "bild_ms": 39
+        },
+        {
+          "ms": 70,
+          "stufe": 3,
+          "bild_ms": 37
+        },
+        {
+          "ms": 119,
+          "stufe": 3,
+          "bild_ms": 28
+        },
+        {
+          "ms": 124,
+          "stufe": 3,
+          "bild_ms": 34
+        },
+        {
+          "ms": 75,
+          "stufe": 3,
+          "bild_ms": 39
+        },
+        {
+          "ms": 73,
+          "stufe": 3,
+          "bild_ms": 38
+        },
+        {
+          "ms": 120,
+          "stufe": 3,
+          "bild_ms": 28
+        },
+        {
+          "ms": 123,
+          "stufe": 3,
+          "bild_ms": 34
+        },
+        {
+          "ms": 74,
+          "stufe": 3,
+          "bild_ms": 39
+        },
+        {
+          "ms": 71,
+          "stufe": 3,
+          "bild_ms": 37
+        },
+        {
+          "ms": 120,
+          "stufe": 3,
+          "bild_ms": 28
+        },
+        {
+          "ms": 112,
+          "stufe": 2,
+          "bild_ms": 24
+        }
+      ]
+    },
+    "stufen": [
+      {
+        "stufe": 0,
+        "name": "flach",
+        "tasten": 12,
+        "p95_ms": 51,
+        "max_ms": 51,
+        "bild_p95_ms": 8,
+        "wechsel_p95_ms": 99,
+        "wechsel_bild_p95_ms": 29,
+        "rss_kb": 4928
+      },
+      {
+        "stufe": 1,
+        "name": "glas",
+        "tasten": 12,
+        "p95_ms": 61,
+        "max_ms": 61,
+        "bild_p95_ms": 27,
+        "wechsel_p95_ms": 116,
+        "wechsel_bild_p95_ms": 42,
+        "rss_kb": 4932
+      },
+      {
+        "stufe": 2,
+        "name": "milchglas",
+        "tasten": 12,
+        "p95_ms": 60,
+        "max_ms": 60,
+        "bild_p95_ms": 27,
+        "wechsel_p95_ms": 117,
+        "wechsel_bild_p95_ms": 24,
+        "rss_kb": 4940
+      },
+      {
+        "stufe": 3,
+        "name": "raum",
+        "tasten": 12,
+        "p95_ms": 103,
+        "max_ms": 103,
+        "bild_p95_ms": 47,
+        "wechsel_p95_ms": 174,
+        "wechsel_bild_p95_ms": 61,
+        "rss_kb": 4940
+      }
+    ],
+    "schnellfolge": {
+      "tasten": 20,
+      "gesendet_ms": 22,
+      "latenz_p95_ms": 82
+    }
+  }
+}

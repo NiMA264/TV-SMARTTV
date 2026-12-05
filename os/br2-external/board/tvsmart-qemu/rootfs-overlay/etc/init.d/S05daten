@@ -1,0 +1,41 @@
+#!/bin/sh
+# Haengt die Datenpartition laut Hardwareprofil ein und haelt das Bootprotokoll fest.
+PROFIL=/etc/tvs/profil.conf
+wert() { sed -n "s/^$1=//p" "$PROFIL" | head -n 1; }
+
+start() {
+	geraet=$(wert speicher.geraet)
+	ziel=$(wert speicher.daten)
+	[ -n "$ziel" ] || ziel=/daten
+	mkdir -p /run/tvs
+	if [ -n "$geraet" ] && mount -t ext4 -o rw,noatime,nosuid,nodev "$geraet" "$ziel" 2>/run/tvs/daten-fehler; then
+		echo "TVS:daten {\"geraet\":\"$geraet\",\"ziel\":\"$ziel\",\"bestaendig\":true}"
+	else
+		# Ohne Datenpartition laeuft das System weiter, merkt sich aber nichts.
+		mount -t tmpfs -o size=4m,mode=0755 tmpfs "$ziel"
+		: > /run/tvs/daten-fluechtig
+		echo "TVS:fehler {\"modul\":\"speicher\",\"text\":\"Datenpartition $geraet nicht eingehaengt\"}"
+	fi
+	mkdir -p "$ziel/protokoll"
+	# Bootzaehler und Bootprotokoll, die letzten fuenf bleiben.
+	n=$(cat "$ziel/protokoll/bootzaehler" 2>/dev/null || echo 0)
+	n=$((n + 1))
+	echo "$n" > "$ziel/protokoll/bootzaehler"
+	dmesg > "$ziel/protokoll/boot-$n.log"
+	alt=$((n - 5))
+	[ "$alt" -gt 0 ] && rm -f "$ziel/protokoll/boot-$alt.log"
+	if grep -q 'recovery complete' "$ziel/protokoll/boot-$n.log"; then
+		echo "TVS:fehler {\"modul\":\"speicher\",\"text\":\"Datenpartition war nicht sauber ausgehaengt\"}"
+	fi
+	sync
+}
+
+stop() {
+	sync
+}
+
+case "$1" in
+	start) start ;;
+	stop) stop ;;
+	*) echo "Aufruf: $0 {start|stop}"; exit 1 ;;
+esac

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Bootsteuerung A/B: meldet Startpartition und Rueckfall, ueberwacht einen Probestart nach einer Aktualisierung.
+# Laeuft nach S05daten, damit das Protokoll auf der Datenpartition landet.
+case "$1" in
+	start)
+		# Nur mit A/B-Aktualisierung im Profil (GRUB bei qemu-x86_64, U-Boot bei qemu-aarch64).
+		grep -q -E '^update=ab-(grub|uboot)$' /etc/tvs/profil.conf || exit 0
+		/usr/libexec/tvs-update boot ;;
+	stop) : ;;
+	*) echo "Aufruf: $0 {start|stop}"; exit 1 ;;
+esac

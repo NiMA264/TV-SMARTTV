@@ -1,0 +1,47 @@
+{
+  "stand": "0.7.0",
+  "sim": "6.0",
+  "last": 16,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-23T09:58:55.852Z",
+      "ende": "2026-11-23T10:01:42.163Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-23T10:01:45.205Z",
+      "ende": "2026-11-23T10:04:42.390Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-23T10:04:45.425Z",
+      "ende": "2026-11-23T10:07:25.922Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "p95 Taste bis Bild unter 100 ms bei gedrosselter CPU"
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-23T10:07:28.959Z",
+      "ende": "2026-11-23T10:10:56.215Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "p95 Taste bis Bild unter 100 ms bei gedrosselter CPU"
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-23T10:10:59.251Z",
+      "ende": "2026-11-23T10:13:23.607Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Auflösung 1920x1080"
+    }
+  ]
+}

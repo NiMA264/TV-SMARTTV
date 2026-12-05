@@ -1,0 +1,30 @@
+[
+  {
+    "id": "usb",
+    "name": "USB",
+    "standard": "ungeklaert",
+    "grund": "Ein USB-Anschluss startet keine Programme. Ein Installationsweg ist für diese Plattform nicht belegt."
+  },
+  {
+    "id": "hdmi",
+    "name": "HDMI",
+    "standard": "nicht-vorgesehen",
+    "grund": "HDMI überträgt Bild und Ton, CEC nur Steuerbefehle (höchstens 36 Byte/s). Service-Zugänge über DDC sind chipabhängig und kein allgemeiner Installationsweg.",
+    "quellen": [
+      "https://docs.kernel.org/6.9/userspace-api/media/cec/cec-intro.html",
+      "https://manpages.debian.org/bookworm/flashrom/flashrom.8.en.html"
+    ]
+  },
+  {
+    "id": "lan",
+    "name": "LAN",
+    "standard": "ungeklaert",
+    "grund": "Ein Netzanschluss allein nimmt keine Programme an. Ein Installationsdienst ist nicht belegt."
+  },
+  {
+    "id": "wlan",
+    "name": "WLAN",
+    "standard": "ungeklaert",
+    "grund": "Ein Netzanschluss allein nimmt keine Programme an. Ein Installationsdienst ist nicht belegt."
+  }
+]

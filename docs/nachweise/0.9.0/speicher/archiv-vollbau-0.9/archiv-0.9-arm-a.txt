@@ -1,0 +1,21 @@
+﻿== 2026-11-28 06:35:41 arm-a: Manifest Original
+  286079 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-a.original.meta
+      18 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-a.original.gruppen
+  264490 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-a.original.sha256
+  550587 total
+== 2026-11-28 06:36:15 arm-a: Archiv erstellen
+tar=0 xz=0
+f2f4f535c260b3e440af65631d191a4cd9cd36f07a99b252c10cbeef7637006b  arm-a.tar.xz
+-rwxrwxrwx 1 root root 1630738088 Nov 28 06:40 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9/arm-a.tar.xz
+== 2026-11-28 06:40:18 arm-a: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-28 06:42:15 arm-a: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-28 06:46:41 arm-a: fertig
+== 2026-11-28 06:46:41 GESAMT ERG=0
+Filesystem      1K-blocks     Used Available Use% Mounted on
+/dev/sdd       1055762868 86085472 915973924   9% /

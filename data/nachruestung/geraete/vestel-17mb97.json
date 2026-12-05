@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "vestel-17mb97",
+  "rolle": "familie",
+  "bezeichnung": "Vestel-Mainboard 17MB97 (MStar MSD88RKM2)",
+  "stand": "2026-12-02",
+  "adapter": "vestel-usb-boot",
+  "kennung": {
+    "mainboards": [
+      "17MB97"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "datum": "2026-12-02",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software (dokumentiert ist nur das Herstellerupdate mit Herstellerdateien); keine Treiber für SoC, Anzeige und Videoverarbeitung veröffentlicht. Kein universeller Unmöglichkeitsbeweis."
+  },
+  "bootfaehigkeit": {
+    "status": "herstellerupdate_nachgewiesen",
+    "beleg": "servicehandbuch",
+    "felder": {
+      "boot_rom": {
+        "implementierung": "SoC MStar MSD88RKM2; Bootlader nicht als Quelltext veröffentlicht",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "usb_boot": {
+        "implementierung": null,
+        "konfiguration": "Start eines eigenen Abbilds von USB nicht dokumentiert und nicht nachgewiesen",
+        "beleg": null
+      },
+      "usb_update": {
+        "implementierung": "Manuelles Herstellerupdate: Updatedatei im Stammordner eines FAT-Sticks, Stick bei ausgeschaltetem Gerät einstecken, beim Einschalten OK halten",
+        "konfiguration": "Im Servicehandbuch dokumentiert",
+        "beleg": "servicehandbuch"
+      },
+      "paketformat": {
+        "implementierung": "Herstellerdatei (z. B. *.bin; neuere Boards zusätzlich RomBoot/PM51/mboot)",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signaturpruefung": {
+        "implementierung": "Im Handbuch keine Angabe zu Signatur, Verschlüsselung oder Prüfsumme; Bootlader-Quelltext liegt nicht vor",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signatur_erzwingung": {
+        "implementierung": null,
+        "konfiguration": "Unbekannt (weder Quelltext noch Angabe)",
+        "beleg": null
+      },
+      "kernel_start": {
+        "implementierung": null,
+        "konfiguration": "Nicht dokumentiert",
+        "beleg": null
+      },
+      "anzeige_audio": {
+        "implementierung": null,
+        "konfiguration": "Treiber vom Hersteller nicht veröffentlicht",
+        "beleg": null
+      },
+      "dvb": {
+        "implementierung": "Empfangsbausteine im Handbuch benannt",
+        "konfiguration": "Treiber für ein eigenes System nicht veröffentlicht",
+        "beleg": "servicehandbuch"
+      },
+      "recovery": {
+        "implementierung": null,
+        "konfiguration": "Kein Wiederherstellungsverfahren beschrieben; Diagnose nur über serielle Ausgabe (Zusatzgerät)",
+        "beleg": null
+      },
+      "speicher_ram": {
+        "implementierung": "NAND 256 MB, DDR3 256 MB",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "nachweisguete": {
+        "implementierung": "Servicehandbuch, Güte A; kein Bootlader-Quelltext",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      }
+    }
+  },
+  "kennzahlen": {
+    "flash_bytes": 268435456,
+    "ram_bytes": 268435456,
+    "hinweis": "NAND MT29F2G08 (2 Gbit), DDR3 H5TQ2G63FFR (2 Gbit)",
+    "beleg": "servicehandbuch"
+  },
+  "quellen": {
+    "servicehandbuch": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://www.vestelservice.com/VestelService/docs/3002/SM/TFT/MB97/17MB97_SERVICE_MANUAL.PDF"
+    }
+  },
+  "befunde": [
+    {
+      "art": "dokumentation",
+      "gegenstand": "17MB97_SERVICE_MANUAL.PDF (SHA-256 A3CF73FC…29DF381)",
+      "stand": "analysiert",
+      "ergebnis": "Offizielles Servicehandbuch nur lesend ausgewertet. SoC MStar MSD88RKM2 (Schaltplan: MSD8842RKM2). Keine Angabe zu Signatur, Verschlüsselung oder Prüfsummen und kein Wiederherstellungsverfahren beschrieben.",
+      "beleg": "servicehandbuch"
+    }
+  ],
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Mainboard 17MB97, verbaut in Geräten mehrerer Marken",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Familie: gilt nur für genau dieses Mainboard, nicht für ähnlich benannte"
+    },
+    "mainboard_soc": {
+      "wert": "17MB97, MStar MSD88RKM2 (Schaltplan: MSD8842RKM2)",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "speicher": {
+      "wert": "DDR3 2 Gbit (256 MB, H5TQ2G63FFR); NAND 2 Gbit (256 MB, MT29F2G08); SPI-Flash 16 Mbit",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Rechnerisch knapp: 268,4 MB NAND gegenüber 248,9 MB gemessenem Bedarf des aktuellen Systemprofils (ohne Ersatzblöcke und ohne Treiber echter Hardware, die nicht gemessen sind); RAM 268,4 MB gegenüber 121 MB gemessenem Höchstbedarf. Korrigiert: Die frühere Angabe „52–61 MB Speicher“ war falsch (52–61 kB betrafen nur die Systemdienste). Daher UNGEPRÜFT."
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Anzeige und Videoverarbeitung im SoC; Treiber vom Hersteller nicht veröffentlicht"
+    },
+    "netzwerk": {
+      "wert": "Ethernet RJ45; WLAN und Bluetooth über interne USB-Anschlüsse (optional)",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Baustein beschrieben, Treiber für ein eigenes System nicht nachgewiesen"
+    },
+    "fernbedienung": {
+      "wert": "IR-Empfänger am SoC; HDMI-CEC-Leitung vorhanden",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Treiber nicht nachgewiesen"
+    },
+    "dvb_tuner": {
+      "wert": "M88RS6000 (DVB-S/S2, optional); terrestrischer Tuner im Auszug nicht eindeutig",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Treiber der Empfangsbausteine für ein eigenes System nicht nachgewiesen (Vestel veröffentlicht keine Treiber)"
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Weg für fremde Systeme dokumentiert"
+    },
+    "usb_update": {
+      "wert": "mb97_en.bin, RomBoot.bin, PM51.bin und usb_auto_update_D7L.txt im Stammordner; beim Einschalten OK drücken (manuell); enthält Bootladerdateien",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Das Handbuch enthält keine Angabe zu Signatur oder Verschlüsselung"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Wiederherstellungsverfahren beschrieben; Diagnose laut Handbuch über serielle Ausgabe (braucht Zusatzgerät)"
+    }
+  }
+}

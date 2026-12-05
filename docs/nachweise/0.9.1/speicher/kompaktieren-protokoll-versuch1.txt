@@ -1,0 +1,18 @@
+﻿start 2026-12-01T17:04:13.2531832+01:00
+admin True
+vorher 119059513344
+  NAME           STATE           VERSION
+
+* TVSMART-Bau    Stopped         2
+
+
+
+Optimize-VHD Fehler: Fehler beim Komprimieren des virtuellen Datenträgers.
+
+Fehler beim Komprimieren von "E:\DevTools\wsl\TVSMART-Bau\ext4.vhdx".
+
+Fehler beim Komprimieren des virtuellen Datenträgers.
+
+Fehler beim Komprimieren von "E:\DevTools\wsl\TVSMART-Bau\ext4.vhdx": Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x80070020).
+nachher 119059513344
+ende 2026-12-01T17:04:14.0884153+01:00

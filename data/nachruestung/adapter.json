@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "stand": "2026-12-02",
+  "hinweis": "Dokumentierte USB-Verfahren je Hersteller bzw. Plattform. Ein Eintrag beschreibt das Verfahren, er gibt nichts frei. Aktivierbar ist nur ein Weg, der ein fremdes System installiert und dessen Aufruf, Paketanforderungen und Wiederherstellung belastbar belegt und am Gerät getestet sind.",
+  "adapter": [
+    {
+      "id": "vestel-usb-boot", "name": "Vestel: Software-Update im Bootvorgang", "art": "herstellerupdate", "start": "manuell",
+      "aufruf": { "text": "Stick einstecken, Netzstecker ziehen, mit gehaltener OK-Taste wieder einstecken; das Update läuft im Bootvorgang",
+        "quelle": { "art": "handbuch", "guete": "A", "fundstelle": "https://www.manualslib.com/manual/3642289/Vestel-Mb211.html" } },
+      "paket": { "text": "Updatedatei des Herstellers für genau Board, Projektcode und Panel; Format und Signaturpflicht nicht dokumentiert", "quelle": null },
+      "wiederherstellung": { "text": "nicht belegt", "quelle": null }
+    },
+    {
+      "id": "mstar-mstarupgrade", "name": "MStar/MBoot: MstarUpgrade.bin", "art": "herstellerupdate", "start": "manuell",
+      "aufruf": { "text": "Taste beim Einschalten bzw. Werksmenü; MBoot liest MstarUpgrade.bin vom Stick (Beispiel RCA 55AN3D)",
+        "quelle": { "art": "handbuch", "guete": "A", "fundstelle": "https://www.manualslib.com/manual/1954450/Rca-55an3d.html?page=27" } },
+      "paket": { "text": "MstarUpgrade.bin; neuere Builds mit SECURE_BOOT: AES-verschlüsselt und RSA-signiert (nur Community-Quelle)",
+        "quelle": { "art": "quellcode", "guete": "C", "fundstelle": "https://github.com/dipcore/mstar-bin-tool" } },
+      "wiederherstellung": { "text": "nicht belegt; ein beschädigter Bootloaderbereich braucht laut Reparaturforen externes Programmieren (Hardwareeingriff, ausgeschlossen)", "quelle": null }
+    },
+    {
+      "id": "philips-autorun-upg", "name": "Philips (TP Vision, ohne Android): autorun.upg", "art": "herstellerupdate", "start": "automatisch",
+      "aufruf": { "text": "autorun.upg im Stammordner des Sticks; der Fernseher bietet das Update beim Einschalten an",
+        "quelle": { "art": "herstellerdoku", "guete": "A", "fundstelle": "https://www.philips.co.uk/c-f/XC000012742/how-to-update-the-software-of-philips-tv-non-android-tvs" } },
+      "paket": { "text": "autorun.upg aus dem Supportbereich des Herstellers; Signaturpflicht nicht dokumentiert", "quelle": null },
+      "wiederherstellung": { "text": "nicht belegt", "quelle": null }
+    },
+    {
+      "id": "samsung-upgrade-msd", "name": "Samsung (Tizen): upgrade.msd", "art": "herstellerupdate", "start": "manuell",
+      "aufruf": { "text": "Firmwareordner mit IMAGE/upgrade.msd auf den Stick, Update über das Supportmenü",
+        "quelle": { "art": "herstellerdoku", "guete": "A", "fundstelle": "https://www.samsung.com/hk_en/support/tv-audio-video/how-to-update-the-samsung-tvs-firmware-using-a-usb-drive/" } },
+      "paket": { "text": "nur Originalfirmware für genau dieses Modell; Start fremder Programme von USB laut Entwicklerdoku nicht vorgesehen",
+        "quelle": { "art": "herstellerdoku", "guete": "A", "fundstelle": "https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html" } },
+      "wiederherstellung": { "text": "nicht belegt", "quelle": null }
+    },
+    {
+      "id": "lg-epk", "name": "LG (webOS): .epk-Update", "art": "herstellerupdate", "start": "manuell",
+      "aufruf": { "text": "Updatedatei (.epk) auf dem Stick, Update über das Menü",
+        "quelle": { "art": "handbuch", "guete": "A", "fundstelle": "https://www.manualslib.com/manual/1896035/Lg-65ul3e.html?page=26" } },
+      "paket": { "text": "epk ab Version 2 signiert und verschlüsselt (nur Community-Quelle)",
+        "quelle": { "art": "quellcode", "guete": "C", "fundstelle": "https://github.com/openlgtv/epk2extract" } },
+      "wiederherstellung": { "text": "nicht belegt", "quelle": null }
+    },
+    {
+      "id": "android-adb-app", "name": "Android TV: App über ADB", "art": "app", "start": "manuell",
+      "aufruf": { "text": "Entwickleroptionen, USB-Debugging, Bestätigung am Fernseher; Steuerung vom PC",
+        "quelle": { "art": "herstellerdoku", "guete": "A", "fundstelle": "https://developer.android.com/tools/adb" } },
+      "paket": { "text": "signierte APK; Googles Entwickler-Verifizierung kann den Weg ab 2027 erschweren",
+        "quelle": { "art": "herstellerdoku", "guete": "A", "fundstelle": "https://developer.android.com/developer-verification/guides/faq" } },
+      "wiederherstellung": { "text": "App deinstallieren", "quelle": { "art": "herstellerdoku", "guete": "A", "fundstelle": "https://developer.android.com/tools/adb" } }
+    },
+    {
+      "id": "tvs-installationsmedium", "name": "TV-SMARTTV-Installationsmedium (eigenes System)", "art": "fremdsystem", "start": "unbekannt",
+      "aufruf": { "text": "für kein Gerät belegt: braucht einen Bootloader, der das Medium ohne Umgehung eines Schutzes startet", "quelle": null },
+      "paket": { "text": "tvs-installation: Manifest, SHA-256, Ed25519-Signatur", "quelle": null },
+      "wiederherstellung": { "text": "für kein Gerät belegt", "quelle": null }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":9124,"rss_kb":4912,"marke":0}
+TVS:testeingriff {"art":"kein-bereit"}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":93,"p95_ms":162,"rss_kb":4912,"ok":0}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:darstellung_mess {"stufe":2,"name":"milchglas","bilder":8,"median_ms":19,"p95_ms":31,"rss_kb":4916,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"messung","p95_ms":31,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":11171,"rss_kb":4916,"mem_total_kb":497060,"mem_avail_kb":460428,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":18,"flaeche_kpx":48293,"ansicht":"start","gast_cpu_prozent":-1.0}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1089989692 wd_nsec: 1089990020
+TVS:mess {"uptime_ms":18130,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":460436,"last1":0.07,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":1,"flaeche_kpx":8760,"ansicht":"start","gast_cpu_prozent":0.7}
+TVS:mess {"uptime_ms":28133,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":462188,"last1":0.22,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":38138,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":463216,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":48142,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":463344,"last1":0.51,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":58143,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":463344,"last1":0.51,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":212,"name":"tvs-oberflaeche","zustand":"S","cpu_ticks":574,"wartet":"do_sys_poll"},{"tid":213,"name":"tvs-waechter","zustand":"S","cpu_ticks":4,"wartet":"hrtimer_nanosleep"}]}
+TVS:mess {"uptime_ms":68147,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":463300,"last1":0.43,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.5}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":212,"name":"tvs-oberflaeche","zustand":"S","cpu_ticks":590,"wartet":"do_sys_poll"},{"tid":213,"name":"tvs-waechter","zustand":"S","cpu_ticks":4,"wartet":"hrtimer_nanosleep"}]}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","zaehler":1}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.8,"helfer":0,"zeit_s":20}
+TVS:mess {"uptime_ms":78147,"rss_kb":4920,"mem_total_kb":497060,"mem_avail_kb":463264,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":3.3}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=2 wache=1 steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"2","wache":"1","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":31,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":9025,"rss_kb":4816,"mem_total_kb":497060,"mem_avail_kb":458912,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1369166241 wd_nsec: 1369140890
+TVS:bereit {"uptime_ms":9491,"rss_kb":4852,"marke":0}
+TVS:testeingriff {"art":"kein-bereit"}
+TVS:mess {"uptime_ms":18195,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":461288,"last1":0.15,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":1,"flaeche_kpx":19672,"ansicht":"start","gast_cpu_prozent":1.4}
+TVS:mess {"uptime_ms":28204,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":462432,"last1":0.12,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":38213,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":463056,"last1":0.10,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":48223,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":463380,"last1":0.09,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":58230,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":463380,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":213,"name":"tvs-oberflaeche","zustand":"S","cpu_ticks":396,"wartet":"0"},{"tid":214,"name":"tvs-waechter","zustand":"S","cpu_ticks":4,"wartet":"hrtimer_nanosleep"}]}
+TVS:mess {"uptime_ms":68234,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":463240,"last1":0.07,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.5}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":213,"name":"tvs-oberflaeche","zustand":"S","cpu_ticks":424,"wartet":"do_sys_poll"},{"tid":214,"name":"tvs-waechter","zustand":"S","cpu_ticks":4,"wartet":"hrtimer_nanosleep"}]}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","zaehler":2}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.7,"helfer":0,"zeit_s":20}
+TVS:mess {"uptime_ms":78240,"rss_kb":4852,"mem_total_kb":497060,"mem_avail_kb":463076,"last1":0.28,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":271,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":6.2}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=3 wache=2 steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"3","wache":"2","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":31,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1050072310 wd_nsec: 1050072460
+TVS:mess {"uptime_ms":5809,"rss_kb":4800,"mem_total_kb":497060,"mem_avail_kb":459256,"last1":0.00,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":6083,"rss_kb":4836,"marke":0}
+TVS:testeingriff {"art":"kein-bereit"}
+TVS:mess {"uptime_ms":15277,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":460036,"last1":0.00,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":1,"flaeche_kpx":19672,"ansicht":"start","gast_cpu_prozent":0.9}
+TVS:mess {"uptime_ms":25283,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":462508,"last1":0.15,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":35281,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":463200,"last1":0.13,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":45281,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":463208,"last1":0.34,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":55288,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":463208,"last1":0.44,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.2}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":213,"name":"tvs-oberflaeche","zustand":"S","cpu_ticks":282,"wartet":"do_sys_poll"},{"tid":214,"name":"tvs-waechter","zustand":"S","cpu_ticks":5,"wartet":"hrtimer_nanosleep"}]}
+TVS:mess {"uptime_ms":65292,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":463240,"last1":0.37,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":0.4}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":213,"name":"tvs-oberflaeche","zustand":"S","cpu_ticks":286,"wartet":"do_sys_poll"},{"tid":214,"name":"tvs-waechter","zustand":"S","cpu_ticks":5,"wartet":"hrtimer_nanosleep"}]}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","zaehler":3}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.9,"helfer":0,"zeit_s":20}
+TVS:mess {"uptime_ms":75301,"rss_kb":4836,"mem_total_kb":497060,"mem_avail_kb":463436,"last1":0.31,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":163,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":4.1}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=wiederherstellung zaehler=voll wache=3
+steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"wiederherstellung","zaehler":"voll","wache":"3","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"}
+TVS:wache {"ereignis":"aus","grund":"wiederherstellung"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"wiederherstellung","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2326210329 wd_nsec: 2326214200
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":31,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:mess {"uptime_ms":10171,"rss_kb":4860,"mem_total_kb":497060,"mem_avail_kb":459456,"last1":0.16,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":10386,"rss_kb":4900,"marke":1}
+TVS:update {"ereignis":"gesund","art":"lang","slot":"A"}
+TVS:mess {"uptime_ms":19513,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":458896,"last1":0.13,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":1,"flaeche_kpx":18607,"ansicht":"wiederherstellung","gast_cpu_prozent":4.0}
+TVS:mess {"uptime_ms":29517,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463160,"last1":0.11,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":39520,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463584,"last1":0.10,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":49529,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463584,"last1":0.08,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":59528,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463592,"last1":0.07,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.3}
+TVS:mess {"uptime_ms":69532,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463592,"last1":0.21,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}
+TVS:mess {"uptime_ms":79538,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463592,"last1":0.19,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":89544,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463592,"last1":0.32,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.2}
+TVS:mess {"uptime_ms":99544,"rss_kb":4900,"mem_total_kb":497060,"mem_avail_kb":463592,"last1":0.27,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":73,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.1}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "lg-webos",
+  "rolle": "plattform",
+  "bezeichnung": "LG webOS (Plattform)",
+  "stand": "2026-12-02",
+  "adapter": "lg-epk",
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software; Updatepakete laut Community signiert und verschlüsselt; Treiberverfügbarkeit nicht nachgewiesen.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "handbuch": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://www.manualslib.com/manual/1896035/Lg-65ul3e.html?page=26"
+    },
+    "epk": {
+      "art": "quellcode",
+      "guete": "C",
+      "fundstelle": "https://github.com/openlgtv/epk2extract"
+    },
+    "opensource": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://opensource.lge.com/product/list?ctgr=005&subCtgr=006"
+    },
+    "sfc_pruefung": {
+      "art": "quellcode",
+      "guete": "C",
+      "fundstelle": "https://sfconservancy.org/usethesource/candidate/lg-55ur73006la-webos-22-klp-20/"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Plattform, keine einzelnen Modelle erfasst",
+      "erfuellt": null,
+      "beleg": "handbuch"
+    },
+    "mainboard_soc": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": "GPL-Quellpakete je Plattform auf opensource.lge.com (Download nur mit reCAPTCHA)",
+      "erfuellt": null,
+      "beleg": "opensource",
+      "hinweis": "Laut Prüfung der Software Freedom Conservancy (C) fehlen im Paket eines webOS-22-Modells Kernelquellen und Werkzeugketten; nicht selbst eingesehen"
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "usb_update": {
+      "wert": "Offizielles Update einer .epk-Datei vom Stick über das Menü",
+      "erfuellt": true,
+      "beleg": "handbuch"
+    },
+    "signatur": {
+      "wert": "epk ab Version 2 signiert und verschlüsselt (Community-Projekt)",
+      "erfuellt": null,
+      "beleg": "epk",
+      "hinweis": "Rooting-Wege der Community umgehen Schutzmechanismen und sind ausgeschlossen"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

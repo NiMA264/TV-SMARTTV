@@ -1,0 +1,77 @@
+﻿# == Einstellungen (C)
+ok 1 - ohne Datei: Vorgaben
+ok 2 - Vorgabewerte
+ok 3 - speichern
+ok 4 - alle Werte ueberstehen Speichern und Laden
+ok 5 - Datei mit Format und Pruefsumme
+ok 6 - erste Speicherung legt keine Sicherung an
+ok 7 - neue Fassung gilt
+ok 8 - vorige Fassung als Sicherung
+ok 9 - beschaedigte Datei: letzte gueltige Fassung
+ok 10 - Datei und Sicherung beschaedigt: Vorgaben
+ok 11 - beschaedigte Fassung wird nie zur Sicherung
+ok 12 - Datei aus 0.7.0 wird uebernommen
+ok 13 - Format 1 mit neuem Schluessel gilt als fehlerhaft
+ok 14 - Format 1 mit Wert ausserhalb des Bereichs
+ok 15 - Text hin und zurueck
+ok 16 - halb geschriebene Datei gilt als fehlerhaft
+ok 17 - leere Datei gilt als fehlerhaft
+ok 18 - Lautstaerke ueber 100
+ok 19 - unbekannte Darstellung
+ok 20 - ungueltige IPv4-Adresse
+ok 21 - statisch ohne Adresse
+ok 22 - unbekanntes Format
+ok 23 - unbekannter Schluessel einer neueren Fassung wird ueberlesen
+ok 24 - Zeilen nach der Pruefsumme gelten als fehlerhaft
+ok 25 - IPv4-Pruefung
+1..25
+# 25 Pruefungen, 0 fehlgeschlagen
+# == Aktualisierung (Shell)
+ok 1 - gueltiges Paket wird installiert
+ok 2 - Phase fertig
+ok 3 - Nutzdaten liegen bytegleich in Partition B
+ok 4 - aktive Partition A bleibt unberuehrt
+ok 5 - Probestart B mit drei Versuchen, aktiv bleibt A
+ok 6 - Versionen in der Bootsteuerung
+ok 7 - grubenv genau 1024 Bytes mit Kopfzeile
+ok 8 - Einstellungen vor der Umschaltung gesichert
+ok 9 - offener Probestart verhindert weiteres Schreiben
+ok 10 - Bestaetigung macht B aktiv und loescht den Probestart
+ok 11 - grubenv nach Bestaetigung weiter 1024 Bytes
+ok 12 - zweite Bestaetigung aendert nichts und scheitert nicht
+ok 13 - aktiv bleibt B
+ok 14 - beschaedigtes Paket wird abgewiesen
+ok 15 - bei falscher Pruefsumme wird nichts geschrieben
+ok 16 - Bootsteuerung unveraendert
+ok 17 - unbekanntes Paketformat wird abgewiesen
+ok 18 - Paket groesser als die Partition wird abgewiesen
+ok 19 - ungueltige Pruefsummenangabe wird abgewiesen
+ok 20 - fehlendes Medium wird gemeldet
+ok 21 - Vorgang waehrend des Schreibens hart beendet
+ok 22 - nach Abbruch kein Probestart: das bisherige System startet weiter
+ok 23 - angefangene Partition ist sichtbar ungueltig (Anfang ueberschrieben)
+ok 24 - erneuter Versuch nach Abbruch gelingt
+ok 25 - danach vollstaendig und bytegleich
+ok 26 - abgeschnittenes Medium wird abgewiesen, kein Probestart
+ok 27 - Rueckfall wird beim Start gemeldet
+ok 28 - Merker wird geloescht
+ok 29 - Anzeige behaelt den Rueckfall bis zum naechsten Start
+ok 30 - Einstellungen vom Stand vor der Aktualisierung
+ok 31 - grubenv nach Rueckfall 1024 Bytes
+ok 32 - Probestart wird erkannt
+ok 33 - ohne bereite Oberflaeche: Fehlstart protokolliert
+ok 34 - Fehlstart fordert einen Neustart an
+ok 35 - Fehlstart macht B nicht aktiv
+1..35
+# 35 Pruefungen, 0 fehlgeschlagen
+# == Syntax der Skripte im Abbild
+ok 1 - sh -n tvs-netz
+ok 2 - sh -n tvs-start
+ok 3 - sh -n tvs-stopp
+ok 4 - sh -n tvs-update
+ok 5 - sh -n S05daten
+ok 6 - sh -n S07update
+ok 7 - sh -n post-build.sh
+ok 8 - sh -n post-image.sh
+ok 9 - sh -n erzeuge-av.sh
+# ERGEBNIS: alle Einheitstests bestanden

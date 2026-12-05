@@ -1,0 +1,31 @@
+{
+  "stand": "0.5.0",
+  "sim": "6.0",
+  "last": 8,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-23T09:49:55.449Z",
+      "ende": "2026-11-23T09:52:58.113Z",
+      "pass": 62,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-23T09:53:11.625Z",
+      "ende": "2026-11-23T09:55:31.744Z",
+      "pass": 62,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-23T09:55:34.772Z",
+      "ende": "2026-11-23T09:57:50.414Z",
+      "pass": 63,
+      "fail": 0,
+      "erster_fail": null
+    }
+  ]
+}

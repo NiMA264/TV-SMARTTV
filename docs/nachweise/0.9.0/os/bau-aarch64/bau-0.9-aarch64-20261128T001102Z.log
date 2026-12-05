@@ -1,0 +1,1081 @@
+beginn 2026-11-28T00:11:02Z ausgabe=/opt/tvsmart/bau-0.9-aarch64
+distribution: Debian GNU/Linux 13 (trixie)
+kernel: 6.18.58.1-microsoft-standard-WSL2
+binutils 2.44-3
+build-essential 12.12
+cpio 2.15+dfsg-2
+gcc 4:14.2.0-1
+git 1:2.47.3-0+deb13u1
+make 4.4.1-2
+openssl 3.5.6-1~deb13u1
+perl 5.40.1-6+deb13u1
+python3 3.13.5-1
+qemu-system-arm 1:10.0.13+ds-0+deb13u1
+qemu-system-x86 1:10.0.13+ds-0+deb13u1
+qemu-utils 1:10.0.13+ds-0+deb13u1
+rsync 3.5.0+ds1-0+deb13u2
+socat 1.8.0.3-1+deb13u1
+wget 1.25.0-2
+toolchain x86_64-buildroot-linux-musl-gcc: x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+toolchain aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+make: Entering directory '/opt/tvsmart/buildroot-2026.02.3'
+  GEN     /opt/tvsmart/bau-0.9-aarch64/Makefile
+#
+# configuration written to /opt/tvsmart/bau-0.9-aarch64/.config
+#
+make: Leaving directory '/opt/tvsmart/buildroot-2026.02.3'
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_rsynced
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_installed
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_staging_installed
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_target_installed
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_images_installed
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_host_installed
+rm -f /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.stamp_built
+/usr/bin/make -j1  O=/opt/tvsmart/bau-0.9-aarch64 HOSTCC="/usr/bin/gcc" HOSTCXX="/usr/bin/g++" syncconfig
+  GEN     /opt/tvsmart/bau-0.9-aarch64/Makefile
+[7m>>> tvs-oberflaeche 0.8.0 Syncing from source dir /mnt/f/Projekte/TV-SMARTTV/os/br2-external/../oberflaeche[27m
+rsync -au --chmod=u=rwX,go=rX  --exclude .svn --exclude .git --exclude .hg --exclude .bzr --exclude CVS /mnt/f/Projekte/TV-SMARTTV/os/br2-external/../oberflaeche/ /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0
+[7m>>> tvs-oberflaeche 0.8.0 Building[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-0.9-aarch64/host/bin:/opt/tvsmart/bau-0.9-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" /usr/bin/make -j17 -C /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0 CC="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc" CFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0 " LDFLAGS=" -ztext" PKG_CONFIG="/opt/tvsmart/bau-0.9-aarch64/host/bin/pkg-config" LVGL_PATH="/opt/tvsmart/bau-0.9-aarch64/host/aarch64-buildroot-linux-musl/sysroot/usr/src/lvgl" VERSION="0.8.0" alle
+make[2]: Nothing to be done for 'alle'.
+python3 -I /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/medien/erzeuge.py /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus
+Testmedien in /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus
+sh /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/medien/erzeuge-av.sh /opt/tvsmart/bau-0.9-aarch64/target /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus
+Testmedien uebernommen aus /opt/tvsmart/bau/target/usr/share/tvs/medien
+[7m>>> tvs-oberflaeche 0.8.0 Installing to target[27m
+/usr/bin/install -D -m 0755 /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/tvs-oberflaeche /opt/tvsmart/bau-0.9-aarch64/target/usr/bin/tvs-oberflaeche
+/usr/bin/install -D -m 0755 /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/tvs-wache /opt/tvsmart/bau-0.9-aarch64/target/usr/sbin/tvs-wache
+/usr/bin/install -D -m 0755 /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/tvs-signatur /opt/tvsmart/bau-0.9-aarch64/target/usr/bin/tvs-signatur
+/usr/bin/install -d /opt/tvsmart/bau-0.9-aarch64/target/usr/share/tvs/medien
+/usr/bin/install -m 0644 /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/medien/aus/* /opt/tvsmart/bau-0.9-aarch64/target/usr/share/tvs/medien/
+comm: /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.files-list.before: No such file or directory
+comm: /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.files-list-staging.before: No such file or directory
+comm: /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.files-list-images.before: No such file or directory
+comm: /opt/tvsmart/bau-0.9-aarch64/build/tvs-oberflaeche-0.8.0/.files-list-host.before: No such file or directory
+U-Boot-Umgebung oder -Ergaenzung neuer als der U-Boot-Bau: uboot-dirclean
+rm -Rf /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01
+u-boot-2026.01.tar.bz2: OK (sha256: b60d5865cefdbc75da8da4156c56c458e00de75a49b80c1a2e58a96e30ad0d54)
+[7m>>> uboot 2026.01 Extracting[27m
+bzcat /opt/tvsmart/dl/uboot/u-boot-2026.01.tar.bz2 | tar --strip-components=1 -C /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01   -xf -
+if [ -f /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/COPYING ] && [ ! -f /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/Licenses/gpl-2.0.txt ]; then /usr/bin/install -m 0644 -D /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/COPYING /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/Licenses/gpl-2.0.txt; fi
+[7m>>> uboot 2026.01 Patching[27m
+for p in  ; do if test -d $p ; then TAR="tar" PATH=/opt/tvsmart/bau-0.9-aarch64/host/bin:$PATH support/scripts/apply-patches.sh  /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01 $p \*.patch || exit 1 ; else TAR="tar" PATH=/opt/tvsmart/bau-0.9-aarch64/host/bin:$PATH support/scripts/apply-patches.sh  /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01 `dirname $p` `basename $p` || exit 1; fi done
+/usr/bin/install -m 0644 -D /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/tvsmart.env /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/board/emulation/qemu-arm/tvsmart.env
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  YACC    scripts/kconfig/zconf.tab.c
+  LEX     scripts/kconfig/zconf.lex.c
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+#
+# configuration written to .config
+#
+Using /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/.config as base
+Merging /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment
+Value of CONFIG_LEGACY_IMAGE_FORMAT is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_LEGACY_IMAGE_FORMAT=y
+New value: # CONFIG_LEGACY_IMAGE_FORMAT is not set
+
+Value of CONFIG_ENV_IS_IN_FLASH is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_ENV_IS_IN_FLASH=y
+New value: # CONFIG_ENV_IS_IN_FLASH is not set
+
+Value of CONFIG_ENV_IS_NOWHERE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_ENV_IS_NOWHERE is not set
+New value: CONFIG_ENV_IS_NOWHERE=y
+
+Value of CONFIG_ENV_SOURCE_FILE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_ENV_SOURCE_FILE=""
+New value: CONFIG_ENV_SOURCE_FILE="tvsmart"
+
+Value of CONFIG_BOOTDELAY is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_BOOTDELAY=2
+New value: CONFIG_BOOTDELAY=-2
+
+Value of CONFIG_BOOTCOMMAND is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_BOOTCOMMAND="bootflow scan -lb"
+New value: CONFIG_BOOTCOMMAND="run tvs_start"
+
+Value of CONFIG_USE_PREBOOT is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_USE_PREBOOT=y
+New value: # CONFIG_USE_PREBOOT is not set
+
+Value of CONFIG_CMD_HASH is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_CMD_HASH is not set
+New value: CONFIG_CMD_HASH=y
+
+Value of CONFIG_CMD_READ is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_CMD_READ is not set
+New value: CONFIG_CMD_READ=y
+
+Value of CONFIG_CMD_WRITE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: # CONFIG_CMD_WRITE is not set
+New value: CONFIG_CMD_WRITE=y
+
+Value of CONFIG_TOOLS_MKEFICAPSULE is redefined by fragment /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/uboot.fragment:
+Previous value: CONFIG_TOOLS_MKEFICAPSULE=y
+New value: # CONFIG_TOOLS_MKEFICAPSULE is not set
+
+#
+# merged configuration written to /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/.config (needs make)
+#
+scripts/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to .config
+#
+scripts/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to .config
+#
+[7m>>> uboot 2026.01 Configuring[27m
+[7m>>> uboot 2026.01 Building[27m
+GIT_DIR=. PATH="/opt/tvsmart/bau-0.9-aarch64/host/bin:/opt/tvsmart/bau-0.9-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" AR="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc-ar" AS="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-as" LD="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-ld" NM="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc-nm" CC="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc" GCC="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc" CPP="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-cpp" CXX="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-g++" FC="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gfortran" F77="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gfortran" RANLIB="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc-ranlib" READELF="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-readelf" STRIP="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-strip" OBJCOPY="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-objcopy" OBJDUMP="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-objdump" AR_FOR_BUILD="/usr/bin/ar" AS_FOR_BUILD="/usr/bin/as" CC_FOR_BUILD="/usr/bin/gcc" GCC_FOR_BUILD="/usr/bin/gcc" CXX_FOR_BUILD="/usr/bin/g++" LD_FOR_BUILD="/usr/bin/ld" CPPFLAGS_FOR_BUILD="-I/opt/tvsmart/bau-0.9-aarch64/host/include" CFLAGS_FOR_BUILD="-O2 -I/opt/tvsmart/bau-0.9-aarch64/host/include" CXXFLAGS_FOR_BUILD="-O2 -I/opt/tvsmart/bau-0.9-aarch64/host/include" LDFLAGS_FOR_BUILD="-L/opt/tvsmart/bau-0.9-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-0.9-aarch64/host/lib" FCFLAGS_FOR_BUILD="" DEFAULT_ASSEMBLER="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-as" DEFAULT_LINKER="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-ld" CPPFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64" CFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0 " CXXFLAGS="-D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -D_FILE_OFFSET_BITS=64  -O2 -g0 " LDFLAGS=" -ztext" FCFLAGS=" -O2 -g0" FFLAGS=" -O2 -g0" PKG_CONFIG="/opt/tvsmart/bau-0.9-aarch64/host/bin/pkg-config" STAGING_DIR="/opt/tvsmart/bau-0.9-aarch64/host/aarch64-buildroot-linux-musl/sysroot" INTLTOOL_PERL=/usr/bin/perl PKG_CONFIG="/opt/tvsmart/bau-0.9-aarch64/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/opt/tvsmart/bau-0.9-aarch64/host/lib/pkgconfig:/opt/tvsmart/bau-0.9-aarch64/host/share/pkgconfig" /usr/bin/make -j17 -C /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01 CROSS_COMPILE="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-" ARCH=arm HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-0.9-aarch64/host/include" HOSTLDFLAGS="-L/opt/tvsmart/bau-0.9-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-0.9-aarch64/host/lib"  DTC=/opt/tvsmart/bau-0.9-aarch64/host/bin/dtc all
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+scripts/kconfig/conf  --syncconfig Kconfig
+  UPD     include/config.h
+  CFG     u-boot.cfg
+  GEN     include/autoconf.mk.dep
+  GEN     include/autoconf.mk
+  UPD     include/config/uboot.release
+  UPD     include/generated/dt.h
+  ENVC    include/generated/env.txt
+  UPD     include/generated/timestamp_autogenerated.h
+  UPD     include/generated/version_autogenerated.h
+  ENVP    include/generated/env.in
+  ENVT    include/generated/environment.h
+  CC      lib/asm-offsets.s
+  CC      arch/arm/lib/asm-offsets.s
+  UPD     include/generated/asm-offsets.h
+  UPD     include/generated/generic-asm-offsets.h
+  AR      tools/built-in.a
+  HOSTCC  tools/bmp_logo
+  HOSTCC  tools/gen_eth_addr
+  HOSTCC  tools/gen_ethaddr_crc.o
+  WRAP    tools/generated/lib/crc8.c
+  HOSTCC  tools/img2srec
+  HOSTCC  tools/mkenvimage.o
+  HOSTCC  tools/os_support.o
+  WRAP    tools/generated/lib/crc32.c
+  HOSTCC  tools/aisimage.o
+  HOSTCC  tools/atmelimage.o
+  HOSTCC  tools/fit_common.o
+  HOSTCC  tools/fit_image.o
+  LDS     u-boot.lds
+  HOSTCC  tools/image-host.o
+  WRAP    tools/generated/boot/image-fit.c
+  HOSTCC  tools/image-sig-host.o
+  WRAP    tools/generated/boot/image-fit-sig.c
+  WRAP    tools/generated/boot/image-cipher.c
+  WRAP    tools/generated/boot/fdt_region.c
+  WRAP    tools/generated/boot/bootm.c
+  HOSTCC  tools/generated/lib/crc32.o
+  HOSTCC  tools/default_image.o
+  WRAP    tools/generated/lib/fdtdec_common.c
+  WRAP    tools/generated/lib/fdtdec.c
+  WRAP    tools/generated/boot/image.c
+  WRAP    tools/generated/boot/image-host.c
+  HOSTCC  tools/imagetool.o
+  HOSTCC  tools/imximage.o
+  HOSTCC  tools/imx8image.o
+  HOSTCC  tools/imx8mimage.o
+  HOSTCC  tools/kwbimage.o
+  WRAP    tools/generated/lib/md5.c
+  HOSTCC  tools/lpc32xximage.o
+  HOSTCC  tools/mxsimage.o
+  HOSTCC  tools/omapimage.o
+  HOSTCC  tools/pblimage.o
+  HOSTCC  tools/pbl_crc32.o
+  HOSTCC  tools/renesas_spkgimage.o
+  HOSTCC  tools/sfspl.o
+  HOSTCC  tools/vybridimage.o
+  HOSTCC  tools/stm32image.o
+  WRAP    tools/generated/lib/rc4.c
+  HOSTCC  tools/rkcommon.o
+  HOSTCC  tools/rkimage.o
+  HOSTCC  tools/rksd.o
+  HOSTCC  tools/rkspi.o
+  HOSTCC  tools/socfpgaimage.o
+  HOSTCC  tools/sunxi_egon.o
+  WRAP    tools/generated/lib/crc16-ccitt.c
+  WRAP    tools/generated/lib/hash-checksum.c
+  WRAP    tools/generated/lib/sha1.c
+  WRAP    tools/generated/lib/sha256.c
+  WRAP    tools/generated/lib/sha256_common.c
+  WRAP    tools/generated/lib/sha512.c
+  WRAP    tools/generated/common/hash.c
+  HOSTCC  tools/ublimage.o
+  HOSTCC  tools/zynqimage.o
+  HOSTCC  tools/zynqmpbif.o
+  HOSTCC  tools/zynqmpimage.o
+  WRAP    tools/generated/lib/fdt-libcrypto.c
+  HOSTCC  tools/sunxi_toc0.o
+  HOSTCC  tools/libfdt/fdt.o
+  HOSTCC  tools/libfdt/fdt_ro.o
+  HOSTCC  tools/libfdt/fdt_wip.o
+  HOSTCC  tools/libfdt/fdt_sw.o
+  HOSTCC  tools/libfdt/fdt_rw.o
+  HOSTCC  tools/libfdt/fdt_strerror.o
+  HOSTCC  tools/libfdt/fdt_empty_tree.o
+  HOSTCC  tools/libfdt/fdt_addresses.o
+  HOSTCC  tools/libfdt/fdt_overlay.o
+  HOSTCC  tools/gpimage.o
+  HOSTCC  tools/gpimage-common.o
+  HOSTCC  tools/mtk_image.o
+  HOSTCC  tools/mtk_nand_headers.o
+  WRAP    tools/generated/lib/ecdsa/ecdsa-libcrypto.c
+  WRAP    tools/generated/lib/rsa/rsa-sign.c
+  WRAP    tools/generated/lib/rsa/rsa-verify.c
+  WRAP    tools/generated/lib/aes/aes-encrypt.c
+  WRAP    tools/generated/lib/rsa/rsa-mod-exp.c
+  WRAP    tools/generated/lib/aes/aes-decrypt.c
+  HOSTCC  tools/dumpimage.o
+  HOSTCC  tools/generated/boot/image-fit.o
+  HOSTCC  tools/generated/boot/image-fit-sig.o
+  HOSTCC  tools/generated/boot/image-cipher.o
+  HOSTCC  tools/generated/boot/fdt_region.o
+  HOSTCC  tools/generated/boot/bootm.o
+  HOSTCC  tools/generated/lib/fdtdec.o
+  HOSTCC  tools/generated/lib/fdtdec_common.o
+  HOSTCC  tools/generated/boot/image.o
+  HOSTCC  tools/generated/boot/image-host.o
+  HOSTCC  tools/generated/lib/md5.o
+  HOSTCC  tools/generated/lib/rc4.o
+  HOSTCC  tools/generated/lib/crc16-ccitt.o
+  HOSTCC  tools/generated/lib/hash-checksum.o
+  HOSTCC  tools/generated/lib/sha1.o
+  HOSTCC  tools/generated/lib/sha256.o
+  HOSTCC  tools/generated/lib/sha256_common.o
+  HOSTCC  tools/generated/lib/sha512.o
+  HOSTCC  tools/generated/common/hash.o
+  HOSTCC  tools/generated/lib/fdt-libcrypto.o
+  HOSTCC  tools/generated/lib/ecdsa/ecdsa-libcrypto.o
+  HOSTCC  tools/generated/lib/rsa/rsa-sign.o
+  HOSTCC  tools/generated/lib/rsa/rsa-verify.o
+  HOSTCC  tools/generated/lib/rsa/rsa-mod-exp.o
+  HOSTCC  tools/generated/lib/aes/aes-encrypt.o
+  HOSTCC  tools/generated/lib/aes/aes-decrypt.o
+  HOSTCC  tools/mkimage.o
+  HOSTCC  tools/fit_info.o
+  HOSTCC  tools/fit_check_sign.o
+  HOSTCC  tools/fdt_add_pubkey.o
+  WRAP    tools/generated/boot/image-pre-load.c
+  HOSTCC  tools/preload_check_sign.o
+  HOSTCC  tools/file2include.o
+  HOSTCC  tools/proftool.o
+  WRAP    tools/generated/lib/abuf.c
+  HOSTCC  tools/relocate-rela
+  HOSTCC  tools/fdtgrep.o
+  HOSTCC  tools/spl_size_limit
+tools/bmp_logo --gen-info ./tools/logos/denx.bmp > include/bmp_logo.h
+tools/bmp_logo --gen-bmp ./tools/logos/denx.bmp > include/bmp_logo_data.h
+  HOSTCC  tools/generated/lib/crc8.o
+  HOSTLD  tools/mkenvimage
+  HOSTCC  tools/generated/boot/image-pre-load.o
+  HOSTLD  tools/file2include
+  HOSTCC  tools/generated/lib/abuf.o
+  HOSTLD  tools/gen_ethaddr_crc
+  HOSTLD  tools/fdtgrep
+  HOSTLD  tools/dumpimage
+  HOSTLD  tools/mkimage
+  HOSTLD  tools/fit_info
+  HOSTLD  tools/fit_check_sign
+  HOSTLD  tools/fdt_add_pubkey
+  HOSTLD  tools/preload_check_sign
+  HOSTLD  tools/proftool
+  AR      arch/arm/cpu/built-in.a
+  CC      arch/arm/cpu/armv8/cpu.o
+  CC      arch/arm/cpu/armv8/generic_timer.o
+  AS      arch/arm/cpu/armv8/cache.o
+  AS      arch/arm/cpu/armv8/exceptions.o
+  CC      arch/arm/cpu/armv8/cache_v8.o
+  AS      arch/arm/cpu/armv8/transition.o
+  AS      arch/arm/cpu/armv8/smccc-call.o
+  AS      arch/arm/cpu/armv8/tlb.o
+  CC      arch/arm/cpu/armv8/exception_level.o
+  CC      arch/arm/cpu/armv8/cpu-dt.o
+  AS      arch/arm/cpu/armv8/sha1_ce_core.o
+  CC      arch/arm/cpu/armv8/fwcall.o
+  CC      arch/arm/cpu/armv8/sha1_ce_glue.o
+  AS      arch/arm/cpu/armv8/sha256_ce_core.o
+  CC      arch/arm/cpu/armv8/sha256_ce_glue.o
+  CC      arch/arm/lib/image.o
+  CC      board/emulation/common/qemu_mtdparts.o
+  CC      arch/arm/lib/zimage.o
+  CC      arch/arm/lib/bootm.o
+  AS      arch/arm/cpu/armv8/start.o
+  CC      board/emulation/common/qemu_dfu.o
+  CC      arch/arm/cpu/armv8/sysinfo.o
+  AS      arch/arm/lib/crt0_64.o
+  CC      board/emulation/qemu-arm/qemu-arm.o
+  AS      arch/arm/lib/setjmp_aarch64.o
+  AS      arch/arm/lib/relocate_64.o
+  AS      arch/arm/lib/semihosting.o
+  CC      arch/arm/lib/bootm-fdt.o
+  CC      arch/arm/lib/bdinfo.o
+  CC      arch/arm/lib/sections.o
+  CC      arch/arm/lib/stack.o
+  CC      boot/bootm.o
+  CC      arch/arm/lib/interrupts_64.o
+  CC      arch/arm/lib/cac  AR      cmd/arm/built-in.a
+  CC      arch/arm/lib/psci-dt.o
+  CC      cmd/boot.o
+  CC      boot/pxe_utils.o
+  CC      boot/image.o
+  CC      boot/image-board.o
+  AR      board/emulation/common/built-in.a
+  CC      common/main.o
+  CC      common/init/board_init.o
+  CC      cmd/bootm.o
+  CC      boot/bootdev-uclass.o
+  CC      disk/part.o
+  CC      disk/disk-uclass.o
+  AR      board/emulation/qemu-arm/built-in.a
+  CC      cmd/help.o
+  CC      cmd/panic.o
+  AR      common/init/built-in.a
+  CC      drivers/ata/ahci-uclass.o
+  AR      drivers/usb/cdns3/built-in.a
+  CC      cmd/version.o
+  CC      arch/arm/lib/xferlist.o
+  CC      drivers/ata/ahci-pci.o
+  CC      common/memtop.o
+  CC      drivers/ata/ahci.o
+  CC      cmd/blk_common.o
+  AR      arch/arm/lib/lib.a
+  AR      drivers/axi/built-in.a
+  AR      arch/arm/lib/built-in.a
+  CC      common/exports.o
+  CC      drivers/block/blk-uclass.o
+  CC      drivers/ata/libata.o
+  CC      boot/bootflow.o
+  CC      common/cli_getch.o
+  CC      drivers/usb/common/common.o
+  AR      arch/arm/cpu/armv8/built-in.a
+  AR      drivers/bus/built-in.a
+  AR      drivers/cache/built-in.a
+  CC      cmd/bootdev.o
+  AR      drivers/crypto/aes/built-in.a
+  AR      drivers/crypto/aspeed/built-in.a
+  CC      disk/part_dos.o
+  CC      disk/part_iso.o
+  AR      drivers/usb/dwc3/built-in.a
+  CC      drivers/core/fdtaddr.o
+  CC      cmd/bootflow.o
+  AR      drivers/crypto/hash/built-in.a
+  CC      disk/part_efi.o
+  CC      drivers/crypto/fsl/sec.o
+  CC      common/cli_simple.o
+  CC      boot/bootmeth-uclass.o
+  CC      drivers/core/lists.o
+  AR      drivers/usb/common/built-in.a
+  AR      drivers/crypto/fsl/built-in.a
+  AR      drivers/usb/emul/built-in.a
+  AR      drivers/crypto/nuvoton/built-in.a
+  CC      drivers/block/blkcache.o
+  CC      drivers/crypto/rsa_mod_exp/mod_exp_uclass.o
+  CC      drivers/block/blkmap.o
+  CC      drivers/dfu/dfu.o
+  AR      drivers/crypto/tegra/built-in.a
+  CC      boot/bootstd-uclass.o
+  CC      cmd/bootmeth.o
+  AR      drivers/usb/eth/built-in.a
+  CC      drivers/firmware/firmware-uclass.o
+  AR      drivers/ata/built-in.a
+  AR      drivers/gpio/built-in.a
+  AR      drivers/i2c/built-in.a
+  CC      drivers/crypto/rsa_mod_exp/mod_exp_sw.o
+  CC      common/cli_readline.o
+  CC      drivers/input/key_matrix.o
+  CC      drivers/firmware/psci.o
+  CC      cmd/bootstd.o
+  CC      drivers/usb/host/usb-uclass.o
+  CC      drivers/dfu/dfu_mtd.o
+  CC      drivers/input/input.o
+  CC      common/cli_hush.o
+  CC      drivers/usb/host/usb_bootdev.o
+  AR      drivers/crypto/rsa_mod_exp/built-in.a
+  CC      boot/bootflow_menu.o
+  AR      drivers/crypto/built-in.a
+  CC      drivers/block/blkmap_helper.o
+  CC      drivers/dfu/dfu_ram.o
+  CC      drivers/core/root.o
+  CC      drivers/usb/host/ehci-hcd.o
+  CC      cmd/source.o
+  CC      boot/bootmeth_extlinux.o
+  CC      common/autoboot.o
+  AR      drivers/firmware/built-in.a
+  AR      drivers/iommu/built-in.a
+  AR      drivers/block/built-in.a
+  AR      drivers/mailbox/built-in.a
+  CC      cmd/bdinfo.o
+  CC      drivers/dfu/dfu_alt.o
+  CC      drivers/usb/host/ehci-pci.o
+  CC      drivers/input/keyboard-uclass.o
+  AR      drivers/usb/isp1760/built-in.a
+  CC      boot/bootmeth_pxe.o
+  CC      common/version.o
+  AR      drivers/usb/mtu3/built-in.a
+  AR      drivers/memory/built-in.a
+  CC      cmd/blkmap.o
+  AR      drivers/mfd/built-in.a
+  CC      drivers/core/uclass.o
+  CC      cmd/bloblist.o
+  CC      cmd/blkcache.o
+  CC      boot/bootmeth_efi.o
+  AR      drivers/input/built-in.a
+  CC      drivers/misc/qfw.o
+  CC      drivers/misc/qfw_mmio.o
+  AR      drivers/dfu/built-in.a
+  CC      common/board_f.o
+  AR      disk/built-in.a
+  CC      common/board_r.o
+  CC      drivers/usb/host/xhci.o
+  AR      drivers/mtd/nand/built-in.a
+  CC      drivers/core/util.o
+  AR      drivers/net/mscc_eswitch/built-in.a
+  AR      drivers/mtd/onenand/built-in.a
+  CC      cmd/bootefi.o
+  AR      drivers/mtd/spi/built-in.a
+  AR      drivers/net/phy/mediatek/built-in.a
+  AR      drivers/usb/phy/built-in.a
+  CC      drivers/mtd/mtdcore.o
+  AR      drivers/net/phy/built-in.a
+  AR      drivers/usb/musb-new/built-in.a
+  CC      drivers/mtd/mtd_uboot.o
+  CC      cmd/bootz.o
+  AR      drivers/net/qe/built-in.a
+  CC      drivers/usb/host/xhci-mem.o
+  CC      boot/bootmeth_qfw.o
+  CC      common/miiphyutil.o
+  AR      drivers/net/ti/built-in.a
+  AR      drivers/usb/tcpm/built-in.a
+  CC      drivers/net/e1000.o
+  CC      drivers/mtd/mtd-uclass.o
+  AR      drivers/misc/built-in.a
+  CC      cmd/booti.o
+  CC      drivers/usb/host/xhci-ring.o
+  AR      drivers/usb/ulpi/built-in.a
+  CC      drivers/nvme/nvme-uclass.o
+  CC      drivers/mtd/mtdpart.o
+  CC      drivers/core/tag.o
+  CC      boot/bootmeth_script.o
+  CC      drivers/usb/host/xhci-pci.o
+  CC      boot/bootmeth_efi_mgr.o
+  CC      drivers/core/device-remove.o
+  CC      drivers/core/simple-bus.o
+  CC      common/usb.o
+  CC      env/common.o
+  CC      fs/ext4/ext4fs.o
+  CC      cmd/cls.o
+  CC      env/env.o
+  CC      common/usb_hub.o
+  CC      drivers/nvme/nvme.o
+  AR      lib/crypto/built-in.a
+  CC      fs/fat/fat_write.o
+  CC      lib/efi_driver/efi_uclass.o
+  CC      drivers/nvme/nvme_show.o
+  CC      boot/fdt_support.o
+  CC      drivers/core/dump.o
+  CC      boot/image-fdt.o
+  CC      common/usb_storage.o
+  CC      cmd/console.o
+  CC      fs/ext4/ext4_common.o
+  CC      drivers/core/of_extra.o
+  CC      drivers/mtd/cfi_flash.o
+  CC      cmd/date.o
+  CC      drivers/core/ofnode.o
+  CC      env/attr.o
+  AR      drivers/usb/host/built-in.a
+  CC      drivers/pci/pci_rom.o
+  CC      lib/efi_driver/efi_block_device.o
+  CC      lib/efi_loader/efi_freestanding.o
+  CC      env/flags.o
+  CC      common/iomux.o
+  CC      fs/fs.o
+  CC      boot/fdt_region.o
+  CC      lib/efi_loader/helloworld.o
+  CC      fs/ext4/dev.o
+  CC      cmd/dm.o
+  CC      env/callback.o
+  CC      drivers/nvme/nvme_pci.o
+  CC      env/nowhere.o
+  CC      cmd/cyclic.o
+  CC      drivers/pci/pci-uclass.o
+  CC      common/flash.o
+  AR      lib/efi_driver/built-in.a
+  CC      cmd/echo.o
+  AR      fs/ext4/built-in.a
+  AS      lib/efi_loader/efi_crt0.o
+  CC      common/splash.o
+  CC      cmd/efidebug.o
+  CC      lib/efi_loader/efi_reloc.o
+  CC      lib/efi_selftest/efi_freestanding.o
+  AR      env/built-in.a
+  CC      drivers/pci/pci_auto.o
+  AR      drivers/nvme/built-in.a
+  CC      net/arp.o
+  CC      drivers/pci/pci_auto_common.o
+  CC      lib/efi_loader/efi_bootmgr.o
+  CC      lib/lzma/LzmaDec.o
+  CC      lib/efi_selftest/efi_selftest.o
+  CC      lib/libfdt/fdt.o
+  CC      boot/image-fit.o
+  CC      lib/efi_selftest/efi_selftest_bitblt.o
+  CC      common/menu.o
+  CC      drivers/mtd/cfi_mtd.o
+  CC      boot/image-sig.o
+  CC      net/bootp.o
+  CC      cmd/efi_common.o
+  CC      drivers/core/read_extra.o
+  CC      lib/efi_loader/efi_bootbin.o
+  CC      lib/libfdt/fdt_ro.o
+  CC      common/update.o
+  CC      cmd/eficonfig.o
+  AR      drivers/mtd/built-in.a
+  CC      lib/mbedtls/md5.o
+  AR      drivers/power/pmic/built-in.a
+  CC      lib/rsa/rsa-verify.o
+  AR      drivers/power/regulator/built-in.a
+  AR      drivers/power/built-in.a
+  CC      drivers/core/ofnode_graph.o
+  CC      lib/mbedtls/sha1.o
+  CC      lib/efi_selftest/efi_selftest_config_table.o
+  CC      lib/efi_selftest/efi_selftest_controllers.o
+  CC      lib/rsa/rsa-mod-exp.o
+  AR      drivers/net/built-in.a
+  CC      lib/mbedtls/sha256.o
+  CC      fs/semihostingfs.o
+  CC      net/dns.o
+  CC      common/usb_kbd.o
+  CC      lib/mbedtls/sha512.o
+  CC      test/boot/vbe_fixup.o
+  AR      drivers/core/built-in.a
+  CC      lib/lzma/LzmaTools.o
+  CC      lib/zlib/zlib.o
+  CC      test/cmd/command.o
+  CC      drivers/pci/pci_common.o
+  AR      fs/fat/built-in.a
+  CC      net/net.o
+  CC      fs/fs_internal.o
+  CC      test/common/test_autoboot.o
+  CC      lib/mbedtls/external/mbedtls/library/platform_util.o
+  CC      lib/libfdt/fdt_wip.o
+  AR      test/boot/built-in.a
+  CC      test/common/cyclic.o
+  CC      drivers/pci/pcie_ecam_generic.o
+  AR      lib/rsa/built-in.a
+  CC      common/bloblist.o
+  CC      lib/charset.o
+  CC      lib/crc8.o
+  CC      lib/libfdt/fdt_strerror.o
+  CC      lib/efi_loader/efi_boottime.o
+  CC      lib/mbedtls/external/mbedtls/library/constant_time.o
+  CC      lib/efi_selftest/efi_selftest_console.o
+  CC      test/cmd/exit.o
+  AR      drivers/pwm/built-in.a
+  CC      test/cmd/bdinfo.o
+  CC      boot/image-fit-sig.o
+  AR      fs/built-in.a
+  CC      test/common/event.o
+  CC      lib/efi_selftest/efi_selftest_crc32.o
+  AR      drivers/pci/built-in.a
+  CC      lib/efi_selftest/efi_selftest_devicepath_util.o
+  CC      lib/libfdt/fdt_sw.o
+  AR      drivers/reset/built-in.a
+  AR      lib/lzma/built-in.a
+  CC      drivers/rng/rng-uclass.o
+  CC      lib/mbedtls/external/mbedtls/library/md.o
+  CC      lib/efi_selftest/efi_selftest_events.o
+  CC      lib/mbedtls/external/mbedtls/library/md5.o
+  CC      test/common/cread.o
+  CC      common/console.o
+  CC      boot/expo.o
+  CC      lib/efi_loader/efi_helper.o
+  CC      test/common/print.o
+  CC      drivers/rng/tpm_rng.o
+  CC      net/ping.o
+  CC      lib/efi_selftest/efi_selftest_event_groups.o
+  AR      test/dm/built-in.a
+  CC      cmd/elf.o
+  CC      cmd/exit.o
+  CC      lib/libfdt/fdt_rw.o
+  CC      lib/efi_selftest/efi_selftest_miniapp_exception.o
+  AS      lib/efi_selftest/efi_crt0.o
+  CC      drivers/rtc/rtc-uclass.o
+  CC      net/tftp.o
+  CC      lib/mbedtls/external/mbedtls/library/sha1.o
+  CC      lib/fdtdec_common.o
+  AR      drivers/rng/built-in.a
+  CC      drivers/scsi/scsi.o
+  CC      lib/libfdt/fdt_empty_tree.o
+  CC      test/cmd/fdt.o
+  CC      lib/libfdt/fdt_addresses.o
+  CC      cmd/ext4.o
+  CC      lib/efi_selftest/efi_reloc.o
+  CC      boot/scene.o
+  CC      common/dlmalloc.o
+  CC      lib/efi_selftest/efi_selftest_exitbootservices.o
+  CC      drivers/rtc/pl031.o
+  CC      lib/smbios.o
+  CC      net/tcp.o
+  CC      cmd/ext2.o
+  CC      common/malloc_simple.o
+  CC      cmd/fat.o
+  CC      test/cmd/hash.o
+  AR      lib/zlib/built-in.a
+  AR      test/common/built-in.a
+  AR      lib/libfdt/built-in.a
+  CC      lib/mbedtls/external/mbedtls/library/sha256.o
+  AR      drivers/rtc/built-in.a
+  CC      net/wget.o
+  CC      cmd/fdt.o
+  CC      lib/efi_selftest/efi_selftest_gop.o
+  CC      boot/expo_build.o
+  CC      drivers/serial/serial-uclass.o
+  CC      drivers/scsi/scsi-uclass.o
+  CC      lib/efi_selftest/efi_selftest_miniapp_exit.o
+  CC      boot/scene_menu.o
+  CC      test/env/cmd_ut_env.o
+  CC      drivers/serial/serial_pl01x.o
+  CC      cmd/flash.o
+  CC      lib/mbedtls/external/mbedtls/library/sha512.o
+  CC      lib/mbedtls/external/mbedtls/library/x509.o
+  CC      drivers/scsi/scsi_bootdev.o
+  AR      drivers/smem/built-in.a
+  CC      test/env/attr.o
+  CC      lib/efi_selftest/efi_selftest_loaded_image.o
+  CC      boot/scene_textline.o
+  CC      common/cyclic.o
+  CC      net/eth-uclass.o
+  AR      drivers/scsi/built-in.a
+  LD      lib/efi_selftest/efi_selftest_miniapp_exit_efi.so
+  CC      boot/scene_textedit.o
+  AR      lib/mbedtls/built-in.a
+  CC      test/env/hashtable.o
+  CC      lib/smbios-parser.o
+  CC      lib/efi_selftest/efi_selftest_manageprotocols.o
+  CC      lib/efi_selftest/efi_selftest_mem.o
+  CC      lib/efi_selftest/efi_selftest_memory.o
+  CC      lib/efi_selftest/efi_selftest_open_protocol.o
+  CC      lib/efi_selftest/efi_selftest_register_notify.o
+  CC      boot/vbe.o
+  CC      common/event.o
+  CC      net/eth_bootdev.o
+  CC      net/eth_common.o
+  CC      lib/efi_loader/efi_console.o
+  AR      test/env/built-in.a
+  CC      net/net-common.o
+  AR      drivers/serial/built-in.a
+  CC      test/cmd/mem_copy.o
+  CC      lib/ldiv.o
+  CC      test/cmd/qfw.o
+  CC      common/hash.o
+  AR      drivers/soc/built-in.a
+  CC      cmd/fs.o
+  AR      drivers/sound/built-in.a
+  CC      boot/vbe_request.o
+  AR      drivers/spmi/built-in.a
+  CC      test/cmd/spawn.o
+  CC      boot/vbe_simple.o
+  CC      test/hush/if.o
+  CC      drivers/sysinfo/sysinfo-uclass.o
+  CC      lib/net_utils.o
+  CC      cmd/hash.o
+  CC      lib/efi_loader/efi_device_path.o
+  CC      drivers/sysinfo/smbios.o
+  CC      common/memsize.o
+  CC      cmd/itest.o
+  CC      test/lib/abuf.o
+  AR      net/built-in.a
+  CC      lib/efi_loader/efi_device_path_to_text.o
+  AR      test/log/built-in.a
+  CC      lib/efi_selftest/efi_selftest_reset.o
+  CC      lib/efi_selftest/efi_selftest_set_virtual_address_map.o
+  CC      cmd/load.o
+  CC      boot/vbe_common.o
+  CC      lib/efi_loader/efi_device_path_utilities.o
+  CC      test/lib/alist.o
+  CC      drivers/sysreset/sysreset_psci.o
+  CC      lib/efi_loader/efi_dt_fixup.o
+  CC      test/test-main.o
+  AR      drivers/sysinfo/built-in.a
+  CC      common/stdio.o
+  CC      boot/vbe_simple_os.o
+  CC      test/lib/efi_device_path.o
+  CC      test/hush/list.o
+  AR      drivers/sysreset/built-in.a
+  CC      cmd/mem.o
+  AR      drivers/thermal/built-in.a
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_exit.efi
+  CC      drivers/tpm/tpm-uclass.o
+  CC      lib/efi_selftest/efi_selftest_miniapp_return.o
+  AR      drivers/ufs/built-in.a
+  CC      lib/rc4.o
+  CC      lib/list_sort.o
+  CC      test/hush/loop.o
+  AR      boot/built-in.a
+  CC      lib/efi_loader/efi_fdt.o
+  CC      lib/tpm-common.o
+  CC      lib/tpm_api.o
+  CC      lib/efi_selftest/efi_selftest_textinput.o
+  AR      drivers/video/bridge/built-in.a
+  CC      common/cli.o
+  AR      drivers/video/sunxi/built-in.a
+  AR      drivers/video/imx/built-in.a
+  CC      test/lib/efi_memory.o
+  CC      drivers/tpm/tpm2_tis_core.o
+  AR      drivers/video/tegra/built-in.a
+  CC      drivers/tpm/tpm2_tis_mmio.o
+  AR      drivers/video/ti/built-in.a
+  CC      drivers/video/backlight-uclass.o
+  CC      cmd/mii.o
+  CC      common/command.o
+  AR      test/hush/built-in.a
+  CC      lib/efi_selftest/efi_selftest_textinputex.o
+  CC      drivers/virtio/virtio-uclass.o
+  CC      lib/efi_loader/efi_file.o
+  CC      drivers/virtio/virtio_ring.o
+  AR      drivers/watchdog/built-in.a
+  CC      lib/efi_loader/efi_hii.o
+  CC      drivers/virtio/virtio_mmio.o
+  CC      lib/efi_loader/efi_hii_config.o
+  CC      drivers/video/console_normal.o
+  CC      drivers/virtio/virtio_pci_modern.o
+  CC      lib/efi_loader/efi_image_loader.o
+  CC      test/lib/hexdump.o
+  CC      lib/efi_loader/efi_load_options.o
+  CC      cmd/sleep.o
+  CC      lib/efi_selftest/efi_selftest_textoutput.o
+  AR      drivers/tpm/built-in.a
+  CC      lib/tpm-v1.o
+  CC      common/s_record.o
+  AR      test/cmd/built-in.a
+  CC      drivers/video/console_core.o
+  CC      lib/tpm-v2.o
+  CC      drivers/virtio/virtio_pci_legacy.o
+  CC      test/cmd_ut.o
+  CC      cmd/mtd.o
+  CC      lib/efi_loader/efi_memory.o
+  CC      common/xyzModem.o
+  CC      lib/efi_loader/efi_root_node.o
+  CC      lib/efi_selftest/efi_selftest_tpl.o
+  CC      drivers/video/video-uclass.o
+  CC      test/lib/lmb.o
+  CC      lib/tpm_tcg2.o
+  CC      lib/crc16.o
+  CC      cmd/mtdparts.o
+  CC      drivers/virtio/virtio_net.o
+  CC      lib/crc16-ccitt.o
+  CC      drivers/virtio/virtio_blk.o
+  CC      lib/efi_selftest/efi_selftest_util.o
+  CC      lib/efi_selftest/efi_selftest_variables_common.o
+  CC      drivers/virtio/virtio_rng.o
+  CC      common/qfw.o
+  CC      test/lib/longjmp.o
+  CC      cmd/net.o
+  CC      test/ut.o
+  CC      test/lib/initjmp.o
+  CC      test/lib/str.o
+  CC      lib/efi_loader/efi_runtime.o
+  CC      drivers/video/vidconsole-uclass.o
+  CC      test/lib/string.o
+  AR      drivers/virtio/built-in.a
+  AR      common/built-in.a
+  CC      lib/efi_selftest/efi_selftest_variables.o
+  CC      test/lib/strlcat.o
+  CC      cmd/net-common.o
+  CC      lib/hash-checksum.o
+  CC      lib/efi_selftest/efi_selftest_variables_runtime.o
+  CC      lib/sha256_common.o
+  CC      test/lib/test_sha256_hmac.o
+  CC      test/lib/test_crc8.o
+  CC      lib/efi_selftest/efi_selftest_watchdog.o
+  CC      lib/efi_selftest/efi_selftest_ecpt.o
+  CC      lib/efi_loader/efi_setup.o
+  CC      test/lib/slre.o
+  CC      cmd/nvedit.o
+  CC      lib/efi_selftest/efi_selftest_el.o
+  CC      lib/gunzip.o
+  CC      drivers/video/video_bmp.o
+  CC      drivers/video/panel-uclass.o
+  CC      lib/efi_loader/efi_string.o
+  CC      cmd/nvedit_efi.o
+  CC      lib/efi_loader/efi_unicode_collation.o
+  CC      lib/efi_loader/efi_var_common.o
+  CC      lib/lz4_wrapper.o
+  CC      lib/fdtdec.o
+  CC      test/lib/unicode.o
+  CC      lib/efi_selftest/efi_selftest_snp.o
+  CC      test/lib/uthread.o
+  CC      lib/qsort.o
+  CC      test/lib/uuid.o
+  CC      cmd/part.o
+  CC      lib/efi_loader/efi_var_mem.o
+  CC      lib/efi_selftest/efi_selftest_http.o
+  CC      cmd/pci.o
+  TTF     drivers/video/u_boot_logo.S
+  CC      lib/efi_loader/efi_variable.o
+  CC      lib/efi_loader/efi_var_file.o
+  CC      drivers/video/bochs.o
+  AS      drivers/video/u_boot_logo.o
+  CC      lib/efi_selftest/efi_selftest_ipconfig.o
+  CC      lib/efi_loader/efi_watchdog.o
+  CC      lib/efi_loader/efi_gop.o
+  CC      lib/efi_selftest/efi_selftest_devicepath.o
+  CC      cmd/pxe.o
+  CC      lib/efi_selftest/efi_selftest_unicode_collation.o
+  AR      drivers/video/built-in.a
+  CC      lib/hashtable.o
+  AR      drivers/built-in.a
+  CC      lib/errno.o
+  CC      lib/efi_selftest/efi_selftest_hii.o
+  CC      cmd/qfw.o
+  CC      lib/efi_loader/efi_disk.o
+  CC      cmd/read.o
+  CC      cmd/nvme.o
+  CC      lib/display_options.o
+  CC      lib/crc32.o
+  CC      lib/efi_selftest/efi_selftest_rng.o
+  CC      lib/efi_selftest/efi_selftest_rtc.o
+  CC      lib/efi_loader/efi_net.o
+  CC      lib/efi_selftest/efi_selftest_tcg2.o
+  CC      lib/efi_selftest/efi_selftest_fdt.o
+  CC      lib/efi_loader/efi_ipconfig.o
+  CC      lib/ctype.o
+  CC      cmd/scsi.o
+  CC      cmd/disk.o
+  CC      lib/div64.o
+  CC      lib/efi_loader/efi_http.o
+  CC      cmd/setexpr.o
+  CC      lib/efi_selftest/efi_selftest_block_device.o
+  CC      lib/hang.o
+  CC      lib/efi_loader/efi_smbios.o
+  CC      cmd/smbios.o
+  CC      lib/efi_selftest/efi_selftest_debug_support.o
+  CC      lib/linux_compat.o
+  LD      lib/efi_selftest/efi_selftest_miniapp_exception_efi.so
+  CC      cmd/test.o
+  CC      lib/linux_string.o
+  CC      lib/efi_loader/efi_rng.o
+  CC      cmd/tpm-common.o
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_exit.efi > \
+lib/efi_selftest/efi_miniapp_file_image_exit.h
+  CC      cmd/tpm-v1.o
+  CC      lib/efi_loader/efi_tcg2.o
+  CC      lib/efi_loader/efi_load_initrd.o
+  LD      lib/efi_selftest/efi_selftest_miniapp_return_efi.so
+  CC      cmd/unlz4.o
+  CC      cmd/tpm-v2.o
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_exception.efi
+  CC      lib/efi_loader/efi_conformance.o
+  CC      lib/efi_loader/efi_debug_support.o
+  LD      lib/efi_loader/helloworld_efi.so
+  CC      cmd/unzip.o
+  CC      cmd/virtio.o
+  CC      lib/efi_selftest/efi_selftest_load_file.o
+  CC      lib/efi_selftest/efi_selftest_loadimage.o
+  CC      lib/efi_selftest/efi_selftest_startimage_exit.o
+  CC      cmd/lzmadec.o
+  CC      lib/lmb.o
+  CC      lib/efi_loader/smbiosdump.o
+  AR      test/lib/built-in.a
+  CC      cmd/usb.o
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_return.efi
+  CC      lib/membuf.o
+  CC      lib/efi_loader/initrddump.o
+  AR      test/built-in.a
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_exception.efi > \
+lib/efi_selftest/efi_miniapp_file_image_exception.h
+  CC      lib/slre.o
+  CC      cmd/video.o
+  CC      cmd/vbe.o
+  CC      cmd/ximg.o
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_return.efi > \
+lib/efi_selftest/efi_miniapp_file_image_return.h
+  CC      lib/string.o
+  CC      lib/efi_loader/dtbdump.o
+  CC      lib/tables_csum.o
+  CC      lib/efi_selftest/efi_selftest_exception.o
+  CC      cmd/dfu.o
+  CC      lib/efi_loader/testapp.o
+  CC      lib/efi_loader/dbginfodump.o
+  CC      lib/time.o
+  CC      lib/hexdump.o
+  CC      lib/uuid.o
+  OBJCOPY lib/efi_loader/helloworld.efi
+  CC      lib/efi_selftest/efi_selftest_startimage_return.o
+  CC      lib/rand.o
+  LD      lib/efi_loader/initrddump_efi.so
+  CC      lib/panic.o
+  CC      cmd/spawn.o
+  AS      lib/efi_loader/helloworld_efi.o
+  CC      lib/vsprintf.o
+  CC      lib/strto.o
+  LD      lib/efi_loader/smbiosdump_efi.so
+  OBJCOPY lib/efi_loader/initrddump.efi
+  CC      lib/abuf.o
+  LD      lib/efi_loader/testapp_efi.so
+  CC      lib/date.o
+  CC      lib/alist.o
+  CC      lib/rtc-lib.o
+  CC      lib/elf.o
+  OBJCOPY lib/efi_loader/smbiosdump.efi
+  OBJCOPY lib/efi_loader/testapp.efi
+  CC      lib/semihosting.o
+  CC      lib/uthread.o
+  LD      lib/efi_loader/dbginfodump_efi.so
+  AR      cmd/built-in.a
+  OBJCOPY lib/efi_loader/dbginfodump.efi
+  AR      lib/efi_selftest/built-in.a
+  AR      lib/efi_loader/built-in.a
+  LD      lib/efi_loader/dtbdump_efi.so
+  OBJCOPY lib/efi_loader/dtbdump.efi
+  AR      lib/built-in.a
+  AR      examples/built-in.a
+  LD      u-boot
+  OBJCOPY u-boot.srec
+  OBJCOPY u-boot-nodtb.bin
+  RELOC   u-boot-nodtb.bin
+  SYM     u-boot.sym
+  COPY    u-boot.bin
+  DTC     arch/arm/dts/qemu-arm.dtb
+  DTC     arch/arm/dts/qemu-arm64.dtb
+  SHIPPED dts/dt.dtb
+  OFCHK   .config
+[7m>>> uboot 2026.01 Installing to target[27m
+[7m>>> uboot 2026.01 Installing to images directory[27m
+cp -dpf /opt/tvsmart/bau-0.9-aarch64/build/uboot-2026.01/u-boot.bin /opt/tvsmart/bau-0.9-aarch64/images/
+[7m>>>   Finalizing host directory[27m
+[7m>>>   Finalizing target directory[27m
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/host/etc/meson
+sed -e "s%@TARGET_CFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'@PKG_TARGET_CFLAGS@%g" -e "s%@TARGET_LDFLAGS@%'-ztext'@PKG_TARGET_LDFLAGS@%g" -e "s%@TARGET_CXXFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'@PKG_TARGET_CXXFLAGS@%g" -e "s%@TARGET_FCFLAGS@%'-O2', '-g0'@PKG_TARGET_FCFLAGS@%g"         -e "s%@TARGET_CC@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc%g" -e "s%@TARGET_CXX@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-g++%g" -e "s%@TARGET_AR@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc-ar%g" -e "s%@TARGET_FC@%/bin/false%g" -e "s%@TARGET_STRIP@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-strip%g" -e "s%@TARGET_ARCH@%aarch64%g" -e "s%@TARGET_CPU@%cortex-a72%g" -e "s%@TARGET_ENDIAN@%little%g" -e "s%@TARGET_FCFLAGS@%%g" -e "s%@TARGET_CFLAGS@%%g" -e "s%@TARGET_LDFLAGS@%%g" -e "s%@TARGET_CXXFLAGS@%%g" -e "s%@BR2_CMAKE@%/opt/tvsmart/bau-0.9-aarch64/host/bin/cmake%g" -e "s%@PKGCONF_HOST_BINARY@%/opt/tvsmart/bau-0.9-aarch64/host/bin/pkgconf%g" -e "s%@HOST_DIR@%/opt/tvsmart/bau-0.9-aarch64/host%g" -e "s%@STAGING_DIR@%/opt/tvsmart/bau-0.9-aarch64/host/aarch64-buildroot-linux-musl/sysroot%g" -e "s%@STATIC@%false%g" /opt/tvsmart/buildroot-2026.02.3/support/misc/cross-compilation.conf.in > /opt/tvsmart/bau-0.9-aarch64/host/etc/meson/cross-compilation.conf.in
+sed         -e "s%@TARGET_CC@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc%g" -e "s%@TARGET_CXX@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-g++%g" -e "s%@TARGET_AR@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-gcc-ar%g" -e "s%@TARGET_FC@%/bin/false%g" -e "s%@TARGET_STRIP@%/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-strip%g" -e "s%@TARGET_ARCH@%aarch64%g" -e "s%@TARGET_CPU@%cortex-a72%g" -e "s%@TARGET_ENDIAN@%little%g" -e "s%@TARGET_FCFLAGS@%'-O2', '-g0'%g" -e "s%@TARGET_CFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'%g" -e "s%@TARGET_LDFLAGS@%'-ztext'%g" -e "s%@TARGET_CXXFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'%g" -e "s%@BR2_CMAKE@%/opt/tvsmart/bau-0.9-aarch64/host/bin/cmake%g" -e "s%@PKGCONF_HOST_BINARY@%/opt/tvsmart/bau-0.9-aarch64/host/bin/pkgconf%g" -e "s%@HOST_DIR@%/opt/tvsmart/bau-0.9-aarch64/host%g" -e "s%@STAGING_DIR@%/opt/tvsmart/bau-0.9-aarch64/host/aarch64-buildroot-linux-musl/sysroot%g" -e "s%@STATIC@%false%g" /opt/tvsmart/buildroot-2026.02.3/support/misc/cross-compilation.conf.in > /opt/tvsmart/bau-0.9-aarch64/host/etc/meson/cross-compilation.conf
+/usr/bin/sed -i -e '/# GENERIC_SERIAL$/s~^.*#~#ttyS0::respawn:/sbin/getty -L ttyS0 115200 vt100 #~' /opt/tvsmart/bau-0.9-aarch64/target/etc/inittab
+/usr/bin/sed -i -e '/^[^#].*-o remount,rw \/$/s~^~#~' /opt/tvsmart/bau-0.9-aarch64/target/etc/inittab
+if grep -q CONFIG_ASH=y /opt/tvsmart/bau-0.9-aarch64/build/busybox-1.37.0/.config; then grep -qsE '^/bin/ash$' /opt/tvsmart/bau-0.9-aarch64/target/etc/shells || echo "/bin/ash" >> /opt/tvsmart/bau-0.9-aarch64/target/etc/shells; fi
+if grep -q CONFIG_HUSH=y /opt/tvsmart/bau-0.9-aarch64/build/busybox-1.37.0/.config; then grep -qsE '^/bin/hush$' /opt/tvsmart/bau-0.9-aarch64/target/etc/shells || echo "/bin/hush" >> /opt/tvsmart/bau-0.9-aarch64/target/etc/shells; fi
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/target/etc
+echo "tvsmart" > /opt/tvsmart/bau-0.9-aarch64/target/etc/hostname
+/usr/bin/sed -i -e '$a \127.0.1.1\ttvsmart' -e '/^127.0.1.1/d' /opt/tvsmart/bau-0.9-aarch64/target/etc/hosts
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/target/etc
+echo "TV-SMARTTV" > /opt/tvsmart/bau-0.9-aarch64/target/etc/issue
+/usr/bin/sed -i -e s,^root:[^:]*:,root:"*":, /opt/tvsmart/bau-0.9-aarch64/target/etc/shadow
+grep -qsE '^/bin/sh$' /opt/tvsmart/bau-0.9-aarch64/target/etc/shells || echo "/bin/sh" >> /opt/tvsmart/bau-0.9-aarch64/target/etc/shells
+if [ -x /opt/tvsmart/bau-0.9-aarch64/target/sbin/swapon -a -x /opt/tvsmart/bau-0.9-aarch64/target/sbin/swapoff ]; then /usr/bin/sed -i -e '/^#.*\/sbin\/swap/s/^#\+[[:blank:]]*//' /opt/tvsmart/bau-0.9-aarch64/target/etc/inittab; else /usr/bin/sed -i -e '/^[^#].*\/sbin\/swap/s/^/#/' /opt/tvsmart/bau-0.9-aarch64/target/etc/inittab; fi
+if test -d /opt/tvsmart/bau-0.9-aarch64/target/lib/modules/`MAKEFLAGS='--no-print-directory' /usr/bin/make -j17 HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-0.9-aarch64/host/include -L/opt/tvsmart/bau-0.9-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-0.9-aarch64/host/lib" ARCH=arm64 KCFLAGS="-Wno-attribute-alias" INSTALL_MOD_PATH=/opt/tvsmart/bau-0.9-aarch64/target CROSS_COMPILE="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/opt/tvsmart/bau-0.9-aarch64/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /opt/tvsmart/bau-0.9-aarch64/build/linux-6.18.7 --no-print-directory -s kernelrelease 2>/dev/null` && grep -q "CONFIG_MODULES=y" /opt/tvsmart/bau-0.9-aarch64/build/linux-6.18.7/.config; then /opt/tvsmart/bau-0.9-aarch64/host/sbin/depmod -a -b /opt/tvsmart/bau-0.9-aarch64/target `MAKEFLAGS='--no-print-directory' /usr/bin/make -j17 HOSTCC="/usr/bin/gcc -O2 -isystem /opt/tvsmart/bau-0.9-aarch64/host/include -L/opt/tvsmart/bau-0.9-aarch64/host/lib -Wl,-rpath,/opt/tvsmart/bau-0.9-aarch64/host/lib" ARCH=arm64 KCFLAGS="-Wno-attribute-alias" INSTALL_MOD_PATH=/opt/tvsmart/bau-0.9-aarch64/target CROSS_COMPILE="/opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/opt/tvsmart/bau-0.9-aarch64/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /opt/tvsmart/bau-0.9-aarch64/build/linux-6.18.7 --no-print-directory -s kernelrelease 2>/dev/null`; fi
+printf '%s\n' C en_US locale-archive > /opt/tvsmart/bau-0.9-aarch64/build/locales.nopurge
+for dir in /opt/tvsmart/bau-0.9-aarch64/target/usr/share/locale /opt/tvsmart/bau-0.9-aarch64/target/usr/share/X11/locale /opt/tvsmart/bau-0.9-aarch64/target/usr/lib/locale; do if [ ! -d $dir ]; then continue; fi; for langdir in $dir/*; do if [ -e "${langdir}" ]; then grep -qx "${langdir##*/}" /opt/tvsmart/bau-0.9-aarch64/build/locales.nopurge || rm -rf $langdir; fi done; done
+if [ -d /opt/tvsmart/bau-0.9-aarch64/target/usr/share/X11/locale ]; then for lang in C en_US; do if [ -f /opt/tvsmart/bau-0.9-aarch64/target/usr/share/X11/locale/$lang/XLC_LOCALE ]; then echo "$lang/XLC_LOCALE: $lang"; fi done > /opt/tvsmart/bau-0.9-aarch64/target/usr/share/X11/locale/locale.dir; fi
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/include /opt/tvsmart/bau-0.9-aarch64/target/usr/share/aclocal \
+	/opt/tvsmart/bau-0.9-aarch64/target/usr/lib/pkgconfig /opt/tvsmart/bau-0.9-aarch64/target/usr/share/pkgconfig \
+	/opt/tvsmart/bau-0.9-aarch64/target/usr/lib/cmake /opt/tvsmart/bau-0.9-aarch64/target/usr/share/cmake \
+	/opt/tvsmart/bau-0.9-aarch64/target/usr/lib/rpm /opt/tvsmart/bau-0.9-aarch64/target/usr/doc
+find /opt/tvsmart/bau-0.9-aarch64/target/usr/{lib,share}/ -name '*.cmake' -print0 | xargs -0 rm -f
+find /opt/tvsmart/bau-0.9-aarch64/target/lib/ /opt/tvsmart/bau-0.9-aarch64/target/usr/lib/ /opt/tvsmart/bau-0.9-aarch64/target/usr/libexec/ \
+	\( -name '*.a' -o -name '*.la' -o -name '*.prl' \) -print0 | xargs -0 rm -f
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/share/gdb
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/share/bash-completion
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/etc/bash_completion.d
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/share/zsh
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/man /opt/tvsmart/bau-0.9-aarch64/target/usr/share/man
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/info /opt/tvsmart/bau-0.9-aarch64/target/usr/share/info
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/doc /opt/tvsmart/bau-0.9-aarch64/target/usr/share/doc
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/usr/share/gtk-doc
+rmdir /opt/tvsmart/bau-0.9-aarch64/target/usr/share 2>/dev/null || true
+rm -rf /opt/tvsmart/bau-0.9-aarch64/target/lib/debug /opt/tvsmart/bau-0.9-aarch64/target/usr/lib/debug
+find /opt/tvsmart/bau-0.9-aarch64/target   -type f \( -perm /111 -o -name '*.so*' \) -not \( -name 'libpthread*.so*' -o -name 'ld-*.so*' -o -name '*.ko' \) -print0 | xargs -0 /opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-strip --remove-section=.comment --remove-section=.note 2>/dev/null || true
+find /opt/tvsmart/bau-0.9-aarch64/target   \( -name 'ld-*.so*' -o -name 'libpthread*.so*' \) -print0 | xargs -0 -r /opt/tvsmart/bau-0.9-aarch64/host/bin/aarch64-linux-strip --remove-section=.comment --remove-section=.note --strip-debug 2>/dev/null || true
+test -f /opt/tvsmart/bau-0.9-aarch64/target/etc/ld.so.conf && \
+	{ echo "ERROR: we shouldn't have a /etc/ld.so.conf file"; exit 1; } || true
+test -d /opt/tvsmart/bau-0.9-aarch64/target/etc/ld.so.conf.d && \
+	{ echo "ERROR: we shouldn't have a /etc/ld.so.conf.d directory"; exit 1; } || true
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/target/etc
+( \
+	echo "NAME=Buildroot"; \
+	echo "VERSION=2026.02.3"; \
+	echo "ID=buildroot"; \
+	echo "VERSION_ID=2026.02.3"; \
+	echo "PRETTY_NAME=\"Buildroot 2026.02.3\"" \
+) >  /opt/tvsmart/bau-0.9-aarch64/target/usr/lib/os-release
+ln -sf ../usr/lib/os-release /opt/tvsmart/bau-0.9-aarch64/target/etc
+[7m>>>   Sanitizing RPATH in target tree[27m
+PARALLEL_JOBS=17 \
+	PER_PACKAGE_DIR=/opt/tvsmart/bau-0.9-aarch64/per-package \
+	/opt/tvsmart/buildroot-2026.02.3/support/scripts/fix-rpath target
+[7m>>>   Sanity check in overlays /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu/rootfs-overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay[27m
+support/scripts/check-merged \
+	-t overlay \
+	 \
+	 \
+	/mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu/rootfs-overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay
+[7m>>>   Copying overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu/rootfs-overlay[27m
+[7m>>>   Copying overlay /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/rootfs-overlay[27m
+[7m>>>   Executing post-build script /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/post-build.sh[27m
+touch /opt/tvsmart/bau-0.9-aarch64/target/usr
+[7m>>>   Generating root filesystems common tables[27m
+rm -rf /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs
+printf '   \n' >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/full_users_table.txt
+printf '   	/bin/busybox                     f 4755 0  0 - - - - -\n\n' > /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/full_devices_table.txt
+cat system/device_table.txt >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/full_devices_table.txt
+[7m>>>   Generating filesystem image rootfs.ext2[27m
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/images
+rm -rf /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2
+mkdir -p /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2
+rsync -auH --exclude=/THIS_IS_NOT_YOUR_ROOT_FILESYSTEM /opt/tvsmart/bau-0.9-aarch64/target/ /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target
+echo '#!/bin/sh' > /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "set -e" >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "chown -h -R 0:0 /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target" >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+PATH="/opt/tvsmart/bau-0.9-aarch64/host/bin:/opt/tvsmart/bau-0.9-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" /opt/tvsmart/buildroot-2026.02.3/support/scripts/mkusers /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/full_users_table.txt /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "/opt/tvsmart/bau-0.9-aarch64/host/bin/makedevs -d /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/full_devices_table.txt /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target" >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -rf /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target/usr/lib/udev/hwdb.d/ /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target/etc/udev/hwdb.d/\n' >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "find /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target/run/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+echo "find /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target/tmp/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   	find /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target -print0 | xargs -0 -r touch -hd @1795564800\n' >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   \n' >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -f /opt/tvsmart/bau-0.9-aarch64/images/rootfs.ext2\n	/opt/tvsmart/bau-0.9-aarch64/host/sbin/mkfs.ext4 -d /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target -N 0 -m 5 -L "TVS-SYSTEM" -I 256 -b 4096 -O ^64bit -U 2d8f4a61-5b3c-4e7a-9c1d-6e0f2a3b4c5d -E hash_seed=9a1b2c3d-4e5f-4a6b-8c7d-0e1f2a3b4c5d /opt/tvsmart/bau-0.9-aarch64/images/rootfs.ext2 "80M" || { ret=$?; echo "*** Maybe you need to increase the filesystem size (BR2_TARGET_ROOTFS_EXT2_SIZE)" 1>&2; exit $ret; }\n' >> /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+chmod a+x /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+PATH="/opt/tvsmart/bau-0.9-aarch64/host/bin:/opt/tvsmart/bau-0.9-aarch64/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" FAKEROOTDONTTRYCHOWN=1 /opt/tvsmart/bau-0.9-aarch64/host/bin/fakeroot -- /opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/fakeroot
+rootdir=/opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/ext2/target
+table='/opt/tvsmart/bau-0.9-aarch64/build/buildroot-fs/full_devices_table.txt'
+mke2fs 1.47.3 (8-Jul-2025)
+Creating regular file /opt/tvsmart/bau-0.9-aarch64/images/rootfs.ext2
+64-bit filesystem support is not enabled.  The larger fields afforded by this feature enable full-strength checksumming.  Pass -O 64bit to rectify.
+Creating filesystem with 20480 4k blocks and 20480 inodes
+
+Allocating group tables: 0/1   done                            
+Writing inode tables: 0/1   done                            
+Creating journal (1024 blocks): done
+Copying files into the device: done
+Writing superblocks and filesystem accounting information: 0/1   done
+
+ln -sf rootfs.ext2 /opt/tvsmart/bau-0.9-aarch64/images/rootfs.ext4
+[7m>>>   Executing post-image script /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/post-image.sh[27m
+e2fsck 1.47.3 (8-Jul-2025)
+e2fsck 1.47.3 (8-Jul-2025)
+[7m>>>   Executing post-image script support/scripts/genimage.sh[27m
+INFO: cmd: "mkdir -p "/opt/tvsmart/bau-0.9-aarch64/build/genimage.tmp"" (stderr):
+INFO: cmd: "rm -rf "/opt/tvsmart/bau-0.9-aarch64/build/genimage.tmp"/*" (stderr):
+INFO: cmd: "mkdir -p "/opt/tvsmart/bau-0.9-aarch64/images"" (stderr):
+INFO: hdimage(disk.img): adding primary partition 'steuerung' (in MBR) from 'steuerung.roh' ...
+INFO: hdimage(disk.img): adding primary partition 'system-a' (in MBR) from 'system.img' ...
+INFO: hdimage(disk.img): adding primary partition 'system-b' (in MBR) ...
+INFO: hdimage(disk.img): adding primary partition '[Extended]' (in MBR) ...
+INFO: hdimage(disk.img): adding logical partition 'daten' (in MBR) from 'daten.ext4' ...
+INFO: hdimage(disk.img): adding logical partition 'wiederherstellung' (in MBR) from 'wiederherstellung.img' ...
+INFO: hdimage(disk.img): adding primary partition '[MBR]' ...
+INFO: hdimage(disk.img): writing MBR
+INFO: cmd: "rm -rf "/opt/tvsmart/bau-0.9-aarch64/build/genimage.tmp/"" (stderr):
+[7m>>>   Executing post-image script /mnt/f/Projekte/TV-SMARTTV/os/br2-external/board/tvsmart-qemu-aarch64/nach-genimage.sh[27m
+installation /opt/tvsmart/bau-0.9-aarch64/images/installation.img art=gut version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=22346f36ba116a2a39f4f80b9f6c92c9b252399f1bdac4279764ba6133d0d91e
+p1 start=2048 sektoren=2048 typ=0xda
+p2 start=4096 sektoren=196608 typ=0x83
+p3 start=200704 sektoren=196608 typ=0x83
+p5 start=399360 sektoren=32768 typ=0x83
+p6 start=434176 sektoren=49152 typ=0x83
+ebr 397312
+ebr 432128
+ende 2026-11-28T00:15:20Z dauer_s=258

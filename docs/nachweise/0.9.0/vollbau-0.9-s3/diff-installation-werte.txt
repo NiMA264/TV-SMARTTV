@@ -1,0 +1,4 @@
+1c1
+< installation /opt/tvsmart/vollbau-0.9-s3/s3-arm-a2/images/installation.img art=gut version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=66d5253de6fdda69de79e891092e8b9538fc045ea73716fc958d10642a36f43e
+---
+> installation /opt/tvsmart/vollbau-0.9-s3/s3-arm-b2/images/installation.img art=gut version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=66d5253de6fdda69de79e891092e8b9538fc045ea73716fc958d10642a36f43e

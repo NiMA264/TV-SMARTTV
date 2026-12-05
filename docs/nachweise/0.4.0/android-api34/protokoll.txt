@@ -1,0 +1,60 @@
+Abnahme TV-SMARTTV 0.4.0
+Zeit: 2026-11-22T10:12:35.015Z
+Ziel: emulator-5580, Google AOSP TV on x86, Android 14, API 34, CPU x86/armeabi-v7a/armeabi
+Firmware: google/sdk_google_atv_x86/emulator_x86_arm:14/UTT1.240131.001.F1/11825476:user/dev-keys
+
+Paket 0.4.0: SHA-256 0e9976abb6fc6a44c2ed4ab589584e97ad3e41637a47ecb1ffefe898e83b90cf
+Paket 0.4.1: SHA-256 7b1d3c2caae0d19bcfca20e149249535d80369ebdefa2f93e8362f2925544ee8
+PASS  Ausgangszustand: App nicht installiert
+PASS  Gerät meldet TV-Oberfläche
+PASS  ohne genaue Bestätigung keine Installation
+PASS  verändertes Paket abgewiesen
+PASS  Installation über den Programmeinstieg
+PASS  installierte Version stimmt
+PASS  App läuft nach der Installation im Vordergrund
+PASS  App ist beim TV-Launcher angemeldet
+PASS  Gegenprobe: fremde Kategorie findet die App nicht
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung steht auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  Bildschirmfoto 01-start
+PASS  Taste rechts
+PASS  Taste rechts, zweite Stelle
+PASS  Taste links
+PASS  Taste runter
+PASS  Taste hoch
+PASS  OK öffnet Medien, fehlende Funktion wird ehrlich gezeigt
+PASS  Zurück führt zum Start mit alter Markierung
+PASS  Apps zeigt installierte TV-Apps
+PASS  Bildschirmfoto 02-apps
+PASS  Zielkachel in der App-Liste markiert
+PASS  OK startet eine andere App
+PASS  zurück aus der anderen App, Markierung erhalten
+PASS  Zurück aus Apps
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 03-netzwerk
+PASS  Updates zeigt installierte Version
+PASS  Einstellungen öffnen
+PASS  Sprache umschalten
+PASS  Schriftgröße umschalten
+PASS  Bildschirmfoto 04-einstellungen
+PASS  Zurück am Start schließt die App
+PASS  erneut öffnen, Sprache ist gespeichert
+PASS  Kaltstart nach Prozessende
+PASS  Bildschirmfoto 05-neu-geoeffnet
+PASS  Update über den Programmeinstieg
+PASS  neue Version installiert
+PASS  Einstellungen überleben das Update
+PASS  App zeigt die neue Version
+PASS  Bildschirmfoto 06-nach-update
+PASS  Downgrade abgewiesen
+PASS  Rückweg einer Erstinstallation stellt Ausgangszustand her
+PASS  Android verweigert Downgrade: Fehler gemeldet, nichts gelöscht
+INFO  Update-Rückweg hier nur manuell: Failure [INSTALL_FAILED_VERSION_DOWNGRADE: Downgrade detected: Update version code 400 is older than current 401]
+PASS  Deinstallation über den Programmeinstieg
+PASS  App ist entfernt
+PASS  Neuinstallation nach Deinstallation
+PASS  Neuinstallation beginnt ohne alte Einstellungen
+
+Ergebnis: 49 PASS, 0 FAIL
+Skript SHA-256: 19854fcd8d294ad3fa9cb2ac2af4e3b5fab2236cf0aa2702c076414f486e42ae

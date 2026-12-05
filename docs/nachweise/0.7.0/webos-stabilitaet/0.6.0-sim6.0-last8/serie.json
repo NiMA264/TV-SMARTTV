@@ -1,0 +1,47 @@
+{
+  "stand": "0.6.0",
+  "sim": "6.0",
+  "last": 8,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-23T09:36:39.475Z",
+      "ende": "2026-11-23T09:39:16.890Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-23T09:39:19.916Z",
+      "ende": "2026-11-23T09:41:50.746Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-23T09:41:53.772Z",
+      "ende": "2026-11-23T09:44:39.216Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "p95 Taste bis Bild unter 100 ms bei gedrosselter CPU"
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-23T09:44:42.233Z",
+      "ende": "2026-11-23T09:47:17.663Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-23T09:47:20.684Z",
+      "ende": "2026-11-23T09:49:52.232Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    }
+  ]
+}

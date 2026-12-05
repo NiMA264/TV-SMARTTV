@@ -1,0 +1,13 @@
+s4-proto-01: abgebrochener Lauf des S4-Prototyps (U-Boot als x86-Firmware), bleibt unveraendert erhalten.
+
+Erster Fall q35-gut: SPL 2026.01 meldet "Failed to set up video", danach "sysreset_walk_halt() no sysreset", die
+Maschine steht. Der Lauf wurde nach etwa einer Minute abgebrochen; beendet wurden nur die eigenen Prozesse
+test.sh (PID 103206) und QEMU "tvs-s4-proto-q35-gut" (PID 103210), danach war kein eigener Prozess uebrig.
+
+Ursachen (Diagnose mit je einem eigenen QEMU, Protokolle in ../s4-proto-02/diagnose):
+1. Firmware mit Vorgabe-Devicetree qemu-x86_i440fx gebaut: laeuft nur auf -machine pc (Variante b), auf q35 bricht
+   SPL ab (Varianten a, c, d, e). Korrektur: CONFIG_DEFAULT_DEVICE_TREE="qemu-x86_q35" (q35 wie das Produktprofil).
+2. Auf pc startete U-Boot, pruefte die Signatur und las tvs,rolle, setzte aber direkt nach "Starting kernel" zurueck:
+   im FIT lag der flache vmlinux, U-Boot springt bei 64-Bit-Kerneln aber auf entry + 0x200 des geschuetzten Teils
+   des bzImage. Korrektur: arch/x86/boot/vmlinux.bin an 0x100000 (Linux-Bootprotokoll), Gegenprobe gegen bzImage.
+Wiederholung als s4-proto-02.

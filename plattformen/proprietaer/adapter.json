@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "proprietaer",
+  "name": "Proprietäres TV-System",
+  "allgemein": true,
+  "methoden": [
+    {
+      "id": "firmware",
+      "name": "Herstellerfreigegebenes Firmwareverfahren",
+      "modus": "firmware",
+      "transporte": [
+        "usb"
+      ],
+      "beleg": "ungeklaert",
+      "startbildschirm": "unbekannt",
+      "grund": "Nur mit dokumentiertem, freigegebenem Herstellerverfahren. Schutzmechanismen werden nicht umgangen.",
+      "quellen": []
+    }
+  ],
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Keine dokumentierte App-Schnittstelle."
+  },
+  "usb": {
+    "datentraeger": {
+      "beleg": "nicht-vorgesehen",
+      "grund": "Ohne App-System gibt es nichts, das ein App-Paket annimmt.",
+      "quellen": []
+    },
+    "update": {
+      "beleg": "ungeklaert",
+      "grund": "Manche Modelle haben ein Updatemenü, nur für Originalsoftware des Herstellers.",
+      "quellen": []
+    },
+    "installation": {
+      "beleg": "ungeklaert",
+      "grund": "Kein Boot- oder Installationsweg belegt.",
+      "quellen": []
+    }
+  }
+}

@@ -1,0 +1,91 @@
+ok - Testdaten reproduzierbar (13 Dateien, zweimal bytegleich)
+ok - Uebersetzung mit -Werror (einschliesslich tuner_linuxdvb.c gegen linux/dvb)
+# Grundlagen
+ok 1 - CRC-32/MPEG-2 Pruefwert
+ok 2 - ISO 6937: Akzent + Buchstabe, sz, Zeilenumbruch
+ok 3 - UTF-8 (0x15)
+ok 4 - ISO 8859-1 (0x10 0x00 0x01)
+ok 5 - ISO 8859-5 (0x01)
+ok 6 - Text wird am Pufferende abgeschnitten
+ok 7 - MJD und BCD nach UTC
+ok 8 - ungueltige BCD-Zeit abgewiesen
+ok 9 - Dauer BCD
+# LNB und DiSEqC (Universal-LNB 9750/10600, Umschaltung 11700 MHz)
+ok 10 - 11494 H unteres Band: ZF 1744 MHz, 18 V, Ton aus, DiSEqC E0 10 38 F2
+ok 11 - 12188 H oberes Band: ZF 1588 MHz, Ton an, F3
+ok 12 - 11700 V genau an der Grenze: oberes Band, Eingang 2 (B): F5
+ok 13 - ohne DiSEqC kein Befehl
+ok 14 - Frequenz ausserhalb abgewiesen
+ok 15 - Polarisation fehlt
+ok 16 - Satellit ohne LNB-Angabe
+ok 17 - Kabel 2 GHz abgewiesen
+# TS-Pakete zu Sektionen
+ok 18 - eigene Sektion gueltig
+ok 19 - Sektion ueber drei Pakete zusammengesetzt
+ok 20 - doppeltes Paket (gleicher Zaehler) ignoriert
+ok 21 - Zaehlerluecke: angefangene Sektion verworfen
+ok 22 - Paket mit Fehlerkennung verwirft die Sektion
+ok 23 - CRC-Fehler erkannt
+ok 24 - Testanlage geoeffnet
+ok 25 - Testanlage: S, S2, C, T, T2, kein DAB
+# Antenne DVB-T/T2, automatischer Suchlauf
+ok 26 - 5 TV- und 1 Radiosender gefunden
+ok 27 - 3 Transponder eingerastet (474 T2, 538 T2, 177,5 T)
+ok 28 - Plan: VHF 5-12 und UHF 21-69, je T2 und T
+ok 29 - Reihenfolge nach logischer Kanalnummer
+ok 30 - Eins HD: DVB-T2 474 MHz, HEVC, 2 Tonspuren, DVB-Untertitel
+ok 31 - VHF: DVB-T 177,5 MHz, 7 MHz
+ok 32 - kein Sender aus fremdem Netz
+# Kabel DVB-C, automatischer und manueller Suchlauf
+ok 33 - 4 TV- und 1 Radiosender gefunden
+ok 34 - 450 MHz: eingerastet, Daten unbrauchbar (Datenfehler gezaehlt)
+ok 35 - 450 MHz direkt: Sperre, PAT mit falscher CRC verworfen und gezaehlt
+ok 36 - Sender mit fehlerhaften Tabellen nicht uebernommen
+ok 37 - 602 MHz mit Symbolrate 6875
+ok 38 - manuell 346 MHz QAM64: 1 TV, 1 Radio
+ok 39 - manuell mit falscher Symbolrate: kein Empfang
+ok 40 - manuell mit falscher Modulation: kein Empfang
+ok 41 - Netzsuche ab 330 MHz: 3 Transponder aus der NIT
+# Satellit DVB-S/S2 mit DiSEqC, Netzsuche
+ok 42 - Position A: 3 Transponder, 6 TV, 3 Radio, 1 Datendienst nicht gelistet
+ok 43 - Netzname aus der NIT
+ok 44 - Abstimmung mit DiSEqC-Befehl
+ok 45 - Namen in ISO 6937, UTF-8 und ISO 8859-1 richtig gelesen
+ok 46 - verschluesselter Sender gekennzeichnet
+ok 47 - Eins HD: Deutsch MPEG, Englisch AC-3, Position A
+ok 48 - Videotext-Untertitel erkannt
+ok 49 - HEVC und E-AC-3
+ok 50 - Radiosender ohne Bild
+# Programmfuehrer aus EIT und TDT
+ok 51 - Uhrzeit aus der TDT (18:20 UTC)
+ok 52 - jetzt: Nachrichten 18:00, 45 min
+ok 53 - Beschreibung mit Umlaut
+ok 54 - danach: Reportage 18:45
+ok 55 - Zeitplan ab jetzt: 5 Sendungen, zeitlich sortiert
+ok 56 - EPG-Titel in UTF-8 (Gedankenstrich, nicht in ISO 6937)
+# Position B (DiSEqC-Eingang 2)
+ok 57 - B: 11700 V (oberes Band) und 10950 H aus der NIT, Position 1
+ok 58 - B Sport: zwei Tonspuren
+ok 59 - falscher DiSEqC-Eingang: kein Empfang
+ok 60 - Einband-LNB: Transponder ausserhalb des ZF-Fensters abgewiesen
+# Senderliste: Favoriten, Filter, Speicherformat
+ok 61 - Filter Fernsehen, Radio, Favoriten
+ok 62 - Text schreiben und lesen
+ok 63 - alle Felder nach dem Lesen gleich
+ok 64 - veraenderte Datei abgewiesen, Liste unveraendert
+ok 65 - falsche Pruefsumme abgewiesen
+ok 66 - Suchlauf ersetzt Sender, Favorit bleibt
+ok 67 - Sender eines Empfangswegs entfernen
+# Abbruch, Sender abstimmen, schwaches Signal
+ok 68 - Abbruch beendet den Suchlauf
+ok 69 - 690 MHz: Signal 15 %, keine Sperre
+ok 70 - Sender abstimmen: Sperre, Signal 74 %, SNR 10,4 dB
+ok 71 - beim Abstimmen EPG des Transponders gelesen
+ok 72 - Simulation liefert kein Bild (ehrlich)
+# Tuner ohne DVB-T2, DAB, fehlende Anlage
+ok 73 - Tuner meldet nur DVB-T
+ok 74 - nur DVB-T: Plan ohne T2, nur VHF-Sender
+ok 75 - DAB: ehrlich nicht umgesetzt, keine Sender
+ok 76 - Kabel ohne DVB-C-Tuner: kein Plan
+ok 77 - fehlende Anlage gemeldet
+1..77

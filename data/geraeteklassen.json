@@ -1,0 +1,63 @@
+{
+  "klassen": [
+    {
+      "id": "fernseher",
+      "name": "Fernseher",
+      "extern": false
+    },
+    {
+      "id": "box",
+      "name": "Externe TV-Box",
+      "extern": true
+    },
+    {
+      "id": "stick",
+      "name": "Streaming-Stick",
+      "extern": true
+    },
+    {
+      "id": "monitor",
+      "name": "PC-Monitor",
+      "extern": true
+    },
+    {
+      "id": "unbekannt",
+      "name": "Unbekannte Geräteklasse",
+      "extern": null
+    },
+    {
+      "id": "emulator",
+      "name": "Emulator (Testumgebung)",
+      "extern": true
+    }
+  ],
+  "regeln": [
+    {
+      "muster": "(?:^|[^a-z])(?:tv[ -]?)?stick(?:[^a-z]|$)",
+      "klasse": "stick",
+      "art": "Produktbezeichnung"
+    },
+    {
+      "muster": "(?:^|[^a-z])(?:set-top|settop|tv[ -]box)(?:[^a-z]|$)",
+      "klasse": "box",
+      "art": "Produktbezeichnung"
+    },
+    {
+      "muster": "^magentatv one",
+      "klasse": "box",
+      "art": "Herstellerseite",
+      "fundstelle": "https://www.telekom.de/magenta-tv/geraete/magenta-tv-one"
+    },
+    {
+      "marke": "Samsung",
+      "muster": "^l?[cs][0-9]{2}[a-z][0-9][0-9a-z]{1,2}t$",
+      "klasse": "monitor",
+      "art": "Modellschema, nicht belegt"
+    },
+    {
+      "muster": "(?:^|[^a-z])monitor(?:[^a-z]|$)",
+      "klasse": "monitor",
+      "art": "Produktbezeichnung"
+    }
+  ]
+}

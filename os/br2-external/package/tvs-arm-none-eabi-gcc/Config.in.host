@@ -1,0 +1,6 @@
+config BR2_PACKAGE_HOST_TVS_ARM_NONE_EABI_GCC
+	bool "host arm-none-eabi gcc (aus Quellen, TF-A rk3399 M0)"
+	help
+	  arm-none-eabi-Compiler (gcc 14.3.0, binutils 2.44) aus den
+	  lokalen, geprueften Quellarchiven fuer die Cortex-M0-Firmware
+	  von TF-A rk3399. Ersetzt das Arm-Binaerpaket. Nur Bauwerkzeug.

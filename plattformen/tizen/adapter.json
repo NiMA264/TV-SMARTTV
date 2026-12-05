@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "tizen",
+  "name": "Samsung Tizen",
+  "quellen": {
+    "geraet": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html"
+    },
+    "faq": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.samsung.com/smarttv/develop/faq/application-testing.html"
+    },
+    "tasten": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.samsung.com/smarttv/develop/guides/user-interaction/remote-control.html"
+    },
+    "engine": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html"
+    },
+    "usbUpdate": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://www.samsung.com/hk_en/support/tv-audio-video/how-to-update-the-samsung-tvs-firmware-using-a-usb-drive/"
+    }
+  },
+  "erkennung": {
+    "ssdp": [
+      "tizen"
+    ],
+    "dateien": [
+      "http://tizen.org/",
+      "org.tizen."
+    ]
+  },
+  "methoden": [
+    {
+      "id": "entwicklermodus",
+      "name": "App per Entwicklermodus",
+      "modus": "app-befristet",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "dokumentiert",
+      "startbildschirm": "bleibt",
+      "grund": "App per Entwicklermodus vom PC im selben Netz, Zertifikat nötig. Laut Samsung-FAQ können so installierte Test-Apps beim Ausschalten oder Trennen entfernt werden.",
+      "quellen": [
+        "geraet",
+        "faq"
+      ]
+    },
+    {
+      "id": "usb-app",
+      "name": "App per USB",
+      "modus": "app",
+      "transporte": [
+        "usb"
+      ],
+      "beleg": "nicht-vorgesehen",
+      "startbildschirm": "bleibt",
+      "grund": "Samsung unterstützt die App-Installation per USB nicht mehr.",
+      "quellen": [
+        "geraet"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "web",
+    "tasten": {
+      "links": [
+        37
+      ],
+      "hoch": [
+        38
+      ],
+      "rechts": [
+        39
+      ],
+      "runter": [
+        40
+      ],
+      "ok": [
+        13
+      ],
+      "zurueck": [
+        10009
+      ]
+    },
+    "grund": "Web-App. Älteste dokumentierte Engine ist WebKit (Tizen 2.4)."
+  },
+  "usb": {
+    "datentraeger": {
+      "beleg": "nicht-vorgesehen",
+      "grund": "App-Installation per USB wird nicht mehr unterstützt.",
+      "quellen": [
+        "geraet"
+      ]
+    },
+    "update": {
+      "beleg": "dokumentiert",
+      "grund": "Nur originale Firmware des Herstellers für genau dieses Modell. TV-SMARTTV schreibt sie nicht.",
+      "quellen": [
+        "usbUpdate"
+      ]
+    },
+    "installation": {
+      "beleg": "nicht-vorgesehen",
+      "grund": "Kein Start fremder Programme von USB dokumentiert.",
+      "quellen": [
+        "geraet"
+      ]
+    }
+  },
+  "grenzen": [
+    "Nur Browser-Vorschau der Runtime.",
+    "Emulator verlangt laut Samsung unter Windows Intel VT-x und HAXM, hier nicht testbar."
+  ]
+}

@@ -1,0 +1,19 @@
+﻿== 1 gueltig
+bootloader_bytes=1200000 sha256_fip=d17bf5bc1ef65f4f9a1d66a98d0cdc7503bcff19184945c3b8542b814fd921e4 sha256_abbild=cbdb9cfc1a5a2b5c62ece4f0aaad4f0739e0b882e0698af3baa5392711e461c8
+rc=0
+== 2 Ausgabe existiert
+Ausgabe existiert schon: /opt/tvsmart/c4-fip-probe/disk-c4.img
+rc=2
+== 3 Geraet als Ausgabe
+Ausgabe darf kein Geraet sein: /dev/sdz
+rc=2
+== 4 zu gross
+Bootloader 3145729 Bytes, Platz bis 3 MiB
+rc=1
+== 5 Bereich schon belegt
+Bootloaderbereich in /opt/tvsmart/c4-fip-probe/disk-c4.img nicht leer
+rc=1
+== Kontrolle 1: Tabelle, Zaehler, Partitionen gleich
+tabelle gleich
+ab 3 MiB gleich
+original unveraendert: 32a2327b3c744265

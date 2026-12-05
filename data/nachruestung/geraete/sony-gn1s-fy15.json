@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "id": "sony-gn1s-fy15",
+  "rolle": "familie",
+  "bezeichnung": "Sony BRAVIA R-Serie 2015 (Quellpaket GN1S_Salvia_FY15, Europa)",
+  "stand": "2026-12-02",
+  "kennung": {
+    "modelle": [
+      "KDL-32R303C",
+      "KDL-32R400C",
+      "KDL-32R403C",
+      "KDL-32R405C",
+      "KDL-32R500C",
+      "KDL-32R503C",
+      "KDL-32R505C",
+      "KDL-40R353C",
+      "KDL-40R450C",
+      "KDL-40R453C",
+      "KDL-40R455C",
+      "KDL-40R550C",
+      "KDL-40R553C",
+      "KDL-40R555C",
+      "KDL-48R550C",
+      "KDL-48R553C",
+      "KDL-48R555C",
+      "KDL-32RD303",
+      "KDL-32RE303",
+      "KDL-40RD353",
+      "KDL-40RE353"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software; Tuner-, Demodulator- und Videoverarbeitungstreiber im offiziellen Quellpaket nicht vorhanden. Kein universeller Unmöglichkeitsbeweis.",
+    "datum": "2026-12-02"
+  },
+  "bootfaehigkeit": {
+    "status": "schutz_ungeprueft",
+    "beleg": "quellcodeanalyse",
+    "felder": {
+      "boot_rom": { "implementierung": "Masken-Boot-ROM des MT5880 lädt U-Boot 2011.12 (Quelltext im GPL-Paket)", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "usb_boot": { "implementierung": "U-Boot kann von USB lesen (CONFIG_CMD_USB, CONFIG_USB_STORAGE, FAT, DOS-Partitionen)", "konfiguration": "Ob ein eigenes Abbild vom USB startet, nicht nachgewiesen", "beleg": "quellcodeanalyse" },
+      "usb_update": { "implementierung": "Automatischer USB-Update-Pfad liest upgrade.pkg (sony_fw_2015_*)", "konfiguration": "Für diese Modelle kein modellbezogenes Updateverfahren dokumentiert", "beleg": "quellcodeanalyse" },
+      "paketformat": { "implementierung": "upgrade.pkg (MediaTek-Containerformat)", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "signaturpruefung": { "implementierung": "RSA + PKCS + SHA1/MD5 im Lader implementiert (mt5880_secure_rom.c)", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "signatur_erzwingung": { "implementierung": "OTP-Flag getFullVerifyOTP/setFullVerifyOTP steuert die Vollprüfung", "konfiguration": "OTP-Zustand auf konkreten Geräten NICHT nachgewiesen", "beleg": "quellcodeanalyse" },
+      "kernel_start": { "implementierung": "Linux 3.0, squashfs-Wurzel auf mmcblk0p7/p8 bzw. mtdblock6/7, A/B-Slots; bootm aus dem Lader", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "anzeige_audio": { "implementierung": "Panel-Tabellen im Lader; Bildverarbeitung (nptv) nur Kopfdateien; Ton nur ALSA-Hülle", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "dvb": { "implementierung": "Kein DVB-Kern und keine Tuner-/Demodulatortreiber im Quellpaket", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "recovery": { "implementierung": "A/B-Slots (kernelA/rootfsA) und Rückfalldatei upgrade.golden für die Originalfirmware", "konfiguration": "Rückweg nach einem fremden System nicht dokumentiert; dm-verity schützt die Originalpartition", "beleg": "quellcodeanalyse" },
+      "speicher_ram": { "implementierung": "vmalloc=512mb in den Bootargs; Flash-/RAM-Gesamtgröße im Paket nicht ausgewiesen", "konfiguration": null, "beleg": "quellcodeanalyse" },
+      "nachweisguete": { "implementierung": "Eigene Analyse des offiziellen GPL-Quellpakets (Güte E, nicht belastbar); Quellpaket selbst Güte A", "konfiguration": null, "beleg": "oss" }
+    }
+  },
+  "quellen": {
+    "oss": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://oss.sony.net/Products/Linux/TV/KDL-32R303C.html (Sony Source Code Distribution Service, Europa)"
+    },
+    "usb_allgemein": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.sony.ie/electronics/support/downloads/00015058 (manuelles USB-Update für BRAVIA, nicht für diese Modelle bestätigt)"
+    },
+    "quellcodeanalyse": {
+      "art": "eigene_analyse",
+      "guete": "E",
+      "fundstelle": "docs/nachweise/0.10.0/quellcode-sony-gn1s-fy15/analyse.txt (offizielle Sony-Pakete, MD5 geprüft, nur lesend)"
+    }
+  },
+  "befunde": [
+    {
+      "art": "quellcode_angebot",
+      "gegenstand": "linux-3.0-archive.tar.gz (114 563 004 Bytes, MD5 b4d55738…) und u-boot-2011.12-archive.tar.gz (77 986 514 Bytes, MD5 933ab35d…)",
+      "stand": "analysiert",
+      "ergebnis": "SoC MediaTek MT5880 (CONFIG_ARCH_MT5880, Linux 3.0.13, U-Boot 2011.12 mit MediaTek-Treiberbibliothek). Veröffentlicht als Quelltext: Ethernet (star_mac), ALSA-Hülle für Ton, Panel-Tabellen im Lader. Nicht veröffentlicht: Bildverarbeitung (nptv nur 138 Kopfdateien), Tuner und Demodulator (kein DVB im Kernel), Fernbedienung. Startkette mit Integritätsprüfung (dm-verity aktiv); der SoC kennt einen Secure-Boot-Modus, ob aktiv, unbekannt. Eigene Software installierbar: UNGEPRÜFT.",
+      "beleg": "quellcodeanalyse"
+    },
+    {
+      "art": "firmwareanalyse",
+      "gegenstand": "U-Boot 2011.12 (GN1S_Salvia_FY15), nur lesend: board/mt5880, include/configs/mt5880.h, drv_lib/mt5880",
+      "stand": "analysiert",
+      "ergebnis": "Offizieller USB-Updateweg im Lader vorhanden: liest upgrade.pkg vom USB-Speicher (FAT, CONFIG_CMD_USB/CONFIG_CMD_FAT/CONFIG_USB_STORAGE; EEPROM_USB_UPGRADE_ENABLE=1, AUTO_USB_UPGRADE_ENABLE=0, Sony-Präfix sony_fw_2015_). Der Lader (mt5880_secure_rom.c) IMPLEMENTIERT eine RSA-Signaturprüfung (sig_authetication, RSADecryption, ExtractPKCSblock/PKCS, SHA1 und MD5) mit einem OTP-Flag (getFullVerifyOTP/setFullVerifyOTP) für die erzwungene Vollprüfung. Das zeigt den Quelltextstand (Implementierung). NICHT nachgewiesen ist, ob die Prüfung auf einem konkreten Gerät per OTP erzwungen wird (Konfiguration). Signatur nicht umgangen und nicht weiter untersucht. Eigene Software über diesen Weg: NICHT nachgewiesen.",
+      "beleg": "quellcodeanalyse"
+    }
+  ],
+  "felder": {
+    "hersteller_modell": {
+      "wert": "21 Modellnummern, die Sony demselben Quellpaket zuordnet",
+      "erfuellt": null,
+      "beleg": "oss",
+      "hinweis": "Familie: gilt nur für die genannten Modellnummern; R5xx-Modelle haben Internetfunktionen, R3xx/R4xx sind einfache Geräte (nicht belegt)"
+    },
+    "mainboard_soc": {
+      "wert": "MediaTek MT5880 laut Kernelkonfiguration des Herstellerquellpakets (Plattform GN1S_Salvia_FY15)",
+      "erfuellt": null,
+      "beleg": "quellcodeanalyse",
+      "hinweis": "Aus dem Quellpaket abgeleitet (eigene Analyse, nicht als Beleg gewertet)"
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": "Panel-Tabellen im Lader als Quelltext; Bildverarbeitung (nptv) nur als Kopfdateien; Ton nur als ALSA-Hülle",
+      "erfuellt": null,
+      "beleg": "quellcodeanalyse",
+      "hinweis": "Für ein eigenes System fehlen die Treiber der Bildverarbeitung"
+    },
+    "netzwerk": {
+      "wert": "Ethernet-Treiber star_mac als Quelltext im Kernel",
+      "erfuellt": null,
+      "beleg": "quellcodeanalyse"
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": "Nicht veröffentlicht: kein DVB-Kern und keine Tunertreiber in der Kernelkonfiguration; Empfang über die herstellereigene Treiberschicht",
+      "erfuellt": null,
+      "beleg": "quellcodeanalyse",
+      "hinweis": "Ohne diese Treiber könnte TV-SMARTTV den Tuner nicht nutzen"
+    },
+    "betriebssystem": {
+      "wert": "Linux 3.0 mit U-Boot 2011.12 (laut Quellpaket des Herstellers)",
+      "erfuellt": true,
+      "beleg": "oss"
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Weg für fremde Systeme dokumentiert; der Lader enthält das Herstellerupdate über USB, für diese Modelle keine Anleitung gefunden"
+    },
+    "usb_update": {
+      "wert": "Sony beschreibt das manuelle USB-Update für BRAVIA allgemein",
+      "erfuellt": null,
+      "beleg": "usb_allgemein",
+      "hinweis": "Für diese Modelle keine Updatedatei und kein modellbezogenes Verfahren gefunden"
+    },
+    "signatur": {
+      "wert": "Im U-Boot-Quelltext ist eine RSA-Signaturprüfung implementiert (mt5880_secure_rom.c: sig_authetication, RSADecryption, PKCS, SHA1/MD5) mit einem OTP-Flag für die erzwungene Vollprüfung; dm-verity im Kernel vorhanden",
+      "erfuellt": null,
+      "beleg": "quellcodeanalyse",
+      "hinweis": "Korrektur USB-07: Die Prüfung ist im Quelltext VORHANDEN. Ob sie auf einem konkreten Fernsehgerät per OTP-Fuse erzwungen wird, ist NICHT nachgewiesen (Implementierung ≠ Konfiguration). Daher weder bestätigt versperrt noch bestätigt offen: ungeprüft. Signatur nicht umgangen"
+    },
+    "recovery": {
+      "wert": "A/B-Slots im Lader (kernelA/rootfsA gegenüber kernel/rootfs); USB-Herstellerupdate kennt eine Rückfalldatei upgrade.golden",
+      "erfuellt": null,
+      "beleg": "quellcodeanalyse",
+      "hinweis": "USB-07/08: Diese Rückfallwege gelten der ORIGINALFIRMWARE (golden = Herstellerstand). Ein Rückweg NACH einem fremden System ist nicht dokumentiert; dm-verity schützt die Originalpartition. Eigene Analyse (Güte E), nicht belastbar"
+    }
+  }
+}

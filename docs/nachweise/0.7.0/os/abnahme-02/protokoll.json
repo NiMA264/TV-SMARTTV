@@ -1,0 +1,237 @@
+{
+  "lauf": "abnahme-02",
+  "version": "0.7.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 203,
+  "bestanden": 40,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "A Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7132 ms seit Kernelstart, 17411 ms seit QEMU-Start"
+    },
+    {
+      "name": "A alle neun Schnittstellen der Hardware-Abstraktion bereit",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"grub-bios\",\"update\":\"keins\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A Startmodus normal",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A erster Start nutzt Vorgaben, Datenpartition beständig",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"vorgabe\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70}}"
+    },
+    {
+      "name": "A GRUB-Menü auf der seriellen Konsole",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Kernel ohne Panik und ohne Speicherzugriffsfehler",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Datenpartition eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Startbildschirm sichtbar, 1280x720, nicht leer",
+      "ergebnis": "PASS",
+      "detail": "1280x720, 38.8 % Inhalt, 84 Farben"
+    },
+    {
+      "name": "B Pfeiltasten bewegen den Fokus im Raster, Rand hält",
+      "ergebnis": "PASS",
+      "detail": "Netzwerk -> Neu starten"
+    },
+    {
+      "name": "B Fokuswechsel ist sichtbar",
+      "ergebnis": "PASS",
+      "detail": "12.66 % geändert"
+    },
+    {
+      "name": "C Sprache wechselt auf Englisch und wird beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "C Schrift groß, Fokus bleibt auf der Zeile",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "C Lautstärke 70 -> 60",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "D Netzwerk verbunden mit DHCP-Adresse",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"vorhanden\":1,\"verbunden\":1,\"ipv4\":\"10.0.2.15\",\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}"
+    },
+    {
+      "name": "D Kabel ab und wieder an wird erkannt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "E Testbild dekodiert und angezeigt",
+      "ergebnis": "PASS",
+      "detail": "21 Farben in der Bildmitte"
+    },
+    {
+      "name": "E Ton gespielt bis zum Ende, mit Lautstärke 60",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "E Video läuft (Bilder ändern sich)",
+      "ergebnis": "PASS",
+      "detail": "23.68 % der Bildmitte geändert"
+    },
+    {
+      "name": "E Zurück beendet das Video",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "F Programm ab und auf blättern die Systemseite",
+      "ergebnis": "PASS",
+      "detail": "y 245 -> 0"
+    },
+    {
+      "name": "G Messwerte der Oberfläche",
+      "ergebnis": "PASS",
+      "detail": "RSS 9088 kB, frei 463608 von 497084 kB, Last 0.13"
+    },
+    {
+      "name": "H Rückfrage: OK auf Nein bricht ab",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "H Datenpartition vor dem Neustart ausgehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "H Neustart über init, Oberfläche wieder bereit",
+      "ergebnis": "PASS",
+      "detail": "26278 ms bis bereit, Gast 7193 ms"
+    },
+    {
+      "name": "H Einstellungen nach Neustart erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60}}"
+    },
+    {
+      "name": "H Datenpartition war sauber ausgehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "I Ausschalten beendet die Maschine",
+      "ergebnis": "PASS",
+      "detail": "Code 0, 4197 ms"
+    },
+    {
+      "name": "I Datenpartition vor dem Ausschalten ausgehängt, Kernel schaltet ab",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "J zweiter Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 11462 ms seit Kernelstart, 21761 ms seit QEMU-Start"
+    },
+    {
+      "name": "J Einstellungen nach Ausschalten erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60}}"
+    },
+    {
+      "name": "J kein unsauberes Dateisystem",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "K Vorbereitung: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5078 ms seit Kernelstart, 13238 ms seit QEMU-Start"
+    },
+    {
+      "name": "K Einstellung übersteht hartes Zurücksetzen (atomares Schreiben)",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70}}"
+    },
+    {
+      "name": "K GRUB-Eintrag Wiederherstellung startet den Wiederherstellungsmodus",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "K Menütaste öffnet im Wiederherstellungsmodus keine Einstellungen",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "K Einstellungen zurückgesetzt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "K danach normaler Start mit Vorgaben",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"vorgabe\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70}}"
+    },
+    {
+      "name": "L Absturz wird protokolliert und die Oberfläche startet neu",
+      "ergebnis": "PASS",
+      "detail": "Ausstiegscode 134"
+    },
+    {
+      "name": "M Fehler gemeldet, Betrieb mit flüchtigem Speicher",
+      "ergebnis": "PASS",
+      "detail": "Datenpartition /dev/vda2 nicht eingehaengt"
+    },
+    {
+      "name": "E Ton am Audioausgang des Emulators hörbar",
+      "ergebnis": "PASS",
+      "detail": "RMS 6756, Spitze 9829, 2.77 s laut"
+    }
+  ],
+  "messungen": {
+    "abbild": {
+      "bytes": 117587456,
+      "sha256": "ea636f87c0c4cfbc49a198e7cb538d6b0cd67a4fe85a483a47c2aecf9d9af9f2"
+    },
+    "betrieb": {
+      "uptime_ms": 36926,
+      "rss_kb": 9088,
+      "mem_total_kb": 497084,
+      "mem_avail_kb": 463608,
+      "last1": 0.13
+    },
+    "neustart_ms": 26278,
+    "ton": {
+      "gueltig": true,
+      "rate": 44100,
+      "kanaele": 2,
+      "bits": 16,
+      "sekunden": 3.0815419501133787,
+      "rms": 6756,
+      "spitze": 9829,
+      "laute_sekunden": 2.7694557823129253
+    }
+  }
+}

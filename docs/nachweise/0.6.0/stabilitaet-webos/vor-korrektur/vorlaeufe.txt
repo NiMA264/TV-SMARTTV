@@ -1,0 +1,1 @@
+Vor der Serie, webOS 6.0, 0.6.0: 36 PASS 12 FAIL, 19 PASS 12 FAIL, 78 PASS 0 FAIL. Gegenprobe 0.5.0: 63 PASS 0 FAIL.

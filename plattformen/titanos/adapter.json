@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "titanos",
+  "name": "Titan OS",
+  "quellen": {
+    "einfuehrung": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://docs.titanos.tv/introduction"
+    },
+    "veroeffentlichung": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://docs.titanos.tv/publishing"
+    }
+  },
+  "erkennung": {
+    "ssdp": [
+      "titan os",
+      "titanos"
+    ]
+  },
+  "methoden": [
+    {
+      "id": "portal",
+      "name": "Gehostete App über Partnerportal",
+      "modus": "app",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "dokumentiert",
+      "startbildschirm": "bleibt",
+      "grund": "HTML5-App unter eigener Adresse. Veröffentlichung mit Konto, Prüfung und Vereinbarung mit Titan OS.",
+      "quellen": [
+        "einfuehrung",
+        "veroeffentlichung"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "unbekannt",
+    "grund": "Web-Runtime passt grundsätzlich, Tastencodes und Test am Gerät fehlen."
+  }
+}

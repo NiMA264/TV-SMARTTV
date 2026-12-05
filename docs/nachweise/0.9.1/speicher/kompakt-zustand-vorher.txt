@@ -1,0 +1,87 @@
+﻿== vorher 2026-12-01T16:02:21Z
+== Prozesse (ohne Kernel-Threads)
+      1       0       2 systemd         /sbin/init
+      2       1       2 init-systemd(TV /init
+      3       2       2 init-watcher    init-watcher
+     10       2       1 init            plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+     43       1       1 systemd-journal /usr/lib/systemd/systemd-journald
+     82       1       1 systemd-udevd   /usr/lib/systemd/systemd-udevd
+    117      82       0 (udev-worker)   (udev-worker)
+    118      82       0 (udev-worker)   (udev-worker)
+    119      82       0 (udev-worker)   (udev-worker)
+    120      82       0 (udev-worker)   (udev-worker)
+    121      82       0 (udev-worker)   (udev-worker)
+    122      82       0 (udev-worker)   (udev-worker)
+    123      82       0 (udev-worker)   (udev-worker)
+    124       1       0 cron            /usr/sbin/cron -f
+    125       1       0 dbus-daemon     /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    126      82       0 (udev-worker)   (udev-worker)
+    127      82       0 (udev-worker)   (udev-worker)
+    129      82       0 (udev-worker)   (udev-worker)
+    131      82       0 (udev-worker)   (udev-worker)
+    133      82       0 (udev-worker)   (udev-worker)
+    134      82       0 (udev-worker)   (udev-worker)
+    135       1       0 systemd-logind  /usr/lib/systemd/systemd-logind
+    136      82       0 (udev-worker)   (udev-worker)
+    137      82       0 (udev-worker)   (udev-worker)
+    139      82       0 (udev-worker)   (udev-worker)
+    140      82       0 (udev-worker)   (udev-worker)
+    141      82       0 (udev-worker)   (udev-worker)
+    146      82       0 (udev-worker)   (udev-worker)
+    147      82       0 (udev-worker)   (udev-worker)
+    149      82       0 (udev-worker)   (udev-worker)
+    153      82       0 (udev-worker)   (udev-worker)
+    156      82       0 (udev-worker)   (udev-worker)
+    159      82       0 (udev-worker)   (udev-worker)
+    163      82       0 (udev-worker)   (udev-worker)
+    166      82       0 (udev-worker)   (udev-worker)
+    171      82       0 (udev-worker)   (udev-worker)
+    172      82       0 (udev-worker)   (udev-worker)
+    173      82       0 (udev-worker)   (udev-worker)
+    174      82       0 (udev-worker)   (udev-worker)
+    175      82       0 (udev-worker)   (udev-worker)
+    176      82       0 (udev-worker)   (udev-worker)
+    177      82       0 (udev-worker)   (udev-worker)
+    178      82       0 (udev-worker)   (udev-worker)
+    179      82       0 (udev-worker)   (udev-worker)
+    180      82       0 (udev-worker)   (udev-worker)
+    181      82       0 (udev-worker)   (udev-worker)
+    182      82       0 (udev-worker)   (udev-worker)
+    183      82       0 (udev-worker)   (udev-worker)
+    184      82       0 (udev-worker)   (udev-worker)
+    185      82       0 (udev-worker)   (udev-worker)
+    186      82       0 (udev-worker)   (udev-worker)
+    188      82       0 (udev-worker)   (udev-worker)
+    189      82       0 (udev-worker)   (udev-worker)
+    192      82       0 (udev-worker)   (udev-worker)
+    194      82       0 (udev-worker)   (udev-worker)
+    197       1       0 agetty          /sbin/agetty -o -- \u --noreset --noclear - linux
+    202       2       0 SessionLeader   /init
+    203     202       0 Relay(204)      /init
+    205       2       0 login           login -- root
+    215       1       0 systemd         /usr/lib/systemd/systemd --user
+    217     215       0 (sd-pam)        (sd-pam)
+    226     205       0 bash            -bash
+== Bau-/Emulatorprozesse: 0
+== df
+/dev/sdd       1081101176832 44626898944 981481922560   5% /
+== Dateisystem
+geraet /dev/sdd
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present
+Filesystem state:         clean
+Errors behavior:          Continue
+Mount count:              285
+Last checked:             Mon Nov 23 05:53:40 2026
+ext4-Fehler im Kernelprotokoll: 0
+== Fingerabdruck aktive Ordner
+51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+== Inhalt /opt/tvsmart
+ansicht bau bau-0.9.1-c4 bau-0.9.1-rp64 bau-0.9-aarch64 bau-aarch64 buildroot-2026.02.3 dl laeufe quelle-0.8.0-530841e quelle-0.8.0-8f446bd quelle-0.9.1-25da618 quelle-0.9.1-d59aef4 quellen s4-proto schluessel vollbau-0.8 vollbau-0.9-r1 vollbau-0.9-s3 
+== Toolchains
+/opt/tvsmart/bau-0.9.1-rp64/host/bin/aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+  kompiliert: ELF 64-bit LSB executable, ARM aarch64
+/opt/tvsmart/bau-0.9.1-c4/host/bin/aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+  kompiliert: ELF 64-bit LSB executable, ARM aarch64
+/opt/tvsmart/bau/host/bin/x86_64-buildroot-linux-musl-gcc: x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+  kompiliert: ELF 64-bit LSB executable, x86-64
+vorhanden: /opt/tvsmart/bau/host/bin/x86_64-buildroot-linux-musl-gcc

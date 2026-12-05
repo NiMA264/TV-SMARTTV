@@ -1,0 +1,410 @@
+#!/bin/sh
+# Aktualisierung mit Systempartitionen A und B. Bootsteuerung ueber die GRUB-Umgebung (grubenv + grubenv.b,
+# update=ab-grub) oder ueber die rohe Steuerpartition fuer U-Boot (update=ab-uboot), siehe unten.
+#   tvs-update installiere     signiertes Paket vom Medium pruefen, in die inaktive Partition schreiben, Probestart setzen
+#   tvs-update boot            beim Start: Bootsteuerung lesen und reparieren, Rueckfall melden, Probestart ueberwachen
+#   tvs-update bestaetige      Probestart als gelungen festschreiben
+#   tvs-update gesund kurz|lang  Startzaehler (kurz) bzw. auch Watchdog-Zaehler (lang) zuruecksetzen
+#   tvs-update wache GRUND     Ausloesung des Watchdogs zaehlen (Aufruf durch tvs-wache)
+#   tvs-update env             Bootsteuerung ausgeben
+#   tvs-update medium-pruefe|medium-schreibe|setze   nur fuer das Wiederherstellungssystem (ab S3), siehe unten
+# Pakete (Format TVS-UPDATE-2) tragen ein Manifest mit Ed25519-Signatur. Geprueft wird mit tvs-signatur (libsodium)
+# gegen den fest im System hinterlegten Pruefschluessel, bevor irgendetwas geschrieben wird.
+# Fuer Pruefungen ausserhalb des Geraets lassen sich alle Pfade ueber Umgebungsvariablen umlenken
+# (TVS_PROFIL, TVS_STEUERUNG_DIR, TVS_SYSTEM_DIR, TVS_MEDIUM, TVS_RUN, TVS_DATEN, TVS_SLOT, TVS_BAU, TVS_NEUSTART,
+# TVS_SIGNATUR, TVS_SCHLUESSEL, TVS_CMDLINE); dann wird nichts eingehaengt und kein Neustart ausgeloest.
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+PROFIL=${TVS_PROFIL:-/etc/tvs/profil.conf}
+RUN=${TVS_RUN:-/run/tvs}
+STATUS=$RUN/update-status
+SIGNATUR=${TVS_SIGNATUR:-/usr/bin/tvs-signatur}
+CMDLINE=${TVS_CMDLINE:-/proc/cmdline}
+MB=1048576
+wert() { sed -n "s/^$1=//p" "$PROFIL" | head -n 1; }
+SCHLUESSEL=${TVS_SCHLUESSEL:-$(wert update.schluessel)}
+[ -n "$SCHLUESSEL" ] || SCHLUESSEL=/etc/tvs/update-schluessel
+
+DATEN=${TVS_DATEN:-$(wert speicher.daten)}
+[ -n "$DATEN" ] || DATEN=/daten
+MEDIUM=${TVS_MEDIUM:-$(wert update.medium)}
+STEUER_GERAET=$(wert update.steuerung)
+mkdir -p "$RUN"
+
+kopt() { sed -n "s/.*[[:space:]]$1=\([^[:space:]]*\).*/\1/p; s/^$1=\([^[:space:]]*\).*/\1/p" "$CMDLINE" 2>/dev/null | head -n 1; }
+slot() {
+	if [ -n "${TVS_SLOT:-}" ]; then echo "$TVS_SLOT"; return; fi
+	s=$(kopt tvs.slot)
+	case "$s" in A|B) echo "$s" ;; *) echo A ;; esac
+}
+anderer() { [ "$1" = A ] && echo B || echo A; }
+system_geraet() { [ -n "${TVS_SYSTEM_DIR:-}" ] && echo "$TVS_SYSTEM_DIR/system-$1" || wert "update.system.$1"; }
+bauwert() { sed -n "s/^$1=//p" "${TVS_BAU:-/etc/tvs/bau.conf}" | head -n 1; }
+version() { bauwert version; }
+zahl() { case "$1" in ''|*[!0-9]*) echo 0 ;; *) echo "$1" ;; esac; }
+protokoll() { mkdir -p "$DATEN/protokoll"; echo "$(cut -d' ' -f1 /proc/uptime) $*" >> "$DATEN/protokoll/update.log"; }
+melde() { echo "TVS:update $1"; }
+# Neustart ueber init (BusyBox: SIGTERM an PID 1). In Pruefungen ausserhalb des Geraets durch TVS_NEUSTART ersetzt.
+neustart() { if [ -n "${TVS_NEUSTART:-}" ]; then $TVS_NEUSTART; else kill -TERM 1; fi; }
+
+# ---------- Bootsteuerung ----------
+# Zwei Umsetzungen mit denselben Werten und derselben Regel (Hauptkopie, Sicherung, gueltig nur mit tvs_env=1):
+#   update=ab-grub   (qemu-x86_64) grubenv und grubenv.b auf der ext4-Steuerpartition, nur bei Bedarf eingehaengt.
+#                    Geschrieben wird je Datei ueber eine neue Datei und rename im selben Ordner.
+#   update=ab-uboot  (qemu-aarch64) rohe Steuerpartition, Hauptkopie ab Block 0, Sicherung ab Block 0x40, je
+#                    1024 Bytes: 896 Bytes Zeilen (mit '#' aufgefuellt), dann pruef=SHA-256 dieser 896 Bytes.
+#                    Eine halb geschriebene Kopie faellt an der Pruefsumme durch. Aufbau wie in tvsmart.env (U-Boot).
+# In beiden Faellen erst die Hauptkopie, dann die Sicherung: Ein Stromausfall trifft hoechstens eine.
+ART=$(wert update)
+steuer_auf() {
+	if [ "$ART" = ab-uboot ]; then
+		STEUER_ROH=${TVS_STEUERUNG_DIR:+$TVS_STEUERUNG_DIR/steuerung.roh}
+		[ -n "$STEUER_ROH" ] || STEUER_ROH=$STEUER_GERAET
+		[ -e "$STEUER_ROH" ]
+		return
+	fi
+	if [ -n "${TVS_STEUERUNG_DIR:-}" ]; then STEUER=$TVS_STEUERUNG_DIR; return 0; fi
+	STEUER=$RUN/steuerung
+	mkdir -p "$STEUER"
+	mount -t ext4 -o "$1,noatime,nosuid,nodev,noexec" "$STEUER_GERAET" "$STEUER"
+}
+steuer_zu() {
+	[ "$ART" = ab-uboot ] && { sync; return 0; }
+	[ -n "${TVS_STEUERUNG_DIR:-}" ] || { sync; umount "$STEUER"; }
+}
+env_gueltig() {
+	[ -f "$1" ] && [ "$(wc -c < "$1")" = 1024 ] && head -n 1 "$1" | grep -q '^# GRUB Environment Block$' && grep -q '^tvs_env=1$' "$1"
+}
+# Eigene Variablennamen (_b...): Die Shell kennt keine lokalen Variablen, installiere() nutzt soll/ist/n selbst.
+block_gueltig() {
+	[ -f "$1" ] && [ "$(wc -c < "$1")" = 1024 ] || return 1
+	_bsoll=$(tail -c 128 "$1" | tr -d '\000' | sed -n 's/^pruef=\([0-9a-f]\{64\}\).*/\1/p' | head -n 1)
+	_bist=$(head -c 896 "$1" | sha256sum | cut -c1-64)
+	[ -n "$_bsoll" ] && [ "$_bsoll" = "$_bist" ] && head -c 896 "$1" | grep -q '^tvs_env=1$'
+}
+# Setzt ENV_DATEI und ENV_QUELLE (haupt, sicherung, keine).
+env_waehle() {
+	if [ "$ART" = ab-uboot ]; then
+		dd if="$STEUER_ROH" bs=512 skip=0 count=2 2>/dev/null > "$RUN/steuer-haupt"
+		dd if="$STEUER_ROH" bs=512 skip=64 count=2 2>/dev/null > "$RUN/steuer-sicherung"
+		if block_gueltig "$RUN/steuer-haupt"; then ENV_DATEI=$RUN/steuer-haupt; ENV_QUELLE=haupt
+		elif block_gueltig "$RUN/steuer-sicherung"; then ENV_DATEI=$RUN/steuer-sicherung; ENV_QUELLE=sicherung
+		else ENV_DATEI=; ENV_QUELLE=keine; fi
+		return 0
+	fi
+	G=$STEUER/boot/grub
+	if env_gueltig "$G/grubenv"; then ENV_DATEI=$G/grubenv; ENV_QUELLE=haupt
+	elif env_gueltig "$G/grubenv.b"; then ENV_DATEI=$G/grubenv.b; ENV_QUELLE=sicherung
+	else ENV_DATEI=; ENV_QUELLE=keine; fi
+}
+env_lies() {
+	[ -n "$ENV_DATEI" ] || return 1
+	if [ "$ART" = ab-uboot ]; then head -c 896 "$ENV_DATEI" | grep -v '^#' | grep '='
+	else grep -v '^#' "$ENV_DATEI" | grep '='; fi
+}
+
+env_schreibe_datei() {  # env_schreibe_datei ZIEL INHALT_DATEI
+	n=$(wc -c < "$2")
+	[ "$n" -le 1024 ] || return 1
+	{ cat "$2"; head -c $((1024 - n)) /dev/zero | tr '\000' '#'; } > "$1.neu" || return 1
+	sync
+	mv -f "$1.neu" "$1" && sync
+}
+
+block_schreibe() {  # block_schreibe BLOCK INHALT_DATEI: Kopie ab Block BLOCK der rohen Steuerpartition
+	_bn=$(wc -c < "$2")
+	[ "$_bn" -le 895 ] || return 1
+	_bb=$RUN/steuer-block
+	{ cat "$2"; head -c $((895 - _bn)) /dev/zero | tr '\000' '#'; printf '\n'; } > "$_bb" || return 1
+	printf 'pruef=%s\n' "$(sha256sum "$_bb" | cut -c1-64)" > "$_bb.p"
+	_bm=$(wc -c < "$_bb.p")
+	{ cat "$_bb.p"; head -c $((127 - _bm)) /dev/zero | tr '\000' '#'; printf '\n'; } >> "$_bb"
+	rm -f "$_bb.p"
+	[ "$(wc -c < "$_bb")" = 1024 ] || return 1
+	dd if="$_bb" of="$STEUER_ROH" bs=512 seek="$1" count=2 conv=notrunc 2>/dev/null || return 1
+	rm -f "$_bb"
+	sync
+}
+
+env_setze() {
+	# Aufruf: env_setze schluessel=wert ...; uebrige Schluessel bleiben erhalten. Schreibt Haupt- und Sicherungskopie.
+	steuer_auf rw || return 1
+	env_waehle
+	alt=$(env_lies)
+	roh=$RUN/grubenv.roh
+	{
+		[ "$ART" = ab-uboot ] || echo "# GRUB Environment Block"
+		echo "tvs_env=1"
+		echo "$alt" | while IFS= read -r z; do
+			[ -n "$z" ] || continue
+			k=${z%%=*}; ersetzt=0
+			[ "$k" = tvs_env ] && continue
+			for p in "$@"; do [ "${p%%=*}" = "$k" ] && ersetzt=1; done
+			[ "$ersetzt" = 1 ] || echo "$z"
+		done
+		for p in "$@"; do echo "$p"; done
+	} > "$roh"
+	r=0
+	if [ "$ART" = ab-uboot ]; then
+		block_schreibe 0 "$roh" || r=1
+		[ "$r" = 0 ] && { block_schreibe 64 "$roh" || r=1; }
+	else
+		env_schreibe_datei "$STEUER/boot/grub/grubenv" "$roh" || r=1
+		[ "$r" = 0 ] && { env_schreibe_datei "$STEUER/boot/grub/grubenv.b" "$roh" || r=1; }
+	fi
+	rm -f "$roh"
+	steuer_zu
+	return $r
+}
+
+env_kopie() {
+	steuer_auf ro || return 1
+	env_waehle
+	env_lies > "$RUN/bootsteuerung.neu"
+	echo "quelle=$ENV_QUELLE" >> "$RUN/bootsteuerung.neu"
+	steuer_zu
+	mv -f "$RUN/bootsteuerung.neu" "$RUN/bootsteuerung"
+}
+
+env_wert() { sed -n "s/^$1=//p" "$RUN/bootsteuerung" | head -n 1; }
+
+# ---------- Installation ----------
+phase() { printf 'phase=%s\nfortschritt=%s\ngrund=%s\n' "$1" "$2" "${3:-}" > "$STATUS.neu"; mv -f "$STATUS.neu" "$STATUS"; }
+abbruch() { phase fehler 0 "$1"; protokoll "abbruch $1 ${2:-}"; melde "{\"ereignis\":\"abgewiesen\",\"grund\":\"$1\",\"detail\":\"${2:-}\"}"; exit 1; }
+
+# Manifest eines Pakets auf MEDIUM pruefen (Schritte 1 und 2 der Installation): Signatur vor allen anderen Angaben,
+# dann Geraet, Ziel und Form der Angaben. Setzt bytes, soll, neu_version, folge. Bricht mit abbruch ab.
+#   manifest_pruefe ZIEL   (system: Partition A/B; installation: Tabellenvorlage und Wiederherstellung, ab S3)
+manifest_pruefe() {
+	[ -n "$MEDIUM" ] && [ -r "$MEDIUM" ] || abbruch update_kein_medium
+	# Manifest: Textzeilen im ersten 4-KiB-Block, ohne die Nullbytes der Auffuellung.
+	MANIFEST=$RUN/manifest
+	dd if="$MEDIUM" bs=4096 count=1 2>/dev/null | tr -d '\000' > "$MANIFEST"
+	case "$(kv format)" in
+		TVS-UPDATE-2) ;;
+		TVS-UPDATE-1) abbruch update_unsigniert "Format 1 ohne Signatur" ;;
+		*) abbruch update_format "Kopf" ;;
+	esac
+	# 1. Signatur des Manifests, vor allen anderen Angaben und vor jedem Schreibzugriff.
+	[ -x "$SIGNATUR" ] || [ -n "${TVS_SIGNATUR:-}" ] || abbruch update_signatur "Pruefprogramm fehlt"
+	[ -r "$SCHLUESSEL" ] || abbruch update_schluessel "Pruefschluessel fehlt"
+	aus=$($SIGNATUR pruefe "$SCHLUESSEL" "$MANIFEST" 2>&1); r=$?
+	case "$r" in
+		0) ;;
+		1) abbruch update_signatur "$aus" ;;
+		3) abbruch update_schluessel "$aus" ;;
+		*) abbruch update_format "Signatur: $aus" ;;
+	esac
+	# 2. Angaben des signierten Manifests
+	[ "$(kv geraet)" = "$(bauwert geraet)" ] || abbruch update_geraet "$(kv geraet)"
+	[ "$(kv ziel)" = "$1" ] || abbruch update_format "ziel"
+	bytes=$(kv bytes); soll=$(kv sha256); neu_version=$(kv version); folge=$(kv folge)
+	case "$bytes" in ''|*[!0-9]*) abbruch update_format "bytes" ;; esac
+	case "$folge" in ''|*[!0-9]*) abbruch update_format "folge" ;; esac
+	echo "$soll" | grep -qE '^[0-9a-f]{64}$' || abbruch update_format "sha256"
+	[ $((bytes % MB)) -eq 0 ] && [ "$bytes" -gt 0 ] || abbruch update_format "Groesse kein Vielfaches von 1 MiB"
+	mbs=$((bytes / MB))
+}
+kv() { sed -n "s/^$1=//p" "$MANIFEST" | head -n 1; }
+# Nutzdaten (ab 1 MiB des Mediums) gegen die signierte Pruefsumme; nach manifest_pruefe.
+nutzdaten_pruefe() {
+	ist=$(dd if="$MEDIUM" bs=$MB skip=1 count="$mbs" 2>/dev/null | sha256sum | cut -d' ' -f1)
+	[ "$ist" = "$soll" ] || abbruch update_pruefsumme "Medium $ist"
+}
+
+installiere() {
+	phase pruefen 0
+	manifest_pruefe system
+	env_kopie || abbruch update_steuerung
+	# 3. Kein Versionsrueckschritt: hoeher als das laufende System und nicht unter der bestaetigten Mindestfolge.
+	jetzt=$(zahl "$(bauwert folge)"); mindest=$(zahl "$(env_wert min_folge)")
+	[ "$folge" -gt "$jetzt" ] && [ "$folge" -ge "$mindest" ] || abbruch update_rueckschritt "Folge $folge, laufend $jetzt, mindestens $mindest"
+	[ -z "$(env_wert probe)" ] || abbruch update_probe_offen "$(env_wert probe)"
+	aktiv=$(slot); ziel=$(anderer "$aktiv"); geraet=$(system_geraet "$ziel")
+	[ -n "$geraet" ] && [ -e "$geraet" ] || abbruch update_partition_fehlt "$ziel"
+	n=$(basename "$geraet")
+	if [ -f "/sys/class/block/$n/size" ]; then platz=$(( $(cat "/sys/class/block/$n/size") * 512 )); else platz=$(wc -c < "$geraet"); fi
+	[ "$bytes" -le "$platz" ] || abbruch update_zu_gross "$bytes > $platz"
+	protokoll "beginn $neu_version (Folge $folge) nach $ziel ($geraet), $bytes Bytes, Schluessel $(kv schluessel)"
+	melde "{\"ereignis\":\"beginn\",\"version\":\"$neu_version\",\"folge\":$folge,\"ziel\":\"$ziel\",\"bytes\":$bytes,\"schluessel\":\"$(kv schluessel)\"}"
+
+	# 4. Nutzdaten auf dem Medium gegen die signierte Pruefsumme, bevor irgendetwas geschrieben wird.
+	nutzdaten_pruefe
+	# 5. Ziel zuerst als ungueltig markieren und unbrauchbar machen: ein halb geschriebenes System darf nie wie ein
+	#    ganzes aussehen, und GRUB darf nach Fehlstarts nicht dorthin wechseln. Erst danach gilt die Phase Schreiben.
+	env_setze "gut_$ziel=" || abbruch update_steuerung
+	dd if=/dev/zero of="$geraet" bs=$MB count=1 conv=notrunc 2>/dev/null; sync
+	phase schreiben 0
+	i=0
+	while [ "$i" -lt "$mbs" ]; do
+		n=8; [ $((i + n)) -gt "$mbs" ] && n=$((mbs - i))
+		dd if="$MEDIUM" of="$geraet" bs=$MB skip=$((1 + i)) seek="$i" count="$n" conv=notrunc 2>/dev/null || abbruch update_schreibfehler "bei $i MiB"
+		i=$((i + n))
+		sync
+		phase schreiben $((i * 100 / mbs))
+	done
+	# 6. Geschriebene Partition erneut pruefen.
+	phase kontrolle 100
+	ist=$(dd if="$geraet" bs=$MB count="$mbs" 2>/dev/null | sha256sum | cut -d' ' -f1)
+	[ "$ist" = "$soll" ] || abbruch update_kontrollfehler "Partition $ist"
+	# 7. Einstellungen sichern; die Datenpartition selbst wird nie geschrieben.
+	[ -f "$DATEN/einstellungen.conf" ] && cp -f "$DATEN/einstellungen.conf" "$DATEN/einstellungen.vor-update" && sync
+	# 8. Erst jetzt den Probestart setzen. Bricht der Vorgang davor ab, startet weiter das bisherige System.
+	env_setze "probe=$ziel" "probe_rest=3" "rueckfall=0" "probe_version=$neu_version" "probe_folge=$folge" "vorher_version=$(version)" || abbruch update_steuerung
+	env_kopie
+	phase fertig 100
+	protokoll "geschrieben und geprueft, Probestart $ziel gesetzt"
+	melde "{\"ereignis\":\"bereit_zum_neustart\",\"ziel\":\"$ziel\",\"version\":\"$neu_version\",\"folge\":$folge,\"sha256\":\"$soll\"}"
+}
+
+# ---------- Start ----------
+warte_bereit() {  # warte_bereit SEKUNDEN
+	i=0
+	while [ ! -f "$RUN/bereit" ] && [ "$i" -lt "$1" ]; do sleep 1; i=$((i + 1)); done
+	[ -f "$RUN/bereit" ]
+}
+
+boot() {
+	s=$(slot)
+	modus=$(kopt tvs.modus); [ -n "$modus" ] || modus=normal
+	if ! env_kopie; then melde "{\"ereignis\":\"fehler\",\"grund\":\"steuerung_nicht_lesbar\"}"; return 0; fi
+	quelle=$(env_wert quelle); grub_quelle=$(kopt tvs.steuer)
+	# Beschaedigte Bootsteuerung reparieren: aus der gueltigen Datei, sonst aus dem, was gerade laeuft.
+	if [ "$quelle" = keine ]; then
+		protokoll "bootsteuerung ungueltig (GRUB: $grub_quelle), neu fuer $s"
+		melde "{\"ereignis\":\"steuerung_repariert\",\"quelle\":\"keine\",\"grub\":\"$grub_quelle\",\"slot\":\"$s\"}"
+		env_setze "aktiv=$s" "gut_$s=1" "zaehler=1" "wache=0" "wechsel=0" && env_kopie
+	elif [ "$quelle" != haupt ] || { [ -n "$grub_quelle" ] && [ "$grub_quelle" != haupt ]; }; then
+		protokoll "bootsteuerung aus $quelle (GRUB: $grub_quelle) wiederhergestellt"
+		melde "{\"ereignis\":\"steuerung_repariert\",\"quelle\":\"$quelle\",\"grub\":\"$grub_quelle\",\"slot\":\"$s\"}"
+		env_setze "aktiv=$(env_wert aktiv)" && env_kopie
+	fi
+	probe=$(env_wert probe); aktiv=$(env_wert aktiv); [ -n "$aktiv" ] || aktiv=A
+	melde "{\"ereignis\":\"start\",\"slot\":\"$s\",\"aktiv\":\"$aktiv\",\"probe\":\"$probe\",\"probe_rest\":\"$(env_wert probe_rest)\",\"version\":\"$(version)\",\"folge\":$(zahl "$(bauwert folge)"),\"modus\":\"$modus\",\"zaehler\":\"$(env_wert zaehler)\",\"wache\":\"$(env_wert wache)\",\"gut_A\":\"$(env_wert gut_A)\",\"gut_B\":\"$(env_wert gut_B)\",\"steuer\":\"$quelle\"}"
+	rf=$(env_wert rueckfall)
+	if [ "$rf" = 1 ] || [ "$rf" = 2 ]; then
+		art=probestart; [ "$rf" = 2 ] && art=fehlstarts
+		protokoll "rueckfall ($art) auf $s, gescheitert $(env_wert probe_version)"
+		melde "{\"ereignis\":\"rueckfall\",\"art\":\"$art\",\"slot\":\"$s\",\"gescheitert\":\"$(env_wert probe_version)\"}"
+		# Merker loeschen; die Kopie in $RUN behaelt ihn fuer die Anzeige.
+		# Einstellungen auf den Stand vor der gescheiterten Aktualisierung zuruecksetzen.
+		if [ "$rf" = 1 ] && [ -f "$DATEN/einstellungen.vor-update" ]; then
+			cp -f "$DATEN/einstellungen.vor-update" "$DATEN/einstellungen.conf.neu" && sync && mv -f "$DATEN/einstellungen.conf.neu" "$DATEN/einstellungen.conf" && sync
+			protokoll "einstellungen vom stand vor der aktualisierung"
+		fi
+		cp "$RUN/bootsteuerung" "$RUN/bootsteuerung.anzeige"
+		env_setze "rueckfall=0"
+		mv -f "$RUN/bootsteuerung.anzeige" "$RUN/bootsteuerung"
+	fi
+	if [ "$modus" = wiederherstellung ]; then
+		protokoll "wiederherstellung auf $s, zaehler $(env_wert zaehler), wache $(env_wert wache)"
+		melde "{\"ereignis\":\"wiederherstellung\",\"slot\":\"$s\",\"zaehler\":\"$(env_wert zaehler)\",\"wache\":\"$(env_wert wache)\"}"
+		# Kein Watchdog, kein automatischer Neustart. Ist die Oberflaeche bereit, darf der naechste (manuelle)
+		# Neustart wieder normal versuchen.
+		( warte_bereit 300 && "$0" gesund lang ) &
+		return 0
+	fi
+	if [ -n "$probe" ] && [ "$probe" = "$s" ]; then
+		warte=$(wert update.bereit_s); [ -n "$warte" ] || warte=90
+		melde "{\"ereignis\":\"probestart\",\"slot\":\"$s\",\"rest\":\"$(env_wert probe_rest)\",\"warte_s\":$warte}"
+		# Ueberwachung im Hintergrund: ohne bereite Oberflaeche gilt der Start als gescheitert.
+		(
+			if warte_bereit "$warte"; then
+				"$0" bestaetige
+			else
+				protokoll "fehlstart $s nach $warte s"
+				melde "{\"ereignis\":\"fehlstart\",\"slot\":\"$s\",\"warte_s\":$warte}"
+				sync
+				neustart
+			fi
+		) &
+	fi
+}
+
+bestaetige() {
+	s=$(slot)
+	env_kopie || exit 1
+	[ "$(env_wert probe)" = "$s" ] || exit 0
+	f=$(zahl "$(bauwert folge)"); m=$(zahl "$(env_wert min_folge)")
+	[ "$f" -gt "$m" ] || f=$m
+	env_setze "aktiv=$s" "gut_$s=1" "probe=" "probe_rest=" "rueckfall=0" "zaehler=0" "wache=0" "wechsel=0" "min_folge=$f" || exit 1
+	env_kopie
+	protokoll "bestaetigt $s $(version), Mindestfolge $f"
+	melde "{\"ereignis\":\"bestaetigt\",\"slot\":\"$s\",\"version\":\"$(version)\",\"min_folge\":$f}"
+}
+
+gesund() {
+	env_kopie || exit 1
+	# Im Probestart bestaetigt bestaetige(); hier nichts vorwegnehmen.
+	[ -n "$(env_wert probe)" ] && exit 0
+	if [ "$1" = lang ]; then env_setze "zaehler=0" "wechsel=0" "wache=0" || exit 1
+	else env_setze "zaehler=0" "wechsel=0" || exit 1; fi
+	env_kopie
+	protokoll "gesund $1"
+	melde "{\"ereignis\":\"gesund\",\"art\":\"$1\",\"slot\":\"$(slot)\"}"
+}
+
+wache() {
+	env_kopie || exit 1
+	s=$(slot)
+	# Im Probestart zaehlt GRUB die Versuche selbst; der Watchdog-Zaehler gilt nur der bestaetigten Partition.
+	if [ "$(env_wert probe)" = "$s" ]; then
+		protokoll "watchdog im probestart $s: $1"
+		melde "{\"ereignis\":\"wache\",\"grund\":\"$1\",\"probestart\":1}"
+		return 0
+	fi
+	# Eigener Name: env_setze benutzt n selbst (Bytezahl der Datei).
+	ausloesungen=$(( $(zahl "$(env_wert wache)") + 1 )); [ "$ausloesungen" -gt 3 ] && ausloesungen=3
+	env_setze "wache=$ausloesungen" || exit 1
+	protokoll "watchdog $s: $1, zaehler $ausloesungen"
+	melde "{\"ereignis\":\"wache\",\"grund\":\"$1\",\"zaehler\":$ausloesungen}"
+}
+
+# ---------- Fuer das Wiederherstellungssystem (ab S3) ----------
+# medium-pruefe MEDIUM ZIEL: Manifest und Nutzdaten eines Pakets pruefen, nichts schreiben; gibt die signierten
+#   Angaben als Zeilen name=wert aus. Kein Vergleich der Folge: den macht der Aufrufer gegen den Mindestzaehler.
+medium_pruefe() {
+	MEDIUM=$1
+	manifest_pruefe "$2"
+	nutzdaten_pruefe
+	printf 'bytes=%s\nsha256=%s\nversion=%s\nfolge=%s\nschluessel=%s\n' "$bytes" "$soll" "$neu_version" "$folge" "$(kv schluessel)"
+}
+# medium-schreibe MEDIUM ZIEL SHA256 GERAET: Nutzdaten eines (zuvor mit medium-pruefe geprueften) Pakets auf GERAET
+#   schreiben. Das Manifest wird erneut geprueft und muss dieselbe Pruefsumme nennen; danach wird GERAET gegen sie
+#   kontrolliert. Ein zwischen Pruefen und Schreiben ausgetauschtes Medium faellt so spaetestens bei der Kontrolle auf.
+medium_schreibe() {
+	MEDIUM=$1
+	manifest_pruefe "$2"
+	[ "$soll" = "$3" ] || abbruch update_format "Pruefsumme anders als bei der Pruefung"
+	geraet=$4
+	[ -e "$geraet" ] || abbruch update_partition_fehlt "$geraet"
+	n=$(basename "$geraet")
+	if [ -f "/sys/class/block/$n/size" ]; then platz=$(( $(cat "/sys/class/block/$n/size") * 512 )); else platz=$(wc -c < "$geraet"); fi
+	[ "$bytes" -le "$platz" ] || abbruch update_zu_gross "$bytes > $platz"
+	dd if=/dev/zero of="$geraet" bs=$MB count=1 conv=notrunc 2>/dev/null; sync
+	phase schreiben 0
+	i=0
+	while [ "$i" -lt "$mbs" ]; do
+		n=8; [ $((i + n)) -gt "$mbs" ] && n=$((mbs - i))
+		dd if="$MEDIUM" of="$geraet" bs=$MB skip=$((1 + i)) seek="$i" count="$n" conv=notrunc 2>/dev/null || abbruch update_schreibfehler "bei $i MiB"
+		i=$((i + n))
+		sync
+		phase schreiben $((i * 100 / mbs))
+	done
+	phase kontrolle 100
+	ist=$(dd if="$geraet" bs=$MB count="$mbs" 2>/dev/null | sha256sum | cut -d' ' -f1)
+	[ "$ist" = "$soll" ] || abbruch update_kontrollfehler "$geraet $ist"
+	phase fertig 100
+}
+
+case "$1" in
+	installiere) installiere ;;
+	medium-pruefe) medium_pruefe "$2" "$3" ;;
+	medium-schreibe) medium_schreibe "$2" "$3" "$4" "$5" ;;
+	setze) shift; env_setze "$@" ;;
+	boot) boot ;;
+	bestaetige) bestaetige ;;
+	gesund) gesund "${2:-kurz}" ;;
+	wache) wache "${2:-unbekannt}" ;;
+	env) env_kopie && cat "$RUN/bootsteuerung" ;;
+	*) echo "Aufruf: $0 installiere|boot|bestaetige|gesund kurz|lang|wache GRUND|env|medium-pruefe M Z|medium-schreibe M Z S G|setze k=w ..."; exit 2 ;;
+esac

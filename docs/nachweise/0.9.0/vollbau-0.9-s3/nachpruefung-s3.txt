@@ -1,0 +1,44 @@
+﻿start 2026-11-28T21:42:39Z
+/dev/sdd       1081101176832 91865128960 934243692544   9% /
+entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-a
+entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-a2
+entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-b2
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-arm-a3 eintraege=18
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-arm-b3 eintraege=18
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-x86-a eintraege=18
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-x86-b eintraege=18
+vorhanden /opt/tvsmart/bau eintraege=19
+vorhanden /opt/tvsmart/bau-aarch64 eintraege=19
+vorhanden /opt/tvsmart/bau-0.9-aarch64 eintraege=19
+vorhanden /opt/tvsmart/dl eintraege=64
+vorhanden /opt/tvsmart/buildroot-2026.02.3 eintraege=32
+vorhanden /opt/tvsmart/quelle-0.9.0-fd806d0 eintraege=19
+vorhanden /opt/tvsmart/schluessel eintraege=4
+s3-arm-a3 bild_pruefung_exit 0
+s3-arm-b3 bild_pruefung_exit 0
+s3-x86-a bild_pruefung_exit 1
+s3-x86-b bild_pruefung_exit 1
+dl_dateien_mit_einem_link 70
+dl_dateien 129
+x86_64-linux-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+mke2fs 1.47.3 (8-Jul-2025)
+kernel_fehler 0
+ende 2026-11-28T21:42:42Z
+wsl : bild_pruefung_exit: 1: Syntax error: end of file unexpected (expecting "done")
+In Zeile:1 Zeichen:302
++ ... tch {} } }; wsl -d TVSMART-Bau -u root -- sh -c 'for d in s3-x86-a s3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (bild_pruefung_e...pecting "done"):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+wsl : sha256sum: WARNING: 1 line is improperly formatted
+In Zeile:1 Zeichen:302
++ ... tch {} } }; wsl -d TVSMART-Bau -u root -- sh /mnt/e/DevTools/tvsmart- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (sha256sum: WARN...perly formatted:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+s3-x86-a bild_pruefung_exit 0 (/opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau/s3-x86-a-20261128T091454Z.sha256)
+sha256sum: WARNING: 1 line is improperly formatted
+s3-x86-b bild_pruefung_exit 0 (/opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau/s3-x86-b-20261128T102123Z.sha256)

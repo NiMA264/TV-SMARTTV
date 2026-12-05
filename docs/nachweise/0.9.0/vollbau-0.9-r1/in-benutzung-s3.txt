@@ -1,0 +1,4 @@
+﻿== 2026-11-29T15:04:26Z Benutzung der vier Ordner
+treffer=0
+make/bau-Prozesse: 0
+mounts_darunter=0

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "legacy",
+  "name": "Legacy-TV ohne Smart-Funktionen",
+  "allgemein": true,
+  "methoden": [
+    {
+      "id": "firmware",
+      "name": "Firmware-Update",
+      "modus": "firmware",
+      "transporte": [
+        "usb"
+      ],
+      "beleg": "ungeklaert",
+      "startbildschirm": "unbekannt",
+      "grund": "Nur über ein Firmware-Update denkbar. Updateformat, Signaturprüfung und Wiederherstellung müssen je Mainboard belegt sein.",
+      "quellen": []
+    }
+  ],
+  "runtime": {
+    "art": "keine",
+    "grund": "Ohne programmierbare Plattform gibt es keine Laufzeitumgebung."
+  },
+  "usb": {
+    "datentraeger": {
+      "beleg": "nicht-vorgesehen",
+      "grund": "Ohne App-System gibt es nichts, das ein App-Paket annimmt.",
+      "quellen": []
+    },
+    "update": {
+      "beleg": "ungeklaert",
+      "grund": "Manche Modelle haben ein Updatemenü, nur für Originalsoftware des Herstellers.",
+      "quellen": []
+    },
+    "installation": {
+      "beleg": "ungeklaert",
+      "grund": "Kein Boot- oder Installationsweg belegt.",
+      "quellen": []
+    }
+  }
+}

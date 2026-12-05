@@ -1,0 +1,11 @@
+{
+  "id": "philips",
+  "name": "Philips",
+  "aliase": [
+    "TP Vision",
+    "Philips Consumer Electronics"
+  ],
+  "edid": [
+    "PHL"
+  ]
+}

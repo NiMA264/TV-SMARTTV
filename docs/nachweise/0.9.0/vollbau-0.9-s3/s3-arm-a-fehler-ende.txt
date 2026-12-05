@@ -1,0 +1,40 @@
+printf '   \n' >> /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -f /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext2\n	/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/sbin/mkfs.ext4 -d /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/target -N 0 -m 5 -L "TVS-SYSTEM" -I 256 -b 4096 -O ^64bit -U 2d8f4a61-5b3c-4e7a-9c1d-6e0f2a3b4c5d -E hash_seed=9a1b2c3d-4e5f-4a6b-8c7d-0e1f2a3b4c5d /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext2 "80M" || { ret=$?; echo "*** Maybe you need to increase the filesystem size (BR2_TARGET_ROOTFS_EXT2_SIZE)" 1>&2; exit $ret; }\n' >> /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+chmod a+x /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+PATH="/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/bin:/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" FAKEROOTDONTTRYCHOWN=1 /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/bin/fakeroot -- /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+rootdir=/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/target
+table='/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/full_devices_table.txt'
+mke2fs 1.47.3 (8-Jul-2025)
+Creating regular file /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext2
+64-bit filesystem support is not enabled.  The larger fields afforded by this feature enable full-strength checksumming.  Pass -O 64bit to rectify.
+Creating filesystem with 20480 4k blocks and 20480 inodes
+
+Allocating group tables: 0/1   done                            
+Writing inode tables: 0/1   done                            
+Creating journal (1024 blocks): done
+Copying files into the device: done
+Writing superblocks and filesystem accounting information: 0/1   done
+
+ln -sf rootfs.ext2 /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext4
+ln -snf /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/aarch64-buildroot-linux-musl/sysroot /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/staging
+[7m>>>   Executing post-image script /opt/tvsmart/quelle-0.9.0-d932f58/os/br2-external/board/tvsmart-qemu-aarch64/post-image.sh[27m
+e2fsck 1.47.3 (8-Jul-2025)
+e2fsck 1.47.3 (8-Jul-2025)
+[7m>>>   Executing post-image script support/scripts/genimage.sh[27m
+INFO: cmd: "mkdir -p "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/genimage.tmp"" (stderr):
+INFO: cmd: "rm -rf "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/genimage.tmp"/*" (stderr):
+INFO: cmd: "mkdir -p "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images"" (stderr):
+INFO: hdimage(disk.img): adding primary partition 'steuerung' (in MBR) from 'steuerung.roh' ...
+INFO: hdimage(disk.img): adding primary partition 'system-a' (in MBR) from 'system.img' ...
+INFO: hdimage(disk.img): adding primary partition 'system-b' (in MBR) ...
+INFO: hdimage(disk.img): adding primary partition '[Extended]' (in MBR) ...
+INFO: hdimage(disk.img): adding logical partition 'daten' (in MBR) from 'daten.ext4' ...
+INFO: hdimage(disk.img): adding logical partition 'wiederherstellung' (in MBR) from 'wiederherstellung.img' ...
+INFO: hdimage(disk.img): adding primary partition '[MBR]' ...
+INFO: hdimage(disk.img): writing MBR
+INFO: cmd: "rm -rf "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/genimage.tmp/"" (stderr):
+[7m>>>   Executing post-image script /opt/tvsmart/quelle-0.9.0-d932f58/os/br2-external/board/tvsmart-qemu-aarch64/nach-genimage.sh[27m
+/bin/bash: line 1: /opt/tvsmart/quelle-0.9.0-d932f58/os/br2-external/board/tvsmart-qemu-aarch64/nach-genimage.sh: Permission denied
+make[1]: *** [Makefile:848: target-post-image] Error 126
+make: *** [Makefile:23: _all] Error 2
+fehlgeschlagen 2026-11-28T11:42:48Z dauer_s=1899

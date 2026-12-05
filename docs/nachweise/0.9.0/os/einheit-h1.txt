@@ -1,0 +1,185 @@
+﻿# == Einstellungen (C)
+ok 1 - ohne Datei: Vorgaben
+ok 2 - Vorgabewerte
+ok 3 - speichern
+ok 4 - alle Werte ueberstehen Speichern und Laden
+ok 5 - Datei mit Format und Pruefsumme
+ok 6 - erste Speicherung legt keine Sicherung an
+ok 7 - neue Fassung gilt
+ok 8 - vorige Fassung als Sicherung
+ok 9 - beschaedigte Datei: letzte gueltige Fassung
+ok 10 - Datei und Sicherung beschaedigt: Vorgaben
+ok 11 - beschaedigte Fassung wird nie zur Sicherung
+ok 12 - Datei aus 0.7.0 wird uebernommen
+ok 13 - Format 1 mit neuem Schluessel gilt als fehlerhaft
+ok 14 - Format 1 mit Wert ausserhalb des Bereichs
+ok 15 - Text hin und zurueck
+ok 16 - halb geschriebene Datei gilt als fehlerhaft
+ok 17 - leere Datei gilt als fehlerhaft
+ok 18 - Lautstaerke ueber 100
+ok 19 - unbekannte Darstellung
+ok 20 - ungueltige IPv4-Adresse
+ok 21 - statisch ohne Adresse
+ok 22 - unbekanntes Format
+ok 23 - unbekannter Schluessel einer neueren Fassung wird ueberlesen
+ok 24 - Zeilen nach der Pruefsumme gelten als fehlerhaft
+ok 25 - IPv4-Pruefung
+1..25
+# 25 Pruefungen, 0 fehlgeschlagen
+# == Aktualisierung (Shell, Signaturpruefung mit tvs-signatur aus dem Zielsystem)
+# -- Pruefprogramm direkt
+ok 1 - tvs-signatur: gueltige Signatur (OpenSSL signiert, libsodium prueft)
+ok 2 - tvs-signatur: ein geaendertes Zeichen macht die Signatur ungueltig (Exit 1)
+ok 3 - tvs-signatur: Schluesselkennung wie bei OpenSSL
+# -- 1. Gueltiges Paket
+ok 4 - gueltig signiertes Paket wird installiert
+ok 5 - Phase fertig
+ok 6 - Nutzdaten liegen bytegleich in Partition B
+ok 7 - aktive Partition A bleibt unberuehrt
+ok 8 - Probestart B mit drei Versuchen, aktiv bleibt A
+ok 9 - Version und Folge in der Bootsteuerung
+ok 10 - B gilt bis zur Bestaetigung nicht als gueltig, A weiter gueltig
+ok 11 - grubenv genau 1024 Bytes mit Kopfzeile
+ok 12 - Haupt- und Sicherungsdatei der Bootsteuerung gleich
+ok 13 - Einstellungen vor der Umschaltung gesichert
+# -- 2. Zweites Paket, solange der Probestart offen ist
+ok 14 - offener Probestart verhindert weiteres Schreiben
+# -- 3. Bestaetigen nach gelungenem Probestart
+ok 15 - Bestaetigung macht B aktiv und loescht den Probestart
+ok 16 - B gueltig, Mindestfolge 801, Startzaehler 0
+ok 17 - grubenv nach Bestaetigung weiter 1024 Bytes
+ok 18 - zweite Bestaetigung aendert nichts und scheitert nicht
+ok 19 - aktiv bleibt B
+ok 20 - gleiche Folge erneut: als Rueckschritt abgewiesen
+ok 21 - Bootsteuerung dabei unveraendert
+# -- 4. Abweisen vor jedem Schreibzugriff
+ok 22 - Paket ohne Signatur (Format 1) abgewiesen, nichts geschrieben (Grund update_unsigniert)
+ok 23 - Manifest nach dem Signieren geaendert: abgewiesen, nichts geschrieben (Grund update_signatur)
+ok 24 - mit nicht zugelassenem Schluessel signiert: abgewiesen (Grund update_schluessel)
+ok 25 - fremder Schluessel mit falscher Kennung: Signatur ungueltig (Grund update_signatur)
+ok 26 - Zeile nach der Signatur: abgewiesen (Grund update_format)
+ok 27 - gueltig signiert fuer ein anderes Geraet: abgewiesen (Grund update_geraet)
+ok 28 - kleinere Folge (Versionsrueckschritt): abgewiesen (Grund update_rueckschritt)
+ok 29 - gleiche Folge wie das laufende System: abgewiesen (Grund update_rueckschritt)
+ok 30 - unter der bestaetigten Mindestfolge: abgewiesen (Grund update_rueckschritt)
+ok 31 - ohne Pruefschluessel im System: abgewiesen (Grund update_schluessel)
+ok 32 - Nutzdaten beschaedigt (Pruefsumme im signierten Manifest): abgewiesen (Grund update_pruefsumme)
+ok 33 - unbekanntes Paketformat abgewiesen (Grund update_format)
+ok 34 - Paket groesser als die Partition abgewiesen (Grund update_zu_gross)
+ok 35 - ungueltige Pruefsummenangabe abgewiesen (Grund update_format)
+ok 36 - fehlendes Medium wird gemeldet
+# -- 5. Abbruch mitten im Schreiben (Prozess wird hart beendet)
+ok 37 - Vorgang waehrend des Schreibens hart beendet
+ok 38 - nach Abbruch kein Probestart: das bisherige System startet weiter
+ok 39 - angefangene Partition B gilt in beiden Dateien nicht mehr als gueltig
+ok 40 - angefangene Partition ist sichtbar ungueltig (Anfang ueberschrieben)
+ok 41 - erneuter Versuch nach Abbruch gelingt (fertig )
+ok 42 - danach vollstaendig und bytegleich
+# -- 6. Medium kuerzer als angegeben
+ok 43 - abgeschnittenes Medium wird abgewiesen, kein Probestart
+# -- 7. Start nach gescheitertem Probestart (GRUB hat rueckfall=1 gesetzt)
+ok 44 - Rueckfall wird beim Start gemeldet
+ok 45 - Merker wird geloescht
+ok 46 - Anzeige behaelt den Rueckfall bis zum naechsten Start
+ok 47 - Einstellungen vom Stand vor der Aktualisierung
+ok 48 - grubenv nach Rueckfall 1024 Bytes
+# -- 8. Rueckfall nach Fehlstarts (GRUB hat rueckfall=2 gesetzt)
+ok 49 - Wechsel nach Fehlstarts wird gemeldet
+ok 50 - Einstellungen bleiben beim Wechsel nach Fehlstarts unveraendert
+# -- 9. Probestart ohne bereite Oberflaeche
+ok 51 - Probestart wird erkannt
+ok 52 - ohne bereite Oberflaeche: Fehlstart protokolliert
+ok 53 - Fehlstart fordert einen Neustart an
+ok 54 - Fehlstart macht B nicht aktiv
+# -- 10. Watchdog-Zaehler und Gesundmeldung
+ok 55 - Ereignis meldet den gespeicherten Zaehler (3)
+ok 56 - vier Ausloesungen: Zaehler bleibt bei 3 (Grenze fuer GRUB), in beiden Dateien
+ok 57 - gesund kurz: Startzaehler 0, Watchdog-Zaehler bleibt
+ok 58 - gesund lang: auch Watchdog-Zaehler 0
+ok 59 - im Probestart zaehlt der Watchdog nicht (GRUB zaehlt die Versuche)
+ok 60 - im Probestart aendert gesund nichts
+# -- 11. Beschaedigte Bootsteuerung
+ok 61 - Hauptdatei beschaedigt: aus der Sicherung gelesen und gemeldet
+ok 62 - Hauptdatei aus der Sicherung wiederhergestellt, Werte erhalten
+ok 63 - beide Dateien beschaedigt: gemeldet
+ok 64 - beide neu geschrieben fuer das laufende System A
+ok 65 - abgeschnittene Hauptdatei (Stromausfall beim Schreiben): Werte aus der Sicherung
+ok 66 - naechstes Schreiben stellt beide Dateien wieder her
+# -- 12. Wiederherstellung (GRUB nach drei Fehlstarts)
+ok 67 - Wiederherstellung wird gemeldet
+ok 68 - bereite Wiederherstellung setzt die Zaehler zurueck (naechster manueller Start versucht wieder normal)
+# -- 13. Bootsteuerung fuer U-Boot (update=ab-uboot, qemu-aarch64): rohe Partition, Kopien mit SHA-256
+ok 69 - von U-Boot geschriebene Kopie (sortiert, mit Pruefsumme) wird gelesen
+ok 70 - gueltiges Paket fuer qemu-aarch64 in B geschrieben
+ok 71 - Probestart in Haupt- und Sicherungskopie, beide mit gueltiger Pruefsumme
+ok 72 - beide Kopien gleich, B vor der Bestaetigung nicht gut
+ok 73 - Paket fuer qemu-x86_64 auf qemu-aarch64 abgewiesen, nichts geschrieben
+ok 74 - Bestaetigen schreibt aktiv=B, gut_B, Mindestfolge in beide Kopien
+ok 75 - ein Byte der Hauptkopie veraendert: Pruefsumme falsch, Sicherung gelesen
+ok 76 - Hauptkopie aus der Sicherung wiederhergestellt
+ok 77 - halb geschriebene Hauptkopie (Stromausfall nach dem ersten Sektor): verworfen, Sicherung gilt
+ok 78 - beide Kopien unbrauchbar: neu fuer das laufende System A
+ok 79 - Pruefsumme stimmt, aber ohne tvs_env=1: nicht gueltig
+ok 80 - Steuerpartition aus dem Bau (post-image.sh) ist gueltig, mit Sicherung
+1..80
+# 80 Pruefungen, 0 fehlgeschlagen
+# == Watchdog-Dienst (C, mit dem Compiler des Bauhosts)
+# -- ohne Geraet
+ok 1 - fehlendes Geraet wird gemeldet, Dienst endet
+# -- Oberflaeche wird nie bereit
+ok 2 - ohne Bereitmeldung: Neustart nach Ablauf (Hardware-Watchdog wirkungslos, also selbst)
+ok 3 - Ausloesung mit Grund kein_bereit gemeldet
+ok 4 - Zaehler in der Bootsteuerung ueber den Helfer erhoeht
+ok 5 - fehlende Hardware-Wirkung wird gemeldet
+# -- Oberflaeche friert nach dem Start ein
+ok 6 - Puls steht: Neustart
+ok 7 - Ausloesung mit Grund eingefroren
+ok 8 - vorher gesunder Betrieb gemeldet (Startzaehler zuruecksetzen)
+ok 9 - genau eine Ausloesung je Start
+# -- gesunder Betrieb
+ok 10 - laeuft weiter, solange der Puls kommt
+ok 11 - keine Ausloesung bei gesundem Betrieb
+# -- langsamer Start: Bereitmeldung erst nach mehr als puls_max_s, erster Puls kurz danach
+ok 12 - langsamer Start mit Puls nach Bereitmeldung: keine Ausloesung
+# -- Startmessung nach der Bereitmarke laenger als puls_max_s, erster Puls erst danach (Restfenster)
+ok 13 - Bereitmarke, erster Puls 4 s spaeter (Frist 2 s): keine Ausloesung
+# -- nach dem ersten Puls gilt die Pulsfrist unveraendert
+ok 14 - Puls steht nach dem Start: Neustart
+ok 15 - Ausloesung mit Grund eingefroren
+# -- bereit, aber nie ein Puls: Startfrist
+ok 16 - Bereitmeldung ohne jeden Puls: Neustart nach Ablauf der Startfrist
+ok 17 - Ausloesung mit Grund kein_puls
+# -- ganzes System angehalten (Emulator ohne Rechenzeit): keine Ausloesung
+ok 18 - Luecke wird erkannt und gemeldet
+ok 19 - Luecke zaehlt nicht als eingefrorene Oberflaeche
+1..19
+# 19 Pruefungen, 0 fehlgeschlagen
+# == Syntax der Skripte im Abbild
+ok 1 - sh -n tvs-netz
+ok 2 - sh -n tvs-start
+ok 3 - sh -n tvs-stopp
+ok 4 - sh -n tvs-update
+ok 5 - sh -n S05daten
+ok 6 - sh -n S07update
+ok 7 - sh -n S08wache
+ok 8 - sh -n post-build.sh
+ok 9 - sh -n post-image.sh
+ok 10 - sh -n post-build.sh
+ok 11 - sh -n post-image.sh
+ok 12 - sh -n slot-bauen.sh
+ok 13 - sh -n erzeuge-av.sh
+ok 14 - sh -n bauen.sh
+ok 15 - sh -n buildroot-holen.sh
+ok 16 - sh -n overlay.sh
+ok 17 - sh -n qemu-lauf-aarch64.sh
+ok 18 - sh -n qemu-lauf.sh
+ok 19 - sh -n quellen-sperre.sh
+ok 20 - sh -n schicht.sh
+ok 21 - sh -n testschluessel.sh
+ok 22 - sh -n update-paket.sh
+ok 23 - sh -n vergleiche.sh
+ok 24 - sh -n versionen.sh
+ok 25 - sh -n einheit.sh
+ok 26 - sh -n update_test.sh
+ok 27 - sh -n wache_test.sh
+# ERGEBNIS: alle Einheitstests bestanden

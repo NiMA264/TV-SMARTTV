@@ -1,0 +1,143 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> becb461a3a349aaaf773a937f67fc7a9d31003eab2f1839edce2c05de75378f8
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:1
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:1
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:1
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:1
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:2
+TVS-UBOOT kernel_fehlt ziel=A
+sha256 for 47f00000 ... 47f0037f ==> 9e30d52f8cdb9b76967cce87e09a3fcf00bddff8b11c8372a84307a070c2e647
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:1
+sha256 for 47f00000 ... 47f0037f ==> 9e30d52f8cdb9b76967cce87e09a3fcf00bddff8b11c8372a84307a070c2e647
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:1
+** No partition table - virtio 0 **
+Couldn't find partition virtio 0:6
+TVS-UBOOT wh_fehlt quelle=intern
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT wiederherstellung quelle=medium folge=800 min=0
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d61e000, end 000000005d622bfd ... OK
+Working FDT set to 5d61e000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+
+TV-SMARTTV Wiederherstellung (Quelle: medium)
+TVS:wiederherstellung {"ereignis":"start","quelle":"medium","minfolge":799}
+Eingabe: /dev/input/event0
+TVS:wiederherstellung {"ereignis":"zustand","quelle":"medium","medium":1,"tabelle":"keine","gut_A":"","gut_B":"","minfolge":799,"version":"0.10.0","daten_sha":""}
+TVS:wh_menue {"punkte":"installieren neustart","auswahl":"installieren"}
+  Auswahl: installieren   (hoch/runter, OK)
+TVS:taste {"name":"ok","code":28}
+TVS:wh_frage {"frage":"erstinstallation","wahl":"nein"}
+  Erstinstallation: Datentraeger /dev/vda wird vollstaendig neu eingerichtet, alles darauf geht verloren. Fortfahren?  [ nein ]   links/rechts: waehlen, OK: bestaetigen, Zurueck: abbrechen
+TVS:taste {"name":"rechts","code":106}
+TVS:wh_frage {"frage":"erstinstallation","wahl":"ja"}
+  Erstinstallation: Datentraeger /dev/vda wird vollstaendig neu eingerichtet, alles darauf geht verloren. Fortfahren?  [ ja ]   links/rechts: waehlen, OK: bestaetigen, Zurueck: abbrechen
+TVS:taste {"name":"ok","code":28}
+TVS:wh_antwort {"frage":"erstinstallation","wahl":"ja"}
+TVS:wh_ergebnis {"aktion":"erstinstallation","ergebnis":"abgewiesen","grund":"update_rueckschritt","folge":700,"minfolge":799}
+  erstinstallation: abgewiesen update_rueckschritt
+TVS:wiederherstellung {"ereignis":"zustand","quelle":"medium","medium":1,"tabelle":"keine","gut_A":"","gut_B":"","minfolge":799,"version":"0.10.0","daten_sha":""}
+TVS:wh_menue {"punkte":"installieren neustart","auswahl":"installieren"}
+  Auswahl: installieren   (hoch/runter, OK)

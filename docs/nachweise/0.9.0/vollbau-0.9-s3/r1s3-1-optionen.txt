@@ -1,0 +1,73 @@
+﻿--- fix-rpath: Aufrufe von patchelf
+30:    "patchelf --make-rpath-relative".
+39:    PATCHELF     patchelf program to use
+40:                 (default: HOST_DIR/bin/patchelf)
+56:: "${PATCHELF:=${HOST_DIR}/bin/patchelf}"
+90:    # call patchelf to sanitize the rpath
+101:	# to patchelf, which will then perform the proper validation.
+115:        echo "Error: can't execute patchelf utility '${PATCHELF}'"
+135:            # do not process the patchelf binary but a copy to work-around "file in use"
+186:    # Restore patched patchelf utility
+--- patchelf: X beim Kuerzen
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/host-patchelf-0.13
+723:    /* Overwrite the old section contents with 'X's.  Do this
+730:            memset(contents + rdi(shdr.sh_offset), 'X', rdi(shdr.sh_size));
+1547:        memset(rpath, 'X', rpathSize);
+--- alsa-lib Optionen (Config.in)
+23:config BR2_PACKAGE_ALSA_LIB_PYTHON
+32:config BR2_PACKAGE_ALSA_LIB_DEVDIR
+36:config BR2_PACKAGE_ALSA_LIB_PCM_PLUGINS
+41:config BR2_PACKAGE_ALSA_LIB_CTL_PLUGINS
+45:config BR2_PACKAGE_ALSA_LIB_ALOAD
+49:config BR2_PACKAGE_ALSA_LIB_MIXER
+53:config BR2_PACKAGE_ALSA_LIB_PCM
+57:config BR2_PACKAGE_ALSA_LIB_RAWMIDI
+61:config BR2_PACKAGE_ALSA_LIB_HWDEP
+65:config BR2_PACKAGE_ALSA_LIB_SEQ
+70:config BR2_PACKAGE_ALSA_LIB_UCM
+76:config BR2_PACKAGE_ALSA_LIB_OLD_SYMBOLS
+80:config BR2_PACKAGE_ALSA_LIB_TOPOLOGY
+10:ALSA_LIB_LICENSE = LGPL-2.1+ (library), GPL-2.0+ (aserver)
+11:ALSA_LIB_LICENSE_FILES = COPYING aserver/COPYING
+58:ifneq ($(BR2_PACKAGE_ALSA_LIB_TOPOLOGY),y)
+59:ALSA_LIB_CONF_OPTS += --disable-topology
+--- wer waehlt sie aus
+/opt/tvsmart/buildroot-2026.02.3/package/alsa-utils/Config.in
+/opt/tvsmart/buildroot-2026.02.3/package/alsa-lib/alsa-lib.mk
+/opt/tvsmart/buildroot-2026.02.3/package/alsa-lib/Config.in
+--- defconfigs (Quelle) und .config der Bauten
+/opt/tvsmart/quelle-0.9.0-fd806d0/os/br2-external/configs/tvsmart_qemu_aarch64_defconfig:31:BR2_PACKAGE_ALSA_LIB=y
+/opt/tvsmart/quelle-0.9.0-fd806d0/os/br2-external/configs/tvsmart_qemu_x86_64_defconfig:30:BR2_PACKAGE_ALSA_LIB=y
+s3-x86-a4:
+BR2_PACKAGE_ALSA_LIB=y
+BR2_PACKAGE_ALSA_LIB_DEVDIR="/dev/snd"
+BR2_PACKAGE_ALSA_LIB_PCM_PLUGINS="all"
+BR2_PACKAGE_ALSA_LIB_CTL_PLUGINS="all"
+BR2_PACKAGE_ALSA_LIB_ALOAD=y
+BR2_PACKAGE_ALSA_LIB_MIXER=y
+BR2_PACKAGE_ALSA_LIB_PCM=y
+BR2_PACKAGE_ALSA_LIB_RAWMIDI=y
+BR2_PACKAGE_ALSA_LIB_HWDEP=y
+BR2_PACKAGE_ALSA_LIB_SEQ=y
+BR2_PACKAGE_ALSA_LIB_UCM=y
+BR2_PACKAGE_ALSA_LIB_OLD_SYMBOLS=y
+BR2_PACKAGE_ALSA_LIB_TOPOLOGY=y
+s3-arm-a3:
+BR2_PACKAGE_ALSA_LIB=y
+BR2_PACKAGE_ALSA_LIB_DEVDIR="/dev/snd"
+BR2_PACKAGE_ALSA_LIB_PCM_PLUGINS="all"
+BR2_PACKAGE_ALSA_LIB_CTL_PLUGINS="all"
+BR2_PACKAGE_ALSA_LIB_ALOAD=y
+BR2_PACKAGE_ALSA_LIB_MIXER=y
+BR2_PACKAGE_ALSA_LIB_PCM=y
+BR2_PACKAGE_ALSA_LIB_RAWMIDI=y
+BR2_PACKAGE_ALSA_LIB_HWDEP=y
+BR2_PACKAGE_ALSA_LIB_SEQ=y
+BR2_PACKAGE_ALSA_LIB_UCM=y
+BR2_PACKAGE_ALSA_LIB_OLD_SYMBOLS=y
+BR2_PACKAGE_ALSA_LIB_TOPOLOGY=y
+--- Verwendung im Projekt (Zielsystem)
+s3-x86-a4 Abhaengige von libatopology:
+  /usr/lib/libatopology.so.2.0.0
+s3-arm-a3 Abhaengige von libatopology:
+  /usr/lib/libatopology.so.2.0.0

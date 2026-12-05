@@ -1,0 +1,20 @@
+﻿== /opt/tvsmart/vollbau-0.9-r1/r1-x86-a/target/usr/share/tvs/medien
+c6a2d0b151fe33d64c90bb49004de6cdd8f2b9a16c834326a74037e36eb427d9  ./clip-mjpeg-mp2.avi
+c4c1aa3657aa6994dd6f8f888d1ded71206f035d2301fa21b3359eb21755a75b  ./defekt-abgeschnitten.mp4
+7ad942a8c8d739be7710d1b2dfbe4b8a10e0e5934c4e73d3c38c0c2b387fa813  ./film-mpeg4-aac.mp4
+771b7d16cef454fbbd2e90f80fb426fe9a26d3f874bff585ea7f8c06ef9d1a5e  ./musik-flac.flac
+52b9f07e8d8c5b3ff4a6069c0d63c540c3e2ad18124baa41263edc0fdfc3fc7e  ./nur-untertitel.mkv
+e58d115cf00d53e1f25187d5afcce83bff882f953be4ba928dec8c6a19651551  ./testbild.png
+034b4c9012bc91c9617eb9b69e6680f0b6a03e2df721882d926332d99b6fe78a  ./testton.wav
+3fdabb38f1e7011ab85d8e6dc38f459d1c805ae805e43e1fee7d9a3afa8b5950  ./unbekannt.mp4
+== /opt/tvsmart/vollbau-0.9-r1/r1-x86-bbbbb/target/usr/share/tvs/medien
+c6a2d0b151fe33d64c90bb49004de6cdd8f2b9a16c834326a74037e36eb427d9  ./clip-mjpeg-mp2.avi
+c4c1aa3657aa6994dd6f8f888d1ded71206f035d2301fa21b3359eb21755a75b  ./defekt-abgeschnitten.mp4
+7ad942a8c8d739be7710d1b2dfbe4b8a10e0e5934c4e73d3c38c0c2b387fa813  ./film-mpeg4-aac.mp4
+771b7d16cef454fbbd2e90f80fb426fe9a26d3f874bff585ea7f8c06ef9d1a5e  ./musik-flac.flac
+52b9f07e8d8c5b3ff4a6069c0d63c540c3e2ad18124baa41263edc0fdfc3fc7e  ./nur-untertitel.mkv
+e58d115cf00d53e1f25187d5afcce83bff882f953be4ba928dec8c6a19651551  ./testbild.png
+034b4c9012bc91c9617eb9b69e6680f0b6a03e2df721882d926332d99b6fe78a  ./testton.wav
+3fdabb38f1e7011ab85d8e6dc38f459d1c805ae805e43e1fee7d9a3afa8b5950  ./unbekannt.mp4
+dateien a=8 b=8
+MEDIEN GLEICH

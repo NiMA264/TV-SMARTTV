@@ -1,0 +1,194 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":5762,"rss_kb":4856,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":56,"p95_ms":66,"rss_kb":4856,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":66,"hoechste":3}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":6518,"rss_kb":4856,"mem_total_kb":497072,"mem_avail_kb":460496,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":98,"bilder":9,"flaeche_kpx":34843,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:latenz {"ms":175,"stufe":3,"bild_ms":43,"eingang_ms":173,"verarbeitung_ms":132,"gesamt_ms":348,"flaeche_px":17623174}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:latenz {"ms":151,"stufe":3,"bild_ms":77,"eingang_ms":122,"verarbeitung_ms":74,"gesamt_ms":273,"flaeche_px":8303589}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":1,"text":"Ton abspielen"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1134249239 wd_nsec: 1134249330
+TVS:latenz {"ms":151,"stufe":3,"bild_ms":30,"eingang_ms":118,"verarbeitung_ms":121,"gesamt_ms":269,"flaeche_px":1486933}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":2,"text":"Mediathek"}
+TVS:latenz {"ms":74,"stufe":3,"bild_ms":28,"eingang_ms":142,"verarbeitung_ms":46,"gesamt_ms":216,"flaeche_px":1495862}
+TVS:taste {"name":"ok","ansicht":"medien"}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":0,"text":"clip-mjpeg-mp2.avi"}
+TVS:latenz {"ms":329,"stufe":3,"bild_ms":95,"eingang_ms":6,"verarbeitung_ms":234,"gesamt_ms":335,"flaeche_px":9039089}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":1,"text":"defekt-abgeschnitten.mp4"}
+TVS:latenz {"ms":82,"stufe":3,"bild_ms":31,"eingang_ms":32,"verarbeitung_ms":51,"gesamt_ms":114,"flaeche_px":1911741}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:latenz {"ms":79,"stufe":3,"bild_ms":34,"eingang_ms":33,"verarbeitung_ms":45,"gesamt_ms":112,"flaeche_px":2064044}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":450,"stufe":3,"bild_ms":26,"eingang_ms":29,"verarbeitung_ms":424,"gesamt_ms":479,"flaeche_px":10669765}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2120,"dauer_ms":20000,"bilder":52,"verworfen":2,"ton_rahmen":112640,"cpu_prozent":70.9,"rss_kb":17720}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4320,"dauer_ms":20000,"bilder":101,"verworfen":8,"ton_rahmen":219136,"cpu_prozent":49.2,"rss_kb":17752}
+TVS:mess {"uptime_ms":15130,"rss_kb":17744,"mem_total_kb":497072,"mem_avail_kb":456492,"last1":0.15,"stufe":3,"taste_p95_ms":450,"bild_p95_ms":9,"bilder":133,"flaeche_kpx":75249,"ansicht":"spieler","gast_cpu_prozent":29.1}
+TVS:taste {"name":"ok","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"pause","datei":"film-mpeg4-aac.mp4","position_ms":5640}
+TVS:latenz {"ms":94,"stufe":3,"bild_ms":11,"eingang_ms":1,"verarbeitung_ms":83,"gesamt_ms":95,"flaeche_px":132608}
+TVS:wiedergabe_mess {"zustand":"pause","position_ms":5640,"dauer_ms":20000,"bilder":133,"verworfen":9,"ton_rahmen":282624,"cpu_prozent":56.0,"rss_kb":17764}
+TVS:wiedergabe_mess {"zustand":"pause","position_ms":5640,"dauer_ms":20000,"bilder":133,"verworfen":9,"ton_rahmen":282624,"cpu_prozent":7.3,"rss_kb":17764}
+TVS:wiedergabe_mess {"zustand":"pause","position_ms":5640,"dauer_ms":20000,"bilder":133,"verworfen":9,"ton_rahmen":282624,"cpu_prozent":6.4,"rss_kb":17764}
+TVS:taste {"name":"wiedergabe","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"weiter","datei":"film-mpeg4-aac.mp4","position_ms":5640}
+TVS:latenz {"ms":68,"stufe":3,"bild_ms":67,"eingang_ms":33,"verarbeitung_ms":1,"gesamt_ms":101,"flaeche_px":129600}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":6691,"dauer_ms":20000,"bilder":160,"verworfen":9,"ton_rahmen":344944,"cpu_prozent":36.4,"rss_kb":17756}
+TVS:taste {"name":"rechts","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"vor_10s","datei":"film-mpeg4-aac.mp4","position_ms":6841}
+TVS:latenz {"ms":35,"stufe":3,"bild_ms":2,"eingang_ms":0,"verarbeitung_ms":33,"gesamt_ms":35,"flaeche_px":129600}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":18560,"dauer_ms":20000,"bilder":204,"verworfen":16,"ton_rahmen":446912,"cpu_prozent":65.6,"rss_kb":17696}
+TVS:taste {"name":"stopp","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"stopp","datei":"film-mpeg4-aac.mp4","position_ms":18673}
+TVS:latenz {"ms":89,"stufe":3,"bild_ms":5,"eingang_ms":38,"verarbeitung_ms":84,"gesamt_ms":127,"flaeche_px":129600}
+TVS:mess {"uptime_ms":25130,"rss_kb":17660,"mem_total_kb":497072,"mem_avail_kb":456496,"last1":0.28,"stufe":3,"taste_p95_ms":450,"bild_p95_ms":8,"bilder":87,"flaeche_kpx":12112,"ansicht":"spieler","gast_cpu_prozent":14.2}
+TVS:wiedergabe_mess {"zustand":"gestoppt","position_ms":0,"dauer_ms":20000,"bilder":204,"verworfen":16,"ton_rahmen":453056,"cpu_prozent":23.9,"rss_kb":17664}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"film-mpeg4-aac.mp4","position_ms":0,"bilder":204,"verworfen":16}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":3,"text":"musik-flac.flac"}
+TVS:latenz {"ms":77,"stufe":3,"bild_ms":77,"eingang_ms":81,"verarbeitung_ms":0,"gesamt_ms":158,"flaeche_px":9426589}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"start","datei":"musik-flac.flac","video":"","ton":"flac","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":10000,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":218,"stufe":3,"bild_ms":14,"eingang_ms":27,"verarbeitung_ms":204,"gesamt_ms":245,"flaeche_px":10119061}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2162,"dauer_ms":10000,"bilder":0,"verworfen":0,"ton_rahmen":115200,"cpu_prozent":22.3,"rss_kb":11584}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"musik-flac.flac","position_ms":2269,"bilder":0,"verworfen":0}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":3,"text":"musik-flac.flac"}
+TVS:taste {"name":"hoch","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:latenz {"ms":84,"stufe":3,"bild_ms":42,"eingang_ms":70,"verarbeitung_ms":42,"gesamt_ms":154,"flaeche_px":9426589}
+TVS:taste {"name":"hoch","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":1,"text":"defekt-abgeschnitten.mp4"}
+TVS:latenz {"ms":90,"stufe":3,"bild_ms":38,"eingang_ms":34,"verarbeitung_ms":52,"gesamt_ms":124,"flaeche_px":2226812}
+TVS:taste {"name":"hoch","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":0,"text":"clip-mjpeg-mp2.avi"}
+TVS:latenz {"ms":82,"stufe":3,"bild_ms":37,"eingang_ms":32,"verarbeitung_ms":45,"gesamt_ms":114,"flaeche_px":2157232}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"start","datei":"clip-mjpeg-mp2.avi","video":"mjpeg","ton":"mp2","breite":320,"hoehe":180,"rate":44100,"kanaele":1,"dauer_ms":8019,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":291,"stufe":3,"bild_ms":14,"eingang_ms":82,"verarbeitung_ms":277,"gesamt_ms":373,"flaeche_px":10669765}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2256,"dauer_ms":8019,"bilder":32,"verworfen":2,"ton_rahmen":110592,"cpu_prozent":47.6,"rss_kb":14656}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"clip-mjpeg-mp2.avi","position_ms":2449,"bilder":33,"verworfen":4}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":0,"text":"clip-mjpeg-mp2.avi"}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":1,"text":"defekt-abgeschnitten.mp4"}
+TVS:latenz {"ms":89,"stufe":3,"bild_ms":41,"eingang_ms":126,"verarbeitung_ms":48,"gesamt_ms":215,"flaeche_px":9362483}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"start","datei":"defekt-abgeschnitten.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":349,"stufe":3,"bild_ms":31,"eingang_ms":1,"verarbeitung_ms":318,"gesamt_ms":350,"flaeche_px":10669765}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"rueckfall","p95_ms":349,"hoechste":3}
+TVS:wiedergabe {"ereignis":"beendet","datei":"defekt-abgeschnitten.mp4","position_ms":270,"bilder":0,"verworfen":0}
+TVS:wiedergabe {"ereignis":"start","datei":"defekt-abgeschnitten.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":""}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":2}
+TVS:mess {"uptime_ms":35134,"rss_kb":18148,"mem_total_kb":497072,"mem_avail_kb":454652,"last1":0.26,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":31,"bilder":58,"flaeche_kpx":86552,"ansicht":"spieler","gast_cpu_prozent":19.2}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2084,"dauer_ms":20000,"bilder":49,"verworfen":4,"ton_rahmen":111616,"cpu_prozent":74.9,"rss_kb":18192}
+TVS:update {"ereignis":"gesund","art":"kurz","slot":"A"}
+TVS:wache {"ereignis":"gesund","art":"kurz","ergebnis":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4200,"dauer_ms":20000,"bilder":98,"verworfen":8,"ton_rahmen":212992,"cpu_prozent":50.9,"rss_kb":18216}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":6287,"dauer_ms":20000,"bilder":149,"verworfen":9,"ton_rahmen":313344,"cpu_prozent":48.0,"rss_kb":18052}
+TVS:wiedergabe {"ereignis":"ende","datei":"defekt-abgeschnitten.mp4","position_ms":6933,"bilder":159,"verworfen":15,"ton_rahmen":332800,"fehler":"medien_unvollstaendig","detail":"6933 von 20000 ms"}
+TVS:wiedergabe {"ereignis":"fehler","datei":"defekt-abgeschnitten.mp4","fehler":"medien_unvollstaendig","detail":"6933 von 20000 ms"}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"defekt-abgeschnitten.mp4","position_ms":6933,"bilder":159,"verworfen":15}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"mediathek","index":1,"text":"defekt-abgeschnitten.mp4"}
+TVS:latenz {"ms":338,"stufe":2,"bild_ms":28,"eingang_ms":31,"verarbeitung_ms":310,"gesamt_ms":369,"flaeche_px":8775253}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:latenz {"ms":93,"stufe":2,"bild_ms":11,"eingang_ms":104,"verarbeitung_ms":82,"gesamt_ms":197,"flaeche_px":763776}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":3,"text":"musik-flac.flac"}
+TVS:latenz {"ms":55,"stufe":2,"bild_ms":9,"eingang_ms":30,"verarbeitung_ms":46,"gesamt_ms":85,"flaeche_px":763776}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":4,"text":"nur-untertitel.mkv"}
+TVS:latenz {"ms":55,"stufe":2,"bild_ms":8,"eingang_ms":30,"verarbeitung_ms":47,"gesamt_ms":85,"flaeche_px":763776}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":5,"text":"testton.wav"}
+TVS:latenz {"ms":55,"stufe":2,"bild_ms":8,"eingang_ms":33,"verarbeitung_ms":47,"gesamt_ms":88,"flaeche_px":763776}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":6,"text":"unbekannt.mp4"}
+TVS:latenz {"ms":51,"stufe":2,"bild_ms":7,"eingang_ms":30,"verarbeitung_ms":44,"gesamt_ms":81,"flaeche_px":763776}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"fehler","datei":"unbekannt.mp4","fehler":"medien_unbekannt","detail":"Invalid data found when processing input"}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":2}
+TVS:latenz {"ms":267,"stufe":2,"bild_ms":14,"eingang_ms":19,"verarbeitung_ms":253,"gesamt_ms":286,"flaeche_px":10033301}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"mediathek","index":6,"text":"unbekannt.mp4"}
+TVS:latenz {"ms":242,"stufe":2,"bild_ms":74,"eingang_ms":29,"verarbeitung_ms":168,"gesamt_ms":271,"flaeche_px":8775253}
+TVS:taste {"name":"hoch","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":5,"text":"testton.wav"}
+TVS:mess {"uptime_ms":45256,"rss_kb":11464,"mem_total_kb":497072,"mem_avail_kb":459812,"last1":0.38,"stufe":2,"taste_p95_ms":338,"bild_p95_ms":28,"bilder":159,"flaeche_kpx":53781,"ansicht":"mediathek","gast_cpu_prozent":30.0}
+TVS:latenz {"ms":219,"stufe":2,"bild_ms":7,"eingang_ms":0,"verarbeitung_ms":212,"gesamt_ms":219,"flaeche_px":763776}
+TVS:taste {"name":"hoch","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":4,"text":"nur-untertitel.mkv"}
+TVS:latenz {"ms":52,"stufe":2,"bild_ms":7,"eingang_ms":111,"verarbeitung_ms":45,"gesamt_ms":163,"flaeche_px":763776}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:wiedergabe {"ereignis":"fehler","datei":"nur-untertitel.mkv","fehler":"medien_keine_spur","detail":"matroska,webm"}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":2}
+TVS:latenz {"ms":164,"stufe":2,"bild_ms":11,"eingang_ms":30,"verarbeitung_ms":153,"gesamt_ms":194,"flaeche_px":9853685}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defek

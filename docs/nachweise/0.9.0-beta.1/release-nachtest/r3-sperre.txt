@@ -1,0 +1,44 @@
+﻿
+===== installieren --plattform androidtv --ziel 203.0.113.5:5555
+
+SIMULATION. Kein Nachweis für eine Installation auf einem echten Fernseher
+
+INSTALLATIONSPLAN: installieren auf 203.0.113.5:5555 (Android TV / Google TV)
+Gerät:      , Version , API 0, CPU 
+Klasse:    Unbekannte Geräteklasse
+Grenze:    Schreibt nur in Emulatoren, reale Geräte bleiben gesperrt.
+Grenze:    Per USB angeschlossene Geräte spricht adb in diesem Projekt gar nicht an.
+Grenze:    Installiert eine App. Betriebssystem und Original-Startbildschirm bleiben unverändert.
+Grenze:    ADB verlangt Entwickleroptionen und eine Bestätigung am Gerät. Manche Hersteller sperren beides.
+Grenze:    Ob ein Gerät Fernseher, Box oder Stick ist, lässt sich über ADB nicht feststellen.
+Grenze:    App-Daten werden nicht gesichert. Android verweigert Downgrades teilweise.
+Grenze:    Verbindungen zu Netzwerkgeräten stellt der Adapter nicht selbst her.
+GESPERRT:  Gerät ist nicht eindeutig identifizierbar
+GESPERRT:  Reale Hardware ist gesperrt, bis eine separate Freigabe vorliegt
+exit 1
+===== installieren --plattform androidtv --ziel emulator-5580
+
+SIMULATION. Kein Nachweis für eine Installation auf einem echten Fernseher
+
+INSTALLATIONSPLAN: installieren auf emulator-5580 (Android TV / Google TV)
+Gerät:      , Version , API 0, CPU 
+Klasse:    Unbekannte Geräteklasse
+Grenze:    Schreibt nur in Emulatoren, reale Geräte bleiben gesperrt.
+Grenze:    Per USB angeschlossene Geräte spricht adb in diesem Projekt gar nicht an.
+Grenze:    Installiert eine App. Betriebssystem und Original-Startbildschirm bleiben unverändert.
+Grenze:    ADB verlangt Entwickleroptionen und eine Bestätigung am Gerät. Manche Hersteller sperren beides.
+Grenze:    Ob ein Gerät Fernseher, Box oder Stick ist, lässt sich über ADB nicht feststellen.
+Grenze:    App-Daten werden nicht gesichert. Android verweigert Downgrades teilweise.
+Grenze:    Verbindungen zu Netzwerkgeräten stellt der Adapter nicht selbst her.
+GESPERRT:  Gerät ist nicht eindeutig identifizierbar
+GESPERRT:  Reale Hardware ist gesperrt, bis eine separate Freigabe vorliegt
+exit 1
+===== installieren --plattform tizen --ziel 203.0.113.5
+
+SIMULATION. Kein Nachweis für eine Installation auf einem echten Fernseher
+
+INSTALLATIONSPLAN: installieren auf 203.0.113.5 (Samsung Tizen)
+GESPERRT:  Für diese Plattform ist kein Installer implementiert
+exit 1
+===== ziele
+Kein Installationsziel verbunden.

@@ -1,0 +1,75 @@
+﻿== 2026-11-29 12:08:35 s3-arm-a3: Manifest Original
+  286084 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-a3.original.meta
+      18 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-a3.original.gruppen
+  264495 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-a3.original.sha256
+  550597 total
+== 2026-11-29 12:09:44 s3-arm-a3: Archiv erstellen
+tar=0 xz=0
+a42921614a4d1e4bd50b18b62806d8ef314e24be0826e7e421ece756f21010d6  s3-arm-a3.tar.xz
+-rwxrwxrwx 1 root root 1681493828 Nov 29 12:15 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-a3.tar.xz
+== 2026-11-29 12:21:43 s3-arm-a3: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-29 12:26:08 s3-arm-a3: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-29 12:40:44 s3-arm-a3: fertig
+== 2026-11-29 12:40:44 s3-arm-b3: Manifest Original
+  286084 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-b3.original.meta
+      18 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-b3.original.gruppen
+  264495 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-b3.original.sha256
+  550597 total
+== 2026-11-29 12:41:21 s3-arm-b3: Archiv erstellen
+tar=0 xz=0
+1a4816e110dd96c304e94f095cb2972a186bc27c5bb40d73ec49da66c0045669  s3-arm-b3.tar.xz
+-rwxrwxrwx 1 root root 1681492944 Nov 29 12:47 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-arm-b3.tar.xz
+== 2026-11-29 12:51:28 s3-arm-b3: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-29 13:02:57 s3-arm-b3: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-29 13:07:14 s3-arm-b3: fertig
+== 2026-11-29 13:07:14 s3-x86-a: Manifest Original
+   804930 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-a.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-a.original.gruppen
+   762953 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-a.original.sha256
+  1567984 total
+== 2026-11-29 13:09:12 s3-x86-a: Archiv erstellen
+tar=0 xz=0
+caecedff07945a4e552918ff0c437498d9082cab6acc25a795fb0fc832f62b7e  s3-x86-a.tar.xz
+-rwxrwxrwx 1 root root 2336262580 Nov 29 13:17 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-a.tar.xz
+== 2026-11-29 13:23:54 s3-x86-a: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-29 13:32:49 s3-x86-a: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-29 14:12:15 s3-x86-a: fertig
+== 2026-11-29 14:12:15 s3-x86-b: Manifest Original
+   804930 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-b.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-b.original.gruppen
+   762953 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-b.original.sha256
+  1567984 total
+== 2026-11-29 14:14:20 s3-x86-b: Archiv erstellen
+tar=0 xz=0
+963636c10b618312645d1833445af6cfe9d47d5c9c261703830591ee0ddc43bc  s3-x86-b.tar.xz
+-rwxrwxrwx 1 root root 2336059172 Nov 29 14:21 /mnt/f/Projekte/TV-SMARTTV-archiv/vollbau-0.9-s3/s3-x86-b.tar.xz
+== 2026-11-29 14:23:05 s3-x86-b: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-11-29 14:41:47 s3-x86-b: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-11-29 15:01:16 s3-x86-b: fertig
+== 2026-11-29 15:01:16 GESAMT ERG=0
+Filesystem      1K-blocks      Used Available Use% Mounted on
+/dev/sdd       1055762868 113537880 888521516  12% /

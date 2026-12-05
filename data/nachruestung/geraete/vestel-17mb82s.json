@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "vestel-17mb82s",
+  "rolle": "familie",
+  "bezeichnung": "Vestel-Mainboard 17MB82S (MediaTek MT5820)",
+  "stand": "2026-12-02",
+  "adapter": "vestel-usb-boot",
+  "kennung": {
+    "mainboards": [
+      "17MB82S"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "datum": "2026-12-02",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software (dokumentiert ist nur das Herstellerupdate mit Herstellerdateien); keine Treiber für SoC, Anzeige und Videoverarbeitung veröffentlicht. Der kleine interne Speicher (etwa 10 MB) ist allein kein Ausschlussgrund (USB-05). Kein universeller Unmöglichkeitsbeweis."
+  },
+  "bootfaehigkeit": {
+    "status": "herstellerupdate_nachgewiesen",
+    "beleg": "servicehandbuch",
+    "felder": {
+      "boot_rom": {
+        "implementierung": "SoC MediaTek MT5820 (ARM11, „Supports security boot“); Bootlader nicht als Quelltext veröffentlicht",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "usb_boot": {
+        "implementierung": null,
+        "konfiguration": "Start eines eigenen Abbilds von USB nicht dokumentiert und nicht nachgewiesen",
+        "beleg": null
+      },
+      "usb_update": {
+        "implementierung": "Manuelles Herstellerupdate: Updatedatei im Stammordner eines FAT-Sticks, Stick bei ausgeschaltetem Gerät einstecken, beim Einschalten OK halten",
+        "konfiguration": "Im Servicehandbuch dokumentiert",
+        "beleg": "servicehandbuch"
+      },
+      "paketformat": {
+        "implementierung": "Herstellerdatei (z. B. *.bin; neuere Boards zusätzlich RomBoot/PM51/mboot)",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signaturpruefung": {
+        "implementierung": "Im Handbuch keine Angabe zu Signatur, Verschlüsselung oder Prüfsumme; Bootlader-Quelltext liegt nicht vor",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signatur_erzwingung": {
+        "implementierung": null,
+        "konfiguration": "Unbekannt (weder Quelltext noch Angabe)",
+        "beleg": null
+      },
+      "kernel_start": {
+        "implementierung": null,
+        "konfiguration": "Nicht dokumentiert",
+        "beleg": null
+      },
+      "anzeige_audio": {
+        "implementierung": null,
+        "konfiguration": "Treiber vom Hersteller nicht veröffentlicht",
+        "beleg": null
+      },
+      "dvb": {
+        "implementierung": "Empfangsbausteine im Handbuch benannt",
+        "konfiguration": "Treiber für ein eigenes System nicht veröffentlicht",
+        "beleg": "servicehandbuch"
+      },
+      "recovery": {
+        "implementierung": null,
+        "konfiguration": "Kein Wiederherstellungsverfahren beschrieben; Diagnose nur über serielle Ausgabe (Zusatzgerät)",
+        "beleg": null
+      },
+      "speicher_ram": {
+        "implementierung": "SPI-Flash ~10,5 MB; RAM nicht eindeutig",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "nachweisguete": {
+        "implementierung": "Servicehandbuch, Güte A; kein Bootlader-Quelltext",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      }
+    }
+  },
+  "kennzahlen": {
+    "flash_bytes": 10485760,
+    "ram_bytes": null,
+    "hinweis": "SPI-Flash EN25Q64 (64 Mbit) + EN25QH16 (16 Mbit); RAM-Größe im Handbuch nicht eindeutig",
+    "beleg": "servicehandbuch"
+  },
+  "quellen": {
+    "servicehandbuch": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://www.vestelservice.com/VestelService/docs/3002/SM/TFT/MB82S/17MB82S_SERVICE_MANUAL.PDF"
+    }
+  },
+  "befunde": [
+    {
+      "art": "dokumentation",
+      "gegenstand": "17MB82S_SERVICE_MANUAL.PDF (SHA-256 F03701E1…976075)",
+      "stand": "analysiert",
+      "ergebnis": "Offizielles Servicehandbuch nur lesend ausgewertet. SoC MediaTek MT5820 (ARM11 700 MHz; Handbuch: „Supports security boot“). Keine Angabe zu Signatur, Verschlüsselung oder Prüfsummen und kein Wiederherstellungsverfahren beschrieben.",
+      "beleg": "servicehandbuch"
+    }
+  ],
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Mainboard 17MB82S, verbaut in Geräten mehrerer Marken",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Familie: gilt nur für genau dieses Mainboard, nicht für ähnlich benannte"
+    },
+    "mainboard_soc": {
+      "wert": "17MB82S, MediaTek MT5820 (ARM11 700 MHz; Handbuch: „Supports security boot“)",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "speicher": {
+      "wert": "DDR3-SDRAM; nur SPI-Flash EN25Q64 (8 MB) und EN25QH16 (2 MB)",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Etwa 10,5 MB interner Flash gegenüber 248,9 MB gemessenem Bedarf des aktuellen Systemprofils (A/B-Slots mit Wiederherstellung, docs/GROESSEN-0.9.md); selbst das xz-komprimierte Wurzeldateisystem (13,6 MB) ist größer. Damit für das aktuelle Systemprofil nachweislich ungeeignet. Kein allgemeiner Ausschluss (USB-05): Eine verkleinerte Fassung oder ein auf dem USB-Stick verbleibendes System ist weder ausgeschlossen noch nachgewiesen. Daher Feld UNGEPRÜFT."
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Anzeige und Videoverarbeitung im SoC; Treiber vom Hersteller nicht veröffentlicht"
+    },
+    "netzwerk": {
+      "wert": "Ethernet über einen USB-Anschluss des SoC (laut Handbuch)",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Baustein beschrieben, Treiber für ein eigenes System nicht nachgewiesen"
+    },
+    "fernbedienung": {
+      "wert": "IR-Empfänger am SoC; HDMI-CEC-Leitung vorhanden",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Treiber nicht nachgewiesen"
+    },
+    "dvb_tuner": {
+      "wert": "MxL601 (Silizium-Tuner) mit MT5135 (DVB-T/C, CI); M88TS2022 mit M88DS3002 (DVB-S/S2), LNB-Versorgung LNBH29",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Treiber der Empfangsbausteine für ein eigenes System nicht nachgewiesen (Vestel veröffentlicht keine Treiber)"
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Weg für fremde Systeme dokumentiert"
+    },
+    "usb_update": {
+      "wert": "MB82.bin im Stammordner; Stick bei ausgeschaltetem Gerät einstecken, beim Einschalten OK drücken (manuell)",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Das Handbuch enthält keine Angabe zu Signatur oder Verschlüsselung"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Wiederherstellungsverfahren beschrieben; Diagnose laut Handbuch über serielle Ausgabe (braucht Zusatzgerät)"
+    }
+  }
+}

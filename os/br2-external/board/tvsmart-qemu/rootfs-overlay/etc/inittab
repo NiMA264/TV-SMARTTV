@@ -1,0 +1,16 @@
+# TV-SMARTTV: BusyBox init. Kein Anmelden, die Oberflaeche ist der einzige Dienst im Vordergrund.
+# Systemdateisystem bleibt nur lesend; /tmp, /run und /dev/shm sind tmpfs laut /etc/fstab.
+::sysinit:/bin/mount -t proc proc /proc
+::sysinit:/bin/mkdir -p /dev/pts /dev/shm
+::sysinit:/bin/mount -a
+::sysinit:/bin/hostname -F /etc/hostname
+::sysinit:/etc/init.d/rcS
+
+# Oberflaeche; startet nach einem Absturz neu, jeder Ausstieg wird protokolliert.
+console::respawn:/usr/libexec/tvs-start
+
+# Kontrolliertes Herunterfahren: Dienste beenden, Daten schreiben, aushaengen.
+::shutdown:/usr/libexec/tvs-stopp
+::shutdown:/etc/init.d/rcK
+::shutdown:/bin/sync
+::shutdown:/bin/umount -a -r

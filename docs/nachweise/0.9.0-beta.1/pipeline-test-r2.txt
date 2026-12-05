@@ -1,0 +1,9 @@
+﻿TEST 0.9.0
+923bb7c565481e806abaa3ce65a5097cab5e9f6398ff2bdd6db68314c6e60ad2  androidtv/tv-smarttv-androidtv-0.9.0.apk
+192b75db3a8c9855332cd0b144981d6faa9d5d372809b1698f32229da512b3f4  androidtv/tv-smarttv-androidtv-0.9.0.apk.manifest.json
+1732356794de59cf8bb070076d4951627933d5386a545f40851b8d2cc6aa0ab8  androidtv/tv-smarttv-androidtv-0.9.0.apk.manifest.sig
+2849838f76fbed4cc88ae4de29cf0f7879e1b96aa32424faa7fb67944ae12134  webos/tvsmarttv.app_0.9.0_all.ipk
+bc1d404af41934cbe19143997bb41adea8e8edf096bcb9f0a40cc4723d40e25b  webos/tvsmarttv.app_0.9.0_all.ipk.manifest.json
+5ca337c42678a1277dfe0f14535f00ec51ea5453add5c46c0e1309b15b5e9a93  webos/tvsmarttv.app_0.9.0_all.ipk.manifest.sig
+F:\Projekte\TV-SMARTTV\dist\pipeline-test-0.9.0.json
+Ein Bau ist weder eine Installation noch eine Gerätefreigabe.

@@ -1,0 +1,6 @@
+﻿tar_sha256 ede3c0deb4ae3f5675f1b104c92fad635cfb3ff254550dc59979497c0001035b
+dateien 4120 belegt_kib 410032
+fix_x86 1 fix_arm 1
+topology_aus 2
+modi_post 775 /opt/tvsmart/quelle-0.9.0-459ef7c/os/br2-external/board/tvsmart-qemu-aarch64/post-build.sh;775 /opt/tvsmart/quelle-0.9.0-459ef7c/os/br2-external/board/tvsmart-qemu/post-build.sh;775 /opt/tvsmart/quelle-0.9.0-459ef7c/os/br2-external/board/tvsmart-qemu-aarch64/nach-genimage.sh;
+df_used_avail 79302721536 946806099968

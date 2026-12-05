@@ -1,0 +1,261 @@
+{
+  "lauf": "fernsehen-aarch64-usb02",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "empfang": "simuliert",
+  "teile": [
+    "suche",
+    "epg",
+    "bild",
+    "ohne"
+  ],
+  "hinweis": "Empfang ueber die simulierte Anlage im Abbild (Testdaten), kein realer Satelliten-, Kabel- oder Antennenempfang, kein Fernseher.",
+  "ram_mb": 1024,
+  "dauer_s": 206,
+  "bestanden": 29,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "T1 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6847 ms seit Kernelstart, 12561 ms seit QEMU-Start"
+    },
+    {
+      "name": "T1 Empfangsmodul bereit: simulierte Anlage (kein echter Tuner)",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"uboot-fit\",\"update\":\"ab-uboot\",\"bsp\":\"linux-generisch\",\"empfang\":\"simuliert\"}"
+    },
+    {
+      "name": "T1 Ersteinrichtung erkennt das Empfangsteil und bietet Satellit, Kabel, Antenne an (kein DAB)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"anzeige\",\"tuner\":1,\"wege\":[\"satellit\",\"kabel\",\"antenne\"]}"
+    },
+    {
+      "name": "T1 DVB-S/S2 Netzsuche mit DiSEqC: 3 Transponder, 6 TV, 3 Radio",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"ende\",\"weg\":\"satellit\",\"r\":0,\"grund\":\"\",\"tv\":6,\"radio\":3,\"transponder\":3,\"ohne_signal\":0,\"datenfehler\":0,\"schritte\":3,\"netz\":\"TVS Testsatellit A\",\"uebernommen\":9,\"liste\":9,\"epg\":54,\"dauer_ms\":2990}"
+    },
+    {
+      "name": "T1 DVB-C automatischer Suchlauf: 4 TV, 1 Radio, fehlerhafte Daten erkannt",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"ende\",\"weg\":\"kabel\",\"r\":0,\"grund\":\"\",\"tv\":4,\"radio\":1,\"transponder\":3,\"ohne_signal\":181,\"datenfehler\":1,\"schritte\":188,\"netz\":\"TVS Testkabel\",\"uebernommen\":5,\"liste\":14,\"epg\":84,\"dauer_ms\":58498}"
+    },
+    {
+      "name": "T1 DVB-T/T2 automatischer Suchlauf: 5 TV, 1 Radio",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"ende\",\"weg\":\"antenne\",\"r\":0,\"grund\":\"\",\"tv\":5,\"radio\":1,\"transponder\":3,\"ohne_signal\":109,\"datenfehler\":0,\"schritte\":114,\"netz\":\"TVS Testantenne\",\"uebernommen\":6,\"liste\":20,\"epg\":120,\"dauer_ms\":36204}"
+    },
+    {
+      "name": "T1 Senderliste: 15 Fernsehsender aus drei Empfangswegen",
+      "ergebnis": "PASS",
+      "detail": "{\"bereit\":1,\"modus\":\"fernsehen\",\"sender\":15,\"seite\":1,\"seiten\":1}"
+    },
+    {
+      "name": "T1 Fernbedienung: Senderliste blaettert, Taste bis Bild p95 gemessen",
+      "ergebnis": "PASS",
+      "detail": "p95 121 ms"
+    },
+    {
+      "name": "T2 Startseite: Fernsehen vorn, elf Kacheln",
+      "ergebnis": "PASS",
+      "detail": "{\"name\":\"start\",\"elemente\":11,\"sprache\":\"de\",\"schrift\":\"normal\",\"stufe\":2}"
+    },
+    {
+      "name": "T2 Programmfuehrer aller Sender mit der echten Senderliste verknuepft",
+      "ergebnis": "PASS",
+      "detail": "{\"sender\":20,\"mit_epg\":16,\"seite\":1}"
+    },
+    {
+      "name": "T2 Programmfuehrer eines Senders: Sendungen ab jetzt aus der EIT",
+      "ergebnis": "PASS",
+      "detail": "{\"sender\":\"Café Ñandú\",\"eintraege\":5,\"erster\":\"Nachrichten – Café Ñandú\",\"letzter\":\"Spätausgabe – Café Ñandú\"}"
+    },
+    {
+      "name": "T3 Programm per PMT gewaehlt, Strom nur mit den gewaehlten PIDs",
+      "ergebnis": "PASS",
+      "detail": "{\"b\":{\"ereignis\":\"bild\",\"name\":\"TVS Eins HD\",\"strom\":\"/tmp/tvs-strom.ts\",\"grund\":\"\",\"programm\":4097,\"ton_pid\":258,\"ut_pid\":0},\"w\":{\"ereignis\":\"start\",\"datei\":\"tvs-strom.ts#tvs:prog=4097,ton=258,ut=0\",\"video\":\"mpeg2video\",\"ton\":\"mp2\",\"breite\":1920,\"hoehe\":1080,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":6010,\"hinweis\":\"\",\"fernsehen\":1,\"programm\":4097,\"ton_pid\":258,\"ut_pid\":0}}"
+    },
+    {
+      "name": "T3 HD-Sender: MPEG-2 1920x1080 dekodiert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"tvs-strom.ts#tvs:prog=4097,ton=258,ut=0\",\"video\":\"mpeg2video\",\"ton\":\"mp2\",\"breite\":1920,\"hoehe\":1080,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":6010,\"hinweis\":\"\",\"fernsehen\":1,\"programm\":4097,\"ton_pid\":258,\"ut_pid\":0}"
+    },
+    {
+      "name": "T3 HD-Leistung gemessen (Bilder, verworfen, CPU)",
+      "ergebnis": "PASS",
+      "detail": "28 Bilder, 86 verworfen, CPU 123.4 %, RSS 36896 kB"
+    },
+    {
+      "name": "T3 Tonspur und Untertitel mit der Wiedergabe verbunden (PID 259, 260)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260\",\"video\":\"mpeg2video\",\"ton\":\"ac3\",\"breite\":1920,\"hoehe\":1080,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":6005,\"hinweis\":\"\",\"fernsehen\":1,\"programm\":4097,\"ton_pid\":259,\"ut_pid\":260}"
+    },
+    {
+      "name": "T3 DVB-Untertitel dekodiert und eingeblendet",
+      "ergebnis": "PASS",
+      "detail": "{\"zustand\":\"laeuft\",\"position_ms\":3147,\"dauer_ms\":6005,\"bilder\":18,\"verworfen\":48,\"ton_rahmen\":162816,\"cpu_prozent\":121.8,\"rss_kb\":41444,\"breite\":1920,\"hoehe\":1080,\"untertitel\":2,\"untertitel_bilder\":13,\"mem_total_kb\":1014492,\"mem_avail_kb\":892884}"
+    },
+    {
+      "name": "T3 Favoritenliste: Eins HD und Zwei",
+      "ergebnis": "PASS",
+      "detail": "{\"bereit\":1,\"modus\":\"favoriten\",\"sender\":2,\"seite\":1,\"seiten\":1}"
+    },
+    {
+      "name": "T3 Programm + im laufenden Bild: Zwei startet mit Bild und Ton",
+      "ergebnis": "PASS",
+      "detail": "{\"wech\":{\"ereignis\":\"programmwechsel\",\"richtung\":1,\"name\":\"TVS Zwei\",\"bild\":1},\"w2\":{\"ereignis\":\"start\",\"datei\":\"tvs-strom.ts#tvs:prog=4098,ton=274,ut=0\",\"video\":\"mpeg2video\",\"ton\":\"mp2\",\"breite\":720,\"hoehe\":576,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":6010,\"hinweis\":\"\",\"fernsehen\":1,\"programm\":4098,\"ton_pid\":274,\"ut_pid\":0}}"
+    },
+    {
+      "name": "T3 Radio: nur Ton (MP2), kein Bild",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"tvs-strom.ts#tvs:prog=4099,ton=289,ut=0\",\"video\":\"\",\"ton\":\"mp2\",\"breite\":0,\"hoehe\":0,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":5904,\"hinweis\":\"\",\"fernsehen\":1,\"programm\":4099,\"ton_pid\":289,\"ut_pid\":0}"
+    },
+    {
+      "name": "T3 verschluesselter Sender: Bild abgelehnt mit Begruendung",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"bild\",\"name\":\"TVS Pay\",\"strom\":\"\",\"grund\":\"tv_verschluesselt_nicht\",\"programm\":4115,\"ton_pid\":546,\"ut_pid\":0}"
+    },
+    {
+      "name": "T3 RAM des Gesamtsystems je Phase gemessen (Gast mit 1024 MB)",
+      "ergebnis": "PASS",
+      "detail": "bedienung: belegt 107 MB, frei min 884 MB, RSS 23 MB (3 Proben); suchlauf: belegt 80 MB, frei min 910 MB, RSS 6 MB (10 Proben); hd: belegt 121 MB, frei min 870 MB, RSS 41 MB (4 Proben); sd: belegt 108 MB, frei min 883 MB, RSS 34 MB (2 Proben); radio: belegt 102 MB, frei min 889 MB, RSS 24 MB (2 Proben)"
+    },
+    {
+      "name": "T4 Senderliste mit Favoriten nach Neustart aus der Datei geladen",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"geladen\",\"ok\":1,\"quelle\":\"datei\",\"sender\":20,\"empfang\":\"simuliert\",\"tuner\":\"Testanlage\",\"systeme\":31}"
+    },
+    {
+      "name": "T4 Ersteinrichtung erscheint nach dem ersten Start nicht erneut",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T3 Tonausgang: Deutsch 1000 Hz, Englisch 500 Hz, Zwei 750 Hz, Radio 660 Hz hoerbar (richtige Spur dekodiert)",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 6 s, 500 Hz 7.5 s, 750 Hz 6 s, 660 Hz 4.5 s"
+    },
+    {
+      "name": "T5 Kaltstart ohne Tuner: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6280 ms seit Kernelstart, 11909 ms seit QEMU-Start"
+    },
+    {
+      "name": "T5 Empfangsmodul nicht bereit (Testeingriff kein-tuner)",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"uboot-fit\",\"update\":\"ab-uboot\",\"bsp\":\"linux-generisch\",\"empfang\":\"simuliert (nicht bereit)\"}"
+    },
+    {
+      "name": "T5 Ersteinrichtung: kein Empfangsteil, kein Suchlauf angeboten",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"anzeige\",\"tuner\":0,\"wege\":[]}"
+    },
+    {
+      "name": "T5 Fernsehen meldet ehrlich, dass es ohne Tuner nicht geht",
+      "ergebnis": "PASS",
+      "detail": "{\"bereit\":0,\"grund\":\"Geraet ohne nutzbaren Tuner (Testeingriff)\"}"
+    },
+    {
+      "name": "T5 Bildschirm zeigt die Meldung",
+      "ergebnis": "PASS",
+      "detail": ""
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "t-fernsehen: QEMU-PID in WSL 7640",
+      "t-fernsehen: beendet über QMP quit; eigener QEMU übrig keiner",
+      "t-ohne-tuner: QEMU-PID in WSL 7689",
+      "t-ohne-tuner: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": "bee0859a9747d3803698630e411ac1c775bcbee1dee70b48cde07c6a66e5f5e6",
+    "suchlauf_kabel_ms": 58498,
+    "suchlauf_antenne_ms": 36204,
+    "senderliste_latenz": [
+      121,
+      81,
+      81,
+      90,
+      62,
+      86,
+      59,
+      67,
+      63,
+      62,
+      64,
+      75
+    ],
+    "hd": {
+      "zustand": "laeuft",
+      "position_ms": 5093,
+      "dauer_ms": 6010,
+      "bilder": 28,
+      "verworfen": 86,
+      "ton_rahmen": 255744,
+      "cpu_prozent": 123.4,
+      "rss_kb": 36896,
+      "breite": 1920,
+      "hoehe": 1080,
+      "untertitel": 0,
+      "untertitel_bilder": 0,
+      "mem_total_kb": 1014492,
+      "mem_avail_kb": 897052
+    },
+    "ram": {
+      "bedienung": {
+        "proben": 3,
+        "mem_total_kb": 1014492,
+        "belegt_max_kb": 109068,
+        "frei_min_kb": 905424,
+        "rss_max_kb": 23580
+      },
+      "suchlauf": {
+        "proben": 10,
+        "mem_total_kb": 1014492,
+        "belegt_max_kb": 82268,
+        "frei_min_kb": 932224,
+        "rss_max_kb": 5672
+      },
+      "hd": {
+        "proben": 4,
+        "mem_total_kb": 1014492,
+        "belegt_max_kb": 123736,
+        "frei_min_kb": 890756,
+        "rss_max_kb": 41508
+      },
+      "sd": {
+        "proben": 2,
+        "mem_total_kb": 1014492,
+        "belegt_max_kb": 110784,
+        "frei_min_kb": 903708,
+        "rss_max_kb": 34724
+      },
+      "radio": {
+        "proben": 2,
+        "mem_total_kb": 1014492,
+        "belegt_max_kb": 104412,
+        "frei_min_kb": 910080,
+        "rss_max_kb": 24396
+      }
+    },
+    "tonfolge": [
+      {
+        "ton": 1000,
+        "fenster": 12
+      },
+      {
+        "ton": 500,
+        "fenster": 15
+      },
+      {
+        "ton": 750,
+        "fenster": 12
+      },
+      {
+        "ton": 660,
+        "fenster": 9
+      }
+    ]
+  }
+}

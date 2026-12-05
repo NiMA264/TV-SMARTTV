@@ -1,0 +1,60 @@
+﻿== Abbilder
+4c4
+< c73ce1d7a8eeaaca30c63fbd6686899a50b1587cf63e1bffd567b11213ec4486  ./disk.img
+---
+> 2a202400138299ef2ab2335c3a7b7f4873ff65b1134619ed8f3f07fe27298a45  ./disk.img
+7c7
+< d505681b20d7fb876bcd405e48222682cf3c4c3e745108370917fe4233b875b7  ./rootfs.ext2
+---
+> e3a75a9a18a59515a6ec937eaa052eb0a49b9c6c184fdcbe7a22d4cbfa261e21  ./rootfs.ext2
+6343b7e9f06388566ea5b6e8a3535fbaec1f695a0b3793caee5386237d4d3450  ./boot.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  ./bzImage
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  ./daten.ext4
+c73ce1d7a8eeaaca30c63fbd6686899a50b1587cf63e1bffd567b11213ec4486  ./disk.img
+55e619417ec806e5b93650193921803493ac7974c69b9b5cec2a4d9def340e80  ./grub-eltorito.img
+b74adb1c5f5721d0f67f040a730d78f0785dac34b04faa06a7ba853448a4d3ca  ./grub.img
+d505681b20d7fb876bcd405e48222682cf3c4c3e745108370917fe4233b875b7  ./rootfs.ext2
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  ./steuerung.ext4
+== Partitionen von disk.img (MBR: Steuerung, System A, System B, Daten) und Startdateien
+2c2
+< p2 start=16677 sektoren=196608 d505681b20d7fb876bcd405e48222682cf3c4c3e745108370917fe4233b875b7
+---
+> p2 start=16677 sektoren=196608 e3a75a9a18a59515a6ec937eaa052eb0a49b9c6c184fdcbe7a22d4cbfa261e21
+p1 start=293 sektoren=16384 24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86
+p2 start=16677 sektoren=196608 d505681b20d7fb876bcd405e48222682cf3c4c3e745108370917fe4233b875b7
+p3 start=213285 sektoren=196608 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8
+p4 start=409893 sektoren=32768 c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d
+boot.img 6343b7e9f06388566ea5b6e8a3535fbaec1f695a0b3793caee5386237d4d3450
+steuerung.ext4 24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86
+bzImage 0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086
+rootfs:/boot/bzImage 0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086
+== Zielsystem Inhalt
+dateien_a 178 dateien_b 178
+./usr/bin/aserver
+./usr/bin/ffmpeg
+./usr/lib/libatopology.so.2.0.0
+./usr/lib/libavcodec.so.60.31.102
+./usr/lib/libavdevice.so.60.3.100
+./usr/lib/libavfilter.so.9.12.100
+./usr/lib/libavformat.so.60.16.100
+./usr/lib/libavutil.so.58.29.100
+./usr/lib/libswresample.so.4.12.100
+./usr/lib/libswscale.so.7.5.100
+== Zielsystem Metadaten (Art, Rechte, Besitzer, Groesse, Linkziel)
+eintraege_a 557 eintraege_b 557
+125d124
+< f 644 0:0 2815 ./etc/tvs/profil.conf -> 
+153d151
+< f 644 0:0 498 ./etc/tvs/update-schluessel -> 
+170d167
+< f 644 0:0 676 ./etc/inittab -> 
+212a210
+> f 755 0:0 2815 ./etc/tvs/profil.conf -> 
+221a220
+> f 755 0:0 498 ./etc/tvs/update-schluessel -> 
+225a225
+> f 755 0:0 676 ./etc/inittab -> 
+== Lizenzmanifeste
+VERSCHIEDEN manifest.csv
+GLEICH host-manifest.csv
+ERGEBNIS: ABWEICHUNGEN

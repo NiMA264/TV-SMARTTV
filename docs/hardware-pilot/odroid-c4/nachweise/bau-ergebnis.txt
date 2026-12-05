@@ -1,0 +1,57 @@
+== Bau
+beginn 2026-11-30T19:45:44Z commit=d59aef4
+/dev/sdd       1081101176832 124378226688 901730594816  13% /
+quellen_vollstaendig 2026-11-30T19:48:14Z
+ende 2026-11-30T20:00:14Z
+/dev/sdd       1081101176832 124852551680 901256269824  13% /
+6501796612	/opt/tvsmart/bau-0.9.1-c4
+== Kernelpruefung (post-build)
+Kernelkonfiguration ODROID-C4: alle Pflichtoptionen gesetzt
+== Werte
+-- kernel
+kernel_image_bytes=22304776 kernel_gz_bytes=8696481
+-- system
+datenbloecke=20480
+hash_start=20480
+hash_bloecke=163
+wurzel=522da960e85c1148a9f2c460b0fbf8ab4e8baafd1156e83208585f3ed132da27
+salz=efd39c7d2fe71c0994161809277bb6c8580812d6d8ed335ffb834e29ace263bb
+fit_bytes=8750582
+rolle=system
+-- wiederherstellung
+datenbloecke=2048
+hash_start=2048
+hash_bloecke=17
+wurzel=6d1c326a1dc60dbd0d3877ccd47b66a94695df34c1eb6397d61a1565f2c523fa
+salz=51a8cb96acb95c59150456f4fd5ed49412ec7585ceb36d863fd2a88dc37cbb8c
+fit_bytes=8750594
+rolle=wiederherstellung
+inhalt_kib=2032
+-- disk
+bootloader=fehlt (Amlogic-FIP nicht im Projekt, fip-einsetzen.sh)
+sicher_kopie1_bytes=3145728 sicher_kopie2_bytes=3670016
+p1 start=8192 sektoren=2048 typ=0xda
+p2 start=10240 sektoren=196608 typ=0x83
+p3 start=206848 sektoren=196608 typ=0x83
+p5 start=405504 sektoren=32768 typ=0x83
+p6 start=440320 sektoren=49152 typ=0x83
+ebr 403456
+ebr 438272
+-- installation
+installation installation.img art=gut version=0.9.1 folge=810 folge_system=810 geraet=tvsmart-odroid-c4 sha256=eaa15b3b7f3db4b4027f418613da87210c29f62c660dd99c84c292791552a821
+== Groessen (Bytes) und SHA-256
+disk.img 250609664 cc8cde868570bb81aa8c05a51a777f1ba9563ab448cd5b53cc9a0c842c45fa50
+installation.img 155189248 eaa15b3b7f3db4b4027f418613da87210c29f62c660dd99c84c292791552a821
+system.img 100663296 8f4a26d503e8f3c2a5e635cb1aa5c2de997952667b4b298be05c660643cfbe18
+wiederherstellung.img 25165824 b385102704eb31b2a829dd6b29279e35e67d429ce928d9d536dd3076218112c7
+tvs.itb 8750582 62a5d400311901e596cfb0d85f7e990de5b7f695b44304382ec736a27d4954f0
+Image 22304776 73e818f5f457497b355b416b8c081bbfa32c34c8b2c208c016b643ead32d80c1
+linux.dtb 51573 003c0458d44a67866d43853868fb5faf5b76efd378aad69cdaac13f12647e74c
+u-boot.bin 886624 8406c14e0ad33749fcfd943a9ec57d2c1227b516609b170741d8958be92ad00f
+u-boot-tvs.bin 887904 dca94547b8e4066156e3f6253c17eaf84f2461832c027023e099ec1138d8b29b
+u-boot-tvs.dtb 81808 62285bf22b9e869da4aba41a1798e9ed677dcf7fed4ed1150ddb5ce0c7541bfe
+rootfs.ext2 83886080 d96ae7f8a2d90c53f12bbbb89577443161445c6152c2ffac884b08300aee4711
+== Bauordner
+6501796612
+== Zielsystem belegt (KiB)
+36164

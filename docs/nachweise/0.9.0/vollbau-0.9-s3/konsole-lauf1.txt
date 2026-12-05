@@ -1,0 +1,101 @@
+﻿=== start 2026-11-28T10:14:43
+distribution: Debian GNU/Linux 13 (trixie)
+kernel: 6.18.58.1-microsoft-standard-WSL2
+binutils 2.44-3
+build-essential 12.12
+cpio 2.15+dfsg-2
+gcc 4:14.2.0-1
+git 1:2.47.3-0+deb13u1
+make 4.4.1-2
+openssl 3.5.6-1~deb13u1
+perl 5.40.1-6+deb13u1
+python3 3.13.5-1
+qemu-system-arm 1:10.0.13+ds-0+deb13u1
+qemu-system-x86 1:10.0.13+ds-0+deb13u1
+qemu-utils 1:10.0.13+ds-0+deb13u1
+rsync 3.5.0+ds1-0+deb13u2
+socat 1.8.0.3-1+deb13u1
+wget 1.25.0-2
+toolchain x86_64-buildroot-linux-musl-gcc: x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+toolchain aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+NEU pcre2/pcre2-10.47.tar.bz2
+NEU python-pyelftools/pyelftools-0.32.tar.gz
+NEU python-pylibfdt/pylibfdt-1.7.2.post1.tar.gz
+NEU python-setuptools-scm/setuptools_scm-9.2.2.tar.gz
+NEU swig/swig-4.1.1.tar.gz
+=== Bau s3-x86-a 2026-11-28T10:14:52
+Rahmen 115 GB, Reserve 2 GB; vhdx 46.18 GB, frei 271.4 GB
+Bau läuft, eigene Prozessgruppe 821
+ende 2026-11-28T10:19:42Z dauer_s=3888
+84a8fdcff672405d9baffebcf7013ad5dc98ef384a3408459cf491222ca90185  disk.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  bzImage
+b51cf48be5f3d0954dedf1f468ff008ba468007cd6d1ab7ddb2a0b1068d66d6b  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  steuerung.ext4
+bauordner_kb 11895396
+
+Bau s3-x86-a: Exitcode 0; vhdx 46.18 -> 57.42 GB, Spitze 57.42 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\s3-x86-a-speicher.json
+=== Bau s3-x86-a Exitcode 0 2026-11-28T11:21:06
+=== Bau s3-x86-b 2026-11-28T11:21:06
+Rahmen 115 GB, Reserve 2 GB; vhdx 57.42 GB, frei 260.1 GB
+Bau läuft, eigene Prozessgruppe 246
+ende 2026-11-28T11:10:10Z dauer_s=2927
+84a8fdcff672405d9baffebcf7013ad5dc98ef384a3408459cf491222ca90185  disk.img
+0dea71c37b0ab5ae4d1d22bc897d57cfc4cb2e1375206387a21940c953320086  bzImage
+b51cf48be5f3d0954dedf1f468ff008ba468007cd6d1ab7ddb2a0b1068d66d6b  rootfs.ext2
+c4bb35671dbcd89c33d515988bde124a7729bcd5d241a501bfde203c18c5f37d  daten.ext4
+24687f34532bb1d08cda939e1fbcbe6f676eb28a80c494a9c7197394de9e1c86  steuerung.ext4
+bauordner_kb 11895328
+
+Bau s3-x86-b: Exitcode 0; vhdx 57.42 -> 69.46 GB, Spitze 69.46 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\s3-x86-b-speicher.json
+=== Bau s3-x86-b Exitcode 0 2026-11-28T12:11:07
+=== Bau s3-arm-a 2026-11-28T12:11:07
+Rahmen 115 GB, Reserve 2 GB; vhdx 69.46 GB, frei 248.1 GB
+Bau läuft, eigene Prozessgruppe 526802
+BAU FEHLGESCHLAGEN, siehe /opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau-aarch64/s3-arm-a-20261128T111109Z.log
+printf '   \n' >> /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -f /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext2\n	/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/sbin/mkfs.ext4 -d /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/target -N 0 -m 5 -L "TVS-SYSTEM" -I 256 -b 4096 -O ^64bit -U 2d8f4a61-5b3c-4e7a-9c1d-6e0f2a3b4c5d -E hash_seed=9a1b2c3d-4e5f-4a6b-8c7d-0e1f2a3b4c5d /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext2 "80M" || { ret=$?; echo "*** Maybe you need to increase the filesystem size (BR2_TARGET_ROOTFS_EXT2_SIZE)" 1>&2; exit $ret; }\n' >> /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+chmod a+x /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+PATH="/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/bin:/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" FAKEROOTDONTTRYCHOWN=1 /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/bin/fakeroot -- /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/fakeroot
+rootdir=/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/ext2/target
+table='/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/buildroot-fs/full_devices_table.txt'
+mke2fs 1.47.3 (8-Jul-2025)
+Creating regular file /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext2
+64-bit filesystem support is not enabled.  The larger fields afforded by this feature enable full-strength checksumming.  Pass -O 64bit to rectify.
+Creating filesystem with 20480 4k blocks and 20480 inodes
+
+Allocating group tables: 0/1   done                            
+Writing inode tables: 0/1   done                            
+Creating journal (1024 blocks): done
+Copying files into the device: done
+Writing superblocks and filesystem accounting information: 0/1   done
+
+ln -sf rootfs.ext2 /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images/rootfs.ext4
+ln -snf /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/host/aarch64-buildroot-linux-musl/sysroot /opt/tvsmart/vollbau-0.9-s3/s3-arm-a/staging
+[7m>>>   Executing post-image script /opt/tvsmart/quelle-0.9.0-d932f58/os/br2-external/board/tvsmart-qemu-aarch64/post-image.sh[27m
+e2fsck 1.47.3 (8-Jul-2025)
+e2fsck 1.47.3 (8-Jul-2025)
+[7m>>>   Executing post-image script support/scripts/genimage.sh[27m
+INFO: cmd: "mkdir -p "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/genimage.tmp"" (stderr):
+INFO: cmd: "rm -rf "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/genimage.tmp"/*" (stderr):
+INFO: cmd: "mkdir -p "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/images"" (stderr):
+INFO: hdimage(disk.img): adding primary partition 'steuerung' (in MBR) from 'steuerung.roh' ...
+INFO: hdimage(disk.img): adding primary partition 'system-a' (in MBR) from 'system.img' ...
+INFO: hdimage(disk.img): adding primary partition 'system-b' (in MBR) ...
+INFO: hdimage(disk.img): adding primary partition '[Extended]' (in MBR) ...
+INFO: hdimage(disk.img): adding logical partition 'daten' (in MBR) from 'daten.ext4' ...
+INFO: hdimage(disk.img): adding logical partition 'wiederherstellung' (in MBR) from 'wiederherstellung.img' ...
+INFO: hdimage(disk.img): adding primary partition '[MBR]' ...
+INFO: hdimage(disk.img): writing MBR
+INFO: cmd: "rm -rf "/opt/tvsmart/vollbau-0.9-s3/s3-arm-a/build/genimage.tmp/"" (stderr):
+[7m>>>   Executing post-image script /opt/tvsmart/quelle-0.9.0-d932f58/os/br2-external/board/tvsmart-qemu-aarch64/nach-genimage.sh[27m
+/bin/bash: line 1: /opt/tvsmart/quelle-0.9.0-d932f58/os/br2-external/board/tvsmart-qemu-aarch64/nach-genimage.sh: Permission denied
+make[1]: *** [Makefile:848: target-post-image] Error 126
+make: *** [Makefile:23: _all] Error 2
+fehlgeschlagen 2026-11-28T11:42:48Z dauer_s=1899
+
+Bau s3-arm-a: Exitcode 1; vhdx 69.46 -> 75.37 GB, Spitze 75.37 GB. F:\Projekte\TV-SMARTTV\docs\nachweise\0.9.0\vollbau-0.9\s3-arm-a-speicher.json
+=== Bau s3-arm-a Exitcode 1 2026-11-28T12:43:14
+=== ende FEHLER
+=== Vergleich s3-x86-a gegen s3-x86-b (nachgeholt) 2026-11-28T12:44:16
+=== Vergleich Exitcode 0 2026-11-28T12:44:21

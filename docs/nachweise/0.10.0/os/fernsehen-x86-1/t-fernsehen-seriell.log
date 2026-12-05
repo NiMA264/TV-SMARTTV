@@ -1,0 +1,545 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.10.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch","empfang":"simuliert"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:senderliste {"ereignis":"geladen","ok":0,"quelle":"keine","sender":0,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1298021083 wd_nsec: 1298021620
+TVS:bereit {"uptime_ms":7276,"rss_kb":4972,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":38,"p95_ms":66,"rss_kb":4972,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":66,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:mess {"uptime_ms":7962,"rss_kb":5040,"mem_total_kb":1012388,"mem_avail_kb":968848,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":186,"bilder":9,"flaeche_kpx":36474,"ansicht":"einrichtung","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"ok","ansicht":"einrichtung"}
+TVS:einrichtung {"ereignis":"fertig","wie":"satellit"}
+TVS:suchlauf {"ereignis":"start","weg":"satellit","art":"netz","frequenz_khz":11494000,"system":"dvbs2","diseqc":0,"faden":1}
+TVS:ansicht {"name":"suchlauf","elemente":1,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Abbrechen"}
+TVS:latenz {"ms":308,"stufe":3,"bild_ms":45,"eingang_ms":36,"verarbeitung_ms":263,"gesamt_ms":344,"flaeche_px":9914977}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":9}
+TVS:suchlauf {"ereignis":"ende","weg":"satellit","r":0,"grund":"","tv":6,"radio":3,"transponder":3,"ohne_signal":0,"datenfehler":0,"schritte":3,"netz":"TVS Testsatellit A","uebernommen":9,"liste":9,"epg":54,"dauer_ms":2955}
+TVS:ansicht {"name":"suchlauf","elemente":2,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Zur Senderliste"}
+TVS:taste {"name":"ok","ansicht":"suchlauf"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":6,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":8,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":399,"stufe":3,"bild_ms":142,"eingang_ms":40,"verarbeitung_ms":257,"gesamt_ms":439,"flaeche_px":9174247}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":116,"stufe":3,"bild_ms":47,"eingang_ms":0,"verarbeitung_ms":69,"gesamt_ms":116,"flaeche_px":1944752}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:ansicht {"name":"suchlauf","elemente":8,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Empfangsweg: Satellit (DVB-S/S2)   ◂ ▸"}
+TVS:latenz {"ms":250,"stufe":3,"bild_ms":110,"eingang_ms":7,"verarbeitung_ms":140,"gesamt_ms":257,"flaeche_px":9455625}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:ansicht {"name":"suchlauf","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Empfangsweg: Kabel (DVB-C)   ◂ ▸"}
+TVS:latenz {"ms":180,"stufe":3,"bild_ms":80,"eingang_ms":1,"verarbeitung_ms":100,"gesamt_ms":181,"flaeche_px":8209993}
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":1,"text":"Suchart: Automatisch"}
+TVS:latenz {"ms":80,"stufe":3,"bild_ms":28,"eingang_ms":34,"verarbeitung_ms":52,"gesamt_ms":114,"flaeche_px":1549441}
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":2,"text":"Suchlauf starten"}
+TVS:latenz {"ms":105,"stufe":3,"bild_ms":28,"eingang_ms":13,"verarbeitung_ms":77,"gesamt_ms":118,"flaeche_px":1589116}
+TVS:taste {"name":"ok","ansicht":"suchlauf"}
+TVS:suchlauf {"ereignis":"start","weg":"kabel","art":"automatisch","frequenz_khz":114000,"system":"dvbc","diseqc":-1,"faden":1}
+TVS:ansicht {"name":"suchlauf","elemente":1,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Abbrechen"}
+TVS:latenz {"ms":250,"stufe":3,"bild_ms":65,"eingang_ms":6,"verarbeitung_ms":185,"gesamt_ms":256,"flaeche_px":9914977}
+TVS:mess {"uptime_ms":16376,"rss_kb":5204,"mem_total_kb":1012388,"mem_avail_kb":960128,"last1":0.07,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":110,"bilder":16,"flaeche_kpx":75819,"ansicht":"suchlauf","gast_cpu_prozent":33.5}
+TVS:mess {"uptime_ms":26385,"rss_kb":5208,"mem_total_kb":1012388,"mem_avail_kb":968528,"last1":0.14,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":26,"bilder":20,"flaeche_kpx":8549,"ansicht":"suchlauf","gast_cpu_prozent":3.1}
+TVS:mess {"uptime_ms":36393,"rss_kb":5356,"mem_total_kb":1012388,"mem_avail_kb":971596,"last1":0.27,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":31,"bilder":18,"flaeche_kpx":7694,"ansicht":"suchlauf","gast_cpu_prozent":11.1}
+TVS:update {"ereignis":"gesund","art":"kurz","slot":"A"}
+TVS:wache {"ereignis":"gesund","art":"kurz","ergebnis":0}
+TVS:mess {"uptime_ms":46399,"rss_kb":5356,"mem_total_kb":1012388,"mem_avail_kb":970904,"last1":0.23,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":25,"bilder":20,"flaeche_kpx":8549,"ansicht":"suchlauf","gast_cpu_prozent":6.4}
+TVS:mess {"uptime_ms":56407,"rss_kb":5364,"mem_total_kb":1012388,"mem_avail_kb":970912,"last1":0.34,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":28,"bilder":20,"flaeche_kpx":8549,"ansicht":"suchlauf","gast_cpu_prozent":7.0}
+TVS:mess {"uptime_ms":66414,"rss_kb":5368,"mem_total_kb":1012388,"mem_avail_kb":970912,"last1":0.37,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":28,"bilder":19,"flaeche_kpx":8122,"ansicht":"suchlauf","gast_cpu_prozent":2.8}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":14}
+TVS:suchlauf {"ereignis":"ende","weg":"kabel","r":0,"grund":"","tv":4,"radio":1,"transponder":3,"ohne_signal":181,"datenfehler":1,"schritte":188,"netz":"TVS Testkabel","uebernommen":5,"liste":14,"epg":84,"dauer_ms":59006}
+TVS:ansicht {"name":"suchlauf","elemente":2,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Zur Senderliste"}
+TVS:taste {"name":"ok","ansicht":"suchlauf"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":10,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":12,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":281,"stufe":3,"bild_ms":115,"eingang_ms":69,"verarbeitung_ms":166,"gesamt_ms":350,"flaeche_px":9353231}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":113,"stufe":3,"bild_ms":36,"eingang_ms":103,"verarbeitung_ms":77,"gesamt_ms":216,"flaeche_px":1944752}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:ansicht {"name":"suchlauf","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Empfangsweg: Kabel (DVB-C)   ◂ ▸"}
+TVS:latenz {"ms":172,"stufe":3,"bild_ms":76,"eingang_ms":6,"verarbeitung_ms":96,"gesamt_ms":178,"flaeche_px":8209993}
+TVS:taste {"name":"rechts","ansicht":"suchlauf"}
+TVS:ansicht {"name":"suchlauf","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Empfangsweg: Antenne (DVB-T/T2)   ◂ ▸"}
+TVS:latenz {"ms":171,"stufe":3,"bild_ms":33,"eingang_ms":38,"verarbeitung_ms":138,"gesamt_ms":209,"flaeche_px":8209993}
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":1,"text":"Suchart: Automatisch"}
+TVS:latenz {"ms":120,"stufe":3,"bild_ms":27,"eingang_ms":1,"verarbeitung_ms":93,"gesamt_ms":121,"flaeche_px":1549441}
+TVS:taste {"name":"runter","ansicht":"suchlauf"}
+TVS:fokus {"ansicht":"suchlauf","index":2,"text":"Suchlauf starten"}
+TVS:latenz {"ms":110,"stufe":3,"bild_ms":27,"eingang_ms":6,"verarbeitung_ms":83,"gesamt_ms":116,"flaeche_px":1589116}
+TVS:taste {"name":"ok","ansicht":"suchlauf"}
+TVS:suchlauf {"ereignis":"start","weg":"antenne","art":"automatisch","frequenz_khz":474000,"system":"dvbt2","diseqc":-1,"faden":1}
+TVS:ansicht {"name":"suchlauf","elemente":1,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Abbrechen"}
+TVS:latenz {"ms":276,"stufe":3,"bild_ms":66,"eingang_ms":7,"verarbeitung_ms":210,"gesamt_ms":283,"flaeche_px":9914977}
+TVS:mess {"uptime_ms":76416,"rss_kb":5380,"mem_total_kb":1012388,"mem_avail_kb":971120,"last1":0.34,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":76,"bilder":24,"flaeche_kpx":58221,"ansicht":"suchlauf","gast_cpu_prozent":8.0}
+TVS:mess {"uptime_ms":86420,"rss_kb":5392,"mem_total_kb":1012388,"mem_avail_kb":970968,"last1":0.52,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":32,"bilder":19,"flaeche_kpx":8122,"ansicht":"suchlauf","gast_cpu_prozent":10.3}
+TVS:mess {"uptime_ms":96429,"rss_kb":5408,"mem_total_kb":1012388,"mem_avail_kb":970924,"last1":0.59,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":31,"bilder":20,"flaeche_kpx":8549,"ansicht":"suchlauf","gast_cpu_prozent":6.9}
+TVS:mess {"uptime_ms":106429,"rss_kb":5408,"mem_total_kb":1012388,"mem_avail_kb":970928,"last1":0.50,"stufe":3,"taste_p95_ms":399,"bild_p95_ms":25,"bilder":20,"flaeche_kpx":8549,"ansicht":"suchlauf","gast_cpu_prozent":3.1}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":20}
+TVS:suchlauf {"ereignis":"ende","weg":"antenne","r":0,"grund":"","tv":5,"radio":1,"transponder":3,"ohne_signal":109,"datenfehler":0,"schritte":114,"netz":"TVS Testantenne","uebernommen":6,"liste":20,"epg":120,"dauer_ms":36859}
+TVS:ansicht {"name":"suchlauf","elemente":2,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"suchlauf","index":0,"text":"Zur Senderliste"}
+TVS:taste {"name":"ok","ansicht":"suchlauf"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":304,"stufe":3,"bild_ms":113,"eingang_ms":32,"verarbeitung_ms":191,"gesamt_ms":336,"flaeche_px":9353231}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":3,"text":"Grüße aus Köln   ·   Nachrichten"}
+TVS:latenz {"ms":96,"stufe":3,"bild_ms":31,"eingang_ms":35,"verarbeitung_ms":65,"gesamt_ms":131,"flaeche_px":1944752}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD   ·   Nachrichten"}
+TVS:latenz {"ms":106,"stufe":3,"bild_ms":73,"eingang_ms":1,"verarbeitung_ms":33,"gesamt_ms":107,"flaeche_px":1944752}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":5,"text":"TVS Nachrichten   ·   Nachrichten"}
+TVS:latenz {"ms":103,"stufe":3,"bild_ms":46,"eingang_ms":0,"verarbeitung_ms":57,"gesamt_ms":103,"flaeche_px":1944752}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":6,"text":"TVS Pay (verschlüsselt)   ·   Nachrichten"}
+TVS:latenz {"ms":107,"stufe":3,"bild_ms":79,"eingang_ms":1,"verarbeitung_ms":28,"gesamt_ms":108,"flaeche_px":1944752}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"rueckfall","p95_ms":308,"hoechste":3,"neubau":1}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"fernsehen","index":6,"text":"TVS Pay (verschlüsselt)   ·   Nachrichten"}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":7,"text":"TVS Zwei   ·   Nachrichten"}
+TVS:latenz {"ms":47,"stufe":2,"bild_ms":44,"eingang_ms":213,"verarbeitung_ms":3,"gesamt_ms":260,"flaeche_px":8903367}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":8,"text":"TVS Kabel 1   ·   Nachrichten"}
+TVS:latenz {"ms":117,"stufe":2,"bild_ms":31,"eingang_ms":0,"verarbeitung_ms":86,"gesamt_ms":117,"flaeche_px":1587752}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":7,"text":"TVS Zwei   ·   Nachrichten"}
+TVS:latenz {"ms":54,"stufe":2,"bild_ms":51,"eingang_ms":31,"verarbeitung_ms":3,"gesamt_ms":85,"flaeche_px":723136}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":6,"text":"TVS Pay (verschlüsselt)   ·   Nachrichten"}
+TVS:latenz {"ms":93,"stufe":2,"bild_ms":7,"eingang_ms":1,"verarbeitung_ms":86,"gesamt_ms":94,"flaeche_px":723136}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":5,"text":"TVS Nachrichten   ·   Nachrichten"}
+TVS:latenz {"ms":86,"stufe":2,"bild_ms":7,"eingang_ms":1,"verarbeitung_ms":79,"gesamt_ms":87,"flaeche_px":723136}
+TVS:mess {"uptime_ms":116436,"rss_kb":5240,"mem_total_kb":1012388,"mem_avail_kb":971196,"last1":0.42,"stufe":2,"taste_p95_ms":117,"bild_p95_ms":79,"bilder":23,"flaeche_kpx":45186,"ansicht":"fernsehen","gast_cpu_prozent":7.9}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD   ·   Nachrichten"}
+TVS:latenz {"ms":60,"stufe":2,"bild_ms":8,"eingang_ms":28,"verarbeitung_ms":52,"gesamt_ms":88,"flaeche_px":723136}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":3,"text":"Grüße aus Köln   ·   Nachrichten"}
+TVS:latenz {"ms":87,"stufe":2,"bild_ms":7,"eingang_ms":0,"verarbeitung_ms":80,"gesamt_ms":87,"flaeche_px":723136}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":88,"stufe":2,"bild_ms":59,"eingang_ms":0,"verarbeitung_ms":29,"gesamt_ms":88,"flaeche_px":723136}
+TVS:taste {"name":"start","ansicht":"fernsehen"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":152,"stufe":2,"bild_ms":41,"eingang_ms":0,"verarbeitung_ms":111,"gesamt_ms":152,"flaeche_px":9183943}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":59,"stufe":2,"bild_ms":7,"eingang_ms":31,"verarbeitung_ms":52,"gesamt_ms":90,"flaeche_px":459424}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":48,"stufe":2,"bild_ms":6,"eingang_ms":31,"verarbeitung_ms":42,"gesamt_ms":79,"flaeche_px":489888}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:programmuebersicht {"sender":20,"mit_epg":16,"seite":1}
+TVS:ansicht {"name":"programmuebersicht","elemente":16,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"programmuebersicht","index":0,"text":"Café Ñandú   ·   18:00 Nachrichten – Café Ñandú   ·   Danach 18:45 Reportage – Café Ñandú"}
+TVS:latenz {"ms":261,"stufe":2,"bild_ms":125,"eingang_ms":25,"verarbeitung_ms":136,"gesamt_ms":286,"flaeche_px":9191963}
+TVS:taste {"name":"ok","ansicht":"programmuebersicht"}
+TVS:epg {"sender":"Café Ñandú","eintraege":5,"erster":"Nachrichten – Café Ñandú","letzter":"Spätausgabe – Café Ñandú"}
+TVS:ansicht {"name":"epg","elemente":0,"sprache":"de","schrift":"normal","stufe":2}
+TVS:latenz {"ms":194,"stufe":2,"bild_ms":15,"eingang_ms":1,"verarbeitung_ms":179,"gesamt_ms":195,"flaeche_px":10479939}
+TVS:taste {"name":"start","ansicht":"epg"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":117,"stufe":2,"bild_ms":54,"eingang_ms":27,"verarbeitung_ms":63,"gesamt_ms":144,"flaeche_px":9183943}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":78,"stufe":2,"bild_ms":7,"eingang_ms":1,"verarbeitung_ms":71,"gesamt_ms":79,"flaeche_px":459424}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Fernsehen   ◂ ▸"}
+TVS:latenz {"ms":234,"stufe":2,"bild_ms":71,"eingang_ms":0,"verarbeitung_ms":163,"gesamt_ms":234,"flaeche_px":9036847}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":60,"stufe":2,"bild_ms":8,"eingang_ms":33,"verarbeitung_ms":52,"gesamt_ms":93,"flaeche_px":723136}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":75,"stufe":2,"bild_ms":7,"eingang_ms":33,"verarbeitung_ms":68,"gesamt_ms":108,"flaeche_px":723136}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":3,"text":"Grüße aus Köln   ·   Nachrichten"}
+TVS:latenz {"ms":91,"stufe":2,"bild_ms":8,"eingang_ms":0,"verarbeitung_ms":83,"gesamt_ms":91,"flaeche_px":723136}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD   ·   Nachrichten"}
+TVS:latenz {"ms":79,"stufe":2,"bild_ms":48,"eingang_ms":0,"verarbeitung_ms":31,"gesamt_ms":79,"flaeche_px":723136}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"1","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"rueckfall","p95_ms":234,"hoechste":3,"neubau":1}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD   ·   Nachrichten"}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Eins HD","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":250,"stufe":1,"bild_ms":28,"eingang_ms":292,"verarbeitung_ms":222,"gesamt_ms":542,"flaeche_px":18908964}
+TVS:sender {"ereignis":"empfang","name":"TVS Eins HD","sperre":1,"signal":82,"snr_zehntel_db":128,"dauer_ms":396,"jetzt":"Nachrichten","epg":120}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":1,"text":"Tonspur: deu (mpeg-audio)"}
+TVS:latenz {"ms":54,"stufe":1,"bild_ms":5,"eingang_ms":28,"verarbeitung_ms":49,"gesamt_ms":82,"flaeche_px":537216}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":2,"text":"Untertitel: aus"}
+TVS:latenz {"ms":44,"stufe":1,"bild_ms":5,"eingang_ms":29,"verarbeitung_ms":39,"gesamt_ms":73,"flaeche_px":537216}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":3,"text":"Favorit: Nein"}
+TVS:latenz {"ms":48,"stufe":1,"bild_ms":7,"eingang_ms":30,"verarbeitung_ms":41,"gesamt_ms":78,"flaeche_px":798848}
+TVS:taste {"name":"rechts","ansicht":"sender"}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":20}
+TVS:sender {"ereignis":"einstellung","name":"TVS Eins HD","ton":0,"untertitel":-1,"favorit":1}
+TVS:latenz {"ms":146,"stufe":1,"bild_ms":3,"eingang_ms":28,"verarbeitung_ms":143,"gesamt_ms":174,"flaeche_px":75264}
+TVS:taste {"name":"hoch","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":2,"text":"Untertitel: aus"}
+TVS:latenz {"ms":89,"stufe":1,"bild_ms":6,"eingang_ms":1,"verarbeitung_ms":83,"gesamt_ms":90,"flaeche_px":537216}
+TVS:taste {"name":"hoch","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":1,"text":"Tonspur: deu (mpeg-audio)"}
+TVS:latenz {"ms":93,"stufe":1,"bild_ms":10,"eingang_ms":1,"verarbeitung_ms":83,"gesamt_ms":94,"flaeche_px":798848}
+TVS:taste {"name":"hoch","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":50,"stufe":1,"bild_ms":5,"eingang_ms":28,"verarbeitung_ms":45,"gesamt_ms":78,"flaeche_px":537216}
+TVS:taste {"name":"ok","ansicht":"sender"}
+TVS:sender {"ereignis":"bild","name":"TVS Eins HD","strom":"/tmp/tvs-strom.ts","grund":"","programm":4097,"ton_pid":258,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":1}
+TVS:latenz {"ms":213,"stufe":1,"bild_ms":15,"eingang_ms":24,"verarbeitung_ms":198,"gesamt_ms":237,"flaeche_px":9853685}
+TVS:medien_oeffnen {"datei":"tvs-strom.ts#tvs:prog=4097,ton=258,ut=0","ok":1,"synchron":0,"ms":478,"cpu_ms":403,"datei_ms":113,"info_ms":195,"dekoder_ms":39,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"tvs-strom.ts#tvs:prog=4097,ton=258,ut=0","video":"mpeg2video","ton":"mp2","breite":1920,"hoehe":1080,"rate":48000,"kanaele":2,"dauer_ms":6010,"hinweis":"","fernsehen":1,"programm":4097,"ton_pid":258,"ut_pid":0}
+TVS:mess {"uptime_ms":126449,"rss_kb":28332,"mem_total_kb":1012388,"mem_avail_kb":949832,"last1":0.87,"stufe":1,"taste_p95_ms":250,"bild_p95_ms":15,"bilder":42,"flaeche_kpx":95256,"ansicht":"spieler","gast_cpu_prozent":39.9}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2279,"dauer_ms":6010,"bilder":13,"verworfen":30,"ton_rahmen":120960,"cpu_prozent":126.7,"rss_kb":28340,"breite":1920,"hoehe":1080,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4305,"dauer_ms":6010,"bilder":19,"verworfen":76,"ton_rahmen":218880,"cpu_prozent":116.5,"rss_kb":28256,"breite":1920,"hoehe":1080,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"tvs-strom.ts#tvs:prog=4097,ton=258,ut=0","position_ms":6000,"bilder":19,"verworfen":109}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Eins HD","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":1249,"stufe":1,"bild_ms":79,"eingang_ms":40,"verarbeitung_ms":1170,"gesamt_ms":1289,"flaeche_px":10287597}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:stillstand {"dauer_ms":1290,"ort":"eingabe","taetigkeit":"ansicht_aufbau:sender","waechter_luecke_ms":230,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":220},{"n":"tvs-waechter","z":"R","ms":10}],"cpu_ms":{"nutzer":40,"system":60,"leerlauf":40,"io_warten":0,"steal":0},"blockiert":0,"last1":0.96,"psi_cpu":"6.68","psi_io":"0.00","wiedergabe":null}
+TVS:fokus {"ansicht":"sender","index":1,"text":"Tonspur: deu (mpeg-audio)"}
+TVS:sender {"ereignis":"empfang","name":"TVS Eins HD","sperre":1,"signal":82,"snr_zehntel_db":128,"dauer_ms":795,"jetzt":"Nachrichten","epg":120}
+TVS:latenz {"ms":607,"stufe":1,"bild_ms":12,"eingang_ms":183,"verarbeitung_ms":595,"gesamt_ms":790,"flaeche_px":1060480}
+TVS:taste {"name":"rechts","ansicht":"sender"}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":20}
+TVS:sender {"ereignis":"einstellung","name":"TVS Eins HD","ton":1,"untertitel":-1,"favorit":1}
+TVS:latenz {"ms":261,"stufe":1,"bild_ms":6,"eingang_ms":176,"verarbeitung_ms":255,"gesamt_ms":437,"flaeche_px":336896}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":2,"text":"Untertitel: aus"}
+TVS:latenz {"ms":90,"stufe":1,"bild_ms":9,"eingang_ms":77,"verarbeitung_ms":81,"gesamt_ms":167,"flaeche_px":537216}
+TVS:taste {"name":"rechts","ansicht":"sender"}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":20}
+TVS:sender {"ereignis":"einstellung","name":"TVS Eins HD","ton":1,"untertitel":0,"favorit":1}
+TVS:latenz {"ms":236,"stufe":1,"bild_ms":76,"eingang_ms":111,"verarbeitung_ms":160,"gesamt_ms":347,"flaeche_px":336896}
+TVS:taste {"name":"hoch","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":1,"text":"Tonspur: eng (ac3)"}
+TVS:latenz {"ms":80,"stufe":1,"bild_ms":10,"eingang_ms":64,"verarbeitung_ms":70,"gesamt_ms":144,"flaeche_px":537216}
+TVS:taste {"name":"hoch","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":143,"stufe":1,"bild_ms":11,"eingang_ms":1,"verarbeitung_ms":132,"gesamt_ms":144,"flaeche_px":798848}
+TVS:taste {"name":"ok","ansicht":"sender"}
+TVS:sender {"ereignis":"bild","name":"TVS Eins HD","strom":"/tmp/tvs-strom.ts","grund":"","programm":4097,"ton_pid":259,"ut_pid":260}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":1}
+TVS:latenz {"ms":515,"stufe":1,"bild_ms":19,"eingang_ms":174,"verarbeitung_ms":496,"gesamt_ms":689,"flaeche_px":9853685}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2601173575 wd_nsec: 2601227770
+TVS:medien_oeffnen {"datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","ok":1,"synchron":0,"ms":892,"cpu_ms":889,"datei_ms":202,"info_ms":643,"dekoder_ms":43,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","video":"mpeg2video","ton":"ac3","breite":1920,"hoehe":1080,"rate":48000,"kanaele":2,"dauer_ms":6005,"hinweis":"","fernsehen":1,"programm":4097,"ton_pid":259,"ut_pid":260}
+TVS:mess {"uptime_ms":136455,"rss_kb":29016,"mem_total_kb":1012388,"mem_avail_kb":947740,"last1":0.96,"stufe":1,"taste_p95_ms":1249,"bild_p95_ms":76,"bilder":23,"flaeche_kpx":31331,"ansicht":"spieler","gast_cpu_prozent":61.0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2500,"dauer_ms":6005,"bilder":1,"verworfen":48,"ton_rahmen":132096,"cpu_prozent":131.8,"rss_kb":29032,"breite":1920,"hoehe":1080,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4890,"dauer_ms":6005,"bilder":1,"verworfen":92,"ton_rahmen":245760,"cpu_prozent":119.5,"rss_kb":29124,"breite":1920,"hoehe":1080,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":6016,"dauer_ms":6005,"bilder":5,"verworfen":131,"ton_rahmen":288768,"cpu_prozent":109.3,"rss_kb":28176,"breite":1920,"hoehe":1080,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe {"ereignis":"ende","datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","position_ms":6016,"bilder":13,"verworfen":131,"ton_rahmen":288768,"fehler":"","detail":""}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","position_ms":6016,"bilder":13,"verworfen":131}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Eins HD","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:taste {"name":"zurueck","ansicht":"sender"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD ★   ·   Nachrichten"}
+TVS:latenz {"ms":270,"stufe":1,"bild_ms":29,"eingang_ms":151,"verarbeitung_ms":241,"gesamt_ms":421,"flaeche_px":18908964}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":5,"text":"TVS Nachrichten   ·   Nachrichten"}
+TVS:latenz {"ms":83,"stufe":1,"bild_ms":8,"eingang_ms":41,"verarbeitung_ms":75,"gesamt_ms":124,"flaeche_px":629136}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":6,"text":"TVS Pay (verschlüsselt)   ·   Nachrichten"}
+TVS:latenz {"ms":79,"stufe":1,"bild_ms":6,"eingang_ms":44,"verarbeitung_ms":73,"gesamt_ms":123,"flaeche_px":629136}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":7,"text":"TVS Zwei   ·   Nachrichten"}
+TVS:latenz {"ms":55,"stufe":1,"bild_ms":6,"eingang_ms":32,"verarbeitung_ms":49,"gesamt_ms":87,"flaeche_px":629136}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Zwei","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":295,"stufe":1,"bild_ms":29,"eingang_ms":31,"verarbeitung_ms":266,"gesamt_ms":326,"flaeche_px":10287597}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"0","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":0,"name":"flach","quelle":"rueckfall","p95_ms":607,"hoechste":3,"neubau":1}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Zwei","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:sender {"ereignis":"empfang","name":"TVS Zwei","sperre":1,"signal":82,"snr_zehntel_db":128,"dauer_ms":466,"jetzt":"Nachrichten","epg":120}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":1,"text":"Tonspur: deu (mpeg-audio)"}
+TVS:latenz {"ms":80,"stufe":0,"bild_ms":4,"eingang_ms":1,"verarbeitung_ms":76,"gesamt_ms":81,"flaeche_px":534912}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":2,"text":"Untertitel: aus"}
+TVS:latenz {"ms":77,"stufe":0,"bild_ms":4,"eingang_ms":1,"verarbeitung_ms":73,"gesamt_ms":78,"flaeche_px":534912}
+TVS:taste {"name":"runter","ansicht":"sender"}
+TVS:fokus {"ansicht":"sender","index":3,"text":"Favorit: Nein"}
+TVS:latenz {"ms":50,"stufe":0,"bild_ms":4,"eingang_ms":32,"verarbeitung_ms":46,"gesamt_ms":82,"flaeche_px":534912}
+TVS:taste {"name":"rechts","ansicht":"sender"}
+TVS:senderliste {"ereignis":"gespeichert","ok":1,"sicherung":1,"sender":20}
+TVS:sender {"ereignis":"einstellung","name":"TVS Zwei","ton":0,"untertitel":-1,"favorit":1}
+TVS:mess {"uptime_ms":146682,"rss_kb":15700,"mem_total_kb":1012388,"mem_avail_kb":960076,"last1":1.04,"stufe":0,"taste_p95_ms":80,"bild_p95_ms":29,"bilder":35,"flaeche_kpx":47631,"ansicht":"sender","gast_cpu_prozent":57.5}
+TVS:latenz {"ms":312,"stufe":0,"bild_ms":133,"eingang_ms":4,"verarbeitung_ms":179,"gesamt_ms":316,"flaeche_px":74688}
+TVS:taste {"name":"zurueck","ansicht":"sender"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"fernsehen","index":7,"text":"TVS Zwei ★   ·   Nachrichten"}
+TVS:latenz {"ms":240,"stufe":0,"bild_ms":13,"eingang_ms":102,"verarbeitung_ms":227,"gesamt_ms":342,"flaeche_px":7439439}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":6,"text":"TVS Pay (verschlüsselt)   ·   Nachrichten"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":4,"eingang_ms":32,"verarbeitung_ms":61,"gesamt_ms":97,"flaeche_px":626832}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":5,"text":"TVS Nachrichten   ·   Nachrichten"}
+TVS:latenz {"ms":58,"stufe":0,"bild_ms":4,"eingang_ms":30,"verarbeitung_ms":54,"gesamt_ms":88,"flaeche_px":626832}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD ★   ·   Nachrichten"}
+TVS:latenz {"ms":67,"stufe":0,"bild_ms":3,"eingang_ms":43,"verarbeitung_ms":64,"gesamt_ms":110,"flaeche_px":626832}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":3,"text":"Grüße aus Köln   ·   Nachrichten"}
+TVS:latenz {"ms":69,"stufe":0,"bild_ms":4,"eingang_ms":39,"verarbeitung_ms":65,"gesamt_ms":108,"flaeche_px":626832}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":73,"stufe":0,"bild_ms":4,"eingang_ms":35,"verarbeitung_ms":69,"gesamt_ms":108,"flaeche_px":626832}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":37,"eingang_ms":31,"verarbeitung_ms":3,"gesamt_ms":71,"flaeche_px":626832}
+TVS:taste {"name":"hoch","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Fernsehen   ◂ ▸"}
+TVS:latenz {"ms":47,"stufe":0,"bild_ms":45,"eingang_ms":30,"verarbeitung_ms":2,"gesamt_ms":77,"flaeche_px":626832}
+TVS:taste {"name":"links","ansicht":"fernsehen"}
+TVS:fernsehen {"bereit":1,"modus":"favoriten","sender":2,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":4,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Favoriten   ◂ ▸"}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":160,"stufe":0,"bild_ms":13,"eingang_ms":1,"verarbeitung_ms":147,"gesamt_ms":161,"flaeche_px":6991655}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"TVS Eins HD ★   ·   Nachrichten"}
+TVS:latenz {"ms":70,"stufe":0,"bild_ms":4,"eingang_ms":45,"verarbeitung_ms":66,"gesamt_ms":115,"flaeche_px":626832}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Eins HD","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":220,"stufe":0,"bild_ms":18,"eingang_ms":1,"verarbeitung_ms":202,"gesamt_ms":221,"flaeche_px":9111945}
+TVS:sender {"ereignis":"empfang","name":"TVS Eins HD","sperre":1,"signal":82,"snr_zehntel_db":128,"dauer_ms":515,"jetzt":"Nachrichten","epg":120}
+TVS:taste {"name":"ok","ansicht":"sender"}
+TVS:sender {"ereignis":"bild","name":"TVS Eins HD","strom":"/tmp/tvs-strom.ts","grund":"","programm":4097,"ton_pid":259,"ut_pid":260}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":0}
+TVS:latenz {"ms":277,"stufe":0,"bild_ms":12,"eingang_ms":1,"verarbeitung_ms":265,"gesamt_ms":278,"flaeche_px":8679509}
+TVS:medien_oeffnen {"datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","ok":1,"synchron":0,"ms":385,"cpu_ms":231,"datei_ms":5,"info_ms":201,"dekoder_ms":23,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","video":"mpeg2video","ton":"ac3","breite":1920,"hoehe":1080,"rate":48000,"kanaele":2,"dauer_ms":6005,"hinweis":"","fernsehen":1,"programm":4097,"ton_pid":259,"ut_pid":260}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2145,"dauer_ms":6005,"bilder":17,"verworfen":24,"ton_rahmen":115200,"cpu_prozent":131.6,"rss_kb":32304,"breite":1920,"hoehe":1080,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"seite_vor","ansicht":"spieler"}
+TVS:sender {"ereignis":"programmwechsel","richtung":1,"name":"TVS Zwei","bild":1}
+TVS:wiedergabe {"ereignis":"beendet","datei":"tvs-strom.ts#tvs:prog=4097,ton=259,ut=260","position_ms":2589,"bilder":17,"verworfen":30}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Zwei","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":449,"stufe":0,"bild_ms":10,"eingang_ms":37,"verarbeitung_ms":439,"gesamt_ms":486,"flaeche_px":9111945}
+TVS:sender {"ereignis":"empfang","name":"TVS Zwei","sperre":1,"signal":82,"snr_zehntel_db":128,"dauer_ms":399,"jetzt":"Nachrichten","epg":120}
+TVS:sender {"ereignis":"bild","name":"TVS Zwei","strom":"/tmp/tvs-strom.ts","grund":"","programm":4098,"ton_pid":274,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":0}
+TVS:medien_oeffnen {"datei":"tvs-strom.ts#tvs:prog=4098,ton=274,ut=0","ok":1,"synchron":0,"ms":138,"cpu_ms":131,"datei_ms":58,"info_ms":60,"dekoder_ms":18,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"tvs-strom.ts#tvs:prog=4098,ton=274,ut=0","video":"mpeg2video","ton":"mp2","breite":720,"hoehe":576,"rate":48000,"kanaele":2,"dauer_ms":6010,"hinweis":"","fernsehen":1,"programm":4098,"ton_pid":274,"ut_pid":0}
+TVS:mess {"uptime_ms":156684,"rss_kb":25188,"mem_total_kb":1012388,"mem_avail_kb":955276,"last1":0.96,"stufe":0,"taste_p95_ms":449,"bild_p95_ms":12,"bilder":74,"flaeche_kpx":79154,"ansicht":"spieler","gast_cpu_prozent":56.6}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2106,"dauer_ms":6010,"bilder":48,"verworfen":5,"ton_rahmen":112896,"cpu_prozent":133.4,"rss_kb":25228,"breite":720,"hoehe":576,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4173,"dauer_ms":6010,"bilder":95,"verworfen":10,"ton_rahmen":211968,"cpu_prozent":89.1,"rss_kb":25160,"breite":720,"hoehe":576,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"tvs-strom.ts#tvs:prog=4098,ton=274,ut=0","position_ms":5356,"bilder":117,"verworfen":15}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Zwei","system":"dvbs2","frequenz_khz":11494000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:taste {"name":"start","ansicht":"sender"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":130,"stufe":0,"bild_ms":10,"eingang_ms":75,"verarbeitung_ms":120,"gesamt_ms":205,"flaeche_px":16638866}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":51,"stufe":0,"bild_ms":3,"eingang_ms":31,"verarbeitung_ms":48,"gesamt_ms":82,"flaeche_px":371960}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Programm- führer"}
+TVS:latenz {"ms":47,"stufe":0,"bild_ms":5,"eingang_ms":29,"verarbeitung_ms":42,"gesamt_ms":76,"flaeche_px":401656}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"Radio"}
+TVS:latenz {"ms":40,"stufe":0,"bild_ms":4,"eingang_ms":26,"verarbeitung_ms":36,"gesamt_ms":66,"flaeche_px":371960}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:fernsehen {"bereit":1,"modus":"radio","sender":5,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":7,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Radio   ◂ ▸"}
+TVS:latenz {"ms":198,"stufe":0,"bild_ms":62,"eingang_ms":24,"verarbeitung_ms":136,"gesamt_ms":222,"flaeche_px":7196979}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":86,"stufe":0,"bild_ms":3,"eingang_ms":0,"verarbeitung_ms":83,"gesamt_ms":86,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Radio Österreich-Test   ·   Nachrichten"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":4,"eingang_ms":35,"verarbeitung_ms":61,"gesamt_ms":100,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":3,"text":"TVS Musikradio   ·   Nachrichten"}
+TVS:latenz {"ms":91,"stufe":0,"bild_ms":4,"eingang_ms":0,"verarbeitung_ms":87,"gesamt_ms":91,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Radio Klassik   ·   Nachrichten"}
+TVS:latenz {"ms":82,"stufe":0,"bild_ms":4,"eingang_ms":9,"verarbeitung_ms":78,"gesamt_ms":91,"flaeche_px":626832}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Radio Klassik","system":"dvbs2","frequenz_khz":11494000,"art":"radio"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Anhören"}
+TVS:latenz {"ms":252,"stufe":0,"bild_ms":14,"eingang_ms":1,"verarbeitung_ms":238,"gesamt_ms":253,"flaeche_px":9111945}
+TVS:sender {"ereignis":"empfang","name":"TVS Radio Klassik","sperre":1,"signal":82,"snr_zehntel_db":128,"dauer_ms":400,"jetzt":"Nachrichten","epg":120}
+TVS:taste {"name":"ok","ansicht":"sender"}
+TVS:sender {"ereignis":"bild","name":"TVS Radio Klassik","strom":"/tmp/tvs-strom.ts","grund":"","programm":4099,"ton_pid":289,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":0}
+TVS:latenz {"ms":196,"stufe":0,"bild_ms":6,"eingang_ms":1,"verarbeitung_ms":190,"gesamt_ms":197,"flaeche_px":8679509}
+TVS:medien_oeffnen {"datei":"tvs-strom.ts#tvs:prog=4099,ton=289,ut=0","ok":1,"synchron":0,"ms":260,"cpu_ms":158,"datei_ms":6,"info_ms":14,"dekoder_ms":97,"dekoder":"-"}
+TVS:wiedergabe {"ereignis":"start","datei":"tvs-strom.ts#tvs:prog=4099,ton=289,ut=0","video":"","ton":"mp2","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":5904,"hinweis":"","fernsehen":1,"programm":4099,"ton_pid":289,"ut_pid":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2202,"dauer_ms":5904,"bilder":0,"verworfen":0,"ton_rahmen":117504,"cpu_prozent":18.2,"rss_kb":16464,"breite":0,"hoehe":0,"untertitel":0,"untertitel_bilder":0}
+TVS:mess {"uptime_ms":166690,"rss_kb":16464,"mem_total_kb":1012388,"mem_avail_kb":963800,"last1":1.04,"stufe":0,"taste_p95_ms":252,"bild_p95_ms":14,"bilder":92,"flaeche_kpx":62125,"ansicht":"spieler","gast_cpu_prozent":33.0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4357,"dauer_ms":5904,"bilder":0,"verworfen":0,"ton_rahmen":221184,"cpu_prozent":22.6,"rss_kb":16464,"breite":0,"hoehe":0,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"tvs-strom.ts#tvs:prog=4099,ton=289,ut=0","position_ms":4657,"bilder":0,"verworfen":0}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Radio Klassik","system":"dvbs2","frequenz_khz":11494000,"art":"radio"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Anhören"}
+TVS:taste {"name":"start","ansicht":"sender"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":91,"stufe":0,"bild_ms":34,"eingang_ms":66,"verarbeitung_ms":57,"gesamt_ms":157,"flaeche_px":16638866}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":56,"stufe":0,"bild_ms":11,"eingang_ms":29,"verarbeitung_ms":45,"gesamt_ms":85,"flaeche_px":371960}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:fernsehen {"bereit":1,"modus":"fernsehen","sender":15,"seite":1,"seiten":1}
+TVS:ansicht {"name":"fernsehen","elemente":17,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"fernsehen","index":0,"text":"Liste: Fernsehen   ◂ ▸"}
+TVS:latenz {"ms":211,"stufe":0,"bild_ms":45,"eingang_ms":1,"verarbeitung_ms":166,"gesamt_ms":212,"flaeche_px":7439439}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":1,"text":"Sendersuchlauf"}
+TVS:latenz {"ms":71,"stufe":0,"bild_ms":38,"eingang_ms":0,"verarbeitung_ms":33,"gesamt_ms":71,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":2,"text":"Café Ñandú   ·   Nachrichten – Café Ñandú"}
+TVS:latenz {"ms":65,"stufe":0,"bild_ms":63,"eingang_ms":30,"verarbeitung_ms":2,"gesamt_ms":95,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":3,"text":"Grüße aus Köln   ·   Nachrichten"}
+TVS:latenz {"ms":53,"stufe":0,"bild_ms":51,"eingang_ms":31,"verarbeitung_ms":2,"gesamt_ms":84,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":4,"text":"TVS Eins HD ★   ·   Nachrichten"}
+TVS:latenz {"ms":59,"stufe":0,"bild_ms":4,"eingang_ms":29,"verarbeitung_ms":55,"gesamt_ms":88,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":5,"text":"TVS Nachrichten   ·   Nachrichten"}
+TVS:latenz {"ms":91,"stufe":0,"bild_ms":3,"eingang_ms":0,"verarbeitung_ms":88,"gesamt_ms":91,"flaeche_px":626832}
+TVS:taste {"name":"runter","ansicht":"fernsehen"}
+TVS:fokus {"ansicht":"fernsehen","index":6,"text":"TVS Pay (verschlüsselt)   ·   Nachrichten"}
+TVS:latenz {"ms":100,"stufe":0,"bild_ms":5,"eingang_ms":0,"verarbeitung_ms":95,"gesamt_ms":100,"flaeche_px":626832}
+TVS:taste {"name":"ok","ansicht":"fernsehen"}
+TVS:sender {"ereignis":"abstimmen","name":"TVS Pay","system":"dvbs","frequenz_khz":10729000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":252,"stufe":0,"bild_ms":47,"eingang_ms":3,"verarbeitung_ms":205,"gesamt_ms":255,"flaeche_px":9145149}
+TVS:sender {"ereignis":"empfang","name":"TVS Pay","sperre":1,"signal":74,"snr_zehntel_db":104,"dauer_ms":305,"jetzt":"Nachrichten","epg":120}
+TVS:taste {"name":"ok","ansicht":"sender"}
+TVS:sender {"ereignis":"bild","name":"TVS Pay","strom":"","grund":"tv_verschluesselt_nicht","programm":4115,"ton_pid":546,"ut_pid":0}
+TVS:latenz {"ms":88,"stufe":0,"bild_ms":3,"eingang_ms":28,"verarbeitung_ms":85,"gesamt_ms":116,"flaeche_px":390720}
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.10.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch","empfang":"simuliert"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":0,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:senderliste {"ereignis":"geladen","ok":1,"quelle":"datei","sender":20,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":0,"name":"flach","quelle":"gespeichert","p95_ms":607,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:mess {"uptime_ms":6079,"rss_kb":5236,"mem_total_kb":1012388,"mem_avail_kb":967932,"last1":0.00,"stufe":0,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":6281,"rss_kb":5280,"marke":1}

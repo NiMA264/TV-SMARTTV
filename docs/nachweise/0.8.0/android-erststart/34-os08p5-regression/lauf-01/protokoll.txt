@@ -1,0 +1,55 @@
+Abnahme TV-SMARTTV 0.7.0
+Zeit: 2026-11-27T10:07:50.804Z
+Ziel: emulator-5580, Google AOSP TV on x86, Android 14, API 34, CPU x86/armeabi-v7a/armeabi
+Firmware: google/sdk_google_atv_x86/emulator_x86_arm:14/UTT1.240131.001.F1/11825476:user/dev-keys
+
+Paket 0.7.0: SHA-256 ce605764a42c75f2c1603d815a48e4d1a247f5c1109ee8cdb7f240907dd6f33a
+Paket 0.7.1: SHA-256 c343bbdf64cb108472c337cc5289118df31ed46d49f1bd4e6294b8a1c878e1fc
+PASS  Ausgangszustand: App nicht installiert
+PASS  Gerät meldet TV-Oberfläche
+PASS  ohne genaue Bestätigung keine Installation
+PASS  verändertes Paket abgewiesen
+PASS  Installation über den Programmeinstieg
+PASS  Ergebnis ist als Simulation gekennzeichnet
+PASS  installierte Version stimmt
+PASS  App läuft nach der Installation im Vordergrund
+PASS  App ist beim TV-Launcher angemeldet
+PASS  Gegenprobe: fremde Kategorie findet die App nicht
+INFO  Erststart: Fokus nach 11634 ms, Abfragen ohne Baum 0, Systemlaufzeit 103.65 s, am start: Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] cmp=tvsmarttv.app/.MainActivity } Warning: Activity not starte
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung steht auf dem ersten Bereich
+PASS  alle Kacheln gleich breit (Messgenauigkeit 2 px)
+PASS  Bildschirmfoto 01-start
+PASS  Taste rechts
+PASS  Taste rechts, zweite Stelle
+PASS  Taste links
+PASS  Taste runter
+PASS  Taste hoch
+PASS  OK öffnet Medien, ohne Erlaubnis nur die Bitte um Zugriff
+PASS  Zurück führt zum Start mit alter Markierung
+PASS  Apps zeigt installierte TV-Apps
+PASS  Bildschirmfoto 02-apps
+PASS  Zielkachel in der App-Liste markiert
+PASS  OK startet eine andere App
+PASS  zurück aus der anderen App, Markierung erhalten
+PASS  Zurück aus Apps
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 03-netzwerk
+PASS  Updates zeigt installierte Version
+PASS  Einstellungen öffnen
+PASS  Sprache fr
+PASS  Sprache es
+PASS  Sprache it
+PASS  Sprache pt
+PASS  Sprache tr
+FAIL  Sprache pl
+      fokus= texte=Settings | Suggestions | Set your device name | Use this name when casting photos, videos, and more from your phone | Dismiss the suggestion | General Settings | Network & Internet | Ethernet connected | Accounts & sign-in | No accounts | Apps | Device Preferences | Accessibility | Remotes & accessories
+FAIL  Ablauf ohne Ausnahme
+      Error: Taste ok nicht gesendet: App ist nicht im Vordergrund
+    at druecke (file:///F:/Projekte/TV-SMARTTV/werkzeuge/emulator-abnahme.mjs:146:44)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///F:/Projekte/TV-SMARTTV/werkzeuge/emulator-abnahme.mjs:300:5
+INFO  uiautomator: 29 Aufrufe, 1 ohne Baum {"kein-wurzelknoten":1}
+
+Ergebnis: 36 PASS, 2 FAIL
+Skript SHA-256: 36b28a61e241690a4eca43d1df7cb10160ef912f71044a1f8cbd356e1827ae58

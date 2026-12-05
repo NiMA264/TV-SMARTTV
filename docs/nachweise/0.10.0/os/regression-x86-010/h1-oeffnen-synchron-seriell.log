@@ -1,0 +1,128 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.10.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch","empfang":"simuliert"}}
+TVS:testeingriff {"art":"last","faeden":2}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:senderliste {"ereignis":"geladen","ok":0,"quelle":"keine","sender":0,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:bereit {"uptime_ms":6470,"rss_kb":5024,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":77,"p95_ms":91,"rss_kb":5024,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":91,"hoechste":3,"neubau":1}
+TVS:einrichtung {"ereignis":"anzeige","tuner":1,"wege":["satellit","kabel","antenne"]}
+TVS:ansicht {"name":"einrichtung","elemente":4,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einrichtung","index":0,"text":"Satellit: Suchlauf starten"}
+TVS:mess {"uptime_ms":7590,"rss_kb":5028,"mem_total_kb":497060,"mem_avail_kb":460836,"last1":0.24,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":170,"bilder":9,"flaeche_kpx":36474,"ansicht":"einrichtung","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"start","ansicht":"einrichtung"}
+TVS:einrichtung {"ereignis":"fertig","wie":"spaeter"}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:latenz {"ms":426,"stufe":3,"bild_ms":111,"eingang_ms":525,"verarbeitung_ms":315,"gesamt_ms":951,"flaeche_px":19695087}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Sender und Favoriten"}
+TVS:latenz {"ms":146,"stufe":3,"bild_ms":96,"eingang_ms":265,"verarbeitung_ms":50,"gesamt_ms":411,"flaeche_px":1297341}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Medien"}
+TVS:latenz {"ms":196,"stufe":3,"bild_ms":128,"eingang_ms":273,"verarbeitung_ms":68,"gesamt_ms":469,"flaeche_px":1582552}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Bild anzeigen"}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":1,"text":"Ton abspielen"}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":2,"text":"Mediathek"}
+TVS:latenz {"ms":118,"stufe":3,"bild_ms":46,"eingang_ms":74,"verarbeitung_ms":72,"gesamt_ms":192,"flaeche_px":8865007}
+TVS:taste {"name":"ok","ansicht":"medien"}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":0,"text":"clip-mjpeg-mp2.avi"}
+TVS:latenz {"ms":495,"stufe":3,"bild_ms":85,"eingang_ms":141,"verarbeitung_ms":410,"gesamt_ms":636,"flaeche_px":9039089}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":1,"text":"defekt-abgeschnitten.mp4"}
+TVS:latenz {"ms":219,"stufe":3,"bild_ms":76,"eingang_ms":147,"verarbeitung_ms":143,"gesamt_ms":366,"flaeche_px":1911741}
+TVS:taste {"name":"runter","ansicht":"mediathek"}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:latenz {"ms":112,"stufe":3,"bild_ms":69,"eingang_ms":140,"verarbeitung_ms":43,"gesamt_ms":252,"flaeche_px":2064044}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:medien_oeffnen {"datei":"film-mpeg4-aac.mp4","ok":1,"synchron":1,"ms":368,"cpu_ms":211,"datei_ms":95,"info_ms":168,"dekoder_ms":85,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":"","fernsehen":0,"programm":0,"ton_pid":0,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":1099,"stufe":3,"bild_ms":44,"eingang_ms":188,"verarbeitung_ms":1055,"gesamt_ms":1287,"flaeche_px":10336837}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2650,"dauer_ms":20000,"bilder":55,"verworfen":12,"ton_rahmen":139264,"cpu_prozent":190.4,"rss_kb":17832,"breite":480,"hoehe":270,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"film-mpeg4-aac.mp4","position_ms":2932,"bilder":55,"verworfen":12}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:medien_oeffnen {"datei":"film-mpeg4-aac.mp4","ok":1,"synchron":1,"ms":110,"cpu_ms":54,"datei_ms":20,"info_ms":30,"dekoder_ms":52,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":"","fernsehen":0,"programm":0,"ton_pid":0,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:mess {"uptime_ms":15314,"rss_kb":17760,"mem_total_kb":497060,"mem_avail_kb":456956,"last1":0.38,"stufe":3,"taste_p95_ms":495,"bild_p95_ms":13,"bilder":55,"flaeche_kpx":62320,"ansicht":"spieler","gast_cpu_prozent":99.9}
+TVS:latenz {"ms":799,"stufe":3,"bild_ms":133,"eingang_ms":65,"verarbeitung_ms":666,"gesamt_ms":864,"flaeche_px":18943146}
+TVS:stillstand {"dauer_ms":1382,"ort":"eingabe","taetigkeit":"","waechter_luecke_ms":174,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":50},{"n":"tvs-oberflaeche","z":"R","ms":220},{"n":"tvs-oberflaeche","z":"R","ms":240},{"n":"tvs-waechter","z":"R","ms":0},{"n":"tvs-lesen","z":"R","ms":0},{"n":"tvs-bild","z":"R","ms":30},{"n":"tvs-ton","z":"R","ms":90}],"cpu_ms":{"nutzer":340,"system":50,"leerlauf":0,"io_warten":0,"steal":0},"blockiert":0,"last1":0.38,"psi_cpu":"39.77","psi_io":"0.28","wiedergabe":{"offen":1,"sperre":"frei","bildpakete":40,"tonpakete":73,"ton_vorrat_ms":1533,"bilder_bereit":5,"uhr_ms":79,"ton_verz_ms":241,"letztes_bild_ms":240,"pause":0,"datei_ende":0}}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1098860335 wd_nsec: 1098860550
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":1524,"dauer_ms":20000,"bilder":32,"verworfen":7,"ton_rahmen":84992,"cpu_prozent":179.9,"rss_kb":17836,"breite":480,"hoehe":270,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":3734,"dauer_ms":20000,"bilder":83,"verworfen":11,"ton_rahmen":191488,"cpu_prozent":181.7,"rss_kb":17840,"breite":480,"hoehe":270,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"film-mpeg4-aac.mp4","position_ms":4122,"bilder":83,"verworfen":11}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:medien_oeffnen {"datei":"film-mpeg4-aac.mp4","ok":1,"synchron":1,"ms":111,"cpu_ms":53,"datei_ms":10,"info_ms":20,"dekoder_ms":49,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":"","fernsehen":0,"programm":0,"ton_pid":0,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":588,"stufe":3,"bild_ms":32,"eingang_ms":28,"verarbeitung_ms":556,"gesamt_ms":616,"flaeche_px":19276074}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":1979,"dauer_ms":20000,"bilder":48,"verworfen":2,"ton_rahmen":106496,"cpu_prozent":190.8,"rss_kb":17840,"breite":480,"hoehe":270,"untertitel":0,"untertitel_bilder":0}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":4120,"dauer_ms":20000,"bilder":98,"verworfen":6,"ton_rahmen":208896,"cpu_prozent":184.2,"rss_kb":17848,"breite":480,"hoehe":270,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"film-mpeg4-aac.mp4","position_ms":4460,"bilder":101,"verworfen":8}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"mediathek","index":2,"text":"film-mpeg4-aac.mp4"}
+TVS:latenz {"ms":411,"stufe":3,"bild_ms":55,"eingang_ms":80,"verarbeitung_ms":356,"gesamt_ms":491,"flaeche_px":9063589}
+TVS:taste {"name":"ok","ansicht":"mediathek"}
+TVS:medien_oeffnen {"datei":"film-mpeg4-aac.mp4","ok":1,"synchron":1,"ms":110,"cpu_ms":53,"datei_ms":17,"info_ms":33,"dekoder_ms":51,"dekoder":"software"}
+TVS:wiedergabe {"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":"","fernsehen":0,"programm":0,"ton_pid":0,"ut_pid":0}
+TVS:ansicht {"name":"spieler","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:mess {"uptime_ms":25713,"rss_kb":12740,"mem_total_kb":497060,"mem_avail_kb":460588,"last1":0.59,"stufe":3,"taste_p95_ms":495,"bild_p95_ms":11,"bilder":171,"flaeche_kpx":77080,"ansicht":"spieler","gast_cpu_prozent":99.9}
+TVS:latenz {"ms":595,"stufe":3,"bild_ms":165,"eingang_ms":55,"verarbeitung_ms":430,"gesamt_ms":650,"flaeche_px":10669765}
+TVS:wiedergabe_mess {"zustand":"laeuft","position_ms":2091,"dauer_ms":20000,"bilder":47,"verworfen":6,"ton_rahmen":112640,"cpu_prozent":185.5,"rss_kb":17864,"breite":480,"hoehe":270,"untertitel":0,"untertitel_bilder":0}
+TVS:taste {"name":"zurueck","ansicht":"spieler"}
+TVS:wiedergabe {"ereignis":"beendet","datei":"film-mpeg4-aac.mp4","position_ms":2457,"bilder":47,"verworfen":6}
+TVS:mediathek {"anzahl":7,"dateien":["clip-mjpeg-mp2.avi","defekt-abgeschnitten.mp4","film-mpeg4-aac.mp4","musik-flac.flac","nur-untertitel.mkv","testton.wav","unbekannt.mp4"]}
+TVS:ansicht {"name":"mediathek","elemente":7,"sprache":"de","schrift":"normal","stufe":3}

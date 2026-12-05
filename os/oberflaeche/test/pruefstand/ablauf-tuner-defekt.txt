@@ -1,0 +1,9 @@
+# Lauf 7: Empfangsteil vorhanden, aber nicht nutzbar (Beschreibung der Testanlage fehlerhaft). Die Oberflaeche
+# behandelt es wie ein Geraet ohne Tuner, nennt den Grund und bietet keinen Suchlauf an.
+warte einrichtung "ereignis":"anzeige","tuner":0,"wege":[]
+taste ok
+warte einrichtung "ereignis":"fertig","wie":"ohne_tuner"
+warte ansicht "name":"start","elemente":11
+taste ok
+warte fernsehen "bereit":0,"grund":"empfang_testanlage_fehlerhaft"
+bild 22-tuner-defekt

@@ -1,0 +1,30 @@
+﻿rpath_relativ=0 rpath_absolut=1 x_vorher=2
+-- vorher:
+usr/bin/gio XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+usr/lib/gstreamer-1.0/libgstapp.so XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+-- absolut:
+usr/bin/andere /opt/tvsmart/bau-0.9.1-rp64-l6/build/pcre2-10.47/.libs
+== 1 fix-rpath-Folge in usr/bin/andere (erwartet: abgelehnt, nur andere genannt)
+Ueberschriebener Pfadrest (X-Folge, Laenge haengt vom Bauordner ab) im Zielsystem:
+/tmp/rpath-probe2/ziel/usr/bin/andere
+ERG abgelehnt
+== 2 ohne andere, nur Meson-Folgen (erwartet: bestanden, 2 Dateien)
+X-Folgen nur aus entfernten $ORIGIN-RPATHs bzw. schon vor fix-rpath vorhanden: 2 Dateien
+Hinweis: absolute RPATHs vor fix-rpath (aserver wird oben entfernt):
+usr/bin/andere /opt/tvsmart/bau-0.9.1-rp64-l6/build/pcre2-10.47/.libs
+ERG bestanden
+== 3 pcre2test/pcre2grep/libpcre2-posix werden entfernt (erwartet: bestanden, Dateien weg)
+X-Folgen nur aus entfernten $ORIGIN-RPATHs bzw. schon vor fix-rpath vorhanden: 2 Dateien
+Hinweis: absolute RPATHs vor fix-rpath (aserver wird oben entfernt):
+usr/bin/andere /opt/tvsmart/bau-0.9.1-rp64-l6/build/pcre2-10.47/.libs
+ERG bestanden
+/tmp/rpath-probe2/ziel/usr/bin:
+gio
+
+/tmp/rpath-probe2/ziel/usr/lib:
+gstreamer-1.0
+== 4 ohne Listen (erwartet: abgelehnt)
+Ueberschriebener Pfadrest (X-Folge, Laenge haengt vom Bauordner ab) im Zielsystem:
+/tmp/rpath-probe2/ziel/usr/lib/gstreamer-1.0/libgstapp.so
+/tmp/rpath-probe2/ziel/usr/bin/gio
+ERG abgelehnt

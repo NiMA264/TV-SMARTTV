@@ -1,0 +1,16 @@
+﻿start 2026-11-28T21:41:11Z
+df_vorher 111228125184 914880696320
+s3-arm-a belegt_kib 6201328
+s3-arm-a rm_exit 0
+s3-arm-a2 belegt_kib 6885560
+s3-arm-a2 rm_exit 0
+s3-arm-b2 belegt_kib 6885560
+s3-arm-b2 rm_exit 0
+bleibt s3-arm-a3
+bleibt s3-arm-b3
+bleibt s3-x86-a
+bleibt s3-x86-b
+df_nachher 91865128960 934243692544
+/: 916.4 GiB (983987904512 bytes) trimmed
+fstrim_exit 0
+ende 2026-11-28T21:42:17Z

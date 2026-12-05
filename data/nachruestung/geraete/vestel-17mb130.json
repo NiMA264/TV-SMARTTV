@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "vestel-17mb130",
+  "rolle": "familie",
+  "bezeichnung": "Vestel-Mainboard 17MB130 (Varianten S, P, T, E)",
+  "stand": "2026-12-02",
+  "adapter": "vestel-usb-boot",
+  "kennung": {
+    "mainboards": [
+      "17MB130"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis: nur Forenangaben, kein offizielles Handbuch gefunden; Firmware nicht öffentlich.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "forum": {
+      "art": "forum",
+      "guete": "D",
+      "fundstelle": "https://www.elektroda.com/qa,vestel-17mb130-firmware-guide.html"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Mainboard 17MB130 in mehreren Varianten",
+      "erfuellt": null,
+      "beleg": "forum",
+      "hinweis": "Einzelne Fernsehmodelle mit diesem Stand sind nicht belegt; keine Übertragung auf ähnlich benannte Modelle"
+    },
+    "mainboard_soc": {
+      "wert": "SoC laut Forenseite MediaTek (automatisch erzeugte Antwort, nicht belastbar)",
+      "erfuellt": null,
+      "beleg": "forum"
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "usb_update": {
+      "wert": "USB-Update über Servicemenü bzw. OK-Taste beim Einstecken (nur Forenangaben)",
+      "erfuellt": null,
+      "beleg": "forum",
+      "hinweis": "Servicehandbuch nur als Verweis gefunden, nicht ausgewertet"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Firmware wird laut Foren (D) nur an Servicepartner verteilt; keine rechtmäßig verfügbare Datei zur Analyse"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

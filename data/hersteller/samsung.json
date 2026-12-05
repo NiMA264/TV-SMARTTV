@@ -1,0 +1,10 @@
+{
+  "id": "samsung",
+  "name": "Samsung",
+  "aliase": [
+    "Samsung Electronics"
+  ],
+  "edid": [
+    "SAM"
+  ]
+}

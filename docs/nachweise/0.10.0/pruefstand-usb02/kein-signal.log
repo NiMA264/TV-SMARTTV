@@ -1,0 +1,24 @@
+TVS:senderliste {"ereignis":"geladen","ok":1,"quelle":"datei","sender":20,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":1,"name":"glas","quelle":"fest","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":11,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"start","index":0,"text":"Fernsehen"}
+TVS:mess {"uptime_ms":116607,"rss_kb":0,"mem_total_kb":16338812,"mem_avail_kb":15714244,"last1":0.53,"stufe":1,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+PRUEF:ok senderliste "ereignis":"geladen","ok":1,"quelle":"datei","sender":20
+PRUEF:ok ansicht "name":"start","elemente":11
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:sender {"ereignis":"abstimmen","name":"Café Ñandú","system":"dvbs","frequenz_khz":12188000,"art":"tv"}
+TVS:ansicht {"name":"sender","elemente":6,"sprache":"de","schrift":"normal","stufe":1}
+TVS:fokus {"ansicht":"sender","index":0,"text":"Bild und Ton"}
+TVS:latenz {"ms":21,"stufe":1,"bild_ms":5,"eingang_ms":-1,"verarbeitung_ms":16,"gesamt_ms":-1,"flaeche_px":10287597}
+PRUEF:ok sender "ereignis":"abstimmen"
+TVS:sender {"ereignis":"kein_empfang","name":"Café Ñandú","sperre":0,"signal":0,"snr_zehntel_db":96,"dauer_ms":21,"jetzt":"","epg":0}
+TVS:sender {"ereignis":"bild","name":"Café Ñandú","strom":"","grund":"empfang_kein_hinweis","programm":4130,"ton_pid":786,"ut_pid":0}
+PRUEF:ok sender "ereignis":"kein_empfang"
+PRUEF:ok sender "sperre":0,"signal":0
+PRUEF:ok sender "ereignis":"bild"
+PRUEF:ok sender "strom":"","grund":"empfang_kein_hinweis"
+PRUEF:bild 20-kein-signal ok
+PRUEF:ende bestanden

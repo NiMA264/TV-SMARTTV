@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "firetv",
+  "name": "Fire OS (Fire TV)",
+  "quellen": {
+    "adb": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device.html"
+    },
+    "vega": {
+      "art": "suchauszug",
+      "fundstelle": "https://www.aftvnews.com/amazon-launches-vega-os-for-fire-tv-heres-how-it-affects-new-old-fire-tvs-apps-and-sideloading/"
+    }
+  },
+  "erkennung": {
+    "dateien": [
+      "amazon.hardware.fire_tv"
+    ]
+  },
+  "methoden": [
+    {
+      "id": "adb-app",
+      "name": "App per ADB",
+      "modus": "app",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "dokumentiert",
+      "startbildschirm": "bleibt",
+      "grund": "APK per ADB über das Netzwerk. Gilt nicht für Geräte mit Vega OS, die keine Android-Apps ausführen.",
+      "quellen": [
+        "adb",
+        "vega"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "nativ",
+    "grund": "Voraussichtlich mit der Android-App umsetzbar, an Fire OS nicht getestet."
+  },
+  "grenzen": [
+    "Kein offizieller Fire-OS-Emulator gefunden, nicht getestet.",
+    "Die Home-Taste ist laut Amazon nicht abfangbar."
+  ]
+}

@@ -1,0 +1,757 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> f8814f96f268316b37cd72caa16522096aa6198607ba6517c05f14c737d3b9e9
+sha256 for 47f00000 ... 47f0037f ==> d5ef951c93fb8731c2839be042d6cbb20d4eb1d8d855f9a685159ce4d76fc207
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT zaehler alt=0 neu=799
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+Un-Protected 2 sectors
+
+.. done
+Erased 2 sectors
+Copy to Flash... done
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+Un-Protected 2 sectors
+
+.. done
+Erased 2 sectors
+Copy to Flash... done
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt folge=800 min=799
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d618000, end 000000005d61cbfd ... OK
+Working FDT set to 5d618000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 22067904 ns
+check access for rdinit=/init failed: -2, ignoring
+EXT4-fs (dm-0): write access unavailable, skipping orphan cleanup
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+TVS:wurzel {"geraet":"253:0","dm":"system","modus":"ro","verity_wurzel":"339253894e21c606e86b862b1aa7e5b0b390750018c8fc416325f3aeb0e95d21","folge":"800"}
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda5","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":14469,"rss_kb":4876,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":164,"p95_ms":231,"rss_kb":4876,"ok":0}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":2,"text":"Einstellungen"}
+TVS:darstellung_mess {"stufe":2,"name":"milchglas","bilder":8,"median_ms":27,"p95_ms":32,"rss_kb":4880,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"2","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"messung","p95_ms":32,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":17485,"rss_kb":4880,"mem_total_kb":500704,"mem_avail_kb":462644,"last1":0.36,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":606,"bilder":18,"flaeche_kpx":48293,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":606,"stufe":2,"bild_ms":154,"eingang_ms":532,"verarbeitung_ms":452,"gesamt_ms":1138,"flaeche_px":16892316}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":356,"stufe":2,"bild_ms":77,"eingang_ms":156,"verarbeitung_ms":279,"gesamt_ms":512,"flaeche_px":25010803}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:stillstand {"dauer_ms":1276,"ort":"eingabe","taetigkeit":"ansicht_aufbau:einstellungen","waechter_luecke_ms":160,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":410},{"n":"tvs-waechter","z":"R","ms":130}],"cpu_ms":{"nutzer":110,"system":60,"leerlauf":80,"io_warten":0,"steal":0},"blockiert":0,"last1":0.41,"psi_cpu":"8.11","psi_io":"3.97","wiedergabe":null}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":690,"stufe":2,"bild_ms":23,"eingang_ms":307,"verarbeitung_ms":667,"gesamt_ms":997,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:latenz {"ms":167,"stufe":2,"bild_ms":37,"eingang_ms":309,"verarbeitung_ms":130,"gesamt_ms":476,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Frosted glass)"}
+TVS:latenz {"ms":188,"stufe":2,"bild_ms":23,"eingang_ms":339,"verarbeitung_ms":165,"gesamt_ms":527,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":96,"stufe":2,"bild_ms":20,"eingang_ms":149,"verarbeitung_ms":76,"gesamt_ms":245,"flaeche_px":811776}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.9.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-kaputt-init"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:mess {"uptime_ms":22889,"rss_kb":4940,"mem_total_kb":500704,"mem_avail_kb":462764,"last1":0.41,"stufe":2,"taste_p95_ms":690,"bild_p95_ms":154,"bilder":6,"flaeche_kpx":45150,"ansicht":"aktualisierung","gast_cpu_prozent":30.8}
+TVS:latenz {"ms":846,"stufe":2,"bild_ms":70,"eingang_ms":92,"verarbeitung_ms":776,"gesamt_ms":938,"flaeche_px":9895967}
+TVS:taste {"name":"ok","ansicht":"aktualisierung"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:update_start {"gestartet":1}
+TVS:update_lage {"aktiv":"A","version":"0.9.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-kaputt-init"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":572,"stufe":2,"bild_ms":67,"eingang_ms":89,"verarbeitung_ms":505,"gesamt_ms":661,"flaeche_px":18276528}
+TVS:update_phase {"phase":"pruefen","fortschritt":0,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-init"}
+TVS:mess {"uptime_ms":32892,"rss_kb":4960,"mem_total_kb":500704,"mem_avail_kb":458792,"last1":0.58,"stufe":2,"taste_p95_ms":846,"bild_p95_ms":127,"bilder":3,"flaeche_kpx":28303,"ansicht":"aktualisierung","gast_cpu_prozent":73.7}
+TVS:update_phase {"phase":"schreiben","fortschritt":8,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-init"}
+TVS:mess {"uptime_ms":42894,"rss_kb":4964,"mem_total_kb":500704,"mem_avail_kb":465260,"last1":0.64,"stufe":2,"taste_p95_ms":846,"bild_p95_ms":77,"bilder":5,"flaeche_kpx":654,"ansicht":"aktualisierung","gast_cpu_prozent":65.3}
+TVS:update_phase {"phase":"kontrolle","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-init"}
+TVS:mess {"uptime_ms":52908,"rss_kb":4964,"mem_total_kb":500704,"mem_avail_kb":463184,"last1":1.02,"stufe":2,"taste_p95_ms":846,"bild_p95_ms":77,"bilder":5,"flaeche_kpx":654,"ansicht":"aktualisierung","gast_cpu_prozent":79.9}
+head: standard output: Broken pipe
+TVS:wache {"ereignis":"gesund","art":"kurz","ergebnis":-2}
+sh: write error: Broken pipe
+TVS:wache {"ereignis":"luecke","luecke_s":12.0,"summe_s":12.0}
+TVS:mess {"uptime_ms":62916,"rss_kb":4964,"mem_total_kb":500704,"mem_avail_kb":464884,"last1":1.16,"stufe":2,"taste_p95_ms":846,"bild_p95_ms":77,"bilder":0,"flaeche_kpx":0,"ansicht":"aktualisierung","gast_cpu_prozent":81.5}
+TVS:stillstand {"dauer_ms":2037,"ort":"takt","taetigkeit":"","waechter_luecke_ms":671,"haupt":{"zustand":"S","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"S","ms":40},{"n":"tvs-waechter","z":"R","ms":20}],"cpu_ms":{"nutzer":60,"system":80,"leerlauf":110,"io_warten":20,"steal":0},"blockiert":0,"last1":1.16,"psi_cpu":"45.57","psi_io":"0.99","wiedergabe":null}
+TVS:mess {"uptime_ms":72911,"rss_kb":4964,"mem_total_kb":500704,"mem_avail_kb":463756,"last1":1.13,"stufe":2,"taste_p95_ms":846,"bild_p95_ms":77,"bilder":0,"flaeche_kpx":0,"ansicht":"aktualisierung","gast_cpu_prozent":62.8}
+TVS:mess {"uptime_ms":82912,"rss_kb":4964,"mem_total_kb":500704,"mem_avail_kb":464672,"last1":1.11,"stufe":2,"taste_p95_ms":846,"bild_p95_ms":77,"bilder":0,"flaeche_kpx":0,"ansicht":"aktualisierung","gast_cpu_prozent":64.4}
+TVS:update_phase {"phase":"fertig","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-init"}
+TVS:herunterfahren {"art":"neustart"}
+TVS:beendet {"uptime_ms":89443}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 226)
+OK
+Stopping network: OK
+watchdog: watchdog0: watchdog did not stop!
+Stopping klogd: stopped /sbin/klogd (pid 72)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 59)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+sha256 for 47f00000 ... 47f0037f ==> 3040871dddb3ffc887587506f23ddd477e0a20abf565e18fb5c374521acee276
+sha256 for 47f00000 ... 47f0037f ==> 37a486c27618946aa97cdd179b5d0e56f488c39e232fe50396089c697e9c5dd8
+sha256 for 47f00000 ... 47f0037f ==> 37a486c27618946aa97cdd179b5d0e56f488c39e232fe50396089c697e9c5dd8
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT ziel=B probe=B rest=2 modus=normal zaehler=0 wache= steuer=haupt folge=801 min=799
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d618000, end 000000005d61cbfd ... OK
+Working FDT set to 5d618000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 21987904 ns
+check access for rdinit=/init failed: -2, ignoring
+EXT4-fs (dm-0): write access unavailable, skipping orphan cleanup
+Kernel panic - not syncing: Requested init /sbin/init failed (error -2).
+CPU: 1 UID: 0 PID: 1 Comm: swapper/0 Not tainted 6.18.7 #1 NONE 
+Hardware name: linux,dummy-virt (DT)
+Call trace:
+ show_stack+0x18/0x30 (C)
+ dump_stack_lvl+0x60/0x80
+ dump_stack+0x18/0x24
+ vpanic+0xec/0x2a0
+ abort+0x0/0x4
+ kernel_init+0xd8/0x130
+ ret_from_fork+0x10/0x20
+SMP: stopping secondary CPUs
+Kernel Offset: disabled
+CPU features: 0x080000,04006800,40004000,0400420b
+Memory Limit: none
+Rebooting in 5 seconds..
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+sha256 for 47f00000 ... 47f0037f ==> 37a486c27618946aa97cdd179b5d0e56f488c39e232fe50396089c697e9c5dd8
+sha256 for 47f00000 ... 47f0037f ==> e87df1f8d221b6aeda9dbe1677a60fd0a155f65d5c91c1c0480432b36c8de1b3
+sha256 for 47f00000 ... 47f0037f ==> e87df1f8d221b6aeda9dbe1677a60fd0a155f65d5c91c1c0480432b36c8de1b3
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT ziel=B probe=B rest=1 modus=normal zaehler=0 wache= steuer=haupt folge=801 min=799
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d618000, end 000000005d61cbfd ... OK
+Working FDT set to 5d618000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 21242080 ns
+check access for rdinit=/init failed: -2, ignoring
+EXT4-fs (dm-0): write access unavailable, skipping orphan cleanup
+Kernel panic - not syncing: Requested init /sbin/init failed (error -2).
+CPU: 0 UID: 0 PID: 1 Comm: swapper/0 Not tainted 6.18.7 #1 NONE 
+Hardware name: linux,dummy-virt (DT)
+Call trace:
+ show_stack+0x18/0x30 (C)
+ dump_stack_lvl+0x60/0x80
+ dump_stack+0x18/0x24
+ vpanic+0xec/0x2a0
+ abort+0x0/0x4
+ kernel_init+0xd8/0x130
+ ret_from_fork+0x10/0x20
+SMP: stopping secondary CPUs
+Kernel Offset: disabled
+CPU features: 0x080000,04006800,40004000,0400420b
+Memory Limit: none
+Rebooting in 5 seconds..
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+sha256 for 47f00000 ... 47f0037f ==> e87df1f8d221b6aeda9dbe1677a60fd0a155f65d5c91c1c0480432b36c8de1b3
+sha256 for 47f00000 ... 47f0037f ==> 234d3121fbd21657c6cece1aed750502234054a6c54f26c9080f4f6b31e33e7a
+sha256 for 47f00000 ... 47f0037f ==> 234d3121fbd21657c6cece1aed750502234054a6c54f26c9080f4f6b31e33e7a
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT ziel=B probe=B rest=0 modus=normal zaehler=0 wache= steuer=haupt folge=801 min=799
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d618000, end 000000005d61cbfd ... OK
+Working FDT set to 5d618000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 26118272 ns
+check access for rdinit=/init failed: -2, ignoring
+EXT4-fs (dm-0): write access unavailable, skipping orphan cleanup
+Kernel panic - not syncing: Requested init /sbin/init failed (error -2).
+CPU: 0 UID: 0 PID: 1 Comm: swapper/0 Not tainted 6.18.7 #1 NONE 
+Hardware name: linux,dummy-virt (DT)
+Call trace:
+ show_stack+0x18/0x30 (C)
+ dump_stack_lvl+0x60/0x80
+ dump_stack+0x18/0x24
+ vpanic+0xec/0x2a0
+ abort+0x0/0x4
+ kernel_init+0xd8/0x130
+ ret_from_fork+0x10/0x20
+SMP: stopping secondary CPUs
+Kernel Offset: disabled
+CPU features: 0x080000,04006800,40004000,0400420b
+Memory Limit: none
+Rebooting in 5 seconds..
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65b000-0x5f69b000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> e7de4450ebcfc504b156356e220058de1131584d1ad96f572473685db8076f74
+sha256 for 47f00000 ... 47f0037f ==> 234d3121fbd21657c6cece1aed750502234054a6c54f26c9080f4f6b31e33e7a
+sha256 for 47f00000 ... 47f0037f ==> 3561cf4fb2fd3307b9632d850ea5a1b4cd9b60bd8098f6d26da8b983374b0c7c
+sha256 for 47f00000 ... 47f0037f ==> 3561cf4fb2fd3307b9632d850ea5a1b4cd9b60bd8098f6d26da8b983374b0c7c
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+Working FDT set to 48000000
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt folge=800 min=799
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x480000bc
+     Data Size:    5985756 Bytes = 5.7 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   bf5cd99132846f99038aa5124fdbec6b63bc0449687185fbabf7389c09aa72ec
+   Verifying Hash Integrity ... sha256+ OK
+## Loading fdt (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'fdt' fdt subimage
+     Description:  Devicetree der Maschine qemu virt fuer Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Flat Device Tree
+     Compression:  uncompressed
+     Data Start:   0x485b57ac
+     Data Size:    7166 Bytes = 7 KiB
+     Architecture: AArch64
+     Load Address: 0x47e00000
+     Hash algo:    sha256
+     Hash value:   a0a18c2ec035c2454720f298a2981e3727ff635db1677e00db4b2ebf4594508a
+   Verifying Hash Integrity ... sha256+ OK
+   Loading fdt from 0x485b57ac to 0x47e00000
+   Booting using the fdt blob at 0x47e00000
+Working FDT set to 47e00000
+   Uncompressing Kernel Image to 40400000
+   Loading Device Tree to 000000005d618000, end 000000005d61cbfd ... OK
+Working FDT set to 5d618000
+No RNG device
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+hrtimer: interrupt took 106996624 ns
+EXT4-fs (dm-0): write access unavailable, skipping orphan cleanup
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+TVS:wurzel {"geraet":"253:0","dm":"system","modus":"ro","verity_wurzel":"339253894e21c606e86b862b1aa7e5b0b390750018c8fc416325f3aeb0e95d21","folge":"800"}
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda5","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":"0.8.0-kaputt-init"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":2,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":2,"name":"milchglas","quelle":"gespeichert","p95_ms":32,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":16597,"rss_kb":4832,"mem_total_kb":500704,"mem_avail_kb":459700,"last1":0.38,"stufe":2,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":17223,"rss_kb":4868,"marke":1}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:stillstand {"dauer_ms":1229,"ort":"eingabe","taetigkeit":"ansicht_aufbau:einstellungen","waechter_luecke_ms":51,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":210},{"n":"tvs-waechter","z":"R","ms":10}],"cpu_ms":{"nutzer":160,"system":60,"leerlauf":190,"io_warten":10,"steal":0},"blockiert":0,"last1":0.38,"psi_cpu":"7.10","psi_io":"5.17","wiedergabe":null}
+TVS:wache {"ereignis":"luecke","luecke_s":2.7,"summe_s":2.7}
+TVS:latenz {"ms":4654,"stufe":2,"bild_ms":3491,"eingang_ms":71,"verarbeitung_ms":1163,"gesamt_ms":4725,"flaeche_px":8435761}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:stillstand {"dauer_ms":4459,"ort":"lvgl","taetigkeit":"","waechter_luecke_ms":4009,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":230},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":0,"system":30,"leerlauf":220,"io_warten":0,"steal":0},"blockiert":0,"last1":0.43,"psi_cpu":"20.88","psi_io":"3.47","wiedergabe":null}
+TVS:latenz {"ms":764,"stufe":2,"bild_ms":631,"eingang_ms":4514,"verarbeitung_ms":133,"gesamt_ms":5278,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:mess {"uptime_ms":25612,"rss_kb":4912,"mem_total_kb":500704,"mem_avail_kb":460248,"last1":0.39,"stufe":2,"taste_p95_ms":4654,"bild_p95_ms":3491,"bilder":3,"flaeche_kpx":28997,"ansicht":"einstellungen","gast_cpu_prozent":36.6}
+TVS:stillstand {"dauer_ms":2350,"ort":"lvgl","taetigkeit":"","waechter_luecke_ms":1408,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":1450},{"n":"tvs-waechter","z":"R","ms":780}],"cpu_ms":{"nutzer":20,"system":80,"leerlauf":120,"io_warten":0,"steal":0},"blockiert":0,"last1":0.39,"psi_cpu":"25.86","psi_io":"2.32","wiedergabe":null}
+TVS:latenz {"ms":2044,"stufe":2,"bild_ms":582,"eingang_ms":1174,"verarbeitung_ms":1462,"gesamt_ms":3218,"flaeche_px":811776}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Frosted glass)"}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":148,"stufe":2,"bild_ms":48,"eingang_ms":598,"verarbeitung_ms":100,"gesamt_ms":746,"flaeche_px":1561632}
+TVS:stillstand {"dauer_ms":2258,"ort":"eingabe","taetigkeit":"","waechter_luecke_ms":1258,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":380},{"n":"tvs-waechter","z":"R","ms":0}],"cpu_ms":{"nutzer":50,"system":60,"leerlauf":190,"io_warten":0,"steal":0},"blockiert":0,"last1":0.39,"psi_cpu":"27.69","psi_io":"2.26","wiedergabe":null}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.9.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-init"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":2}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":823,"stufe":2,"bild_ms":78,"eingang_ms":1679,"verarbeitung_ms":745,"gesamt_ms":2502,"flaeche_px":9895967}
+TVS:stillstand {"dauer_ms":2050,"ort":"eingabe","taetigkeit":"","waechter_luecke_ms":1238,"haupt":{"zustand":"R","wchan":"0","syscall":"running"},"faeden":[{"n":"tvs-oberflaeche","z":"R","ms":970},{"n":"tvs-waechter","z":"R","ms":10}],"cpu_ms":{"nutzer":180,"system":130,"leerlauf":620,"io_warten":0,"steal":0},"blockiert":0,"last1":0.36,"psi_cpu":"19.82","psi_io":"1.52","wiedergabe":null}

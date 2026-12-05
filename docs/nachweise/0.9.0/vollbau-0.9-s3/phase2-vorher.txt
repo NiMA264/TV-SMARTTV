@@ -1,0 +1,60 @@
+﻿start 2026-11-29T07:58:18Z
+/dev/sdd       1081101176832 91865128960 934243692544   9% /
+entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-a
+entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-a2
+entfernt /opt/tvsmart/vollbau-0.9-s3/s3-arm-b2
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-arm-a3 eintraege=18
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-arm-b3 eintraege=18
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-x86-a eintraege=18
+vorhanden /opt/tvsmart/vollbau-0.9-s3/s3-x86-b eintraege=18
+vorhanden /opt/tvsmart/bau eintraege=19
+vorhanden /opt/tvsmart/bau-aarch64 eintraege=19
+vorhanden /opt/tvsmart/bau-0.9-aarch64 eintraege=19
+vorhanden /opt/tvsmart/dl eintraege=64
+vorhanden /opt/tvsmart/buildroot-2026.02.3 eintraege=32
+vorhanden /opt/tvsmart/quelle-0.9.0-fd806d0 eintraege=19
+vorhanden /opt/tvsmart/schluessel eintraege=4
+s3-arm-a3 bild_pruefung_exit 0
+s3-arm-b3 bild_pruefung_exit 0
+s3-x86-a bild_pruefung_exit 1
+s3-x86-b bild_pruefung_exit 1
+dl_dateien_mit_einem_link 70
+dl_dateien 129
+x86_64-linux-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+mke2fs 1.47.3 (8-Jul-2025)
+kernel_fehler 0
+ende 2026-11-29T07:58:21Z
+wsl : sha256sum: WARNING: 1 line is improperly formatted
+In Zeile:1 Zeichen:462
++ ... vorher.txt; wsl -d TVSMART-Bau -u root -- sh /mnt/e/DevTools/tvsmart- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (sha256sum: WARN...perly formatted:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+s3-x86-a bild_pruefung_exit 0 (/opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau/s3-x86-a-20261128T091454Z.sha256)
+sha256sum: WARNING: 1 line is improperly formatted
+s3-x86-b bild_pruefung_exit 0 (/opt/tvsmart/quelle-0.9.0-d932f58/docs/nachweise/0.9.0/os/bau/s3-x86-b-20261128T102123Z.sha256)
+    PID     ELAPSED COMMAND
+      1       00:08 /sbin/init
+      2       00:08 /init
+      3       00:08 init-watcher
+     10       00:07 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+     43       00:06 /usr/lib/systemd/systemd-journald
+     82       00:06 /usr/lib/systemd/systemd-udevd
+    182       00:05 /usr/sbin/cron -f
+    183       00:05 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    185       00:05 /usr/lib/systemd/systemd-logind
+    206       00:05 /sbin/agetty -o -- \u --noreset --noclear - linux
+    221       00:05 login -- root
+    231       00:05 /usr/lib/systemd/systemd --user
+    233       00:05 (sd-pam)
+    242       00:04 -bash
+    317       00:01 (udev-worker)
+    318       00:01 (udev-worker)
+    319       00:01 (udev-worker)
+    320       00:01 (udev-worker)
+    328       00:00 (udev-worker)
+    329       00:00 /init
+    330       00:00 /init
+    331       00:00 ps -eo pid,etime,args

@@ -1,0 +1,83 @@
+﻿== /opt/tvsmart/bau-0.9-aarch64/images
+Image                          13709824 B  belegt    13260 KiB
+daten.ext4                     16777216 B  belegt     1288 KiB
+disk.img                      247463936 B  belegt   125204 KiB
+installation.img              155189248 B  belegt   150532 KiB
+installation.werte                  434 B  belegt        4 KiB
+linux.dtb                          7166 B  belegt        8 KiB
+rootfs.ext2                    83886080 B  belegt    41308 KiB
+rootfs.ext4                          11 B  belegt        0 KiB
+sicher.img                     67108864 B  belegt    65536 KiB
+steuerung.roh                   1048576 B  belegt     1024 KiB
+system.img                    100663296 B  belegt    98304 KiB
+system.werte                        226 B  belegt        4 KiB
+tvs-start-schluessel.dtb           1352 B  belegt        4 KiB
+tvs.itb                         5995462 B  belegt     5856 KiB
+u-boot.bin                      1448256 B  belegt     1416 KiB
+wiederherstellung.img          25165824 B  belegt    24576 KiB
+wiederherstellung.werte             250 B  belegt        4 KiB
+== /opt/tvsmart/bau/images
+boot.img                            512 B  belegt        4 KiB
+bzImage                         6616064 B  belegt     6464 KiB
+daten.ext4                     16777216 B  belegt     1288 KiB
+disk.img                      226642432 B  belegt    50852 KiB
+grub-eltorito.img                151325 B  belegt      148 KiB
+grub.img                         149277 B  belegt      148 KiB
+rootfs.ext2                   100663296 B  belegt    47672 KiB
+rootfs.ext4                          11 B  belegt        0 KiB
+steuerung.ext4                  8388608 B  belegt     1696 KiB
+== aarch64 Kernel
+Image 13709824
+Image.gz(-9n) 5985756
+u-boot.bin 1448256
+== aarch64 rootfs: belegt laut dumpe2fs
+Inode count:              20480
+Block count:              20480
+Free blocks:              8926
+Free inodes:              19911
+Block size:               4096
+rootfs.ext2.gz 19120097
+rootfs.ext2.xz 13645668
+target-Inhalt du -sk 36828
+== Partitionstabelle disk.img
+label: dos
+label-id: 0x54565332
+device: /opt/tvsmart/bau-0.9-aarch64/images/disk.img
+unit: sectors
+sector-size: 512
+
+/opt/tvsmart/bau-0.9-aarch64/images/disk.img1 : start=        2048, size=        2048, type=da
+/opt/tvsmart/bau-0.9-aarch64/images/disk.img2 : start=        4096, size=      196608, type=83
+/opt/tvsmart/bau-0.9-aarch64/images/disk.img3 : start=      200704, size=      196608, type=83
+/opt/tvsmart/bau-0.9-aarch64/images/disk.img4 : start=      397312, size=       86016, type=f
+/opt/tvsmart/bau-0.9-aarch64/images/disk.img5 : start=      399360, size=       32768, type=83
+/opt/tvsmart/bau-0.9-aarch64/images/disk.img6 : start=      434176, size=       49152, type=83
+== installation.img
+label: dos
+label-id: 0x54565349
+device: /opt/tvsmart/bau-0.9-aarch64/images/installation.img
+unit: sectors
+sector-size: 512
+
+/opt/tvsmart/bau-0.9-aarch64/images/installation.img1 : start=        2048, size=       49152, type=83
+/opt/tvsmart/bau-0.9-aarch64/images/installation.img2 : start=       51200, size=      198656, type=83
+/opt/tvsmart/bau-0.9-aarch64/images/installation.img3 : start=      249856, size=       53248, type=83
+installation.img.xz 33749084
+== x86
+bzImage 6616064
+Block count:              98304
+Free blocks:              43432
+Block size:               1024
+x86 rootfs.ext2.xz 20325960
+== Stand
+version=0.9.0
+folge=800
+geraet=tvsmart-qemu-aarch64
+buildroot=
+source_date_epoch=1795564800
+
+version=0.8.0
+folge=800
+geraet=tvsmart-qemu-x86_64
+buildroot=
+source_date_epoch=1795564800

@@ -1,0 +1,87 @@
+#!/bin/sh
+# Netzwerk einstellen und pruefen. Aufruf durch die Oberflaeche im Hintergrund; jede Zeile ist ein Ergebnis
+#   schritt=ok|fehler|uebersprungen [detail]
+#   tvs-netz dhcp IF
+#   tvs-netz statisch IF ADRESSE PRAEFIX GATEWAY DNS|-
+#   tvs-netz diagnose IF GATEWAY|- DNS|- PRUEFNAME|-
+# Simuliert nichts: jede Angabe stammt aus ip, udhcpc, ping oder nslookup.
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+RESOLV=/run/resolv.conf
+
+dhcp_stopp() {
+	for f in /run/udhcpc."$1".pid /var/run/udhcpc."$1".pid /run/tvs/udhcpc."$1".pid; do
+		[ -f "$f" ] || continue
+		p=$(cat "$f" 2>/dev/null)
+		# Nur der DHCP-Dienst dieser Schnittstelle, erkannt an seiner eigenen PID-Datei.
+		if [ -n "$p" ] && grep -q udhcpc "/proc/$p/comm" 2>/dev/null; then
+			kill "$p" 2>/dev/null
+			i=0
+			while [ -d "/proc/$p" ] && [ "$i" -lt 30 ]; do usleep 100000; i=$((i + 1)); done
+		fi
+		rm -f "$f"
+	done
+}
+
+adresse() { ip -4 -o addr show dev "$1" 2>/dev/null | awk '{print $4; exit}'; }
+
+case "$1" in
+dhcp)
+	IF=$2
+	[ -d "/sys/class/net/$IF" ] || { echo "schnittstelle=fehler $IF fehlt"; exit 1; }
+	dhcp_stopp "$IF"
+	ip -4 addr flush dev "$IF"
+	ip link set "$IF" up
+	mkdir -p /run/tvs
+	# -b: im Hintergrund weiter versuchen, wenn kein Angebot kommt; das Standardskript setzt Adresse, Route, DNS.
+	udhcpc -i "$IF" -b -S -t 4 -T 2 -A 5 -p /run/tvs/udhcpc."$IF".pid >/dev/null 2>&1
+	i=0
+	while [ -z "$(adresse "$IF")" ] && [ "$i" -lt 100 ]; do usleep 200000; i=$((i + 1)); done
+	a=$(adresse "$IF")
+	if [ -n "$a" ]; then echo "dhcp=ok $a"; else echo "dhcp=fehler kein Angebot in 20 s"; exit 1; fi
+	;;
+statisch)
+	IF=$2 A=$3 P=$4 GW=$5 DNS=$6
+	[ -d "/sys/class/net/$IF" ] || { echo "schnittstelle=fehler $IF fehlt"; exit 1; }
+	dhcp_stopp "$IF"
+	ip -4 addr flush dev "$IF"
+	ip link set "$IF" up
+	if ! ip -4 addr add "$A/$P" dev "$IF"; then echo "adresse=fehler $A/$P"; exit 1; fi
+	echo "adresse=ok $A/$P"
+	if ip -4 route replace default via "$GW" dev "$IF"; then echo "gateway=ok $GW"; else echo "gateway=fehler $GW"; exit 1; fi
+	if [ "$DNS" != "-" ]; then
+		echo "nameserver $DNS" > "$RESOLV.neu" && mv -f "$RESOLV.neu" "$RESOLV" && echo "dns=ok $DNS"
+	else
+		: > "$RESOLV"; echo "dns=uebersprungen"
+	fi
+	;;
+diagnose)
+	IF=$2 GW=$3 DNS=$4 NAME=$5 fehler=0
+	if [ -d "/sys/class/net/$IF" ]; then echo "schnittstelle=ok $IF"; else echo "schnittstelle=fehler $IF fehlt"; exit 1; fi
+	t=$(cat "/sys/class/net/$IF/carrier" 2>/dev/null)
+	if [ "$t" = 1 ]; then echo "leitung=ok"; else echo "leitung=fehler keine Verbindung"; fehler=1; fi
+	a=$(adresse "$IF")
+	if [ -n "$a" ]; then echo "adresse=ok $a"; else echo "adresse=fehler keine IPv4-Adresse"; fehler=1; fi
+	if [ "$GW" = "-" ]; then
+		echo "gateway=fehler kein Gateway"; fehler=1
+	elif ping -c 2 -W 2 "$GW" >/dev/null 2>&1; then
+		echo "gateway=ok $GW antwortet"
+	elif ip neigh show "$GW" dev "$IF" 2>/dev/null | grep -q lladdr; then
+		echo "gateway=ok $GW per ARP erreichbar, keine Ping-Antwort"
+	else
+		echo "gateway=fehler $GW nicht erreichbar"; fehler=1
+	fi
+	if [ "$NAME" = "-" ]; then
+		echo "dns=uebersprungen kein Pruefname im Profil"
+	elif [ "$DNS" = "-" ]; then
+		echo "dns=fehler kein DNS-Server"; fehler=1
+	else
+		# Nur die Namensaufloesung; es wird keine Verbindung zum Ziel aufgebaut.
+		r=$(nslookup "$NAME" "$DNS" 2>&1 | awk '/^Address/ && NR > 2 {print $NF; exit}')
+		if [ -n "$r" ]; then echo "dns=ok $NAME -> $r"; else echo "dns=fehler $NAME nicht aufgeloest"; fehler=1; fi
+	fi
+	exit "$fehler"
+	;;
+*)
+	echo "aufruf=fehler"; exit 2
+	;;
+esac

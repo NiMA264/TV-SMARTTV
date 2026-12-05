@@ -1,0 +1,47 @@
+# Lauf 2 (gleicher Datenordner): keine Ersteinrichtung mehr, gespeicherte Senderliste mit Favorit; der zuletzt
+# gesehene Sender startet ueber die Kachel Fernsehen; manueller Kabelsuchlauf mit falscher Symbolrate: kein Empfang,
+# die Liste bleibt unveraendert.
+warte senderliste "ereignis":"geladen","ok":1,"quelle":"datei","sender":20
+warte ansicht "name":"start","elemente":11
+taste ok
+warte sender "ereignis":"abstimmen","name":"TVS Pay"
+taste start
+taste rechts
+taste ok
+warte fernsehen "bereit":1,"modus":"fernsehen","sender":15
+taste links
+warte fernsehen "modus":"favoriten","sender":1
+taste rechts
+warte fernsehen "modus":"fernsehen"
+taste runter
+taste ok
+warte ansicht "name":"suchlauf"
+taste rechts
+warte ansicht "name":"suchlauf"
+taste runter
+taste rechts
+warte ansicht "name":"suchlauf"
+# Frequenz 114 -> 274 MHz (Seite vor: +80 MHz) -> 346 MHz (rechts: +8 MHz)
+taste runter
+taste seite_vor
+taste seite_vor
+taste rechts
+taste rechts
+taste rechts
+taste rechts
+taste rechts
+taste rechts
+taste rechts
+taste rechts
+taste rechts
+# Symbolrate 6900 -> 6875 (falsch fuer 346 MHz)
+taste runter
+taste rechts
+bild 16-suchlauf-manuell
+taste runter
+taste runter
+taste ok
+warte suchlauf "ereignis":"start","weg":"kabel","art":"manuell","frequenz_khz":346000
+warte suchlauf "ereignis":"ende","weg":"kabel","r":0,"grund":"","tv":0,"radio":0,"transponder":0,"ohne_signal":1
+warte suchlauf "liste":20
+bild 17-kein-empfang

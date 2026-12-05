@@ -1,0 +1,49 @@
+﻿Lauf abnahme-p5-01, Abbild 2a202400138299ef2ab2335c3a7b7f4873ff65b1134619ed8f3f07fe27298a45, RAM 512 MB
+
+== Teil wache
+INFO  w-einfrieren: QEMU-PID in WSL 5348
+PASS  W1 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 40, 53, 50 s)
+PASS  W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-ui-startet-nicht: QEMU-PID in WSL 5460
+PASS  W2 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 81, 94, 93 s)
+PASS  W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-kein-bereit: QEMU-PID in WSL 5511
+PASS  W3 Watchdog aktiv (i6300ESB timer, 20 s)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+PASS  W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware  (3 normale Starts (Zähler 1,2,3), Abstände 80, 97, 93 s)
+PASS  W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar  ({"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"})
+PASS  W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start  (4 Starts insgesamt; Zähler zurückgesetzt: ja)
+INFO  w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-system-a-kaputt: QEMU-PID in WSL 5585
+PASS  W4 ohne startfähiges System: GRUB meldet kein_system und startet nichts automatisch (keine Endlosschleife)  (kernel_fehlt 1 vor, 1 nach 90 s; Linux gestartet: nein)
+INFO  w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  w-messung-langsam: QEMU-PID in WSL 5627
+PASS  W6 Kaltstart: Oberfläche bereit  (Gast 7807 ms seit Kernelstart, 16323 ms seit QEMU-Start)
+PASS  W6 Startmessung länger als die Pulsfrist (Oberfläche läuft): keine Auslösung, kein Neustart, gesunder Betrieb gemeldet  (Messung bis zur Hauptschleife 25645 ms, Stufen gemessen 2, Auslösungen keine, Systemstarts 1, gesund kurz)
+INFO  w-messung-langsam: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil haenger
+INFO  h1-oeffnen-synchron: QEMU-PID in WSL 5675
+PASS  H1 Kaltstart: Oberfläche bereit  (Gast 8053 ms seit Kernelstart, 17272 ms seit QEMU-Start)
+PASS  H1 synchrones Öffnen unter Last (Vergleichsweg): jeder Film startet, keine Watchdog-Auslösung, kein Neustart, kein Absturz  (Öffnen 587/91/138/131 ms (Probe 283/25/29/44 ms); Stillstände beim Öffnen keine; größter Stillstand 1288 ms; Watchdog-Auslösungen 0; Systemstarts 1)
+HYPO  H1 synchrones Öffnen blockiert die Hauptschleife ≥ 1 s (vermutete Ursache des 10-s-Hängers aus abnahme-03): nicht bestätigt  (Öffnen 587/91/138/131 ms (Probe 283/25/29/44 ms); Stillstände beim Öffnen keine; größter Stillstand 1288 ms)
+INFO  h1-oeffnen-synchron: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h2-oeffnen-faden: QEMU-PID in WSL 5722
+PASS  H2 Kaltstart: Oberfläche bereit  (Gast 7586 ms seit Kernelstart, 16305 ms seit QEMU-Start)
+PASS  H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet  (Öffnen 798/152/440/123 ms (Probe 222/23/190/18 ms); Stillstände beim Öffnen keine; größter Stillstand 1090 ms)
+INFO  h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h3-io-last: QEMU-PID in WSL 5769
+PASS  H3 Kaltstart: Oberfläche bereit  (Gast 6469 ms seit Kernelstart, 14258 ms seit QEMU-Start)
+PASS  H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert  (kein Stillstand ≥ 1 s)
+INFO  h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  h4-stufe-im-spieler: QEMU-PID in WSL 5820
+PASS  H4 Kaltstart: Oberfläche bereit  (Gast 10326 ms seit Kernelstart, 18162 ms seit QEMU-Start)
+PASS  H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter  (Stufe 2 -> 1 bei 4404 ms, danach 8543 ms; Start/Ende-Ereignisse 1; Positionen 2280,4404,6453,8543)
+INFO  h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner
+
+23 PASS, 0 FAIL; Hypothesen 0 bestätigt, 1 nicht bestätigt, 1418 s. F:\Projekte\TV-SMARTTV\docs\nachweise\0.8.0\os\abnahme-p5-01\protokoll.json

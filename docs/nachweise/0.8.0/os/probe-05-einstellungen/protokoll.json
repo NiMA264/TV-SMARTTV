@@ -1,0 +1,150 @@
+{
+  "lauf": "probe-05-einstellungen",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "einstellungen"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 162,
+  "bestanden": 18,
+  "gescheitert": 3,
+  "pruefungen": [
+    {
+      "name": "D Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5365 ms seit Kernelstart, 12890 ms seit QEMU-Start"
+    },
+    {
+      "name": "D erster Start mit Vorgaben",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"vorgabe\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":-1,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "D Sprache, Schrift, Lautstärke, Darstellung beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "sprache=en, schrift=gross, lautstaerke=60, darstellung=flach"
+    },
+    {
+      "name": "E Schnittstelle erkannt (Kernel), Art und MAC",
+      "ergebnis": "PASS",
+      "detail": "[{\"name\":\"eth0\",\"art\":\"ethernet\",\"verbindung\":1,\"ipv4\":\"10.0.2.15\",\"mac\":\"52:54:00:12:34:56\"},{\"name\":\"sit0\",\"art\":\"sonstige\",\"verbindung\":0,\"ipv4\":\"\",\"mac\":\"00:00:00:00\"}]"
+    },
+    {
+      "name": "E DHCP-Adresse, Gateway und Status aus dem System",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":1,\"ipv4\":\"10.0.2.15\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "E Verbindungsdiagnose: Schnittstelle, Leitung, Adresse, Gateway",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"ok eth0\",\"leitung\":\"ok\",\"adresse\":\"ok 10.0.2.15/24\",\"gateway\":\"ok 10.0.2.2 antwortet\",\"dns\":\"ok example.org -> 104.20.26.136\"}"
+    },
+    {
+      "name": "E Leitung getrennt: Status und Diagnose melden den Fehler",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"ok eth0\",\"leitung\":\"fehler keine Verbindung\",\"adresse\":\"ok 10.0.2.15/24\",\"gateway\":\"fehler 10.0.2.2 nicht erreichbar\",\"dns\":\"fehler example.org nicht aufgeloest\"}"
+    },
+    {
+      "name": "E Leitung wieder da: verbunden mit derselben Adresse",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "E Netzwerk",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:netz"
+    },
+    {
+      "name": "F alle Einstellungen nach Neustart erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60,\"darstellung\":\"flach\",\"gemessen\":3,\"netz\":{\"modus\":\"statisch\",\"adresse\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}}}"
+    },
+    {
+      "name": "F Darstellung und Netz nach Neustart wiederhergestellt",
+      "ergebnis": "PASS",
+      "detail": "{\"d\":{\"stufe\":0,\"name\":\"flach\",\"quelle\":\"fest\",\"p95_ms\":0,\"hoechste\":3},\"nk\":{\"modus\":\"statisch\",\"adresse\":\"10.0.2.50\",\"gestartet\":1}}"
+    },
+    {
+      "name": "F statische Adresse nach Neustart aktiv",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":0,\"ipv4\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "F Neustart",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:fokus"
+    },
+    {
+      "name": "G Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5322 ms seit Kernelstart, 12766 ms seit QEMU-Start"
+    },
+    {
+      "name": "G Einstellungen nach hartem Ausschalten erhalten",
+      "ergebnis": "FAIL",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60,\"darstellung\":\"flach\",\"gemessen\":3,\"netz\":{\"modus\":\"statisch\",\"adresse\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}}}"
+    },
+    {
+      "name": "I Start: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5410 ms seit Kernelstart, 13000 ms seit QEMU-Start"
+    },
+    {
+      "name": "I Abbruch mitten im Schreiben: alte Fassung bleibt vollständig gültig",
+      "ergebnis": "PASS",
+      "detail": "vorher 60, nach Abbruch 60 (datei)"
+    },
+    {
+      "name": "H Start mit beschädigter Datei: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5523 ms seit Kernelstart, 13007 ms seit QEMU-Start"
+    },
+    {
+      "name": "H Prüfsumme erkennt die Beschädigung, letzte gültige Fassung gilt",
+      "ergebnis": "PASS",
+      "detail": "{\"e\":{\"quelle\":\"sicherung\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60,\"darstellung\":\"flach\",\"gemessen\":3,\"netz\":{\"modus\":\"statisch\",\"adresse\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}}},\"f\":{\"modul\":\"einstellungen\",\"text\":\"Datei fehlerhaft, letzte gueltige Fassung wiederhergestellt\"}}"
+    },
+    {
+      "name": "H Start mit zwei beschädigten Dateien: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5341 ms seit Kernelstart, 12868 ms seit QEMU-Start"
+    },
+    {
+      "name": "H Rückfall auf Standardwerte mit Fehlermeldung",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"vorgabe_nach_fehler\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":-1,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "b-einstellungen: QEMU-PID in WSL 7704",
+      "E DNS-Prüfung: ok example.org -> 104.20.26.136 (hängt am Internetzugang des Prüfrechners, keine Abnahmebedingung)",
+      "c-nach-stromausfall: QEMU-PID in WSL 7729",
+      "c-nach-stromausfall: beendet über QMP quit; eigener QEMU übrig keiner",
+      "f-schreibabbruch: QEMU-PID in WSL 7755",
+      "f-schreibabbruch: beendet über QMP quit; eigener QEMU übrig keiner",
+      "d-datei-beschaedigt: QEMU-PID in WSL 7783",
+      "d-datei-beschaedigt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "e-beide-beschaedigt: QEMU-PID in WSL 7808",
+      "e-beide-beschaedigt: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "72dc1fa537ae6fae69c91032b9026d6281aaaea1ba6b6243677e0cc05e7ff245"
+    },
+    "diagnose_dhcp": {
+      "art": "diagnose",
+      "ok": 1,
+      "schritte": {
+        "schnittstelle": "ok eth0",
+        "leitung": "ok",
+        "adresse": "ok 10.0.2.15/24",
+        "gateway": "ok 10.0.2.2 antwortet",
+        "dns": "ok example.org -> 104.20.26.136"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+/* Glasstufen (0.8.0, B3). Jede Regel wirkt nur mit einer Stufenklasse am body:
+   glas1 = durchscheinende Flaechen, Lichtkante, Lichtflecken im Hintergrund (nur rgba und Verlaeufe)
+   glas2 = zusaetzlich Milchglas (backdrop-filter)
+   raum  = zusaetzlich hebt sich die markierte Kachel an (translateY, weicher Schatten, kurzer Uebergang)
+   Ohne Klasse bleibt die flache Grundstufe aus stil.css unveraendert. Groessen und Breiten aendern sich
+   in keiner Stufe, damit Layout und sicherer Bildbereich gleich bleiben.
+   Kontrast: Werte sind in test/glas.test.js nachgerechnet (mindestens 4,5:1). */
+body.glas1 {
+  background-color: #07111c;
+  background-image:
+    radial-gradient(circle at 14% 18%, rgba(64, 140, 255, .16) 0, rgba(64, 140, 255, 0) 38%),
+    radial-gradient(circle at 86% 78%, rgba(240, 184, 75, .16) 0, rgba(240, 184, 75, 0) 42%),
+    linear-gradient(135deg, #0b1f33 0%, #07111c 48%, #140d26 100%);
+}
+body.glas1 .kachel, body.glas1 .knopf, body.glas1 .chip {
+  border-color: rgba(255, 255, 255, .14);
+  border-top-color: rgba(255, 255, 255, .34);
+  background-color: rgba(255, 255, 255, .06);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, .10) 0, rgba(255, 255, 255, .02) 100%);
+}
+body.glas1 .zeichen { background-color: rgba(255, 255, 255, .10); }
+body.glas1.seite-start .zeichen { background-color: transparent; }
+body.glas1 .kachel.fokus, body.glas1 .knopf.fokus {
+  border-color: #fff;
+  background-color: #f0b84b;
+  background-image: linear-gradient(180deg, #ffd27a 0, #f0b84b 100%);
+  color: #07111c;
+}
+body.glas1 .kachel.fokus .zeichen { background-color: transparent; }
+body.glas1 #ebene.offen { background-color: rgba(7, 17, 28, .96); }
+
+body.glas2 .kachel, body.glas2 .knopf, body.glas2 .chip {
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+}
+body.glas2 #ebene.offen {
+  background-color: rgba(7, 17, 28, .80);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+body.raum .kachel {
+  -webkit-transition: -webkit-transform .12s ease-out, box-shadow .12s ease-out;
+  transition: transform .12s ease-out, box-shadow .12s ease-out;
+}
+body.raum .kachel.fokus {
+  -webkit-transform: translateY(-.5vw);
+  transform: translateY(-.5vw);
+  box-shadow: 0 1.3vw 2.4vw rgba(0, 0, 0, .55), 0 0 1.6vw rgba(240, 184, 75, .35);
+}

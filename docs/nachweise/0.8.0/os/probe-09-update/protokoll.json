@@ -1,0 +1,131 @@
+{
+  "lauf": "probe-09-update",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "update"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 943,
+  "bestanden": 16,
+  "gescheitert": 2,
+  "pruefungen": [
+    {
+      "name": "K Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5294 ms seit Kernelstart, 12863 ms seit QEMU-Start"
+    },
+    {
+      "name": "K Medium erkannt, Update gestartet",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.8.0\",\"probe\":\"\",\"rueckfall\":0,\"medium\":1,\"medium_version\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "K Prüfen, Schreiben, Kontrolle, fertig",
+      "ergebnis": "PASS",
+      "detail": "pruefen -> schreiben -> kontrolle -> fertig in 11449 ms"
+    },
+    {
+      "name": "K kontrollierter Neustart in Partition B, Probestart bestätigt",
+      "ergebnis": "PASS",
+      "detail": "{\"st\":{\"ereignis\":\"start\",\"slot\":\"B\",\"aktiv\":\"A\",\"probe\":\"B\",\"probe_rest\":\"2\",\"version\":\"0.8.0-u1\"},\"be\":{\"ereignis\":\"bestaetigt\",\"slot\":\"B\",\"version\":\"0.8.0-u1\"}}"
+    },
+    {
+      "name": "K Benutzereinstellungen über das Update erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "K gültiges Update",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:bereit"
+    },
+    {
+      "name": "L Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5210 ms seit Kernelstart, 12875 ms seit QEMU-Start"
+    },
+    {
+      "name": "L Start nach Unterbrechung: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5684 ms seit Kernelstart, 13199 ms seit QEMU-Start"
+    },
+    {
+      "name": "L nach Unterbrechung startet das bisherige System A unverändert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.8.0\"}"
+    },
+    {
+      "name": "L erneuter Versuch gelingt vollständig",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "M Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5308 ms seit Kernelstart, 12780 ms seit QEMU-Start"
+    },
+    {
+      "name": "M falsche Prüfsumme: abgewiesen, nichts umgeschaltet, kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fehler\",\"fortschritt\":0,\"grund\":\"update_pruefsumme\",\"aktiv\":\"A\",\"medium\":\"0.8.0-u2\"}"
+    },
+    {
+      "name": "N Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5357 ms seit Kernelstart, 12673 ms seit QEMU-Start"
+    },
+    {
+      "name": "N gescheitertes Update: drei Probestarts, dann automatisch zurück auf A",
+      "ergebnis": "PASS",
+      "detail": "3 Probestarts, 3 Fehlstarts der Überwachung, 0 Kernel-Paniken, Rückfall nach 333 s"
+    },
+    {
+      "name": "N Einstellungen nach dem Rückfall erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "N Oberfläche zeigt den Rückfall",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.8.0\",\"probe\":\"\",\"rueckfall\":1,\"medium\":1,\"medium_version\":\"0.8.0-kaputt-ui\"}"
+    },
+    {
+      "name": "O Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5426 ms seit Kernelstart, 13278 ms seit QEMU-Start"
+    },
+    {
+      "name": "O Update ohne-init",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:ansicht"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "medium /opt/tvsmart/laeufe/probe-09-update/medium-gut.img art=gut version=0.8.0-u1 bytes=100663296 sha256=db4b428ee9d9b0ee4c9307dc367b6bca95256cb783639f876483f09c39d9538f",
+      "medium /opt/tvsmart/laeufe/probe-09-update/medium-pruefsumme.img art=pruefsumme version=0.8.0-u2 bytes=100663296 sha256=b5cf3995f048c7add755a733b277cbe3074ce8a4d02315d046b5143e653252af",
+      "medium /opt/tvsmart/laeufe/probe-09-update/medium-ohne-oberflaeche.img art=ohne-oberflaeche version=0.8.0-kaputt-ui bytes=100663296 sha256=f90c21026296c7fc79fb9661cbebd60158a672d37e6609f3b95ab14b03ea70f7",
+      "medium /opt/tvsmart/laeufe/probe-09-update/medium-ohne-init.img art=ohne-init version=0.8.0-kaputt-init bytes=100663296 sha256=eab0fd2761d2b14fff10eff818469c86fc9abc62eb97e7525e8331cf49ea1019",
+      "h-update: QEMU-PID in WSL 7866",
+      "h-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "i-update-unterbrochen: QEMU-PID in WSL 7921",
+      "L Emulator während des Schreibens hart beendet",
+      "j-nach-unterbrechung: QEMU-PID in WSL 7950",
+      "j-nach-unterbrechung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "k-update-pruefsumme: QEMU-PID in WSL 7987",
+      "k-update-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner",
+      "l-update-ohne-oberflaeche: QEMU-PID in WSL 8032",
+      "l-update-ohne-oberflaeche: beendet über QMP quit; eigener QEMU übrig keiner",
+      "m-update-ohne-init: QEMU-PID in WSL 8077",
+      "m-update-ohne-init: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "799f1e8795dcce96c8e4f7dc6c28fb9250385a753e888b877c347c1228089971"
+    },
+    "update_dauer_ms": 11449
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "philips-43pus7505",
+  "rolle": "modell",
+  "bezeichnung": "Philips 43PUS7505/12 (7500 series, Plattform TPN206E, kein Android)",
+  "stand": "2026-12-02",
+  "adapter": "philips-autorun-upg",
+  "kennung": {
+    "modelle": [
+      "43PUS7505/12"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software; offizielles Updatepaket wahrscheinlich verschlüsselt; Treiber nicht verfügbar. Kein universeller Unmöglichkeitsbeweis.",
+    "datum": "2026-12-02"
+  },
+  "bootfaehigkeit": {
+    "status": "herstellerupdate_nachgewiesen",
+    "beleg": "usb_anleitung",
+    "felder": {
+      "boot_rom": { "implementierung": "Plattform TPN206E; Paketkopf aktualisiert laut Kennung auch den Bootlader (upgrade_xboot:yes)", "konfiguration": null, "beleg": "historie" },
+      "usb_boot": { "implementierung": null, "konfiguration": "Start eines eigenen Abbilds von USB nicht dokumentiert und nicht nachgewiesen", "beleg": null },
+      "usb_update": { "implementierung": "Offizielles Update: autorun.upg im Stammordner eines FAT-Sticks", "konfiguration": "Herstellerseitig bestätigt (Originalfirmware)", "beleg": "usb_anleitung" },
+      "paketformat": { "implementierung": "FWVR v2, 512-Byte-Klartextkopf (SWType:secure), Rest ab Byte 512 wahrscheinlich verschlüsselt (nicht bewiesen)", "konfiguration": null, "beleg": "firmwareanalyse" },
+      "signaturpruefung": { "implementierung": "Nicht feststellbar ohne Entschlüsselung; Kopf als \"secure\" gekennzeichnet", "konfiguration": null, "beleg": "firmwareanalyse" },
+      "signatur_erzwingung": { "implementierung": null, "konfiguration": "Unbekannt; keine Entschlüsselungs- oder Umgehungsversuche", "beleg": null },
+      "kernel_start": { "implementierung": null, "konfiguration": "Nicht ermittelbar (Paket verschlüsselt)", "beleg": null },
+      "anzeige_audio": { "implementierung": null, "konfiguration": "Treiber nicht ermittelbar (verschlüsselt)", "beleg": null },
+      "dvb": { "implementierung": null, "konfiguration": "Nicht ermittelbar (verschlüsselt)", "beleg": null },
+      "recovery": { "implementierung": "Herstellerangabe: Update setzt nach Stromausfall mit Stick fort (nur Originalfirmware)", "konfiguration": "Rückweg nach einem fremden System nicht dokumentiert", "beleg": "usb_anleitung" },
+      "speicher_ram": { "implementierung": null, "konfiguration": "Nicht ausgewiesen", "beleg": null },
+      "nachweisguete": { "implementierung": "USB-Update Güte A (Herstelleranleitung); Paketinneres nur eigene Analyse (Güte E)", "konfiguration": null, "beleg": "usb_anleitung" }
+    }
+  },
+  "quellen": {
+    "supportseite": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.philips.de/c-p/43PUS7505_12/7500-series-4k-uhd-led-smart-tv/support"
+    },
+    "historie": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://firmware.nettvservices.com/files/4/43pus7505_12/43pus7505_12_fhi_aen.pdf (TPN206E, 2K20 75x5/76x5, 203.002.225.011 vom 2022/06/20)"
+    },
+    "usb_anleitung": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.philips.co.uk/c-f/XC000012742/how-to-update-the-software-of-philips-tv-non-android-tvs"
+    },
+    "firmwareanalyse": {
+      "art": "eigene_analyse",
+      "guete": "E",
+      "fundstelle": "docs/nachweise/0.10.0/firmware-philips-43pus7505/analyse.txt (offizielle Datei 43pus7505_12_fus_aen.zip, SHA-256 49884DB9...683B, nur lesend analysiert)"
+    }
+  },
+  "befunde": [
+    {
+      "art": "firmwareanalyse",
+      "gegenstand": "43pus7505_12_fus_aen.zip / autorun.upg (359 089 836 Bytes, SHA-256 49884DB9…25683B, Version 203.002.225.011 laut Historie)",
+      "stand": "analysiert",
+      "ergebnis": "Container FWVR v2, 512 Bytes Klartextkopf (SWType:secure, upgrade_xboot:yes, ChipID 671D). Inhalt statistisch nicht von Zufall unterscheidbar (Chi-Quadrat 276,6; serielle Korrelation ~0; Länge Vielfaches von 16): wahrscheinlich verschlüsselt, nicht bewiesen. Keine bekannte Kompressionskennung. Signatur nicht feststellbar. Installation eigener Software UNGEPRÜFT; keine Entschlüsselungs- oder Umgehungsversuche.",
+      "beleg": "firmwareanalyse"
+    }
+  ],
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Philips 43PUS7505/12",
+      "erfuellt": true,
+      "beleg": "supportseite"
+    },
+    "mainboard_soc": {
+      "wert": "Plattform TPN206E; im Paketkopf ChipID 671D (SoC nicht zugeordnet)",
+      "erfuellt": null,
+      "beleg": "historie",
+      "hinweis": "Chipkennung nur aus dem Klartextkopf der Updatedatei; Hersteller und Typ des SoC nicht belegt"
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Treiber nicht ermittelbar: Updatedatei vollständig verschlüsselt"
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Tuner- und Demodulatoranbindung nicht ermittelbar: Updatedatei vollständig verschlüsselt; GPL-Quellen nur auf Anfrage"
+    },
+    "betriebssystem": {
+      "wert": "Herstellersystem ohne Android (Produktbezeichnung \"Smart TV\", nicht \"Android TV\")",
+      "erfuellt": null,
+      "beleg": "supportseite",
+      "hinweis": "Kernel und Aufbau nicht ermittelbar (verschlüsselt)"
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Weg für fremde Systeme dokumentiert; das Updatepaket ist verschlüsselt (SWType:secure), ein eigenes Paket wäre ohne Herstellerschlüssel nicht herstellbar"
+    },
+    "usb_update": {
+      "wert": "Offizielles Update: autorun.upg (einziger Inhalt des ZIP) im Stammordner eines FAT-Sticks",
+      "erfuellt": true,
+      "beleg": "usb_anleitung"
+    },
+    "signatur": {
+      "wert": "Container FWVR v2, Kopf \"model:TPN206E_203,rev:011,ChipID:671D,SWType:secure,upgrade_xboot:yes\"; ab Byte 512 statistisch nicht von Zufall unterscheidbar (Entropie 8,00 Bit/Byte, Chi-Quadrat im Erwartungsbereich), wahrscheinlich verschlüsselt",
+      "erfuellt": null,
+      "beleg": "firmwareanalyse",
+      "hinweis": "Eigene Analyse (nicht als Beleg gewertet): Das Paket ist verschlüsselt und als sicher gekennzeichnet. Ob zusätzlich eine Signatur geprüft wird, ist ohne Entschlüsselung nicht feststellbar; entschlüsselt wird nicht."
+    },
+    "recovery": {
+      "wert": "Herstellerangabe: nach Stromausfall setzt das Gerät das Update mit eingestecktem Stick fort (Originalfirmware)",
+      "erfuellt": null,
+      "beleg": "usb_anleitung",
+      "hinweis": "Rückweg nach einem fremden System nicht dokumentiert; das Paket aktualisiert laut Kopf auch den Bootlader (upgrade_xboot:yes)"
+    }
+  }
+}

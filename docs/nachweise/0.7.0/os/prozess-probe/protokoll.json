@@ -1,0 +1,42 @@
+{
+  "lauf": "prozess-probe",
+  "version": "0.7.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 30,
+  "bestanden": 2,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "Start mit 512 MB: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 4744 ms seit Kernelstart, 12443 ms seit QEMU-Start"
+    },
+    {
+      "name": "Start mit 512 MB: Messung",
+      "ergebnis": "PASS",
+      "detail": "RSS 4816 kB, frei 463456 von 497084 kB"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "start-512mb: QEMU-PID in WSL 252",
+      "start-512mb: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 117587456,
+      "sha256": "0c4d433f8f3545b21ccac1879bdf2cecc6836e133855f757d4589c3c0c34d8cd"
+    },
+    "ram_512": {
+      "bereit_gast_ms": 4744,
+      "wand_ms": 12443,
+      "uptime_ms": 14461,
+      "rss_kb": 4816,
+      "mem_total_kb": 497084,
+      "mem_avail_kb": 463456,
+      "last1": 0
+    }
+  }
+}

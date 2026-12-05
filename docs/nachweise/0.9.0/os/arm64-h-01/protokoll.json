@@ -1,0 +1,66 @@
+{
+  "lauf": "arm64-h-01",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "grund"
+  ],
+  "hinweis": "QEMU virt aarch64 per TCG auf x86-Wirt, Firmware U-Boot 2026.01. Kein Nachweis für Fernsehgeräte oder TV-SoCs.",
+  "ram_mb": 512,
+  "dauer_s": 395,
+  "bestanden": 0,
+  "gescheitert": 6,
+  "pruefungen": [
+    {
+      "name": "A Start",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:start"
+    },
+    {
+      "name": "B Eingabe",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "C Einstellungen über Neustart",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "D Netzwerk",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "E Medien",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar",
+      "ergebnis": "FAIL",
+      "detail": "1000 Hz 0 s, 660 Hz 0 s"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-arm64: QEMU-PID in WSL 237",
+      "a-arm64: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "disk": "2736ead6ec3b93a3514963323e8b1740dc2845a97b34ab4b2d91360d566d705b",
+      "rootfs": "251d4efff9f1ab05ee1eed4c7d4cebcc8231629947b43c11518226e0c40e78c6",
+      "firmware": "c837b677a56720ac9b3ecde0f357736c2e5fe686f1ac9c63f2de6a1dea435cd7",
+      "schluessel_dtb": "67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586"
+    },
+    "rechnerlast_beginn": {
+      "gesamt_prozent": 8.8,
+      "kerne": 16,
+      "fremd_prozent": 0,
+      "wsl_vm_prozent": 0,
+      "nicht_zuordenbar_prozent": 8.8,
+      "groesste": []
+    }
+  }
+}

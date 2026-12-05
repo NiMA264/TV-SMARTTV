@@ -1,0 +1,10 @@
+ok arm-trusted-firmware
+ok gstreamer1
+ok gst1-plugins-base
+ok gst1-plugins-bad
+ok libglib2
+ok eudev
+ok libgudev
+ok host-gperf
+ok host-libxcrypt
+ERG=0

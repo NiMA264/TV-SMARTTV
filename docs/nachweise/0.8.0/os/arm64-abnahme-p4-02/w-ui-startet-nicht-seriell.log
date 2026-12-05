@@ -1,0 +1,559 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> d5ef951c93fb8731c2839be042d6cbb20d4eb1d8d855f9a685159ce4d76fc207
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+13574398 bytes read in 235 ms (55.1 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13572608 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   2580605731081650bfcbc75e2493b97e2b7a521e390eeedf71462cc2b052427d
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d614000, end 000000005d61ffdf ... OK
+Working FDT set to 5d614000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 25474304 ns
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":7.57}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":10.62}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":13.89}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":16.84}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":19.81}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":22.86}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":25.68}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":28.29}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":31.42}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":35.91}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":38.52}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":41.17}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":43.78}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":46.39}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":49.03}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":51.65}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":54.44}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":57.38}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":60.32}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":63.18}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":66.16}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":69.28}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","zaehler":1}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.3,"helfer":0,"zeit_s":20}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":72.19}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":75.12}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":78.06}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":80.91}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":83.71}
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> 7ae0bf5a61e67d9f2fede0bfd7bd8ab2c5c32b40625e9b4b6a23f42fe92f83f8
+sha256 for 47f00000 ... 47f0037f ==> a874a8e1daf00109d0c1c291a003d3249eb2786a2b005c6204a324bbcd02402e
+sha256 for 47f00000 ... 47f0037f ==> a874a8e1daf00109d0c1c291a003d3249eb2786a2b005c6204a324bbcd02402e
+13574398 bytes read in 137 ms (94.5 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=2 wache=1 steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13572608 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   2580605731081650bfcbc75e2493b97e2b7a521e390eeedf71462cc2b052427d
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d614000, end 000000005d61ffdf ... OK
+Working FDT set to 5d614000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 49582416 ns
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"2","wache":"1","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":8.05}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":10.93}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":13.62}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":16.33}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":19.07}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":21.98}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":24.91}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":27.85}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":30.80}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":33.72}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":36.66}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":39.27}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":41.91}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":45.07}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":48.13}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":50.73}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":53.32}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":55.93}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":58.56}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":61.18}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":63.81}
+TVS:wache {"ereignis":"befund","faeden":[{"tid":409,"name":"tvs-oberflaeche","zustand":"R","cpu_ticks":34,"wartet":"0"}]}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":66.85}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":70.11}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","zaehler":2}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":63.0,"helfer":0,"zeit_s":20}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":73.19}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":76.13}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":79.03}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":82.01}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":84.97}
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> ac1d4d577991a98822335d9c53abe883daef8f0df65b6b36fe350e3ca8606881
+sha256 for 47f00000 ... 47f0037f ==> d4c1c20e1698f9754a9d6e9e41f360f37217fc946746fe2f791b0d666f18aac3
+sha256 for 47f00000 ... 47f0037f ==> d4c1c20e1698f9754a9d6e9e41f360f37217fc946746fe2f791b0d666f18aac3
+13574398 bytes read in 143 ms (90.5 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=3 wache=2 steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13572608 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   2580605731081650bfcbc75e2493b97e2b7a521e390eeedf71462cc2b052427d
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d614000, end 000000005d61ffdf ... OK
+Working FDT set to 5d614000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 37587968 ns
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"3","wache":"2","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":8.16}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":11.19}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":14.24}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":17.26}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":20.28}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":23.08}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":25.88}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":28.69}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":31.54}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":34.51}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":37.47}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":40.47}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":43.60}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":46.63}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":49.31}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":51.98}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":55.08}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":58.71}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":61.32}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":63.92}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":66.51}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","zaehler":3}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.4,"helfer":0,"zeit_s":20}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":69.25}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":71.90}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":74.46}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":77.23}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":80.31}
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:testeingriff {"art":"ui-startet-nicht"}
+TVS:ausstieg {"code":4,"laufzeit_s":83.22}
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> 25b410ddfe408062f672e0eb6d43feb2d4234d18f747ef74b174496dc4504947
+sha256 for 47f00000 ... 47f0037f ==> 0e6addbb0fe9da6487669a09529d9c59ba3524f285a794ce660e976de0d8b6ac
+sha256 for 47f00000 ... 47f0037f ==> 0e6addbb0fe9da6487669a09529d9c59ba3524f285a794ce660e976de0d8b6ac
+13574398 bytes read in 168 ms (77.1 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=wiederherstellung zaehler=voll wache=3 steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13572608 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   2580605731081650bfcbc75e2493b97e2b7a521e390eeedf71462cc2b052427d
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d614000, end 000000005d61ffdf ... OK
+Working FDT set to 5d614000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+hrtimer: interrupt took 27996544 ns
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"wiederherstellung","zaehler":"voll","wache":"3","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"wiederherstellung","slot":"A","zaehler":"voll","wache":"3"}
+TVS:wache {"ereignis":"aus","grund":"wiederherstellung"}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"wiederherstellung","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:bereit {"uptime_ms":9895,"rss_kb":4748,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":49,"p95_ms":57,"rss_kb":4748,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":57,"hoechste":3}
+TVS:ansicht {"name":"wiederherstellung","elemente":3,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"wiederherstellung","index":0,"text":"Einstellungen zurücksetzen"}
+TVS:mess {"uptime_ms":11060,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":464280,"last1":0.31,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":9,"flaeche_kpx":35772,"ansicht":"wiederherstellung","gast_cpu_prozent":-1.0}
+TVS:update {"ereignis":"gesund","art":"lang","slot":"A"}
+TVS:mess {"uptime_ms":18732,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":466056,"last1":0.28,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":1,"flaeche_kpx":8415,"ansicht":"wiederherstellung","gast_cpu_prozent":19.7}
+TVS:mess {"uptime_ms":28739,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468268,"last1":0.24,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":1.7}
+TVS:mess {"uptime_ms":38741,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468268,"last1":0.20,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":1.2}
+TVS:mess {"uptime_ms":48742,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468268,"last1":0.17,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":1.3}
+TVS:mess {"uptime_ms":58747,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468268,"last1":0.14,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":1.5}
+TVS:mess {"uptime_ms":68748,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468412,"last1":0.12,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":2.1}
+TVS:mess {"uptime_ms":78750,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468412,"last1":0.10,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":0.7}
+TVS:mess {"uptime_ms":88760,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468412,"last1":0.09,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":1.0}
+TVS:mess {"uptime_ms":98762,"rss_kb":4812,"mem_total_kb":500828,"mem_avail_kb":468416,"last1":0.07,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":168,"bilder":0,"flaeche_kpx":0,"ansicht":"wiederherstellung","gast_cpu_prozent":1.2}

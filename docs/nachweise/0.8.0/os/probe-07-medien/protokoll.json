@@ -1,0 +1,140 @@
+{
+  "lauf": "probe-07-medien",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "medien"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 53,
+  "bestanden": 17,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "J Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5214 ms seit Kernelstart, 12672 ms seit QEMU-Start"
+    },
+    {
+      "name": "J Mediathek listet die lokalen Dateien",
+      "ergebnis": "PASS",
+      "detail": "clip-mjpeg-mp2.avi, defekt-abgeschnitten.mp4, film-mpeg4-aac.mp4, musik-flac.flac, nur-untertitel.mkv, testton.wav, unbekannt.mp4"
+    },
+    {
+      "name": "J Film geöffnet: MPEG-4-Video und AAC-Ton dekodierbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"film-mpeg4-aac.mp4\",\"video\":\"mpeg4\",\"ton\":\"aac\",\"breite\":480,\"hoehe\":270,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":20000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J Bilder werden dekodiert und angezeigt (Bild ändert sich)",
+      "ergebnis": "PASS",
+      "detail": "9.90 % geändert, 103 Bilder, 5 verworfen"
+    },
+    {
+      "name": "J Ton wird dekodiert und ausgegeben",
+      "ergebnis": "PASS",
+      "detail": "218112 Rahmen an ALSA"
+    },
+    {
+      "name": "J Pause hält Bild und Position an",
+      "ergebnis": "PASS",
+      "detail": "Position 5800 -> 5800 ms, 0.000 % Bildänderung"
+    },
+    {
+      "name": "J Wiedergabetaste setzt fort",
+      "ergebnis": "PASS",
+      "detail": "Position 6892 ms"
+    },
+    {
+      "name": "J rechts springt 10 s vor",
+      "ergebnis": "PASS",
+      "detail": "6892 -> 18854 ms"
+    },
+    {
+      "name": "J Stopptaste hält an und setzt auf den Anfang",
+      "ergebnis": "PASS",
+      "detail": "{\"zustand\":\"gestoppt\",\"position_ms\":0,\"dauer_ms\":20000,\"bilder\":212,\"verworfen\":14,\"ton_rahmen\":469056,\"cpu_prozent\":20.5,\"rss_kb\":17668}"
+    },
+    {
+      "name": "J Zurück beendet die Wiedergabe",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "J FLAC ohne Bild wird dekodiert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"musik-flac.flac\",\"video\":\"\",\"ton\":\"flac\",\"breite\":0,\"hoehe\":0,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":10000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J AVI mit MJPEG und MP2 (44,1 kHz mono) wird dekodiert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"clip-mjpeg-mp2.avi\",\"video\":\"mjpeg\",\"ton\":\"mp2\",\"breite\":320,\"hoehe\":180,\"rate\":44100,\"kanaele\":1,\"dauer_ms\":8019,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J abgeschnittene Datei: erkannt und gemeldet, kein Absturz",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"ende\",\"datei\":\"defekt-abgeschnitten.mp4\",\"position_ms\":6933,\"bilder\":163,\"verworfen\":11,\"ton_rahmen\":332800,\"fehler\":\"medien_unvollstaendig\",\"detail\":\"6933 von 20000 ms\"}"
+    },
+    {
+      "name": "J unbekanntes Format wird mit Grund abgewiesen",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"fehler\",\"datei\":\"unbekannt.mp4\",\"fehler\":\"medien_unbekannt\",\"detail\":\"Invalid data found when processing input\"}"
+    },
+    {
+      "name": "J Datei ohne Bild- und Tonspur: nicht unterstützt",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"fehler\",\"datei\":\"nur-untertitel.mkv\",\"fehler\":\"medien_keine_spur\",\"detail\":\"matroska,webm\"}"
+    },
+    {
+      "name": "J kein Absturz der Oberfläche während der Wiedergabe",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "J Tonausgang: 1000 Hz des Films, 660 Hz des FLAC, 440 Hz des AVI hörbar",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 16.5 s, 660 Hz 2.5 s, 440 Hz 2 s; Folge 1000x20 660x5 440x4 1000x13"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "g-medien: QEMU-PID in WSL 10444",
+      "J Ressourcen beim Film: CPU 42 % (2 vCPU, TCG), RSS 17748 kB, 103 Bilder angezeigt, 5 verworfen",
+      "g-medien: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "4489a150a654c03ef8a84affad82e75d75d77958b4c3cd988d1781257c0b45c5"
+    },
+    "film": {
+      "zustand": "laeuft",
+      "position_ms": 4303,
+      "dauer_ms": 20000,
+      "bilder": 103,
+      "verworfen": 5,
+      "ton_rahmen": 218112,
+      "cpu_prozent": 42,
+      "rss_kb": 17748
+    },
+    "tonfolge": [
+      {
+        "ton": 1000,
+        "fenster": 20
+      },
+      {
+        "ton": 660,
+        "fenster": 5
+      },
+      {
+        "ton": 440,
+        "fenster": 4
+      },
+      {
+        "ton": 1000,
+        "fenster": 13
+      }
+    ]
+  }
+}

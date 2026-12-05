@@ -1,0 +1,47 @@
+{
+  "stand": "0.7.0",
+  "sim": "6.0",
+  "last": 16,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-23T10:14:20.996Z",
+      "ende": "2026-11-23T10:16:41.158Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-23T10:16:44.185Z",
+      "ende": "2026-11-23T10:19:09.731Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-23T10:19:12.770Z",
+      "ende": "2026-11-23T10:21:28.234Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-23T10:21:31.257Z",
+      "ende": "2026-11-23T10:24:11.890Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-23T10:24:14.915Z",
+      "ende": "2026-11-23T10:27:13.024Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    }
+  ]
+}

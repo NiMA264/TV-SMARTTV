@@ -1,0 +1,29 @@
+{
+  "name": "tv-smarttv",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Universelle, erweiterbare Smart-TV-Plattform: Erkennung, Kompatibilität, Adapter",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test \"test/*.test.js\"",
+    "os-einheit": "wsl -d TVSMART-Bau -- sh os/oberflaeche/test/einheit.sh",
+    "os-abnahme": "node werkzeuge/os-abnahme-08.mjs",
+    "validieren": "node src/cli.js validieren",
+    "runtime:bauen": "node src/runtime-bauen.js",
+    "android:bauen": "node werkzeuge/android-bauen.mjs --pruefen",
+    "android:abnahme": "node werkzeuge/emulator-abnahme.mjs",
+    "texte": "node werkzeuge/texte.mjs",
+    "assistent": "node src/cli.js assistent --oeffnen",
+    "webos:bauen": "node werkzeuge/webos-bauen.mjs",
+    "webos:abnahme": "node werkzeuge/webos-abnahme.mjs 6.0 && node werkzeuge/webos-abnahme.mjs 26",
+    "paket": "node werkzeuge/paket-bauen.mjs",
+    "pipeline:test": "node werkzeuge/pipeline.mjs test",
+    "pipeline:release": "node werkzeuge/pipeline.mjs release",
+    "rechte": "node werkzeuge/rechte.mjs",
+    "hardwarematrix": "node werkzeuge/hardwarematrix.mjs"
+  }
+}

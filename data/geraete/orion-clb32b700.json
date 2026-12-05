@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "rolle": "testdatensatz",
+  "id": "orion-clb32b700",
+  "marke": "ORION",
+  "modell": "CLB32B700",
+  "board": null,
+  "quellen": {
+    "hifitest": {
+      "art": "datenblatt",
+      "fundstelle": "https://www.hifitest.de/test/ausstattungsliste/fernseher-ultra-hd-und-8k/orion-led-clb32b700--22348"
+    },
+    "ebay": {
+      "art": "suchauszug",
+      "fundstelle": "https://www.ebay.de/p/195253920"
+    },
+    "edid": {
+      "art": "edid",
+      "fundstelle": "Bildschirmkennung, am 22.11.2026 per HDMI ausgelesen"
+    }
+  },
+  "plattform": {
+    "id": "legacy",
+    "quelle": "ebay"
+  },
+  "anschluesse": {
+    "usb": {
+      "status": "vorhanden",
+      "quelle": "hifitest"
+    },
+    "hdmi": {
+      "status": "vorhanden",
+      "quelle": "hifitest"
+    },
+    "lan": {
+      "status": "unbekannt"
+    },
+    "wlan": {
+      "status": "unbekannt"
+    }
+  },
+  "merkmale": [
+    {
+      "name": "Bild",
+      "wert": "32 Zoll, 1366 x 768",
+      "quelle": "hifitest"
+    },
+    {
+      "name": "Anschlüsse",
+      "wert": "3x HDMI, 1x USB, VGA, CI+",
+      "quelle": "hifitest"
+    },
+    {
+      "name": "USB-Wiedergabe",
+      "wert": "Foto, Musik, Film",
+      "quelle": "hifitest"
+    },
+    {
+      "name": "Hotelmodus",
+      "wert": "mit USB-Cloning",
+      "quelle": "hifitest"
+    },
+    {
+      "name": "HDMI-CEC",
+      "wert": "vorhanden",
+      "quelle": "hifitest"
+    },
+    {
+      "name": "Smart-TV",
+      "wert": "laut Händlerangebot nicht unterstützt",
+      "quelle": "ebay"
+    },
+    {
+      "name": "Baujahr",
+      "wert": "2013",
+      "quelle": "edid"
+    }
+  ],
+  "tore": {
+    "T1": {
+      "status": "offen",
+      "belege": []
+    },
+    "T2": {
+      "status": "offen",
+      "belege": []
+    },
+    "T3": {
+      "status": "offen",
+      "belege": []
+    },
+    "T4": {
+      "status": "offen",
+      "belege": []
+    },
+    "T5": {
+      "status": "offen",
+      "belege": []
+    }
+  },
+  "klasse": {
+    "wert": "fernseher",
+    "quelle": "hifitest"
+  }
+}

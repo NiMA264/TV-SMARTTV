@@ -1,0 +1,105 @@
+{
+  "lauf": "probe-08-update",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "update"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 259,
+  "bestanden": 7,
+  "gescheitert": 6,
+  "pruefungen": [
+    {
+      "name": "K Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5344 ms seit Kernelstart, 12756 ms seit QEMU-Start"
+    },
+    {
+      "name": "K gültiges Update",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:ansicht"
+    },
+    {
+      "name": "L Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5297 ms seit Kernelstart, 12779 ms seit QEMU-Start"
+    },
+    {
+      "name": "L unterbrochenes Update",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:update_lage"
+    },
+    {
+      "name": "L Start nach Unterbrechung: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5423 ms seit Kernelstart, 12923 ms seit QEMU-Start"
+    },
+    {
+      "name": "L nach Unterbrechung startet das bisherige System A unverändert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.8.0\"}"
+    },
+    {
+      "name": "L Start nach Unterbrechung",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:update_lage"
+    },
+    {
+      "name": "M Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5326 ms seit Kernelstart, 12887 ms seit QEMU-Start"
+    },
+    {
+      "name": "M beschädigtes Paket",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:update_lage"
+    },
+    {
+      "name": "N Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5295 ms seit Kernelstart, 12687 ms seit QEMU-Start"
+    },
+    {
+      "name": "N Update ohne-oberflaeche",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:ansicht"
+    },
+    {
+      "name": "O Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5300 ms seit Kernelstart, 12742 ms seit QEMU-Start"
+    },
+    {
+      "name": "O Update ohne-init",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:ansicht"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "medium /opt/tvsmart/laeufe/probe-08-update/medium-gut.img art=gut version=0.8.0-u1 bytes=100663296 sha256=af059e1be7f38169d17815098ca1499215629cf55943483f8ff60d83477172cc",
+      "medium /opt/tvsmart/laeufe/probe-08-update/medium-pruefsumme.img art=pruefsumme version=0.8.0-u2 bytes=100663296 sha256=25a9f0d4979e1d606b597bc2d17d0f729a731f1d14e7ad43b4f692a63cb3d9ed",
+      "medium /opt/tvsmart/laeufe/probe-08-update/medium-ohne-oberflaeche.img art=ohne-oberflaeche version=0.8.0-kaputt-ui bytes=100663296 sha256=cf9aa79da41485f44b2523b0b0669070a7b5355c509ab9c64f36025b184aa8fd",
+      "medium /opt/tvsmart/laeufe/probe-08-update/medium-ohne-init.img art=ohne-init version=0.8.0-kaputt-init bytes=100663296 sha256=8596ba5ddb0b693c854429e5b59a0962ce776ff451992e12e4807b95b7001cce",
+      "h-update: QEMU-PID in WSL 333",
+      "h-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "i-update-unterbrochen: QEMU-PID in WSL 368",
+      "i-update-unterbrochen: beendet über QMP quit; eigener QEMU übrig keiner",
+      "j-nach-unterbrechung: QEMU-PID in WSL 404",
+      "j-nach-unterbrechung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "k-update-pruefsumme: QEMU-PID in WSL 448",
+      "k-update-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner",
+      "l-update-ohne-oberflaeche: QEMU-PID in WSL 492",
+      "l-update-ohne-oberflaeche: beendet über QMP quit; eigener QEMU übrig keiner",
+      "m-update-ohne-init: QEMU-PID in WSL 536",
+      "m-update-ohne-init: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "4489a150a654c03ef8a84affad82e75d75d77958b4c3cd988d1781257c0b45c5"
+    }
+  }
+}

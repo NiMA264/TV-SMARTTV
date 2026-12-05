@@ -1,0 +1,6 @@
+aarch64-linux-gcc-nm
+aarch64-linux-nm
+hdcp-Bytes in bl31.elf: 0
+rk3399m0.bin in bl31.elf: ja
+rk3399m0pmu.bin in bl31.elf: ja
+7

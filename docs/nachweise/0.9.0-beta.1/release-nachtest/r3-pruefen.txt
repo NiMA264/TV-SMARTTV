@@ -1,0 +1,9 @@
+﻿
+--marke LG --modell OLED55C1 -> status=UNBEKANNT, plattform= (belegt=False), runtime=unbekannt, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.
+--marke LG --modell OLED55C1 --plattform webos -> status=UNBEKANNT, plattform=webos (belegt=False), runtime=web, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.
+--marke Sony --modell KD-55X80J --plattform androidtv -> status=UNBEKANNT, plattform=androidtv (belegt=False), runtime=nativ, wege=6, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.
+--marke Samsung --modell UE55TU7090 --plattform tizen -> status=UNBEKANNT, plattform=tizen (belegt=False), runtime=web, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.
+--marke ORION --modell CLB32B2100 -> status=UNBEKANNT, plattform= (belegt=False), runtime=unbekannt, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank. Ähnlich, aber nicht übertragbar: CLB32B700.
+--marke DYON --modell Smart 32 XT -> status=UNBEKANNT, plattform= (belegt=False), runtime=unbekannt, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.
+--marke Hisense --modell 55A6 --plattform vidaa -> status=UNBEKANNT, plattform=vidaa (belegt=False), runtime=unbekannt, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.
+--marke Unbekannt --modell X1 -> status=UNBEKANNT, plattform= (belegt=False), runtime=unbekannt, wege=4, freigegeben=0, grund=Das Modell steht nicht in der Datenbank.

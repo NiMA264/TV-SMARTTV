@@ -1,0 +1,49 @@
+# U-Boot fuer TV-SMARTTV auf RockPro64 (Ergaenzung zu rockpro64-rk3399_defconfig, U-Boot 2026.01).
+# Quelloffene Bootkette: TPL (eigene LPDDR4-Initialisierung, kein Rockchip-DDR-Binaerteil), SPL, TF-A BL31 aus Quellen,
+# U-Boot. Gleiche Startlogik wie qemu-aarch64 (tvsmart.env abgeleitet); nur ein FIT mit gueltiger Signatur startet.
+# Kein externer DDR-Initialisierer (post-image.sh prueft zusaetzlich die binman-Bestandteile)
+# CONFIG_ROCKCHIP_EXTERNAL_TPL is not set
+CONFIG_TPL=y
+CONFIG_FIT=y
+CONFIG_FIT_SIGNATURE=y
+CONFIG_RSA=y
+CONFIG_FIT_VERBOSE=y
+# CONFIG_LEGACY_IMAGE_FORMAT is not set
+# Oeffentlicher Pruefschluessel im Devicetree von U-Boot (Datei kopiert external.mk nach arch/arm/dts)
+CONFIG_DEVICE_TREE_INCLUDES="tvs-start-schluessel.dtsi"
+# Umgebung nur aus dem U-Boot-Abbild, nie aus SPI-Flash, eMMC oder microSD
+CONFIG_ENV_IS_NOWHERE=y
+# CONFIG_ENV_IS_IN_SPI_FLASH is not set
+# CONFIG_ENV_IS_IN_MMC is not set
+# CONFIG_ENV_IS_IN_FAT is not set
+CONFIG_ENV_SOURCE_FILE="tvsmart"
+CONFIG_ENV_SIZE=0x10000
+CONFIG_BOOTDELAY=-2
+CONFIG_USE_BOOTCOMMAND=y
+CONFIG_BOOTCOMMAND="run tvs_start"
+# CONFIG_USE_PREBOOT is not set
+# CONFIG_BOOTSTD_DEFAULTS is not set
+# CONFIG_BOOTSTD_BOOTCOMMAND is not set
+# CONFIG_DISTRO_DEFAULTS is not set
+CONFIG_CMD_HASH=y
+CONFIG_SHA256=y
+CONFIG_CMD_READ=y
+CONFIG_CMD_WRITE=y
+CONFIG_CMD_SETEXPR=y
+CONFIG_CMD_IMPORTENV=y
+CONFIG_CMD_EXPORTENV=y
+CONFIG_CMD_FDT=y
+CONFIG_CMD_MMC=y
+CONFIG_CMD_USB=y
+CONFIG_USB_STORAGE=y
+# Kein Schreiben in den SPI-Flash, kein Laden ueber USB, keine Netzstarts
+# CONFIG_CMD_SF is not set
+# CONFIG_CMD_SPI is not set
+# CONFIG_CMD_DFU is not set
+# CONFIG_CMD_USB_MASS_STORAGE is not set
+# CONFIG_CMD_ROCKUSB is not set
+# CONFIG_CMD_PXE is not set
+# CONFIG_CMD_DHCP is not set
+# CONFIG_CMD_TFTPBOOT is not set
+# Werkzeug fuer EFI-Kapseln braucht GnuTLS; hier nicht benoetigt
+# CONFIG_TOOLS_MKEFICAPSULE is not set

@@ -1,0 +1,12 @@
+# Lauf 4: Geraet ohne nutzbaren Tuner (empfang=keins). Die Ersteinrichtung sagt das, bietet keinen Suchlauf an,
+# und Fernsehen meldet ehrlich, dass es auf diesem Geraet nicht geht.
+warte einrichtung "ereignis":"anzeige","tuner":0,"wege":[]
+warte ansicht "name":"einrichtung","elemente":1
+bild 18-einrichtung-ohne-tuner
+taste ok
+warte einrichtung "ereignis":"fertig","wie":"ohne_tuner"
+warte ansicht "name":"start","elemente":11
+taste ok
+warte fernsehen "bereit":0,"grund":"Geraet ohne nutzbaren Tuner"
+warte ansicht "name":"fernsehen","elemente":0
+bild 19-ohne-tuner

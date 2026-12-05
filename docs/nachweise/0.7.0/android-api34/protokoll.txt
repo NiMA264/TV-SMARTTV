@@ -1,0 +1,130 @@
+Abnahme TV-SMARTTV 0.7.0
+Zeit: 2026-11-23T11:12:01.466Z
+Ziel: emulator-5580, Google AOSP TV on x86, Android 14, API 34, CPU x86/armeabi-v7a/armeabi
+Firmware: google/sdk_google_atv_x86/emulator_x86_arm:14/UTT1.240131.001.F1/11825476:user/dev-keys
+
+Paket 0.7.0: SHA-256 3f34f56e98da236bc15170ce1ea598445cf09a03c0a63346169fd371751dc647
+Paket 0.7.1: SHA-256 855dd8fb8a5b85358308aa304c38e03bea2a11addb948fba7d12f14eae6a024b
+PASS  Ausgangszustand: App nicht installiert
+PASS  Gerät meldet TV-Oberfläche
+PASS  ohne genaue Bestätigung keine Installation
+PASS  verändertes Paket abgewiesen
+PASS  Installation über den Programmeinstieg
+PASS  Ergebnis ist als Simulation gekennzeichnet
+PASS  installierte Version stimmt
+PASS  App läuft nach der Installation im Vordergrund
+PASS  App ist beim TV-Launcher angemeldet
+PASS  Gegenprobe: fremde Kategorie findet die App nicht
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung steht auf dem ersten Bereich
+PASS  alle Kacheln gleich breit (Messgenauigkeit 2 px)
+PASS  Bildschirmfoto 01-start
+PASS  Taste rechts
+PASS  Taste rechts, zweite Stelle
+PASS  Taste links
+PASS  Taste runter
+PASS  Taste hoch
+PASS  OK öffnet Medien, ohne Erlaubnis nur die Bitte um Zugriff
+PASS  Zurück führt zum Start mit alter Markierung
+PASS  Apps zeigt installierte TV-Apps
+PASS  Bildschirmfoto 02-apps
+PASS  Zielkachel in der App-Liste markiert
+PASS  OK startet eine andere App
+PASS  zurück aus der anderen App, Markierung erhalten
+PASS  Zurück aus Apps
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 03-netzwerk
+PASS  Updates zeigt installierte Version
+PASS  Einstellungen öffnen
+PASS  Sprache fr
+PASS  Sprache es
+PASS  Sprache it
+PASS  Sprache pt
+PASS  Sprache tr
+PASS  Sprache pl
+PASS  Sprache de
+PASS  Sprache en
+PASS  Sprache fr
+PASS  Schriftgröße umschalten
+PASS  Bildschirmfoto 04-einstellungen
+PASS  Systemart nennt die App
+PASS  Bildschirmfoto 04b-systemart
+PASS  Systemart ist nur Auskunft
+PASS  zurück auf Schriftgröße, unverändert
+PASS  Zurück am Start schließt die App
+PASS  erneut öffnen, Sprache ist gespeichert
+PASS  Zurück verlässt die App (2/8)
+PASS  erneut öffnen mit vollständigem Baum (2/8)
+PASS  Zurück verlässt die App (3/8)
+PASS  erneut öffnen mit vollständigem Baum (3/8)
+PASS  Zurück verlässt die App (4/8)
+PASS  erneut öffnen mit vollständigem Baum (4/8)
+PASS  Zurück verlässt die App (5/8)
+PASS  erneut öffnen mit vollständigem Baum (5/8)
+PASS  Zurück verlässt die App (6/8)
+PASS  erneut öffnen mit vollständigem Baum (6/8)
+PASS  Zurück verlässt die App (7/8)
+PASS  erneut öffnen mit vollständigem Baum (7/8)
+PASS  Zurück verlässt die App (8/8)
+PASS  erneut öffnen mit vollständigem Baum (8/8)
+PASS  Kaltstart nach Prozessende
+PASS  Bildschirmfoto 05-neu-geoeffnet
+PASS  Installieren ersetzt keine vorhandene App
+PASS  Update über den Programmeinstieg
+PASS  neue Version installiert
+PASS  Einstellungen überleben das Update
+PASS  App zeigt die neue Version
+PASS  Bildschirmfoto 06-nach-update
+PASS  Downgrade abgewiesen
+PASS  echte Vorversion 0.4.0 installiert
+PASS  Sprache in 0.4.0 umgestellt
+PASS  Update von echter 0.4.0 auf diese Version
+PASS  Einstellung aus 0.4.0 bleibt erhalten
+PASS  echte Vorversion 0.5.0 installiert
+PASS  Update von echter 0.5.0 auf diese Version
+PASS  App läuft nach dem Update von 0.5.0
+PASS  echte Vorversion 0.6.0 installiert
+PASS  Update von echter 0.6.0 auf diese Version
+PASS  App läuft nach dem Update von 0.6.0
+PASS  Start vor dem Medientest
+PASS  Medienbibliothek enthält tvs-video.mp4
+PASS  Kachel "tvs-video.mp4" markiert
+PASS  Wiedergabe video im eigenen Spieler
+PASS  Bildschirmfoto 09-video
+PASS  Spieler video bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (video)
+PASS  zurück am Start
+PASS  Medienbibliothek enthält tvs-ton.wav
+PASS  Kachel "tvs-ton.wav" markiert
+PASS  Wiedergabe musik im eigenen Spieler
+PASS  Spieler musik bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (musik)
+PASS  zurück am Start
+PASS  Medienbibliothek enthält tvs-bild.png
+PASS  Kachel "tvs-bild.png" markiert
+PASS  Wiedergabe bild im eigenen Spieler
+PASS  Spieler bild bleibt im Vordergrund
+PASS  Zurück aus dem Spieler (bild)
+PASS  Bildschirmfoto 10-medien
+PASS  zurück am Start
+PASS  lange Medienliste
+PASS  Programm runter blättert vor
+PASS  Programm hoch blättert zurück
+PASS  zurück nach dem Blättern
+PASS  Standard ist die gemeinsame Web-Runtime
+PASS  nativer Rückfall lässt sich nutzen
+PASS  nativer Rückfall zeigt dieselben Bereiche
+PASS  nativer Rückfall: Kacheln gleich breit
+PASS  nativer Rückfall: Fernbedienung
+PASS  Bildschirmfoto 11-nativer-rueckfall
+INFO  Kaltstart Web 2528 ms, nativ 1911 ms. Speicher (PSS) Web 64556 KB, nativ 18728 KB
+PASS  Rückweg einer Erstinstallation stellt Ausgangszustand her
+PASS  Android verweigert Downgrade: Fehler gemeldet, nichts gelöscht
+INFO  Update-Rückweg hier nur manuell: Failure [INSTALL_FAILED_VERSION_DOWNGRADE: Downgrade detected: Update version code 700 is older than current 701]
+PASS  Deinstallation über den Programmeinstieg
+PASS  App ist entfernt
+PASS  Neuinstallation nach Deinstallation
+PASS  Neuinstallation beginnt ohne alte Einstellungen
+
+Ergebnis: 118 PASS, 0 FAIL
+Skript SHA-256: 0c331439813f415ecaca5f26eb94434bd78958176ab943367875560c5b1b5711

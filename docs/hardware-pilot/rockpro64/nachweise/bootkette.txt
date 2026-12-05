@@ -1,0 +1,75 @@
+== U-Boot .config: Bootkette
+CONFIG_ENV_SOURCE_FILE="tvsmart"
+CONFIG_DEFAULT_DEVICE_TREE="rockchip/rk3399-rockpro64"
+# CONFIG_ROCKCHIP_EXTERNAL_TPL is not set
+CONFIG_SPL=y
+CONFIG_FIT_SIGNATURE=y
+CONFIG_SPL_FIT_SIGNATURE=y
+CONFIG_BOOTDELAY=-2
+CONFIG_BOOTCOMMAND="run tvs_start"
+CONFIG_SYS_MMCSD_RAW_MODE_U_BOOT_SECTOR=0x4000
+CONFIG_SPL_ATF=y
+CONFIG_TPL=y
+# CONFIG_CMD_DFU is not set
+# CONFIG_CMD_SF is not set
+CONFIG_DEVICE_TREE_INCLUDES="tvs-start-schluessel.dtsi"
+CONFIG_ENV_IS_NOWHERE=y
+# CONFIG_ENV_IS_IN_MMC is not set
+# CONFIG_ENV_IS_IN_SPI_FLASH is not set
+CONFIG_RAM_ROCKCHIP_LPDDR4=y
+CONFIG_RSA=y
+== binman: simple-bin.map (Bestandteile des idbloader und u-boot.itb)
+ImagePos    Offset      Size  Name
+00000000  00000000  008f5400  simple-bin
+00000000   00000000  0002f800  mkimage
+00000048    00000048  0001084b  u-boot-tpl
+00000048     00000000  0000e4f0  u-boot-tpl-nodtb
+0000e538     0000e4f0  0000235b  u-boot-tpl-dtb
+00010893    00010893  0001d903  u-boot-spl
+00010893     00000000  0001a7f0  u-boot-spl-nodtb
+0002b083     0001a7f0  00003113  u-boot-spl-dtb
+007f8000   007f8000  000fd400  fit
+007f8600    00000600  000e4548  u-boot
+007f8600     00000000  000e4548  u-boot-nodtb
+== u-boot.itb Inhalt
+ Image 0 (u-boot)
+  Description:  U-Boot
+  Type:         Standalone Program
+  Data Size:    935240 Bytes = 913.32 KiB = 0.89 MiB
+  Load Address: 0x00800000
+  Entry Point:  0x00800000
+ Image 1 (fdt-1)
+  Description:  fdt-rockchip/rk3399-rockpro64
+  Type:         Flat Device Tree
+  Data Size:    100000 Bytes = 97.66 KiB = 0.10 MiB
+  Description:  rockchip/rk3399-rockpro64.dtb
+  Loadables:    
+== Startskript im U-Boot
+run tvs_start: 1
+console=ttyS2,1500000: 1
+tvs_mmc=1: 1
+mmc write: 3
+mmcblk1p: 1
+== Schluessel im U-Boot-Devicetree
+		key-tvs-start {
+			required = "conf";
+			algo = "sha256,rsa3072";
+			rsa,r-squared = <0xcc2987e0 0x2211d5da 0x404039f7 0x6782ea45 0x5c0fe6ac 0xb66f0158 0xf8b56bf0 0xa44b98c1 0x43c1128 0x249d9601 0xe9c491ae 0xb0670ba4 0x539c60b6 0x485e62ea 0xaf165ce6 0xea702a67 0xca734f03 0x70ce01f5 0xf98ce4a8 0xe57cdf0b 0x9bfbe90c 0x85c076d6 0xc452062a 0xd42b0201 0x7ca90fd4 0x21f3005c 0xfc430d18 0xe2b63a78 0x85572ecf 0xa942a774 0x80d765c4 0x461b05f0 0x534de96f 0x8e55c9b4 0x96b011e2 0x4c79674c 0xaaa7bc5 0x7ea776da 0x8aebbe17 0xb4d83930 0x18af865 0xbbc16819 0x9db7ee8c 0x49d20b76 0x938ed437 0x47231dfb 0xe3bf9f42 0xbdb2158b 0x255654a0 0xd1ff6f93 0x91203749 0x6f9c07ae 0x21021d7b 0xac96fe05 0xcd50a1fc 0x639f9efa 0xddeb37b4 0xd0aa8bd3 0xe30da8cd 0x5003cf08 0xa833b173 0x3d4a0a4a 0xc5b2a833 0x9929a3d8 0x6ecdd4d4 0xe55b6eb2 0x94476b7e 0x611a0791 0xd150230a 0x386d7402 0xea641aa5 0xc9203d72 0x154a3e19 0x9278e373 0x4c733337 0x6e2e1695 0xac0a1d1 0x676c15cd 0xd83875a0 0x1b9a0fba 0xd00014b5 0x3e3881ee 0x28140056 0x2f282267 0xefba99b3 0x150ffdcd 0x8cb95d87 0xc7c2e0ad 0xb9e69b0 0x509b20b5 0x8b87637a 0x7acb1066 0xf10e65bc 0x88f882b8 0x24a0d7e8 0x8f5d0e52>;
+== FIT-Pruefung
+Signature check OK
+Verifying Hash Integrity for node 'tvs'... sha256,rsa3072:tvs-start+ 
+Verified OK, loading images
+sha256,rsa3072:tvs-start+ 
+OK
+OK
+OK
+sha256,rsa3072:tvs-start+ 
+OK
+OK
+OK
+sha256,rsa3072:tvs-start+ 
+OK
+== Herkunft/Lizenzen der Bootbestandteile
+TPL/SPL/U-Boot: GPL-2.0+, Quelle /opt/tvsmart/dl/uboot/u-boot-2026.01.tar.bz2 sha256 b60d5865cefdbc75da8da4156c56c458e00de75a49b80c1a2e58a96e30ad0d54
+rkbin/ROCKCHIP_TPL im Bauprotokoll: keine Fundstelle
+rkbin im Downloadordner: nicht vorhanden

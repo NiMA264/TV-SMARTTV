@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "id": "vestel-17mb211",
+  "rolle": "familie",
+  "bezeichnung": "Vestel-Mainboard 17MB211 (Novatek NT72563)",
+  "stand": "2026-12-02",
+  "adapter": "vestel-usb-boot",
+  "kennung": {
+    "mainboards": [
+      "17MB211"
+    ]
+  },
+  "entscheidung": {
+    "stand": "offen",
+    "grund": "Offizielles Servicehandbuch und Updateanleitung vorhanden; Firmware nicht öffentlich. Entscheidung nach Auswertung der übrigen Vestel-Familien.",
+    "datum": "2026-12-02"
+  },
+  "bootfaehigkeit": {
+    "status": "herstellerupdate_nachgewiesen",
+    "beleg": "servicehandbuch",
+    "felder": {
+      "boot_rom": {
+        "implementierung": "SoC Novatek NT72563; Bootlader nicht als Quelltext veröffentlicht",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "usb_boot": {
+        "implementierung": null,
+        "konfiguration": "Start eines eigenen Abbilds von USB nicht dokumentiert und nicht nachgewiesen",
+        "beleg": null
+      },
+      "usb_update": {
+        "implementierung": "Manuelles Herstellerupdate: Updatedatei im Stammordner eines FAT-Sticks, Stick bei ausgeschaltetem Gerät einstecken, beim Einschalten OK halten",
+        "konfiguration": "Im Servicehandbuch dokumentiert",
+        "beleg": "servicehandbuch"
+      },
+      "paketformat": {
+        "implementierung": "Herstellerdatei (z. B. *.bin; neuere Boards zusätzlich RomBoot/PM51/mboot)",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signaturpruefung": {
+        "implementierung": "Im Handbuch keine Angabe zu Signatur, Verschlüsselung oder Prüfsumme; Bootlader-Quelltext liegt nicht vor",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signatur_erzwingung": {
+        "implementierung": null,
+        "konfiguration": "Unbekannt (weder Quelltext noch Angabe)",
+        "beleg": null
+      },
+      "kernel_start": {
+        "implementierung": null,
+        "konfiguration": "Nicht dokumentiert",
+        "beleg": null
+      },
+      "anzeige_audio": {
+        "implementierung": null,
+        "konfiguration": "Treiber vom Hersteller nicht veröffentlicht",
+        "beleg": null
+      },
+      "dvb": {
+        "implementierung": "Empfangsbausteine im Handbuch benannt",
+        "konfiguration": "Treiber für ein eigenes System nicht veröffentlicht",
+        "beleg": "servicehandbuch"
+      },
+      "recovery": {
+        "implementierung": null,
+        "konfiguration": "Kein Wiederherstellungsverfahren beschrieben; Diagnose nur über serielle Ausgabe (Zusatzgerät)",
+        "beleg": null
+      },
+      "speicher_ram": {
+        "implementierung": "NAND 8 Gbit; RAM im Handbuch widersprüchlich",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "nachweisguete": {
+        "implementierung": "Servicehandbuch, Güte A; kein Bootlader-Quelltext",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      }
+    }
+  },
+  "kennzahlen": {
+    "flash_bytes": 1073741824,
+    "ram_bytes": null,
+    "hinweis": "NAND 8 Gbit; RAM-Größe im Handbuch widersprüchlich",
+    "beleg": "servicehandbuch"
+  },
+  "quellen": {
+    "servicehandbuch": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://www.manualslib.com/manual/3642289/Vestel-Mb211.html"
+    },
+    "updateanleitung": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.vestelservice.com/VestelService/docs/3002/SW_UPDATE_INST/17MB211_FULL_SOFTWARE_UPDATE_PROCEDURE.pdf"
+    },
+    "forum_secureboot": {
+      "art": "forum",
+      "guete": "D",
+      "fundstelle": "https://www.elektroda.com/qa,jvc-vestel-17mb211-firmware-usb-guide.html"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Mainboard 17MB211 von Vestel, verbaut in Geräten mehrerer Marken",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Einzelne Fernsehmodelle mit diesem Stand sind nicht belegt; keine Übertragung auf ähnlich benannte Modelle"
+    },
+    "mainboard_soc": {
+      "wert": "17MB211, SoC Novatek NT72563",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "speicher": {
+      "wert": "NAND 8 Gbit, SPI-Flash, DDR3; RAM-Größe im Handbuch widersprüchlich (2 oder 4 Gbit)",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Widerspruch im Handbuch, daher ungeprüft"
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Ein Weg für fremde Systeme ist nicht dokumentiert; das Updateverfahren nimmt Herstellersoftware an"
+    },
+    "usb_update": {
+      "wert": "Vollständiges Software-Update von USB im Bootvorgang, mit gehaltener OK-Taste beim Einstecken (manueller Start)",
+      "erfuellt": true,
+      "beleg": "updateanleitung"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Forenangabe (D, nicht belastbar): Secure Boot bei neueren 17MB211-Boards. Firmware wird nicht öffentlich verteilt (nur Servicepartner); Forenkopien werden nicht verwendet"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

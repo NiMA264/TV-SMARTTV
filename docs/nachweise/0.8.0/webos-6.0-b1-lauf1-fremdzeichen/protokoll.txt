@@ -1,0 +1,105 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.7.0
+Zeit: 2026-11-24T22:41:07.170Z
+IPK SHA-256: 2662cbd4a51c23793afc011e3fa53e715207be3045bf0e486ef74852c01e15eb
+Inhalt SHA-256: c6b8e0ff7f79c89f15f633d1164b9f188cc399e5fdb0b55764bcd210b8f8eb0b
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+PASS  Bildschirmfoto 01-start ist nicht leer
+PASS  Fernbedienung rechts
+PASS  Fernbedienung links
+PASS  Fernbedienung runter
+PASS  Fernbedienung hoch
+PASS  App-Übersicht: fehlende Plattformfunktion wird ehrlich gezeigt
+PASS  Zurück (461) führt zum Start mit alter Markierung
+PASS  Medienbibliothek öffnet
+PASS  Eingabefeld öffnet sich
+PASS  Ungültige Adresse: Grund sichtbar, Dialog bleibt offen
+PASS  Meldung liegt sichtbar im Bild
+PASS  Bildschirmfoto 01b-eingabe-fehler ist nicht leer
+PASS  Zurück schließt den Dialog, nichts gespeichert
+PASS  Eingabefeld öffnet sich
+INFO  Eingabe nicht vollständig im Feld: 36 von 35 Zeichen, Fensterfokus true
+PASS  Zurück schließt nur die Bildschirmtastatur
+INFO  Dialog nach OK offen, Meldung: Die Adresse muss mit http oder https beginnen
+FAIL  Bildadresse gespeichert
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","eingabeFehler":"Die Adresse muss mit http oder https beginnen","namen":["Medienadresse hinzufügen"]}
+FAIL  Bild wird wirklich angezeigt
+      {"zeit":"2026-11-24T22:42:04.946Z","sichtbar":"visible","fokus":false,"ebene":null,"anfragen":[]} nach weiteren 5 s: {"zeit":"2026-11-24T22:42:09.959Z","sichtbar":"visible","fokus":false,"ebene":null,"anfragen":[]}
+FAIL  Zurück schließt den Betrachter
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"","eingabeFehler":"","namen":["Medienadresse hinzufügen"]}
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Tonadresse gespeichert
+FAIL  Ton läuft wirklich
+      {"zeit":"2026-11-24T22:42:32.553Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":[]}
+FAIL  OK pausiert
+FAIL  Zurück schließt den Tonspieler
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","eingabeFehler":"","namen":["testton.wav","Medienadresse hinzufügen","Medienadressen löschen"]}
+PASS  Eingabefeld öffnet sich
+INFO  Eingabe nicht vollständig im Feld: 38 von 36 Zeichen, Fensterfokus true
+INFO  Dialog nach OK offen, Meldung: Die Adresse muss mit http oder https beginnen
+FAIL  Videoadresse gespeichert
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","eingabeFehler":"Die Adresse muss mit http oder https beginnen","namen":["testton.wav","Medienadresse hinzufügen","Medienadressen löschen"]}
+FAIL  Video läuft wirklich
+      {"h264":"probably"} {"zeit":"2026-11-24T22:42:54.661Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":[]}
+PASS  Bildschirmfoto 02-video ist nicht leer
+PASS  zurück in der Medienbibliothek
+PASS  Bildschirmfoto 03-medien ist nicht leer
+PASS  Netzwerk zeigt echten Zustand
+PASS  Bildschirmfoto 04-netzwerk ist nicht leer
+PASS  Updates zeigt Paketversion
+PASS  Einstellungen öffnen
+PASS  Sprache en
+PASS  Sprache fr
+PASS  Sprache es
+PASS  Sprache it
+PASS  Sprache pt
+PASS  Sprache tr
+PASS  Sprache pl
+PASS  Sprache de
+PASS  Schrift groß
+PASS  Bildschirmfoto 05-einstellungen ist nicht leer
+PASS  Systemart nennt die App
+PASS  Bildschirmfoto 05b-systemart ist nicht leer
+PASS  Systemart ist nur Auskunft
+PASS  zurück auf Schriftgröße, unverändert
+PASS  große Schrift schneidet in den Einstellungen nichts ab (fr)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (es)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (it)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (pt)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (tr)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (pl)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (en)
+PASS  Sprachrunde endet auf Schriftgröße
+PASS  große Schrift schneidet keinen Bereichsnamen ab
+PASS  Bildschirmfoto 06-start-grosse-schrift ist nicht leer
+INFO  Taste bis Bild bei 6-fach gedrosselter CPU, 200 Einträge: Median 21.4 ms, p95 32.7 ms, 65 DOM-Knoten
+PASS  p95 Taste bis Bild unter 100 ms bei gedrosselter CPU
+PASS  lange Liste hält die DOM-Größe klein
+PASS  Programmtaste (eingespeist) blättert
+PASS  Gegentaste (eingespeist) blättert zurück
+INFO  JS-Speicher mit 200 Einträgen 9.5 MB, IPK 16878 Bytes
+PASS  Zurück am Start fragt nach
+PASS  Bildschirmfoto 07-beenden ist nicht leer
+PASS  Bleiben lässt die App offen
+PASS  Beenden ist wählbar
+PASS  keine Skriptfehler
+PASS  App schließt sich
+PASS  erneut öffnen, Sprache gespeichert
+PASS  Schriftgröße gespeichert
+FAIL  Medienadressen gespeichert
+      {"titel":"Media","fokus":"testton.wav","meldung":"","netz":"Connected","ebene":"","eingabeFehler":"","namen":["testton.wav","Add media address","Delete media addresses"]}
+PASS  keine Skriptfehler nach Neustart
+INFO  Prozesse: beendet 16400,17308; eigene übrig keine; fremde gleichnamige 0 (unberührt)
+
+Ergebnis: 73 PASS, 9 FAIL
+Skript SHA-256: a728d90658e65d635109881fb94e9254b58eb20a2707595438ba77d32d22588c

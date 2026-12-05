@@ -1,0 +1,38 @@
+﻿/usr/bin/python3
+Schluessel: 4
+  /opt/tvsmart/schluessel/fremd.key Muster 2
+  /opt/tvsmart/schluessel/test-update.key Muster 2
+  /opt/tvsmart/schluessel/start/tvs-start.key Muster 6
+  /opt/tvsmart/schluessel/start-fremd/tvs-start.key Muster 6
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/daten.ext4 sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/disk.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/Image sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/installation.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/installation.werte sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/linux.dtb sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/rootfs.ext2 sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/sicher.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/steuerung.roh sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/system.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/system.werte sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/tvs-start-schluessel.dtb sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/tvs.itb sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/u-boot.bin sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/wiederherstellung.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/aarch64/wiederherstellung.werte sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/boot.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/bzImage sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/daten.ext4 sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/disk.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/grub-eltorito.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/grub.img sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/rootfs.ext2 sauber 
+DATEI /mnt/f/Projekte/TV-SMARTTV-release-0.9.0-beta.1/dist/os/0.9.0/steuerung.ext4 sauber 
+BAUM /opt/tvsmart/vollbau-0.9-r1/r1-x86-a/target 176 Dateien
+BAUM /opt/tvsmart/vollbau-0.9-r1/r1-arm-a/target 177 Dateien
+GEPRUEFT 377 TREFFER 0
+DATEI /opt/tvsmart/schluessel/fremd.key TREFFER ['/opt/tvsmart/schluessel/fremd.key']
+DATEI /opt/tvsmart/schluessel/start-fremd/tvs-start.key TREFFER ['/opt/tvsmart/schluessel/start-fremd/tvs-start.key']
+DATEI /tmp/tvs-probe.x8gBwO/a.der TREFFER ['/opt/tvsmart/schluessel/test-update.key']
+DATEI /tmp/tvs-probe.x8gBwO/b.der TREFFER ['/opt/tvsmart/schluessel/start/tvs-start.key']
+GEPRUEFT 4 TREFFER 4

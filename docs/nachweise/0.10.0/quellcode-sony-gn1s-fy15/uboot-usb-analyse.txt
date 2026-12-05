@@ -1,0 +1,21 @@
+USB-06, Sony GN1S_Salvia_FY15, U-Boot 2011.12 — nur lesende Quelltextsichtung
+Stand 2026-12-03. Quelle: offizielles Sony-GPL-Quellpaket (MD5 geprüft, siehe analyse.txt).
+Keine Schutzmechanismen umgangen oder näher untersucht; Befund festgehalten, nicht weiterverfolgt.
+
+USB-Lesen (include/configs/mt5880.h):
+  CONFIG_CMD_USB, CONFIG_CMD_FAT, CONFIG_USB_STORAGE, CONFIG_DOS_PARTITION,
+  CONFIG_USB_MTKHCD (MediaTek-USB-Host). CONFIG_BOOTDELAY 0 + CONFIG_ZERO_BOOTDELAY_CHECK.
+  Wurzel: squashfs, A/B (mmcblk0p7/p8 bzw. mtdblock6/7).
+
+USB-Updatedatei (drv_lib/mt5880/drv_cust/drv_default.h, Sony/*):
+  USB_UPGRADE_FILE_NAME "upgrade.pkg"; EEPROM_USB_UPGRADE_ENABLE=1; AUTO_USB_UPGRADE_ENABLE=0;
+  Sony-Präfix "sony_fw_2015_" (Salvia_bz_m1v1.h).
+
+Signaturprüfung (board/mt5880/mt5880_secure_rom.c) — der Grund, der den Weg versperrt:
+  sig_authetication(), RSADecryption(), ExtractPKCSblock() [PKCS], X_CalculateSHA1/MD5,
+  getFullVerifyOTP()/setFullVerifyOTP() [OTP-Fuse für erzwungene Vollprüfung].
+  => USB-Weg nimmt nur herstellersignierte Pakete an (Secure Boot). Unsigniertes eigenes
+     System wird nicht angenommen.
+
+Ergebnis: offizieller USB-Updateweg vorhanden, aber signaturpflichtig. Eigene Software über
+diesen Weg NICHT nachgewiesen. Treiber für Bild/Tuner/Demod/IR ohnehin nicht veröffentlicht.

@@ -1,0 +1,156 @@
+﻿=== Symlinks in bau-1 nach aussen
+/opt/tvsmart/bau-1/host/share/gettext -> /opt/tvsmart/bau/host/share/gettext-tiny
+/opt/tvsmart/bau-1/build/host-acl-2.3.2/include/acl -> /opt/tvsmart/bau/build/host-acl-2.3.2/include
+/opt/tvsmart/bau-1/build/host-acl-2.3.2/include/sys -> /opt/tvsmart/bau/build/host-acl-2.3.2/include
+/opt/tvsmart/bau-1/build/host-attr-2.5.2/include/attr -> /opt/tvsmart/bau/build/host-attr-2.5.2/include
+/opt/tvsmart/bau-1/staging -> /opt/tvsmart/bau/host/x86_64-buildroot-linux-musl/sysroot
+=== Ordnerübergreifende Hardlinks (gleiche Inode in mehreren Ordnern)
+      5  bau-0.9-aarch64 bau-aarch64 buildroot-2026.02.3 vollbau-0.8/arm-a vollbau-0.8/arm-b
+      4  bau-0.9-aarch64 bau-aarch64 dl vollbau-0.8/arm-a vollbau-0.8/arm-b
+     59  bau bau-0.9-aarch64 bau-1 bau-2 bau-aarch64 buildroot-2026.02.3 vollbau-0.8/arm-a vollbau-0.8/arm-b vollbau-0.8/x86-a vollbau-0.8/x86-b
+     41  bau bau-0.9-aarch64 bau-1 bau-2 bau-aarch64 dl vollbau-0.8/arm-a vollbau-0.8/arm-b vollbau-0.8/x86-a vollbau-0.8/x86-b
+      1  bau bau-0.9-aarch64 bau-aarch64 dl vollbau-0.8/arm-a vollbau-0.8/arm-b vollbau-0.8/x86-a vollbau-0.8/x86-b
+     94  bau bau-1 bau-2 buildroot-2026.02.3 vollbau-0.8/x86-a vollbau-0.8/x86-b
+     13  bau bau-1 bau-2 dl vollbau-0.8/x86-a vollbau-0.8/x86-b
+=== Hardlink-Ziele ausserhalb des Ordners: Beispiel bau
+/opt/tvsmart/bau/host/bin/automake 2 1663861
+/opt/tvsmart/bau/host/bin/automake-1.16 2 1663861
+/opt/tvsmart/bau/host/bin/x86_64-buildroot-linux-musl-cc.br_real 3 1855391
+=== laeufe
+824442880	/opt/tvsmart/laeufe/abnahme-01
+824442880	/opt/tvsmart/laeufe/abnahme-02
+1351090176	/opt/tvsmart/laeufe/abnahme-03
+721354752	/opt/tvsmart/laeufe/abnahme-04
+3473408	/opt/tvsmart/laeufe/abnahme-04-128mb
+1454047232	/opt/tvsmart/laeufe/abnahme-05
+3342336	/opt/tvsmart/laeufe/abnahme-05-repro
+1454112768	/opt/tvsmart/laeufe/abnahme-06
+456785920	/opt/tvsmart/laeufe/abnahme-p4-01
+25624576	/opt/tvsmart/laeufe/abnahme-p4-02
+456392704	/opt/tvsmart/laeufe/abnahme-p4-03
+6488064	/opt/tvsmart/laeufe/abnahme-p4-04
+26738688	/opt/tvsmart/laeufe/abnahme-p5-01
+457506816	/opt/tvsmart/laeufe/abnahme-p5-02
+851968	/opt/tvsmart/laeufe/arm64-abnahme-01
+851968	/opt/tvsmart/laeufe/arm64-abnahme-02
+851968	/opt/tvsmart/laeufe/arm64-abnahme-03
+917504	/opt/tvsmart/laeufe/arm64-abnahme-p4-01
+2148859904	/opt/tvsmart/laeufe/arm64-abnahme-p4-02
+826408960	/opt/tvsmart/laeufe/arm64-abnahme-p4-03
+4718592	/opt/tvsmart/laeufe/arm64-abnahme-p4-04
+5308416	/opt/tvsmart/laeufe/arm64-abnahme-p5-01
+983040	/opt/tvsmart/laeufe/arm64-abnahme-p5-02
+827392000	/opt/tvsmart/laeufe/arm64-abnahme-p5-03
+1245184	/opt/tvsmart/laeufe/arm64-h-01
+3392405520	/opt/tvsmart/laeufe/arm64-h-02
+18284552	/opt/tvsmart/laeufe/haenger-p4-01
+19005440	/opt/tvsmart/laeufe/haenger-p4-02
+917504	/opt/tvsmart/laeufe/probe-01-start
+917504	/opt/tvsmart/laeufe/probe-02-start
+1179648	/opt/tvsmart/laeufe/probe-03-start
+1835008	/opt/tvsmart/laeufe/probe-04-einstellungen
+1703936	/opt/tvsmart/laeufe/probe-05-einstellungen
+917504	/opt/tvsmart/laeufe/probe-06-medien
+917504	/opt/tvsmart/laeufe/probe-07-medien
+411500544	/opt/tvsmart/laeufe/probe-08-update
+715980800	/opt/tvsmart/laeufe/probe-09-update
+619446272	/opt/tvsmart/laeufe/probe-p3-01
+1310720	/opt/tvsmart/laeufe/probe-p3-02
+524288	/opt/tvsmart/laeufe/probe-p3-03
+786432	/opt/tvsmart/laeufe/prozess-probe
+786432	/opt/tvsmart/laeufe/ram-128
+786432	/opt/tvsmart/laeufe/ram-256
+786432	/opt/tvsmart/laeufe/ram-64
+786432	/opt/tvsmart/laeufe/ram-96
+786432	/opt/tvsmart/laeufe/rauch-01-start
+655360	/opt/tvsmart/laeufe/rauch-aarch64-01
+720896	/opt/tvsmart/laeufe/rauch-aarch64-p4-01
+1310720	/opt/tvsmart/laeufe/rauch-x86-01
+1179648	/opt/tvsmart/laeufe/rauch-x86-p4-01
+=== x86-1, bau-1, bau-2: Zustand
+-- vollbau-0.8/x86-1
+total 320
+drwxr-xr-x  6 root root   4096 Nov 27 06:24 .
+drwxr-xr-x  7 root root   4096 Nov 27 08:55 ..
+-rw-r--r--  1 root root    137 Nov 27 06:23 .br2-external.in.init
+-rw-r--r--  1 root root    137 Nov 27 06:23 .br2-external.in.jpeg
+-rw-r--r--  1 root root    148 Nov 27 06:23 .br2-external.in.linux
+-rw-r--r--  1 root root    288 Nov 27 06:23 .br2-external.in.menus
+-rw-r--r--  1 root root    140 Nov 27 06:23 .br2-external.in.openssl
+-rw-r--r--  1 root root    263 Nov 27 06:23 .br2-external.in.paths
+-rw-r--r--  1 root root    141 Nov 27 06:23 .br2-external.in.skeleton
+-rw-r--r--  1 root root    142 Nov 27 06:23 .br2-external.in.toolchains
+-rw-r--r--  1 root root    599 Nov 27 06:23 .br2-external.mk
+drwxr-xr-x 78 root root   4096 Nov 27 07:05 build
+-rw-r--r--  1 root root 142801 Nov 27 06:23 .config
+-rw-r--r--  1 root root 115017 Nov 27 06:23 ..config.tmp
+drwxr-xr-x 12 root root   4096 Nov 27 07:00 host
+drwxr-xr-x  2 root root   4096 Nov 27 07:05 images
+-rw-r--r--  1 root root    629 Nov 27 06:23 Makefile
+drwxr-xr-x 18 root root   4096 Nov 27 04:38 target
+bzImage
+grub-eltorito.img
+grub.img
+
+-- bau-1
+total 464
+drwxr-xr-x  7 root root   4096 Nov 23 09:34 .
+drwxr-xr-x 16 root root   4096 Nov 27 09:25 ..
+-rw-r--r--  1 root root    137 Nov 23 09:33 .br2-external.in.init
+-rw-r--r--  1 root root    137 Nov 23 09:33 .br2-external.in.jpeg
+-rw-r--r--  1 root root    148 Nov 23 09:33 .br2-external.in.linux
+-rw-r--r--  1 root root    274 Nov 23 09:33 .br2-external.in.menus
+-rw-r--r--  1 root root    140 Nov 23 09:33 .br2-external.in.openssl
+-rw-r--r--  1 root root    271 Nov 23 09:33 .br2-external.in.paths
+-rw-r--r--  1 root root    141 Nov 23 09:33 .br2-external.in.skeleton
+-rw-r--r--  1 root root    142 Nov 23 09:33 .br2-external.in.toolchains
+-rw-r--r--  1 root root    586 Nov 23 09:33 .br2-external.mk
+drwxr-xr-x 78 root root   4096 Nov 23 09:33 build
+-rw-r--r--  1 root root 142707 Nov 23 09:32 .config
+-rw-r--r--  1 root root 142707 Nov 23 09:30 .config.old
+-rw-r--r--  1 root root 114758 Nov 23 09:32 ..config.tmp
+drwxr-xr-x 12 root root   4096 Nov 23 07:25 host
+drwxr-xr-x  2 root root   4096 Nov 23 09:33 images
+drwxr-xr-x  6 root root   4096 Nov 23 09:34 legal-info
+-rw-r--r--  1 root root    629 Nov 23 09:32 Makefile
+boot.img
+bzImage
+daten.ext4
+disk.img
+grub-eltorito.img
+grub.img
+rootfs.ext2
+rootfs.ext4
+
+-- bau-2
+total 464
+drwxr-xr-x  7 root root   4096 Nov 23 09:29 .
+drwxr-xr-x 16 root root   4096 Nov 27 09:25 ..
+-rw-r--r--  1 root root    137 Nov 23 09:29 .br2-external.in.init
+-rw-r--r--  1 root root    137 Nov 23 09:29 .br2-external.in.jpeg
+-rw-r--r--  1 root root    148 Nov 23 09:29 .br2-external.in.linux
+-rw-r--r--  1 root root    274 Nov 23 09:29 .br2-external.in.menus
+-rw-r--r--  1 root root    140 Nov 23 09:29 .br2-external.in.openssl
+-rw-r--r--  1 root root    271 Nov 23 09:29 .br2-external.in.paths
+-rw-r--r--  1 root root    141 Nov 23 09:29 .br2-external.in.skeleton
+-rw-r--r--  1 root root    142 Nov 23 09:29 .br2-external.in.toolchains
+-rw-r--r--  1 root root    586 Nov 23 09:29 .br2-external.mk
+drwxr-xr-x 78 root root   4096 Nov 23 09:29 build
+-rw-r--r--  1 root root 142707 Nov 23 09:28 .config
+-rw-r--r--  1 root root 142617 Nov 23 09:19 .config.old
+-rw-r--r--  1 root root 114792 Nov 23 09:28 ..config.tmp
+drwxr-xr-x 12 root root   4096 Nov 23 09:05 host
+drwxr-xr-x  2 root root   4096 Nov 23 09:29 images
+drwxr-xr-x  6 root root   4096 Nov 23 09:30 legal-info
+-rw-r--r--  1 root root    629 Nov 23 09:28 Makefile
+boot.img
+bzImage
+daten.ext4
+disk.img
+grub-eltorito.img
+grub.img
+rootfs.ext2
+rootfs.ext4
+
+=== vhdx-relevante Belegung gesamt
+100439201192	/opt/tvsmart

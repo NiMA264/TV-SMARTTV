@@ -1,0 +1,16 @@
+{
+  "api": 34,
+  "warten_s": 60,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-27T10:14:45.229Z",
+      "boot_ms": 34334,
+      "warten_s": 60,
+      "pass": 118,
+      "fail": 0,
+      "erststart": "Fokus nach 6206 ms, Abfragen ohne Baum 0, Systemlaufzeit 132.00 s, am start: Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] cmp=tvsmarttv.app/.MainActivity } Warning: Activity not starte",
+      "fails": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "familien": [
+    {
+      "id": "mstar-2013",
+      "name": "MStar, Generation um 2013 (Edison)",
+      "regex": "(?<![A-Za-z0-9])(?:MSD6[A-Z0-9]{4,10}|mstar[_,-]edison|edison_SMP)",
+      "quellen": { "repo": "https://github.com/Benjamin-Dobell/kogan-tv-gpl" },
+      "belege": {
+        "bootloader": { "stand": "eingeschraenkt", "quelle": "repo", "grund": "MBoot-Quellen, die erste Stufe (sboot) nur als Binärdatei" },
+        "kernel": { "stand": "quellcode", "quelle": "repo", "grund": "Veröffentlichter Herstellerkernel, nicht gebaut" },
+        "eingabe": { "stand": "quellcode", "quelle": "repo", "grund": "Infrarottreiber im Kernelbaum (mdrv_ir.c), nicht gebaut" }
+      }
+    },
+    {
+      "id": "mediatek-mt53",
+      "name": "MediaTek MT53xx und MT588x",
+      "regex": "(?<![A-Za-z0-9])(?:MT53[0-9]{2}|MT588[01]|mt53(?:65|68|69|89|96|98))(?![0-9])",
+      "quellen": { "repo": "https://github.com/unitedcolorsofg/vizio_oss" },
+      "belege": {
+        "bootloader": { "stand": "eingeschraenkt", "quelle": "repo", "grund": "U-Boot-Quellen, das Makefile ist als proprietär gekennzeichnet" },
+        "kernel": { "stand": "quellcode", "quelle": "repo", "grund": "Linux 3.0 des Herstellers, nicht gebaut" },
+        "anzeige": { "stand": "eingeschraenkt", "quelle": "repo", "grund": "DirectFB-Grafikteil ist proprietär" }
+      }
+    },
+    {
+      "id": "lg-lg1k",
+      "name": "LG LG1K (LG1312, LG1313, verwandt LG1314)",
+      "regex": "(?<![A-Za-z0-9])(?:lge?,)?(?:lg131[234]|LG131[234])(?![0-9])",
+      "quellen": {
+        "patch": "https://ratatoskr.run/linux-devicetree/2026/01/3362754/t",
+        "port": "https://github.com/BootMyTV/linux-lg1314"
+      },
+      "belege": {
+        "kernel": { "stand": "grundstuetzung", "quelle": "patch", "grund": "Devicetrees für Referenzboards von LG1312 und LG1313 im Linux-Baum. Ein inoffizieller Port für LG1314 ist unfertig" }
+      }
+    },
+    {
+      "id": "mstar-einfach",
+      "name": "MStar MSD3xxx",
+      "regex": "(?<![A-Za-z0-9])MSD3[0-9A-Z]{3,9}(?![A-Za-z0-9])",
+      "quellen": {},
+      "belege": {}
+    },
+    {
+      "id": "novatek-nt725",
+      "name": "Novatek NT725xx",
+      "regex": "(?<![A-Za-z0-9])(?:NT|nt)725[0-9]{2}(?![0-9])",
+      "quellen": { "handbuch": "https://www.manualslib.com/manual/3642289/Vestel-Mb211.html" },
+      "belege": {
+        "speicher": { "stand": "beschrieben", "quelle": "handbuch", "grund": "NAND 8 Gbit, SPI-Flash, DDR3 mit widersprüchlicher Größe (2 oder 4 Gbit)" }
+      }
+    },
+    {
+      "id": "realtek-rtd28",
+      "name": "Realtek RTD28xx",
+      "regex": "(?<![A-Za-z0-9])(?:RTD|rtd)28[0-9]{2}[A-Za-z]{0,3}(?![A-Za-z0-9])",
+      "quellen": {},
+      "belege": {}
+    },
+    {
+      "id": "amlogic-tv",
+      "name": "Amlogic TV-Reihe (T9xx)",
+      "regex": "(?<![A-Za-z0-9])(?:amlogic,\\s?t9[0-9]{2}|meson[-_]t(?:xl|xlx|l1|m2))(?![A-Za-z0-9])",
+      "quellen": {},
+      "belege": {}
+    },
+    {
+      "id": "hisilicon-tv",
+      "name": "HiSilicon Hi37xx",
+      "regex": "(?<![A-Za-z0-9])[Hh][Ii]375[0-9](?![0-9])",
+      "quellen": {},
+      "belege": {}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "app": {
+    "aendert": "Eine zusätzliche App wird installiert.",
+    "bleibt": "Betriebssystem, Firmware, Sender, andere Apps und Startbildschirm.",
+    "risiken": "Gering: Speicherverbrauch, mögliche Fehler der App. Der Entwicklermodus öffnet einen Debug-Zugang, solange er an ist.",
+    "rueckweg": "App deinstallieren, Entwicklermodus ausschalten. App-Einstellungen gehen dabei verloren."
+  },
+  "app-befristet": {
+    "aendert": "Eine App wird im Entwicklermodus installiert, vorübergehend.",
+    "bleibt": "Betriebssystem, Firmware, Sender, andere Apps und Startbildschirm.",
+    "risiken": "Die App kann beim Ablauf der Sitzung, Trennen oder Ausschalten verschwinden. Der Entwicklermodus öffnet einen Debug-Zugang.",
+    "rueckweg": "App entfernen oder Entwicklermodus ausschalten."
+  },
+  "launcher": {
+    "aendert": "Eine App wird installiert und, falls das Gerät es zulässt, als Startoberfläche gewählt.",
+    "bleibt": "Betriebssystem und Firmware. Die Original-Oberfläche bleibt installiert.",
+    "risiken": "Mittel: Systemupdates können die Wahl aufheben, ein fehlerhafter Launcher erschwert die Bedienung.",
+    "rueckweg": "Original-Startoberfläche wählen, App entfernen."
+  },
+  "firmware": {
+    "aendert": "Das Betriebssystem des Fernsehers würde überschrieben.",
+    "bleibt": "Nichts ist garantiert, Einstellungen und Sender gehen meist verloren.",
+    "risiken": "Hoch: Der Fernseher kann dauerhaft unbrauchbar werden.",
+    "rueckweg": "Keiner belegt. Deshalb gesperrt."
+  },
+  "kein": {
+    "aendert": "Nichts.",
+    "bleibt": "Alles.",
+    "risiken": "Keine, solange nichts installiert wird.",
+    "rueckweg": "Nicht nötig."
+  }
+}

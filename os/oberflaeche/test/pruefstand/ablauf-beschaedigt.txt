@@ -1,0 +1,5 @@
+# Lauf 3 (gleicher Datenordner, Hauptdatei der Senderliste vorher beschaedigt): die Sicherung wird geladen und die
+# Hauptdatei daraus wiederhergestellt; kein Sender geht verloren.
+warte senderliste "ereignis":"geladen","ok":1,"quelle":"sicherung","sender":20
+warte senderliste "ereignis":"gespeichert","ok":1,"sicherung":1,"sender":20
+warte ansicht "name":"start","elemente":11

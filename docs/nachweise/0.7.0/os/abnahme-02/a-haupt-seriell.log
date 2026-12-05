@@ -1,0 +1,230 @@
+[H[J[1;1H[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+Linux version 6.18.7 (buildroot@buildroot) (x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0, GNU ld (GNU Binutils) 2.44) #1 SMP PREEMPT_DYNAMIC Mon Nov 23 00:00:00 UTC 2026
+Kernel command line: BOOT_IMAGE=/boot/bzImage root=/dev/vda1 ro rootwait console=ttyS0,115200 loglevel=6 tvs.modus=normal
+random: crng init done
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+SCSI subsystem initialized
+virtio_blk virtio1: [vda] 229663 512-byte logical blocks (118 MB/112 MiB)
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda2","ziel":"/daten","bestaendig":true}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.7.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"keins","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":6921,"rss_kb":4716,"mem_total_kb":497084,"mem_avail_kb":463368,"last1":0.08}
+TVS:bereit {"uptime_ms":7132,"rss_kb":4816}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Neu starten"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:taste {"name":"hoch","ansicht":"start"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Netzwerk"}
+TVS:taste {"name":"links","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":3,"sprache":"de","schrift":"normal"}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":3,"sprache":"en","schrift":"normal"}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1078313406 wd_nsec: 1078311530
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"schrift","wert":"gross","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":3,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Large"}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:taste {"name":"links","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"lautstaerke","wert":"60","gespeichert":1,"bestaendig":1}
+TVS:taste {"name":"zurueck","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":2,"text":"Settings"}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Network"}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:netz {"schnittstelle":"eth0","vorhanden":1,"verbunden":1,"ipv4":"10.0.2.15","gateway":"10.0.2.2","dns":"10.0.2.3"}
+TVS:ansicht {"name":"netzwerk","elemente":0,"sprache":"en","schrift":"gross"}
+TVS:netz {"schnittstelle":"eth0","vorhanden":1,"verbunden":0,"ipv4":"10.0.2.15","gateway":"10.0.2.2","dns":"10.0.2.3"}
+TVS:netz {"schnittstelle":"eth0","vorhanden":1,"verbunden":1,"ipv4":"10.0.2.15","gateway":"10.0.2.2","dns":"10.0.2.3"}
+TVS:taste {"name":"zurueck","ansicht":"netzwerk"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":1,"text":"Network"}
+TVS:mess {"uptime_ms":16876,"rss_kb":4896,"mem_total_kb":497084,"mem_avail_kb":464008,"last1":0.07}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Show picture"}
+TVS:taste {"name":"ok","ansicht":"medien"}
+TVS:medien {"art":"bild","status":"angezeigt","breite":640,"hoehe":360}
+TVS:ansicht {"name":"bild","elemente":0,"sprache":"en","schrift":"gross"}
+TVS:taste {"name":"zurueck","ansicht":"bild"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"medien","index":0,"text":"Show picture"}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":1,"text":"Play sound"}
+TVS:taste {"name":"ok","ansicht":"medien"}
+TVS:medien {"art":"ton","status":"laeuft","lautstaerke":60}
+TVS:ansicht {"name":"ton","elemente":0,"sprache":"en","schrift":"gross"}
+TVS:medien {"art":"ton","status":"fertig"}
+TVS:taste {"name":"zurueck","ansicht":"ton"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"medien","index":1,"text":"Play sound"}
+TVS:taste {"name":"rechts","ansicht":"medien"}
+TVS:fokus {"ansicht":"medien","index":2,"text":"Play video"}
+TVS:taste {"name":"ok","ansicht":"medien"}
+TVS:medien {"art":"video","status":"laeuft"}
+TVS:ansicht {"name":"video","elemente":0,"sprache":"en","schrift":"gross"}
+TVS:taste {"name":"zurueck","ansicht":"video"}
+TVS:medien {"art":"video","status":"beendet"}
+TVS:ansicht {"name":"medien","elemente":3,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"medien","index":2,"text":"Play video"}
+TVS:taste {"name":"zurueck","ansicht":"medien"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:mess {"uptime_ms":26918,"rss_kb":9064,"mem_total_kb":497084,"mem_avail_kb":463572,"last1":0.14}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"system","elemente":0,"sprache":"en","schrift":"gross"}
+TVS:taste {"name":"seite_vor","ansicht":"system"}
+TVS:blaettern {"ansicht":"system","y":245,"rest":447}
+TVS:taste {"name":"seite_zurueck","ansicht":"system"}
+TVS:blaettern {"ansicht":"system","y":0,"rest":692}
+TVS:taste {"name":"zurueck","ansicht":"system"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:mess {"uptime_ms":36926,"rss_kb":9088,"mem_total_kb":497084,"mem_avail_kb":463608,"last1":0.13}
+TVS:taste {"name":"start","ansicht":"start"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Restart"}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Restart"}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:herunterfahren {"art":"neustart"}
+TVS:beendet {"uptime_ms":38655}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 125)
+OK
+Stopping network: OK
+Stopping klogd: stopped /sbin/klogd (pid 59)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 55)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+reboot: machine restart
+[H[J[1;1H[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+Linux version 6.18.7 (buildroot@buildroot) (x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0, GNU ld (GNU Binutils) 2.44) #1 SMP PREEMPT_DYNAMIC Mon Nov 23 00:00:00 UTC 2026
+Kernel command line: BOOT_IMAGE=/boot/bzImage root=/dev/vda1 ro rootwait console=ttyS0,115200 loglevel=6 tvs.modus=normal
+random: crng init done
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+SCSI subsystem initialized
+virtio_blk virtio1: [vda] 229663 512-byte logical blocks (118 MB/112 MiB)
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda2","ziel":"/daten","bestaendig":true}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.7.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"keins","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"gross","lautstaerke":60}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":6955,"rss_kb":4644,"mem_total_kb":497084,"mem_avail_kb":462644,"last1":0.08}
+TVS:bereit {"uptime_ms":7193,"rss_kb":4748}
+TVS:taste {"name":"runter","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":3,"text":"System"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":4,"text":"Restart"}
+TVS:taste {"name":"rechts","ansicht":"start"}
+TVS:fokus {"ansicht":"start","index":5,"text":"Power off"}
+TVS:taste {"name":"ok","ansicht":"start"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"gross"}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:herunterfahren {"art":"ausschalten"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1118939508 wd_nsec: 1118939520
+TVS:beendet {"uptime_ms":9588}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 124)
+OK
+Stopping network: OK
+Stopping klogd: stopped /sbin/klogd (pid 58)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 54)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system poweroff
+reboot: Power down

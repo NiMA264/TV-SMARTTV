@@ -1,0 +1,11 @@
+﻿== 2026-11-29T18:14:29Z
+df_bytes(size used avail) 1081101176832 67118452736 958990368768
+dmesg_ext4_fehler 0
+alt f35f97782e847905251612f0dd94bfb5c900aa83d5d512fce0e6eab0c0b09f4c
+neu 6def0c5f277d2a4eb1ae7b90d76bfc3a981135bdadaaf23ddcdd3fdcba390c23
+dl 2156b7c41cac2cece491f03d53eb65c4f3b633f76dbc9451e2249ce4bd1dd3cc
+toolchain_x86 x86_64-linux-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+toolchain_arm aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+kompiliert_x86 ELF 64-bit LSB pie executable, x86-64, v
+kompiliert_arm ELF 64-bit LSB pie executable, ARM aarch
+s3-x86-a4 

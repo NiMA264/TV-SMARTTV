@@ -1,0 +1,124 @@
+{
+  "merkmale": [
+    {
+      "id": "linux",
+      "bereich": "betriebssystem",
+      "text": "Linux-Kernelkennung",
+      "regex": "Linux version [0-9]\\.[0-9]+[0-9.]*"
+    },
+    {
+      "id": "busybox",
+      "bereich": "betriebssystem",
+      "text": "BusyBox",
+      "regex": "BusyBox v[0-9][0-9.]+"
+    },
+    {
+      "id": "rtos",
+      "bereich": "betriebssystem",
+      "text": "Echtzeitbetriebssystem",
+      "regex": "(?:eCos [0-9][0-9.]*|FreeRTOS V[0-9][0-9.]+|ThreadX [A-Za-z0-9/ -]{0,30}Version|Nucleus PLUS)"
+    },
+    {
+      "id": "android",
+      "bereich": "betriebssystem",
+      "text": "Android-Systemeigenschaft",
+      "regex": "ro\\.build\\.version\\.sdk"
+    },
+    {
+      "id": "uboot",
+      "bereich": "bootloader",
+      "text": "U-Boot-Kennung",
+      "regex": "U-Boot [0-9]{4}\\.[0-9]{2}"
+    },
+    {
+      "id": "mboot",
+      "bereich": "bootloader",
+      "text": "Hersteller-Bootloader",
+      "regex": "(?:MBoot|MBOOT)[-_ ][A-Za-z0-9._-]{2,30}"
+    },
+    {
+      "id": "bootargs",
+      "bereich": "bootloader",
+      "text": "Kernel-Startparameter",
+      "regex": "console=tty[A-Z]+[0-9](?:,[0-9]{4,7})?"
+    },
+    {
+      "id": "ethernet",
+      "bereich": "netzwerk",
+      "text": "Ethernet-Treiber",
+      "regex": "(?:stmmac|rtl8152|r8152|ax88179|asix\\.ko|smsc95xx|[a-z0-9_]{2,12}emac\\.ko|mtk_soc_eth)"
+    },
+    {
+      "id": "wlan",
+      "bereich": "netzwerk",
+      "text": "WLAN-Treiber",
+      "regex": "(?:cfg80211|mac80211|rtl8188eu|8188eu|8192cu|mt7601|mt76x2|ath9k|wpa_supplicant)"
+    },
+    {
+      "id": "tcpip",
+      "bereich": "netzwerk",
+      "text": "TCP/IP-Stack",
+      "regex": "(?:TCP: Hash tables configured|lwIP [0-9.]+)"
+    },
+    {
+      "id": "eingabe",
+      "bereich": "eingabe",
+      "text": "Eingabetreiber",
+      "regex": "(?:usbhid|evdev|ir-nec-decoder|lirc_dev|gpio[-_]keys)"
+    },
+    {
+      "id": "grafik",
+      "bereich": "grafik",
+      "text": "Grafikschnittstelle",
+      "regex": "(?:DirectFB [0-9.]+|/dev/fb0|fb_defio|drm_kms_helper|libEGL\\.so|libGLESv2\\.so|libMali\\.so|mali_kbase)"
+    },
+    {
+      "id": "usbspeicher",
+      "bereich": "update",
+      "text": "USB-Massenspeicher",
+      "regex": "(?:usb-storage|usb_storage|ehci-hcd|xhci-hcd)"
+    },
+    {
+      "id": "usbupdate",
+      "bereich": "update",
+      "text": "Dateiname eines USB-Updates",
+      "regex": "(?:MstarUpgrade\\.bin|autorun\\.upg|upgrade_loader\\.pkg|shredder_usb_update\\.bin|upgrade_mb[0-9]{2,3}\\.bin)"
+    },
+    {
+      "id": "signaturpruefung",
+      "bereich": "signatur",
+      "text": "Text einer Signaturprüfung",
+      "regex": "(?:RSA verify|rsa_verify|Signature verification|secure boot|SecureBoot|dm-verity)"
+    },
+    {
+      "id": "recovery",
+      "bereich": "wiederherstellung",
+      "text": "Recovery-Kennung",
+      "regex": "(?:recovery\\.img|/dev/block/[a-z0-9/_.-]*recovery|failsafe)"
+    },
+    {
+      "id": "ton",
+      "bereich": "medien",
+      "text": "Audiotreiber",
+      "regex": "(?:snd_soc_core|snd-soc-[a-z0-9-]{2,30}|ALSA device list)"
+    },
+    {
+      "id": "decoder",
+      "bereich": "medien",
+      "text": "Decoderschnittstelle",
+      "regex": "(?:v4l2-mem2mem|libstagefright|libavcodec\\.so|gstreamer-1\\.0)"
+    },
+    {
+      "id": "panel",
+      "bereich": "anzeige",
+      "text": "Panel oder Hintergrundlicht",
+      "regex": "(?:panel-lvds|pwm-backlight|[Pp]anel\\.ini|lvds_output|vbyone)"
+    },
+    {
+      "id": "standby",
+      "bereich": "energie",
+      "text": "Standby-Controller",
+      "regex": "(?:PM51|standby_mcu|aml_pm_suspend|pm_standby)"
+    }
+  ]
+}

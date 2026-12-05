@@ -1,0 +1,84 @@
+# Quellen des TV-SMARTTV-Baus. Erzeugt mit os/bauhost/quellen-sperre.sh. sha256 bytes pfad
+# Buildroot: buildroot-2026.02.3, Paketdefinitionen (Hash ueber alle .mk und .hash):
+buildroot-pakete 8915d64e241635c17db2847381e4b5c315b1c05f8783b5bcb54e426d999c17eb
+# Download-Zwischenspeicher:
+97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd 371680 acl/acl-2.3.2.tar.xz
+7b079d614d582cade7ab8db2364e65271d0877a37df8757ac4ac0c8970be861e 1126411 alsa-lib/alsa-lib-1.2.15.3.tar.bz2
+f2e97b0ab7ce293681ab701915766190d607a1dba7fae8a718138150b700a70b 334180 attr/attr-2.5.2.tar.xz
+71d4048479ae28f1f5794619c3d72df9c01df49b1c628ef85fde37596dc31a33 678184 autoconf-archive/autoconf-archive-2023.02.20.tar.xz
+ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a 1389680 autoconf/autoconf-2.72.tar.xz
+f01d58cd6d9d77fbdca9eb4bbd5ead1988228fdb73d6f7a201f5f8d6b118b469 1601740 automake/automake-1.16.5.tar.xz
+ce2017e059d63e67ddb9240e9d4ec49c2893605035cd60e92ad53177f4377237 27285788 binutils/binutils-2.44.tar.xz
+9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2 2817324 bison/bison-3.8.2.tar.xz
+3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4 2565764 busybox/busybox-1.37.0.tar.bz2
+ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269 810029 bzip2/bzip2-1.0.8.tar.gz
+7efaccde8c5a6b2968bad6ce0fe60e19b6e10701a12fce948c2bf79bac8a11e9 12345147 cmake/cmake-4.2.3.tar.gz
+fa9ca4d13871dd122f61258a80d01751d603b4d3ee14095d65453b4e846e17d7 5429777 dejavu/dejavu-fonts-ttf-2.37.tar.bz2
+92d8ca769805ae1f176204230438fe52808f4e1c7944053c9eec0e649b237539 169668 dtc/dtc-1.7.2.tar.xz
+857e6ef800feaa2bb4578fbc810214be5d3c88b072ea53c5384733a965737329 7321540 e2fsprogs/e2fsprogs-1.47.3.tar.xz
+09e2ff033d39baa8b388a2d7fbc5390bfde99ae3b7c67c7daaf7433fbcf0f01e 12003321 elfutils/elfutils-0.194.tar.bz2
+10b195ee78160a908388180a8fe3603d4e9a12f4755fbf5f3816b23a9d750da0 512224 expat/expat-2.8.1.tar.xz
+959496928c8a676ec8377f665ff6a19a707bfad693325f9cc4a4126642f53224 594008 fakeroot/fakeroot_1.37.1.2.orig.tar.gz
+05fbe9db1f5452a3605bb1d9bf91da9d4bb08162891692e4f172b58c49109412 10489924 ffmpeg/ffmpeg-6.1.5.tar.xz
+e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995 1419096 flex/flex-2.6.4.tar.gz
+f8c3486509de705192138b00ef2c00bbbdd0e84c30d5c07d23fc73a9dc4cc9cc 3749260 gawk/gawk-5.3.2.tar.xz
+e0dc77297625631ac8e50fa92fffefe899a4eb702592da5c32ef04e2293aca3a 95212220 gcc/gcc-14.3.0.tar.xz
+7ec4fcb865662a8b2ff20284819044ffa84137bf3ca16fb749701291bc01f108 330836 genimage/genimage-19.tar.xz
+29217f1816ee2e777fa9a01f9956a14139c0c23cc1b20368f06b2888e8a34116 10255384 gettext-tiny/gettext-0.22.4.tar.xz
+29cc165e27e83d2bb3760118c2368eadab550830d962d758e51bd36eb860f383 295387 gettext-tiny/gettext-tiny-0.3.2.tar.gz
+a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898 2094196 gmp/gmp-6.3.0.tar.xz
+f3c97391f7c4eaa677a78e090c7e97e6dc47b16f655f04683ebd37bef7fe0faa 6675608 grub2/grub-2.12.tar.xz
+dc768b3155172091f56dc69430b5481f2d76ecd9ccb54ead8c2540dbcf5ea9bc 514428 kmod/kmod-33.tar.xz
+1dd50a0320e135a55025b23fcdbb3f0a81913b6d0b0a9df8cc2fdf3b3dc67010 485140 libconfuse/confuse-3.3.tar.xz
+45ba9983b51c896406a3d654de81d313b953b76e6391e2797073d543c5f617d5 435808 libdrm/libdrm-2.4.131.tar.xz
+bc9842a18898bfacb0ed1252c4febcc7e78fa139fd27fdc7a3e30d9d9356119b 1397992 libffi/libffi-3.4.8.tar.gz
+aaf51a1fe064384f811daeaeb4ec4dce7340ec8bd893027eee676af31e83a04f 54913556 libopenssl/openssl-3.6.2.tar.gz
+59da566decceba7c2a7970a4a03b48d9905f1262ff94410a649224e33d2442bc 56980 libpthread-stubs/libpthread-stubs-0.5.tar.xz
+51b93737bf62e8549b0e94dce0fba92169e31c8ecc160883460a9bdaa6d2c298 1653271 libsodium/libsodium-1.0.22.tar.bz2
+7c87a8c2c8c0fc9cd5019e402bed4292462d00a718a7cd5f11218153bf28b26f 973080 libtool/libtool-2.4.6.tar.xz
+d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3 1320064 libzlib/zlib-1.3.2.tar.xz
+b726a4d15cf9ae06219b56d87820776e34d89fbc137e55fb54a9b9c3015b8f1e 154327332 linux/linux-6.18.7.tar.xz
+b20ee3acc1bba13c62d854f9ebd62e4c51e0b443b1e0225892e86442defa84df 111467067 lvgl/lvgl-9.6.0.tar.gz
+f25c6ab51548a73a75558742fb031e0625d6485fe5f9155949d6486a2408ab66 2080016 m4/m4-1.4.21.tar.xz
+c42296f12db316a4515b9375a5df330f2e751ccdd4f608430d41d7d6210e4317 2413969 meson/meson-1.10.1.tar.gz
+ab642492f5cf882b74aa0cb730cd410a81edcdbec895183ce930e706c1c759b8 773573 mpc/mpc-1.3.1.tar.gz
+ffd195bd567dbaffc3b98b23fd00aad0537680c9896171e44fe3ff79e28ac33d 1429836 mpfr/mpfr-4.1.1.tar.xz
+c13407edd0e33be73cae72514cb234f8612e1c0e54401c9448daffd3a240158b 30075 musl-compat-headers/queue.h
+d585fd3b613c66151fc3249e8ed44f77020cb5e6c1e635a616d3f9f82460512a 1082499 musl/musl-1.2.6.tar.gz
+1412a1c760bbd05db026b6c0d1657affd6631cd0a63cddb6f73cc6d4aa616148 1032388 nasm/nasm-2.16.03.tar.xz
+974d6b2f4eeefa25625d34da3cb36bdcebe7fbce40f4c16ac0835fd1c0cbae17 292385 ninja/ninja-1.13.2.tar.gz
+4c7ed4bcfc1a114d6286e4a0d3c1a90db147a4c3adda1814ee0eee0f9ee917ed 172499 patchelf/patchelf-0.13.tar.bz2
+3a9080ac51d03615e7c1910a0a2a8df08424892b5f13b0628a204d3fcce0ea8b 316160 pkgconf/pkgconf-2.3.0.tar.xz
+18f63100d6f94385c6ed57a72073443e1a71a4acb4339491615d0f16d6ff01b2 53690 python-flit-core/flit_core-3.12.0.tar.gz
+a26d3e3116289bb08216e0d0f7d925fcef0b0194eedfa0c944bcaaa106c4b631 474349 python-installer/installer-0.7.0.tar.gz
+d443872c98d677bf60f6a1f2f8c1cb748e8fe762d2bf9d3148b5599295b0fc4f 165727 python-packaging/packaging-25.0.tar.gz
+698edd0ea270bde950f53aed21f3a0135672206f3911e0176261a31e0e07b397 48544 python-pypa-build/build-1.3.0.tar.gz
+1e859bd5c40fae9448642dd871adf459e5e2084186e8d2c2a79a824c970da1f8 19228 python-pyproject-hooks/pyproject_hooks-1.2.0.tar.gz
+f36b47402ecde768dbfafc46e8e4207b4360c654f1f3bb84475f0a28628fb19c 1319958 python-setuptools/setuptools-80.9.0.tar.gz
+e3e79874b07d776c40bd6033f8ddf76a7dad46a7b8aa1b2787a83083519a1803 60605 python-wheel/wheel-0.46.3.tar.gz
+7e32597b99e5d9a39abed35de4693fa169df3e5850d4c334337ffd6a19a36db6 23903332 python3/Python-3.14.5.tar.xz
+defba831ffa1175236f137069333e21ed46d4d19feb5080a90cf248b6fc2cb08 81430896 toolchain-external-bootlin/aarch64--musl--stable-2025.08-1.tar.xz
+b60d5865cefdbc75da8da4156c56c458e00de75a49b80c1a2e58a96e30ad0d54 34172789 uboot/u-boot-2026.01.tar.bz2
+a8c213cc06048862602a42b2d299b340001f6d05c4407b549f3e03521df83688 9468684 util-linux/util-linux-2.41.4.tar.xz
+33bf69c0d6c698e83a68f77e6c1f465778e418ca0b3d59860d3ab446f4ac99a6 2028831 xz/xz-5.8.3.tar.bz2
+eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3 2434947 zstd/zstd-1.5.7.tar.gz
+# Bauhost:
+host distribution: Debian GNU/Linux 13 (trixie)
+host kernel: 6.18.58.1-microsoft-standard-WSL2
+host binutils 2.44-3
+host build-essential 12.12
+host cpio 2.15+dfsg-2
+host gcc 4:14.2.0-1
+host git 1:2.47.3-0+deb13u1
+host make 4.4.1-2
+host openssl 3.5.6-1~deb13u1
+host perl 5.40.1-6+deb13u1
+host python3 3.13.5-1
+host qemu-system-arm 1:10.0.13+ds-0+deb13u1
+host qemu-system-x86 1:10.0.13+ds-0+deb13u1
+host qemu-utils 1:10.0.13+ds-0+deb13u1
+host rsync 3.5.0+ds1-0+deb13u2
+host socat 1.8.0.3-1+deb13u1
+host wget 1.25.0-2
+host toolchain x86_64-buildroot-linux-musl-gcc: x86_64-buildroot-linux-musl-gcc.br_real (Buildroot 2026.02.3) 14.3.0
+host toolchain aarch64-linux-gcc: aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0

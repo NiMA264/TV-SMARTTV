@@ -1,0 +1,47 @@
+{
+  "stand": "0.7.0",
+  "sim": "6.0",
+  "last": 16,
+  "laeufe": [
+    {
+      "lauf": 1,
+      "beginn": "2026-11-23T10:27:49.247Z",
+      "ende": "2026-11-23T10:30:46.481Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    },
+    {
+      "lauf": 2,
+      "beginn": "2026-11-23T10:30:49.514Z",
+      "ende": "2026-11-23T10:33:02.418Z",
+      "pass": 29,
+      "fail": 8,
+      "erster_fail": "Ton läuft wirklich"
+    },
+    {
+      "lauf": 3,
+      "beginn": "2026-11-23T10:33:05.448Z",
+      "ende": "2026-11-23T10:35:57.807Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Auflösung 1920x1080"
+    },
+    {
+      "lauf": 4,
+      "beginn": "2026-11-23T10:36:00.840Z",
+      "ende": "2026-11-23T10:38:32.698Z",
+      "pass": 78,
+      "fail": 0,
+      "erster_fail": null
+    },
+    {
+      "lauf": 5,
+      "beginn": "2026-11-23T10:38:35.724Z",
+      "ende": "2026-11-23T10:41:23.389Z",
+      "pass": 77,
+      "fail": 1,
+      "erster_fail": "Bild wird wirklich angezeigt"
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+<title>TV-SMARTTV 0.8.0</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Aufbau: Tiefenraum aus Licht-Nebeln, darauf schwebende Glasplatten; oben ein bedienbarer TV-Entwurf, darunter die Planung als Ebenen nach Priorität. */
+:root {
+  color-scheme: dark;
+  --raum: #060b16;          /* tiefer Hintergrund */
+  --nebel-a: #1d4ed8;       /* kühles Licht */
+  --nebel-b: #0e9f8e;       /* Petrol-Licht */
+  --nebel-c: #b45309;       /* warmes Gegenlicht, Marke */
+  --glas: rgba(148, 178, 230, .10);
+  --glas-stark: rgba(160, 190, 240, .17);
+  --kante: rgba(220, 232, 255, .22);
+  --kante-hell: rgba(255, 255, 255, .55);
+  --text: #eef3fb;
+  --text-leise: #a9b8cf;
+  --marke: #f0b84b;          /* Markenfarbe der TV-Oberfläche */
+  --gut: #6ee7b7;
+  --warn: #fbbf24;
+  --kritisch: #fb8c7a;
+  --f-titel: "Sora", "Segoe UI", system-ui, sans-serif;
+  --f-text: "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-daten: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --r: 22px;
+}
+* { box-sizing: border-box; }
+html { background: var(--raum); }
+body {
+  background: var(--raum); color: var(--text); font: 400 15px/1.6 var(--f-text);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px; overflow-x: hidden;
+}
+.nebel { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.nebel i { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .55; }
+.nebel i:nth-child(1) { width: 52vw; height: 52vw; left: -12vw; top: -14vw; background: var(--nebel-a); }
+.nebel i:nth-child(2) { width: 40vw; height: 40vw; right: -10vw; top: 18vh; background: var(--nebel-b); opacity: .45; }
+.nebel i:nth-child(3) { width: 34vw; height: 34vw; left: 30vw; bottom: -16vw; background: var(--nebel-c); opacity: .35; }
+@media (prefers-reduced-motion: no-preference) {
+  .nebel i { animation: treiben 28s ease-in-out infinite alternate; }
+  .nebel i:nth-child(2) { animation-duration: 34s; }
+  .nebel i:nth-child(3) { animation-duration: 40s; }
+}
+@keyframes treiben { to { transform: translate3d(4vw, 3vw, 0) scale(1.08); } }
+
+main { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-titel); text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: clamp(22px, 2.6vw, 30px); font-weight: 700; }
+h3 { font-size: 17px; font-weight: 600; }
+p { margin: 0; }
+.leise { color: var(--text-leise); }
+.daten { font-family: var(--f-daten); font-variant-numeric: tabular-nums; }
+.etikett { font: 500 11.5px/1 var(--f-daten); letter-spacing: .14em; text-transform: uppercase; color: var(--text-leise); }
+
+/* Glasplatte: durchscheinend, unscharf, Lichtkante oben links, Tiefe durch Schatten. */
+.glas {
+  position: relative; border-radius: var(--r); background: linear-gradient(145deg, var(--glas-stark), var(--glas) 60%);
+  border: 1px solid var(--kante);
+  -webkit-backdrop-filter: blur(22px) saturate(140%); backdrop-filter: blur(22px) saturate(140%);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, .7), inset 0 1px 0 var(--kante-hell);
+}
+.glas::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(120deg, rgba(255,255,255,.16), transparent 32%);
+}
+
+header.kopf { padding-top: 40px; display: grid; gap: 14px; }
+.kopf h1 { font-size: clamp(34px, 5.4vw, 62px); font-weight: 700; line-height: 1.05; }
+.kopf h1 span { color: var(--marke); }
+.kopf .unterzeile { max-width: 68ch; font-size: 16.5px; color: var(--text-leise); }
+.stand { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; font: 500 13px/1 var(--f-text);
+  background: rgba(255,255,255,.07); border: 1px solid var(--kante); }
+.chip b { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.chip.gut b { background: var(--gut); } .chip.warn b { background: var(--warn); } .chip.krit b { background: var(--kritisch); }
+
+/* TV-Entwurf */
+.buehne { padding: 22px; display: grid; gap: 16px; }
+.buehne-kopf { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
+.stufen { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px; border-radius: 14px; background: rgba(0,0,0,.25); border: 1px solid var(--kante); }
+.stufen button { font: 500 13px/1 var(--f-text); color: var(--text-leise); background: transparent; border: 0; padding: 9px 13px; border-radius: 10px; cursor: pointer; }
+.stufen button[aria-pressed="true"] { color: #0b1220; background: var(--marke); }
+.stufen button:focus-visible, .kachel:focus-visible { outline: 2px solid var(--marke); outline-offset: 3px; }
+
+.tv { position: relative; aspect-ratio: 16 / 9; max-width: 100%; border-radius: 18px; overflow: hidden; padding: 2.7% 5%;
+  background: radial-gradient(120% 90% at 15% 0%, #1b3a74 0%, transparent 55%), radial-gradient(90% 80% at 100% 100%, #0b5e57 0%, transparent 60%), #07111c;
+  border: 1px solid rgba(255,255,255,.12); box-shadow: 0 40px 80px -30px rgba(0,0,0,.85); container-type: inline-size; }
+.tv .tvkopf { display: flex; justify-content: space-between; align-items: center; }
+.tv .marke { color: var(--marke); font: 700 1.5cqw/1 var(--f-titel); letter-spacing: .18cqw; }
+.tv .zustand { display: flex; gap: 1.2cqw; align-items: center; font-size: 1.3cqw; color: #b9c7d4; }
+.tv .zustand .chip { padding: .35cqw 1cqw; font-size: 1.2cqw; gap: .5cqw; }
+.tv .zustand .chip b { width: .6cqw; height: .6cqw; }
+.tv .uhr { font: 500 1.9cqw/1 var(--f-daten); color: var(--text); }
+.tv .tvtitel { margin-top: 1.4cqw; font: 700 3.6cqw/1.1 var(--f-titel); }
+.tv .tvinfo { margin-top: .4cqw; font-size: 1.6cqw; color: #b9c7d4; min-height: 2.2cqw; }
+.raster { margin-top: 2.2cqw; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4cqw; perspective: 1400px; }
+.kachel { position: relative; height: 10.4cqw; padding: 1.3cqw 1.5cqw; border-radius: 1.1cqw; cursor: pointer; text-align: left;
+  color: var(--text); font: inherit; border: .2cqw solid #132436; background: #132436;
+  transition: transform .12s ease-out, box-shadow .12s ease-out, background .12s, border-color .12s; }
+.kachel .zeichen { width: 3.1cqw; height: 3.1cqw; border-radius: .7cqw; margin-bottom: .9cqw; display: grid; place-items: center; }
+.kachel .zeichen svg { width: 60%; height: 60%; }
+.kachel .name { display: block; font: 600 2cqw/1.1 var(--f-titel); }
+.kachel .det { display: block; margin-top: .4cqw; font-size: 1.35cqw; color: #b9c7d4; }
+.kachel.fokus { border-color: var(--marke); }
+.z1 { background: #1d4ed8; } .z2 { background: #0e9f8e; } .z3 { background: #7c3aed; } .z4 { background: #b45309; } .z5 { background: #475569; }
+
+/* Stufe 1: Glas ohne Unschärfe */
+.tv[data-stufe="1"] .kachel, .tv[data-stufe="2"] .kachel, .tv[data-stufe="3"] .kachel {
+  background: linear-gradient(150deg, rgba(190,210,255,.22), rgba(120,150,210,.08) 65%);
+  border-color: rgba(220,232,255,.24); box-shadow: inset 0 1px 0 rgba(255,255,255,.45);
+}
+.tv[data-stufe="1"] .kachel.fokus, .tv[data-stufe="2"] .kachel.fokus, .tv[data-stufe="3"] .kachel.fokus { border-color: var(--marke);
+  background: linear-gradient(150deg, rgba(255,226,170,.30), rgba(160,180,230,.12) 70%); }
+/* Stufe 2: echte Milchglas-Wirkung */
+.tv[data-stufe="2"] .kachel, .tv[data-stufe="3"] .kachel { -webkit-backdrop-filter: blur(1.6cqw) saturate(150%); backdrop-filter: blur(1.6cqw) saturate(150%); }
+/* Stufe 3: räumlich, fokussierte Kachel hebt sich */
+.tv[data-stufe="3"] .raster { transform: rotateX(6deg); transform-origin: 50% 100%; }
+.tv[data-stufe="3"] .kachel.fokus { transform: translateZ(60px) scale(1.04);
+  box-shadow: 0 2.4cqw 4cqw -1.4cqw rgba(0,0,0,.75), 0 0 0 .1cqw rgba(240,184,75,.5), inset 0 1px 0 rgba(255,255,255,.6); }
+.tv[data-stufe="3"] .kachel:not(.fokus) { transform: translateZ(0); }
+@media (prefers-reduced-motion: reduce) { .kachel { transition: none; } }
+.tv .hinweis { position: absolute; right: 5%; bottom: 3%; font-size: 1.15cqw; color: #8ea0b8; }
+
+.stufe-text { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.stufe-text div { padding: 12px 14px; border-radius: 14px; background: rgba(0,0,0,.18); border: 1px solid transparent; }
+.stufe-text div.an { border-color: var(--marke); }
+.stufe-text b { display: block; font: 600 14px/1.3 var(--f-titel); margin-bottom: 3px; }
+.stufe-text span { font-size: 13px; color: var(--text-leise); }
+
+/* Planung */
+section.ebene { padding: 24px; display: grid; gap: 18px; }
+.ebene-kopf { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: baseline; }
+.prio { font: 600 13px/1 var(--f-daten); padding: 7px 11px; border-radius: 10px; color: #0b1220; }
+.p0 { background: var(--kritisch); } .p1 { background: var(--marke); } .p2 { background: #93c5fd; } .p3 { background: #cbd5e1; }
+.karten { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+.karte { min-width: 0; padding: 16px 16px 14px; border-radius: 16px; background: rgba(255,255,255,.055); border: 1px solid rgba(220,232,255,.14);
+  display: grid; gap: 8px; align-content: start; transition: transform .15s ease, background .15s; }
+.karte:hover { transform: translateY(-2px); background: rgba(255,255,255,.085); }
+.karte .zeile { display: flex; gap: 10px; align-items: baseline; justify-content: space-between; }
+.karte .nr { font: 500 12px/1 var(--f-daten); color: var(--marke); }
+.karte .frei { font: 500 11px/1 var(--f-daten); letter-spacing: .06em; padding: 4px 7px; border-radius: 6px; border: 1px solid var(--warn); color: var(--warn); white-space: nowrap; }
+.karte p { font-size: 13.5px; color: var(--text-leise); }
+.karte .abnahme { font-size: 13px; color: var(--text); padding-top: 8px; border-top: 1px dashed rgba(220,232,255,.18); }
+.karte .abnahme::before { content: "Abnahme  "; font: 500 10.5px/1 var(--f-daten); letter-spacing: .12em; text-transform: uppercase; color: var(--gut); }
+.karte .wieder { font: 400 12px/1.5 var(--f-daten); color: #8fb3d9; overflow-wrap: anywhere; }
+
+.zwei { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+@media (max-width: 860px) { .zwei { grid-template-columns: minmax(0, 1fr); } }
+.folge { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; counter-reset: s; }
+.folge li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
+.folge li::before { counter-increment: s; content: counter(s); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+  font: 600 14px/1 var(--f-daten); color: var(--marke); border: 1px solid var(--kante); background: rgba(255,255,255,.05); }
+.folge li span { font-size: 14px; padding-top: 6px; }
+
+.speicher { display: grid; gap: 14px; }
+.balken { position: relative; height: 46px; border-radius: 12px; background: rgba(0,0,0,.28); border: 1px solid var(--kante); overflow: hidden; }
+.balken .teil { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; font: 500 12px/1 var(--f-daten); color: #0b1220; white-space: nowrap; overflow: hidden; }
+.balken .rahmen { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text); }
+.skala { display: flex; justify-content: space-between; font: 400 11.5px/1 var(--f-daten); color: var(--text-leise); }
+.legende { display: grid; gap: 6px; font-size: 13px; }
+.legende div { display: grid; grid-template-columns: 14px 1fr auto; gap: 10px; align-items: center; }
+.legende i { width: 14px; height: 14px; border-radius: 4px; display: block; }
+
+.tabelle { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 560px; }
+th { text-align: left; font: 500 11px/1 var(--f-daten); letter-spacing: .12em; text-transform: uppercase; color: var(--text-leise); padding: 0 12px 10px 0; }
+td { padding: 10px 12px 10px 0; border-top: 1px solid rgba(220,232,255,.12); vertical-align: top; }
+td:first-child { font-weight: 500; }
+.grad { display: inline-block; font: 500 11px/1 var(--f-daten); padding: 4px 7px; border-radius: 6px; }
+.grad.hoch { background: rgba(251,140,122,.18); color: var(--kritisch); }
+.grad.mittel { background: rgba(251,191,36,.16); color: var(--warn); }
+
+footer { font-size: 13px; color: var(--text-leise); padding: 4px 4px 0; }
+footer .daten { color: var(--text); }
+@media (max-width: 560px) {
+  section.ebene, .buehne { padding: 16px; }
+  .tv .hinweis { display: none; }
+}
+</style>
+
+<div class="nebel" aria-hidden="true"><i></i><i></i><i></i></div>
+<main>
+  <header class="kopf">
+    <span class="etikett">Planung · Stand 24.11.2026 · nur Entwurf, nichts umgesetzt</span>
+    <h1>TV-SMARTTV <span>0.8.0</span></h1>
+    <p class="unterzeile">Was in der nächsten Version entsteht, in welcher Reihenfolge, woran es abgenommen wird und was es an Speicher kostet. Die Oberfläche bekommt ein räumliches Glasdesign, das sich der Leistung des Geräts anpasst.</p>
+    <div class="stand" aria-label="Ausgangslage 0.7.0">
+      <span class="chip warn"><b></b>0.7.0 eingefroren als Teilabnahme</span>
+      <span class="chip gut"><b></b>306 Regressionstests als Referenz</span>
+      <span class="chip krit"><b></b>Reproduzierbarkeit nicht abgeschlossen</span>
+      <span class="chip krit"><b></b>Projektrechte nicht abgesichert</span>
+      <span class="chip warn"><b></b>webOS-Eingabe: offener Produktverdacht</span>
+    </div>
+  </header>
+
+  <section class="glas buehne" aria-labelledby="entwurf">
+    <div class="buehne-kopf">
+      <div>
+        <span class="etikett">Gestaltungsentwurf</span>
+        <h2 id="entwurf">Startbildschirm im 3D-Glasdesign</h2>
+      </div>
+      <div class="stufen" role="group" aria-label="Darstellungsstufe">
+        <button type="button" id="stufe-0" data-stufe="0" aria-pressed="false">0 flach</button>
+        <button type="button" id="stufe-1" data-stufe="1" aria-pressed="false">1 Glas</button>
+        <button type="button" id="stufe-2" data-stufe="2" aria-pressed="false">2 Milchglas</button>
+        <button type="button" id="stufe-3" data-stufe="3" aria-pressed="true">3 räumlich</button>
+      </div>
+    </div>
+
+    <div class="tv" id="tv" data-stufe="3" aria-label="Entwurf des TV-Startbildschirms, mit Pfeiltasten bedienbar">
+      <div class="tvkopf">
+        <span class="marke">TV-SMARTTV</span>
+        <span class="zustand"><span class="chip gut"><b></b>Verbunden</span><span class="uhr" id="uhr">20:15</span></span>
+      </div>
+      <div class="tvtitel">Start</div>
+      <div class="tvinfo" id="tvinfo">Installierte Apps öffnen</div>
+      <div class="raster" id="raster">
+        <button type="button" class="kachel fokus" id="k-apps" data-info="Installierte Apps öffnen"><span class="zeichen z1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg></span><span class="name">Apps</span><span class="det">Installierte Apps öffnen</span></button>
+        <button type="button" class="kachel" id="k-medien" data-info="Videos, Musik und Bilder"><span class="zeichen z2"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="name">Medien</span><span class="det">Videos, Musik und Bilder</span></button>
+        <button type="button" class="kachel" id="k-netzwerk" data-info="Verbindung prüfen"><span class="zeichen z3"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 9.5a13 13 0 0 1 18 0"/><path d="M6.5 13a8 8 0 0 1 11 0"/><path d="M10 16.5a3 3 0 0 1 4 0"/><circle cx="12" cy="19.5" r=".8" fill="#fff"/></svg></span><span class="name">Netzwerk</span><span class="det">Verbindung prüfen</span></button>
+        <button type="button" class="kachel" id="k-updates" data-info="Version und Updateweg"><span class="zeichen z4"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 4v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M5 19h14"/></svg></span><span class="name">Updates</span><span class="det">Version und Updateweg</span></button>
+        <button type="button" class="kachel" id="k-einstellungen" data-info="Sprache und Schriftgröße"><span class="zeichen z5"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg></span><span class="name">Einstellungen</span><span class="det">Sprache und Schriftgröße</span></button>
+      </div>
+      <span class="hinweis">Pfeiltasten bewegen die Markierung</span>
+    </div>
+
+    <div class="stufe-text" id="stufentext">
+      <div data-s="0"><b>0 · flach</b><span>Heutige Darstellung, Rückfall für alte TV-Engines und schwache SoCs.</span></div>
+      <div data-s="1"><b>1 · Glas</b><span>Durchscheinende Flächen, Lichtkante, Verlauf. Nur Farben mit Deckkraft, keine Unschärfe.</span></div>
+      <div data-s="2"><b>2 · Milchglas</b><span>Echte Hintergrundunschärfe: <span class="daten">backdrop-filter</span> im Web, <span class="daten">blur_backdrop</span> in LVGL 9.6.</span></div>
+      <div data-s="3" class="an"><b>3 · räumlich</b><span>Die markierte Kachel hebt sich in die Tiefe. Gewählt nur, wenn p95 Taste bis Bild unter 100 ms bleibt.</span></div>
+    </div>
+  </section>
+
+  <section class="glas ebene" aria-labelledby="p0">
+    <div class="ebene-kopf"><span class="prio p0">P0</span><h2 id="p0">Voraussetzungen</h2><span class="leise">blockiert andere Arbeit oder schließt einen offenen Nachweis</span></div>
+    <div class="karten">
+      <article class="karte"><div class="zeile"><span class="nr">0.1</span><span class="frei">Freigabe Rechte</span></div><h3>Projektrechte absichern</h3><p>Plan ausführen: Besitzer ausdrücklich, Vererbung trennen, „Authentifizierte Benutzer“ und „Benutzer“ entfernen.</p><span class="wieder">werkzeuge/rechte-absichern.cmd · rechte-zurueck.cmd</span><p class="abnahme">npm run rechte ohne Fremdschreibrechte; Git, WSL, Tests laufen</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">0.2</span><span class="frei">Freigabe +11,9 GB</span></div><h3>Zweiter Vollbau im selben Pfad</h3><p>Den abgenommenen Bau umbenennen, frisch bauen, vollständig vergleichen. Das Abbild in dist bleibt unberührt.</p><span class="wieder">bauen.sh mit TVS_PRUEFBAU=1 · vergleiche.sh</span><p class="abnahme">Ergebnis „VOLLSTAENDIG GLEICH“, sonst offen mit Dateiliste</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">0.3</span></div><h3>Pfadunabhängiger Bau</h3><p>FFmpeg ohne eingebettete configure-Zeile, alsa-lib ohne Füllzeichen im RPATH.</p><span class="wieder">Paket-Patches in br2-external</span><p class="abnahme">bau gegen bau-2: 0 abweichende Dateien</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">0.4 · 0.5</span></div><h3>Saubere Prüfumgebung</h3><p>Abnahmen in einem Zeitfenster ohne fremde Dauerlast; Namensliste der Tests bei jedem Lauf.</p><span class="wieder">systembeobachtung.mjs · Testliste 0.7.0</span><p class="abnahme">CPU ohne Fremdlast unter 20 %, Testzahl jederzeit erklärbar</p></article>
+    </div>
+  </section>
+
+  <section class="glas ebene" aria-labelledby="p1">
+    <div class="ebene-kopf"><span class="prio p1">P1</span><h2 id="p1">Kernfunktionen</h2><span class="leise">eigenes System und bestehende Plattformen</span></div>
+    <div class="karten">
+      <article class="karte"><div class="zeile"><span class="nr">B1</span><span class="etikett">webOS · Android</span></div><h3>Eingabe prüfen, Fehler zeigen</h3><p>Leere oder ungültige Medienadresse wird nicht mehr lautlos verworfen: Der Dialog bleibt offen und nennt den Grund, in 8 Sprachen.</p><span class="wieder">runtime/ansicht.js · web-medien.js · texte.json</span><p class="abnahme">deterministischer Test für 5 Fehlerfälle; webOS 78/78, Android 118/118</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">B2</span><span class="etikett">alle Plattformen</span></div><h3>Stabile Navigation</h3><p>Tasten während eines Ansichtswechsels puffern statt verwerfen, Wiederholungen begrenzen.</p><span class="wieder">runtime/kern.js · vorhandene Abnahmen</span><p class="abnahme">20 Tasten in 1 s enden auf dem erwarteten Ziel</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">A1 · B3</span><span class="etikett">Glasdesign</span></div><h3>Oberfläche in Stufen 0–3</h3><p>Dieselben Stilwerte in CSS und LVGL. Die Stufe wird beim Start gemessen; flach bleibt der Rückfall.</p><span class="wieder">os/oberflaeche/app/ansichten.c · runtime/stil.css</span><p class="abnahme">alle Abnahmen bestehen; Kontrast ≥ 4,5:1; p95 &lt; 100 ms</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">A4</span><span class="etikett">eigenes System</span></div><h3>Persistente Einstellungen</h3><p>Eine versionierte Datei, atomar geschrieben, mit Prüfsumme und Rückfall auf Vorgaben.</p><span class="wieder">app/einstellungen.c · hal/speicher_linux.c</span><p class="abnahme">überlebt Neustart und hartes Ausschalten mitten im Schreiben</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">A3</span><span class="etikett">eigenes System</span></div><h3>Netzwerkeinstellungen</h3><p>DHCP oder statisch; Adresse, Gateway und DNS anzeigen und speichern.</p><span class="wieder">hal/netz_linux.c · BusyBox udhcpc</span><p class="abnahme">Umschalten in QEMU, Ping je Zustand, bleibt nach Neustart</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">A2</span><span class="etikett">eigenes System</span></div><h3>Echte Medienwiedergabe</h3><p>Medien aus /daten/medien mit Ton, Pause, Suchen und Fortschritt; Fehler sichtbar.</p><span class="wieder">hal/video_ffmpeg.c · hal/audio_alsa.c</span><p class="abnahme">30 s Video mit gemessenem Ton; defekte Datei zeigt Meldung</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">B4</span><span class="etikett">Android TV</span></div><h3>App pflegen</h3><p>Ziel-API prüfen; WebView und nativer Rückfall bleiben.</p><span class="wieder">apps/androidtv · android-bauen.mjs</span><p class="abnahme">API 23 und 34: 118/118, Update von 0.7.0</p></article>
+    </div>
+  </section>
+
+  <section class="glas ebene" aria-labelledby="p2">
+    <div class="ebene-kopf"><span class="prio p2">P2</span><h2 id="p2">Erweiterung und Nachrüstung</h2><span class="leise">darf auf 0.8.x wandern</span></div>
+    <div class="karten">
+      <article class="karte"><div class="zeile"><span class="nr">A5</span><span class="frei">Freigabe Speicher + Download</span></div><h3>ARM64-QEMU-Profil</h3><p>Eigene Defconfig aus der Buildroot-Vorlage qemu_aarch64_virt, Profil qemu-arm64; HAL und Kern unverändert.</p><span class="wieder">qemu_aarch64_virt_defconfig · profil.conf</span><p class="abnahme">Oberfläche, Fernbedienung, Ton und Video in QEMU virt</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">A6</span></div><h3>Updates und Recovery</h3><p>A/B-Systempartition, signiertes Update in die inaktive Hälfte, Rückfall nach 3 Fehlstarts, Recovery.</p><span class="wieder">Signaturkanal (ed25519) · genimage</span><p class="abnahme">gültig aktiv, manipuliert abgewiesen, kaputt fällt zurück</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">C1</span></div><h3>BSP als belegte Datensätze</h3><p>SoC, Kernel, Anzeige, Eingabe, Ton, Video und Bootweg mit Quelle; das HAL-Profil entsteht daraus.</p><span class="wieder">hardwarematrix.mjs · Einordnungs-Datenbank</span><p class="abnahme">ohne Beleg bleibt ein BSP „ungeprüft und gesperrt“</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">C2 · C3</span></div><h3>Bootwege bewerten, Kern sauber</h3><p>USB, Netzboot, Recovery, Herstellerupdate nach Umkehrbarkeit und Risiko; Test gegen Gerätenamen im Kern auch für Web und Apps.</p><span class="wieder">Stufenmodell · Kerntest des eigenen Systems</span><p class="abnahme">kein Weg ohne Beleg nutzbar; Test schlägt bei Markennamen an</p></article>
+    </div>
+  </section>
+
+  <section class="glas ebene" aria-labelledby="p3">
+    <div class="ebene-kopf"><span class="prio p3">P3</span><h2 id="p3">Pflege und Sicherheit</h2></div>
+    <div class="karten">
+      <article class="karte"><div class="zeile"><span class="nr">S1</span></div><h3>Alte Prüfstände zuordnend beenden</h3><p>Eigener Starter für 0.5.0/0.6.0 statt Namensbeendigung.</p><p class="abnahme">Serie alter Stände ohne --alte-namensbeendigung</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">S2 · S3</span></div><h3>Schlüssel trennen</h3><p>Passwort des Testschlüssels per DPAPI; eigenes Windows-Konto für Testläufe trennt die adb-Kennung.</p><p class="abnahme">kein Klartextpasswort; persönlicher adbkey wird nicht gelesen</p></article>
+      <article class="karte"><div class="zeile"><span class="nr">S4</span></div><h3>Android-Erststart messen</h3><p>Häufigkeit von „kein Wurzelknoten“ zählen, bevor eine Wartestrategie entsteht.</p><p class="abnahme">Messbericht; Grenzänderung nur mit Begründung</p></article>
+    </div>
+  </section>
+
+  <div class="zwei">
+    <section class="glas ebene" aria-labelledby="folge">
+      <h2 id="folge">Reihenfolge</h2>
+      <ol class="folge">
+        <li><span>Klein und sofort: Prüfumgebung, Testliste, Eingabeprüfung (B1), Navigation (B2).</span></li>
+        <li><span>Persistente Einstellungen (A4), dann Netzwerk (A3), dann Medien (A2).</span></li>
+        <li><span>Glasdesign im Web und in LVGL gemeinsam (A1, B3).</span></li>
+        <li><span>Rechte, Vollbau und pfadunabhängiger Bau, sobald freigegeben (P0.1–0.3).</span></li>
+        <li><span>ARM64 und A/B-Updates nach der Speicherfreigabe (A5, A6), danach Bootwege (C2).</span></li>
+      </ol>
+    </section>
+
+    <section class="glas ebene speicher" aria-labelledby="speicher">
+      <h2 id="speicher">Speicher auf E:</h2>
+      <p class="leise">WSL-Abbild heute 26,1 GB. Vereinbarter Rahmen bisher 25 GB, vorgeschlagen 55 GB.</p>
+      <div class="balken" role="img" aria-label="Heute 26,1 GB, plus Vollbau 11,9 GB, plus ARM64 12,5 GB, plus sonstiges 1 GB, ergibt etwa 51,5 GB; Rahmen 55 GB">
+        <div class="teil" style="left:0;width:43.5%;background:#93c5fd">heute 26,1</div>
+        <div class="teil" style="left:43.5%;width:19.8%;background:var(--marke)">+11,9</div>
+        <div class="teil" style="left:63.3%;width:20.8%;background:#5eead4">+12,5</div>
+        <div class="teil" style="left:84.1%;width:1.7%;background:#cbd5e1"></div>
+        <div class="rahmen" style="left:41.7%" title="bisheriger Rahmen 25 GB"></div>
+        <div class="rahmen" style="left:91.7%" title="vorgeschlagener Rahmen 55 GB"></div>
+      </div>
+      <div class="skala daten"><span>0</span><span>15</span><span>30</span><span>45</span><span>60 GB</span></div>
+      <div class="legende">
+        <div><i style="background:#93c5fd"></i><span>Bau 1, Bau 2, Downloads, System</span><span class="daten">26,1 GB</span></div>
+        <div><i style="background:var(--marke)"></i><span>Zweiter Vollbau 0.7.0 (P0.2)</span><span class="daten">11,9 GB</span></div>
+        <div><i style="background:#5eead4"></i><span>ARM64-Bauordner (A5)</span><span class="daten">12–13 GB</span></div>
+        <div><i style="background:#cbd5e1"></i><span>x86-Ausbau, A/B-Abbilder, QEMU für ARM</span><span class="daten">≈ 1 GB</span></div>
+        <div><i style="background:var(--text)"></i><span>Linien: Rahmen 25 GB und Vorschlag 55 GB</span><span class="daten">−11,9 GB möglich ohne bau-2</span></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="glas ebene" aria-labelledby="risiken">
+    <h2 id="risiken">Technische Risiken</h2>
+    <div class="tabelle">
+      <table>
+        <thead><tr><th>Risiko</th><th>Gewicht</th><th>Gegenmaßnahme</th></tr></thead>
+        <tbody>
+          <tr><td>Unschärfe in LVGL zu teuer unter Software-Rendering</td><td><span class="grad hoch">hoch</span></td><td>gemessene Stufenwahl, Unschärfe nur über statischem Hintergrund, Rückfall flach</td></tr>
+          <tr><td>backdrop-filter fehlt oder ist langsam in alten WebViews</td><td><span class="grad mittel">mittel</span></td><td>Funktionsprüfung, Stufe 1 mit dunklerer Fläche, Kontrastprüfung</td></tr>
+          <tr><td>Bewegung erhöht die Latenz über 100 ms</td><td><span class="grad mittel">mittel</span></td><td>Übergänge ≤ 120 ms, nur transform und opacity, abschaltbar</td></tr>
+          <tr><td>Reproduzierbarkeit scheitert auch im selben Pfad</td><td><span class="grad mittel">mittel</span></td><td>Vergleich nennt die Dateien, gezielte Patches (P0.3)</td></tr>
+          <tr><td>ARM64 braucht weitere Pakete und Downloads</td><td><span class="grad mittel">mittel</span></td><td>vorher Liste mit Größen und Freigabe; nur die Vorlage qemu_aarch64_virt</td></tr>
+          <tr><td>A/B-Umschaltung macht das Abbild unstartbar</td><td><span class="grad mittel">mittel</span></td><td>nur virtuelle Datenträger, Fehlstartzähler, Test mit kaputtem Update</td></tr>
+          <tr><td>webOS-Eingabeverlust hat eine andere Ursache als die App</td><td><span class="grad mittel">mittel</span></td><td>Mitschnitt aus 0.7.0 bleibt aktiv; Ursache weiter offen geführt</td></tr>
+          <tr><td>persönliche adb-Kennung bei verändertem Code</td><td><span class="grad hoch">hoch</span></td><td>Rechteplan (P0.1), eigenes Testkonto (S3)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>Quelle: <span class="daten">docs/PLANUNG-0.8.md</span> im Zweig <span class="daten">entwicklung/0.7.0</span>. Nicht Teil von 0.8.0: Firmwareänderungen oder Installationen an realen Fernsehern, Gerätetreiber im Kern, Releases. Kein Merge, kein Tag, kein Push ohne Freigabe.</footer>
+</main>
+
+<script>
+(function () {
+  var tv = document.getElementById('tv');
+  var kacheln = Array.prototype.slice.call(document.querySelectorAll('.kachel'));
+  var info = document.getElementById('tvinfo');
+  var knoepfe = Array.prototype.slice.call(document.querySelectorAll('.stufen button'));
+  var texte = Array.prototype.slice.call(document.querySelectorAll('#stufentext div'));
+  var index = 0;
+
+  function markiere(i, fokussieren) {
+    index = (i + kacheln.length) % kacheln.length;
+    kacheln.forEach(function (k, n) { k.classList.toggle('fokus', n === index); });
+    info.textContent = kacheln[index].getAttribute('data-info');
+    if (fokussieren) kacheln[index].focus({ preventScroll: true });
+  }
+  function stufe(s) {
+    tv.setAttribute('data-stufe', s);
+    knoepfe.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-stufe') === s)); });
+    texte.forEach(function (t) { t.classList.toggle('an', t.getAttribute('data-s') === s); });
+    try { localStorage.setItem('tvs-stufe', s); } catch (e) { /* ohne Speicher weiter */ }
+  }
+  kacheln.forEach(function (k, n) {
+    k.addEventListener('click', function () { markiere(n, true); });
+    k.addEventListener('focus', function () { markiere(n, false); });
+  });
+  knoepfe.forEach(function (b) { b.addEventListener('click', function () { stufe(b.getAttribute('data-stufe')); }); });
+  tv.addEventListener('keydown', function (e) {
+    var spalten = 3, z = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: spalten, ArrowUp: -spalten }[e.key];
+    if (z === undefined) return;
+    e.preventDefault();
+    var ziel = index + z;
+    if (ziel < 0 || ziel >= kacheln.length) ziel = z > 0 ? Math.min(kacheln.length - 1, index + (z === 1 ? 1 : 0)) : Math.max(0, index - (z === -1 ? 1 : 0));
+    markiere(ziel, true);
+  });
+  var uhr = document.getElementById('uhr');
+  function zeit() { var d = new Date(); uhr.textContent = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
+  zeit(); setInterval(zeit, 30000);
+  try { var g = localStorage.getItem('tvs-stufe'); if (g) stufe(g); } catch (e) { /* Vorgabe bleibt */ }
+}());
+</script>

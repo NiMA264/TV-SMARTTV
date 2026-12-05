@@ -1,0 +1,10 @@
+q35-gut: qemu pid=136334
+q35-gut: Wurzelgeraet nicht gefunden
+q35-gut: dauer_s=22
+q35-erneut: qemu pid=136753
+q35-erneut: Wurzelgeraet nicht gefunden
+q35-erneut: dauer_s=18
+q35-manipuliert: qemu pid=136815
+q35-manipuliert: dauer_s=2
+q35-unsigniert: qemu pid=136829
+q35-unsigniert: dauer_s=4

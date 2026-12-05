@@ -1,0 +1,39 @@
+﻿== Kandidaten: belegt (du -sk), scheinbar, Dateien, Ordner, Symlinks, Mehrfachlinks
+vollbau-0.9-r1	belegt_kib=37187032	scheinbar=32728057900	dateien=2054756	ordner=122591	symlinks=4510	mehrfachlinks=980
+vollbau-0.9-s3/s3-x86-a4	belegt_kib=12417032	scheinbar=10630805950	dateien=762953	ordner=40626	symlinks=1351	mehrfachlinks=336
+laeufe	belegt_kib=32660644	scheinbar=34586100136	dateien=851	ordner=60	symlinks=0	mehrfachlinks=0
+quelle-0.9.0-fc7f0fc	belegt_kib=400520	scheinbar=401559553	dateien=3777	ordner=325	symlinks=0	mehrfachlinks=0
+quelle-0.9.0-9c8aa56	belegt_kib=421328	scheinbar=422207176	dateien=4085	ordner=339	symlinks=0	mehrfachlinks=0
+quelle-0.9.0-d932f58	belegt_kib=442940	scheinbar=444522452	dateien=4018	ordner=332	symlinks=0	mehrfachlinks=0
+quelle-0.9.0-fd806d0	belegt_kib=449844	scheinbar=451376232	dateien=4097	ordner=339	symlinks=0	mehrfachlinks=0
+quelle-0.9.0-459ef7c	belegt_kib=450156	scheinbar=451613744	dateien=4128	ordner=339	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-909956f	belegt_kib=462948	scheinbar=463443130	dateien=4772	ordner=359	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-1761d50	belegt_kib=462948	scheinbar=463443347	dateien=4772	ordner=359	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-6988619	belegt_kib=462948	scheinbar=463443318	dateien=4772	ordner=359	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-a2c17e0	belegt_kib=462952	scheinbar=463445458	dateien=4773	ordner=359	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-a835db5	belegt_kib=462952	scheinbar=463445840	dateien=4773	ordner=359	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-698507a	belegt_kib=462956	scheinbar=463448792	dateien=4774	ordner=359	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-306dc1b	belegt_kib=463224	scheinbar=463588304	dateien=4810	ordner=371	symlinks=0	mehrfachlinks=0
+quelle-0.9.1-75c839e	belegt_kib=463236	scheinbar=463593161	dateien=4811	ordner=372	symlinks=0	mehrfachlinks=0
+== absolute Symlinks aus Kandidaten nach aussen
+vollbau-0.9-r1 vollbau-0.9-r1/r1-arm-bbbbb/host/share/gettext -> /opt/tvsmart/vollbau-0.9-r1/r1-arm-bbbbb/host/share/gettext-tiny
+vollbau-0.9-r1 vollbau-0.9-r1/r1-arm-bbbbb/build/host-acl-2.3.2/include/acl -> /opt/tvsmart/vollbau-0.9-r1/r1-arm-bbbbb/build/host-acl-2.3.2/include
+vollbau-0.9-r1 vollbau-0.9-r1/r1-arm-bbbbb/build/host-acl-2.3.2/include/sys -> /opt/tvsmart/vollbau-0.9-r1/r1-arm-bbbbb/build/host-acl-2.3.2/include
+vollbau-0.9-r1 vollbau-0.9-r1/r1-arm-bbbbb/build/host-attr-2.5.2/include/attr -> /opt/tvsmart/vollbau-0.9-r1/r1-arm-bbbbb/build/host-attr-2.5.2/include
+vollbau-0.9-r1 vollbau-0.9-r1/r1-arm-bbbbb/staging -> /opt/tvsmart/vollbau-0.9-r1/r1-arm-bbbbb/host/aarch64-buildroot-linux-musl/sysroot
+vollbau-0.9-s3/s3-x86-a4 vollbau-0.9-s3/s3-x86-a4/host/share/gettext -> /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/host/share/gettext-tiny
+vollbau-0.9-s3/s3-x86-a4 vollbau-0.9-s3/s3-x86-a4/build/host-acl-2.3.2/include/acl -> /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/host-acl-2.3.2/include
+vollbau-0.9-s3/s3-x86-a4 vollbau-0.9-s3/s3-x86-a4/build/host-acl-2.3.2/include/sys -> /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/host-acl-2.3.2/include
+vollbau-0.9-s3/s3-x86-a4 vollbau-0.9-s3/s3-x86-a4/build/host-attr-2.5.2/include/attr -> /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/build/host-attr-2.5.2/include
+vollbau-0.9-s3/s3-x86-a4 vollbau-0.9-s3/s3-x86-a4/staging -> /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/host/x86_64-buildroot-linux-musl/sysroot
+== Symlinks aus aktiven Ordnern auf Kandidaten
+== BR2_EXTERNAL der aktiven Bauordner
+bau: 
+bau-aarch64: 
+bau-0.9-aarch64: 
+bau-0.9.1-c4: quelle-0.9.1-d59aef4
+bau-0.9.1-rp64: quelle-0.9.1-25da618
+== Prozesse mit cwd/Dateien unter den Kandidaten
+keine weiteren
+== Platz
+/dev/sdd       1081101176832 133643419648 892465401856  14% /

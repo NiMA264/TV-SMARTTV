@@ -1,0 +1,57 @@
+{
+  "lauf": "probe-06-medien",
+  "version": "0.8.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "medien"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 79,
+  "bestanden": 3,
+  "gescheitert": 2,
+  "pruefungen": [
+    {
+      "name": "J Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5270 ms seit Kernelstart, 12644 ms seit QEMU-Start"
+    },
+    {
+      "name": "J Mediathek listet die lokalen Dateien",
+      "ergebnis": "PASS",
+      "detail": "clip-mjpeg-mp2.avi, defekt-abgeschnitten.mp4, film-mpeg4-aac.mp4, musik-flac.flac, nur-untertitel.mkv, testton.wav, unbekannt.mp4"
+    },
+    {
+      "name": "J Film geöffnet: MPEG-4-Video und AAC-Ton dekodierbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"film-mpeg4-aac.mp4\",\"video\":\"mpeg4\",\"ton\":\"aac\",\"breite\":480,\"hoehe\":270,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":20000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J Medien",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:wiedergabe_mess"
+    },
+    {
+      "name": "J Tonausgang: 1000 Hz des Films, 660 Hz des FLAC, 440 Hz des AVI hörbar",
+      "ergebnis": "FAIL",
+      "detail": "1000 Hz 20 s, 660 Hz 0 s, 440 Hz 0 s; Folge 1000x40"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "g-medien: QEMU-PID in WSL 255",
+      "g-medien: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "72dc1fa537ae6fae69c91032b9026d6281aaaea1ba6b6243677e0cc05e7ff245"
+    },
+    "tonfolge": [
+      {
+        "ton": 1000,
+        "fenster": 40
+      }
+    ]
+  }
+}

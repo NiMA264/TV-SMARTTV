@@ -1,0 +1,48 @@
+2026-11-27T15:25:11Z start, Ziel /mnt/f/Projekte/TV-SMARTTV-archiv/bauordner-2026-11-27
+2026-11-27T15:26:14Z fingerabdruck_aktiv_vorher c598c5284aea6b58bd78ce4ec08755e06743a2d89573b15dcefc71039f0fcdc2
+2026-11-27T15:26:36Z == vollbau-0.8/x86-1: belegt 12074397696 B, scheinbar 9743780042 B
+2026-11-27T15:31:13Z vollbau-0.8/x86-1: manifest original # eintraege dateien=762514 ordner=40478 symlinks=1349 sonstige=0 dateibytes=9785896349 hardlinkgruppen=17
+2026-11-27T15:54:23Z vollbau-0.8/x86-1: tar 11179264000 B
+Zeilen 804358 / 804358, nur in A 0, nur in B 0
+2026-11-27T16:06:45Z vollbau-0.8/x86-1: ARCHIV GLEICH ORIGINAL (# tar_sha256 a4a12936d7156fdfa4d20deae626bec41856d205bb805e1d1326d40fa5550b27)
+2026-11-27T16:07:07Z == vollbau-0.8/x86-a: belegt 12711837696 B, scheinbar 10628303951 B
+2026-11-27T16:11:16Z vollbau-0.8/x86-a: manifest original # eintraege dateien=762953 ordner=40626 symlinks=1351 sonstige=0 dateibytes=11023397100 hardlinkgruppen=101
+2026-11-27T16:25:53Z vollbau-0.8/x86-a: tar 12064778240 B
+Zeilen 805031 / 805031, nur in A 0, nur in B 0
+2026-11-27T16:38:37Z vollbau-0.8/x86-a: ARCHIV GLEICH ORIGINAL (# tar_sha256 c8bec4f29fcd065d9066d732a16560fdae222df54299d959b365d43adb13b89d)
+2026-11-27T16:38:58Z == vollbau-0.8/x86-b: belegt 12711866368 B, scheinbar 10628303984 B
+2026-11-27T16:43:24Z vollbau-0.8/x86-b: manifest original # eintraege dateien=762953 ordner=40626 symlinks=1351 sonstige=0 dateibytes=11023397133 hardlinkgruppen=101
+2026-11-27T16:59:29Z vollbau-0.8/x86-b: tar 12064778240 B
+Zeilen 805031 / 805031, nur in A 0, nur in B 0
+2026-11-27T17:12:21Z vollbau-0.8/x86-b: ARCHIV GLEICH ORIGINAL (# tar_sha256 40df3e64c1995c46de272bcd2830704e70553216843e3ee3e1e9d1ae0929ee4f)
+2026-11-27T17:12:30Z == vollbau-0.8/arm-a: belegt 6659850240 B, scheinbar 6115354638 B
+2026-11-27T17:14:06Z vollbau-0.8/arm-a: manifest original # eintraege dateien=264444 ordner=20673 symlinks=918 sonstige=0 dateibytes=6160885695 hardlinkgruppen=18
+2026-11-27T17:22:40Z vollbau-0.8/arm-a: tar 6625525760 B
+Zeilen 286053 / 286053, nur in A 0, nur in B 0
+2026-11-27T17:38:36Z vollbau-0.8/arm-a: ARCHIV GLEICH ORIGINAL (# tar_sha256 a98117d4a4c7fc61f8a08359c59f7ed789251a11d2afe4d3b034fbfddbd21441)
+2026-11-27T17:38:49Z == vollbau-0.8/arm-b: belegt 6659829760 B, scheinbar 6115354715 B
+2026-11-27T17:41:20Z vollbau-0.8/arm-b: manifest original # eintraege dateien=264444 ordner=20673 symlinks=918 sonstige=0 dateibytes=6160885772 hardlinkgruppen=18
+2026-11-27T17:48:24Z vollbau-0.8/arm-b: tar 6625525760 B
+Zeilen 286053 / 286053, nur in A 0, nur in B 0
+2026-11-27T17:53:22Z vollbau-0.8/arm-b: ARCHIV GLEICH ORIGINAL (# tar_sha256 0ef68da3cd6fd9daaa2234167d2c8ca40541067bdcbdf9137fdd975a2de714d9)
+2026-11-27T17:53:44Z == bau-1: belegt 12674752512 B, scheinbar 10486181918 B
+2026-11-27T17:58:33Z bau-1: manifest original # eintraege dateien=761631 ordner=40297 symlinks=1336 sonstige=0 dateibytes=10881271151 hardlinkgruppen=101
+2026-11-27T18:14:41Z bau-1: tar 11919749120 B
+Zeilen 803365 / 803365, nur in A 0, nur in B 0
+2026-11-27T18:27:13Z bau-1: ARCHIV GLEICH ORIGINAL (# tar_sha256 d362101287e47eb38f5faaf491f264d0d9ca9d817fcf4a033bb8255e91a9bb01)
+2026-11-27T18:27:37Z == bau-2: belegt 12675354624 B, scheinbar 10486875410 B
+2026-11-27T18:31:56Z bau-2: manifest original # eintraege dateien=761627 ordner=40297 symlinks=1336 sonstige=0 dateibytes=10881964649 hardlinkgruppen=101
+2026-11-27T18:49:45Z bau-2: tar 11920455680 B
+Zeilen 803361 / 803361, nur in A 0, nur in B 0
+2026-11-27T19:03:18Z bau-2: ARCHIV GLEICH ORIGINAL (# tar_sha256 81bcd6845255df80064acbc529b5128b3bac35eaf6c51aabd6e1c7fa8c8a9395)
+2026-11-27T19:03:18Z == Gewinnrechnung (Bloecke, die nur in den Kandidaten liegen)
+frei_werdend_bytes 72959172608
+mit_anderen_ordnern_geteilt_bytes 701526016 dateien 217
+2026-11-27T19:05:12Z == Wiederherstellungsprobe vollbau-0.8/arm-a
+2026-11-27T19:13:50Z entpackt, Exit 0
+Zeilen 286053 / 286053, nur in A 0, nur in B 0
+2026-11-27T19:18:57Z WIEDERHERSTELLUNG GLEICH ORIGINAL (Inhalt, Modus, Besitzer, mtime ns, Symlinks, Hardlinks, xattrs)
+2026-11-27T19:20:08Z fingerabdruck_aktiv_nachher c598c5284aea6b58bd78ce4ec08755e06743a2d89573b15dcefc71039f0fcdc2
+2026-11-27T19:20:08Z aktive Ordner unveraendert
+2026-11-27T19:42:54Z tar.sha256 geschrieben
+2026-11-27T19:42:54Z ende FEHLER=0

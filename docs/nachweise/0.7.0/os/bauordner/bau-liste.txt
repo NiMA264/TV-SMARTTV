@@ -1,0 +1,14 @@
+# Bauordner /opt/tvsmart/bau, erstellt 2026-11-24T04:15:58Z
+# Spalten: KB  Dateien  Pfad
+4	1	/opt/tvsmart/bau/Makefile
+11005284	747217	/opt/tvsmart/bau/build
+710636	13800	/opt/tvsmart/bau/host
+100540	7	/opt/tvsmart/bau/images
+519316	428	/opt/tvsmart/bau/legal-info
+0	0	/opt/tvsmart/bau/staging
+41472	166	/opt/tvsmart/bau/target
+# gesamt KB: 12377688, Dateien: 761631
+# Dateien mit weiteren harten Links (z. B. in /opt/tvsmart/dl): 335
+# Verweise von ausserhalb (symbolische Links nach bau):
+/opt/tvsmart/bau/staging
+/opt/tvsmart/bau-2/staging

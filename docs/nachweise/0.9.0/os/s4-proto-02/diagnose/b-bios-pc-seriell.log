@@ -1,0 +1,1092 @@
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+    141,753    141,753  board_init_f
+    244,585    102,832  board_init_r
+    441,723    197,138  eth_common_init
+    519,607     77,884  eth_initialize
+    550,879     31,272  main_loop
+    764,933    214,054  bootm_start
+    765,186        253  boot_get_kernel
+    803,998     38,812  fit_image_load
+    804,797        799  fit_image_load
+    804,816         19  fit_image_load
+    881,810     76,994  fit_image_load
+  1,395,435    513,625  fit_image_load
+  1,395,507         72  fit_image_load
+  1,395,689        182  fit_image_load
+  1,395,749         60  fit_image_load
+  1,395,847         98  fit_image_load
+  1,435,863     40,016  fit_image_load
+  1,436,169        306  fit_image_load
+  1,436,176          7  fit_image_load
+  1,783,688    347,512  fit_image_load
+  1,783,721         33  fit_image_load
+  1,783,742         21  fit_image_load
+  1,783,772         30  fit_image_load
+  1,820,203     36,431  fit_image_load
+  2,330,820    510,617  bootm_load_os
+  2,449,945    119,125  start_kernel
+
+Accumulated time:
+                 6,478  dm_f
+                 7,598  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+  3,377,060  3,377,060  board_init_f
+  3,543,510    166,450  board_init_r
+  3,744,486    200,976  eth_common_init
+  3,818,720     74,234  eth_initialize
+  3,849,265     30,545  main_loop
+  4,023,718    174,453  bootm_start
+  4,023,960        242  boot_get_kernel
+  4,061,712     37,752  fit_image_load
+  4,062,570        858  fit_image_load
+  4,062,591         21  fit_image_load
+  4,143,673     81,082  fit_image_load
+  4,686,859    543,186  fit_image_load
+  4,686,940         81  fit_image_load
+  4,687,163        223  fit_image_load
+  4,687,233         70  fit_image_load
+  4,687,350        117  fit_image_load
+  4,725,058     37,708  fit_image_load
+  4,725,229        171  fit_image_load
+  4,725,231          2  fit_image_load
+  5,071,087    345,856  fit_image_load
+  5,071,130         43  fit_image_load
+  5,071,163         33  fit_image_load
+  5,071,196         33  fit_image_load
+  5,103,139     31,943  fit_image_load
+  5,580,063    476,924  bootm_load_os
+  5,716,935    136,872  start_kernel
+
+Accumulated time:
+                 6,671  dm_f
+                10,693  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+  6,696,906  6,696,906  board_init_f
+  6,891,862    194,956  board_init_r
+  7,131,270    239,408  eth_common_init
+  7,212,763     81,493  eth_initialize
+  7,245,582     32,819  main_loop
+  7,443,678    198,096  bootm_start
+  7,443,983        305  boot_get_kernel
+  7,483,804     39,821  fit_image_load
+  7,484,658        854  fit_image_load
+  7,484,694         36  fit_image_load
+  7,566,769     82,075  fit_image_load
+  8,136,990    570,221  fit_image_load
+  8,137,075         85  fit_image_load
+  8,137,260        185  fit_image_load
+  8,137,320         60  fit_image_load
+  8,137,420        100  fit_image_load
+  8,180,067     42,647  fit_image_load
+  8,180,386        319  fit_image_load
+  8,180,388          2  fit_image_load
+  8,554,112    373,724  fit_image_load
+  8,554,155         43  fit_image_load
+  8,554,187         32  fit_image_load
+  8,554,225         38  fit_image_load
+  8,591,523     37,298  fit_image_load
+  9,085,937    494,414  bootm_load_os
+  9,228,068    142,131  start_kernel
+
+Accumulated time:
+                 7,136  dm_f
+                15,792  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 10,231,795 10,231,795  board_init_f
+ 10,412,910    181,115  board_init_r
+ 10,618,055    205,145  eth_common_init
+ 10,694,595     76,540  eth_initialize
+ 10,726,901     32,306  main_loop
+ 10,921,147    194,246  bootm_start
+ 10,921,390        243  boot_get_kernel
+ 10,962,423     41,033  fit_image_load
+ 10,963,301        878  fit_image_load
+ 10,963,322         21  fit_image_load
+ 11,050,148     86,826  fit_image_load
+ 11,602,383    552,235  fit_image_load
+ 11,602,457         74  fit_image_load
+ 11,602,642        185  fit_image_load
+ 11,602,701         59  fit_image_load
+ 11,602,800         99  fit_image_load
+ 11,644,708     41,908  fit_image_load
+ 11,644,951        243  fit_image_load
+ 11,644,953          2  fit_image_load
+ 12,024,881    379,928  fit_image_load
+ 12,024,941         60  fit_image_load
+ 12,025,007         66  fit_image_load
+ 12,025,058         51  fit_image_load
+ 12,061,845     36,787  fit_image_load
+ 12,582,695    520,850  bootm_load_os
+ 12,731,515    148,820  start_kernel
+
+Accumulated time:
+                 7,324  dm_f
+                 7,710  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 43,928,401 43,928,401  board_init_f
+ 44,537,819    609,418  board_init_r
+ 45,230,727    692,908  eth_common_init
+ 45,378,389    147,662  eth_initialize
+ 45,460,689     82,300  main_loop
+ 46,118,111    657,422  bootm_start
+ 46,118,947        836  boot_get_kernel
+ 46,260,579    141,632  fit_image_load
+ 46,263,852      3,273  fit_image_load
+ 46,263,944         92  fit_image_load
+ 46,549,991    286,047  fit_image_load
+ 48,424,125  1,874,134  fit_image_load
+ 48,424,351        226  fit_image_load
+ 48,425,072        721  fit_image_load
+ 48,425,281        209  fit_image_load
+ 48,425,601        320  fit_image_load
+ 48,560,418    134,817  fit_image_load
+ 48,561,289        871  fit_image_load
+ 48,561,296          7  fit_image_load
+ 49,835,025  1,273,729  fit_image_load
+ 49,835,235        210  fit_image_load
+ 49,835,324         89  fit_image_load
+ 49,835,445        121  fit_image_load
+ 49,948,576    113,131  fit_image_load
+ 51,686,777  1,738,201  bootm_load_os
+ 52,177,077    490,300  start_kernel
+
+Accumulated time:
+                27,141  dm_f
+                32,980  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 17,409,359 17,409,359  board_init_f
+ 17,575,293    165,934  board_init_r
+ 17,790,996    215,703  eth_common_init
+ 17,866,639     75,643  eth_initialize
+ 17,900,058     33,419  main_loop
+ 18,098,754    198,696  bootm_start
+ 18,099,010        256  boot_get_kernel
+ 18,140,814     41,804  fit_image_load
+ 18,141,651        837  fit_image_load
+ 18,141,671         20  fit_image_load
+ 18,232,751     91,080  fit_image_load
+ 18,792,766    560,015  fit_image_load
+ 18,792,867        101  fit_image_load
+ 18,793,055        188  fit_image_load
+ 18,793,153         98  fit_image_load
+ 18,793,257        104  fit_image_load
+ 18,837,067     43,810  fit_image_load
+ 18,837,272        205  fit_image_load
+ 18,837,274          2  fit_image_load
+ 19,212,123    374,849  fit_image_load
+ 19,212,156         33  fit_image_load
+ 19,212,176         20  fit_image_load
+ 19,212,207         31  fit_image_load
+ 19,249,862     37,655  fit_image_load
+ 19,785,476    535,614  bootm_load_os
+ 19,935,069    149,593  start_kernel
+
+Accumulated time:
+                 6,551  dm_f
+                13,440  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 21,035,987 21,035,987  board_init_f
+ 21,208,764    172,777  board_init_r
+ 21,426,363    217,599  eth_common_init
+ 21,505,309     78,946  eth_initialize
+ 21,545,784     40,475  main_loop
+ 21,744,436    198,652  bootm_start
+ 21,744,769        333  boot_get_kernel
+ 21,788,220     43,451  fit_image_load
+ 21,789,171        951  fit_image_load
+ 21,789,192         21  fit_image_load
+ 21,877,275     88,083  fit_image_load
+ 22,478,488    601,213  fit_image_load
+ 22,478,578         90  fit_image_load
+ 22,478,801        223  fit_image_load
+ 22,478,867         66  fit_image_load
+ 22,478,972        105  fit_image_load
+ 22,523,538     44,566  fit_image_load
+ 22,523,718        180  fit_image_load
+ 22,523,719          1  fit_image_load
+ 22,936,641    412,922  fit_image_load
+ 22,936,691         50  fit_image_load
+ 22,936,887        196  fit_image_load
+ 22,936,926         39  fit_image_load
+ 22,977,951     41,025  fit_image_load
+ 23,537,484    559,533  bootm_load_os
+ 23,691,094    153,610  start_kernel
+
+Accumulated time:
+                 8,841  dm_f
+                 8,859  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 24,791,026 24,791,026  board_init_f
+ 24,992,609    201,583  board_init_r
+ 25,227,894    235,285  eth_common_init
+ 25,310,741     82,847  eth_initialize
+ 25,346,609     35,868  main_loop
+ 25,551,996    205,387  bootm_start
+ 25,552,480        484  boot_get_kernel
+ 25,595,724     43,244  fit_image_load
+ 25,596,971      1,247  fit_image_load
+ 25,597,011         40  fit_image_load
+ 25,687,321     90,310  fit_image_load
+ 26,295,095    607,774  fit_image_load
+ 26,295,175         80  fit_image_load
+ 26,295,452        277  fit_image_load
+ 26,295,574        122  fit_image_load
+ 26,295,702        128  fit_image_load
+ 26,344,716     49,014  fit_image_load
+ 26,344,897        181  fit_image_load
+ 26,344,898          1  fit_image_load
+ 26,755,998    411,100  fit_image_load
+ 26,756,037         39  fit_image_load
+ 26,756,061         24  fit_image_load
+ 26,756,097         36  fit_image_load
+ 26,795,455     39,358  fit_image_load
+ 27,384,142    588,687  bootm_load_os
+ 27,533,500    149,358  start_kernel
+
+Accumulated time:
+                 9,079  dm_f
+                11,569  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 28,614,409 28,614,409  board_init_f
+ 28,802,135    187,726  board_init_r
+ 29,030,985    228,850  eth_common_init
+ 29,110,539     79,554  eth_initialize
+ 29,144,157     33,618  main_loop
+ 29,346,781    202,624  bootm_start
+ 29,347,183        402  boot_get_kernel
+ 29,393,302     46,119  fit_image_load
+ 29,394,251        949  fit_image_load
+ 29,394,275         24  fit_image_load
+ 29,493,528     99,253  fit_image_load
+ 30,072,611    579,083  fit_image_load
+ 30,072,687         76  fit_image_load
+ 30,072,877        190  fit_image_load
+ 30,072,937         60  fit_image_load
+ 30,073,036         99  fit_image_load
+ 30,118,221     45,185  fit_image_load
+ 30,118,602        381  fit_image_load
+ 30,118,606          4  fit_image_load
+ 30,546,371    427,765  fit_image_load
+ 30,546,418         47  fit_image_load
+ 30,546,453         35  fit_image_load
+ 30,546,504         51  fit_image_load
+ 30,587,778     41,274  fit_image_load
+ 31,128,471    540,693  bootm_load_os
+ 31,282,725    154,254  start_kernel
+
+Accumulated time:
+                11,088  dm_f
+                 8,852  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+ 32,393,097 32,393,097  board_init_f
+ 32,572,300    179,203  board_init_r
+ 32,791,445    219,145  eth_common_init
+ 32,870,795     79,350  eth_initialize
+ 32,904,857     34,062  main_loop
+ 33,113,832    208,975  bootm_start
+ 33,114,078        246  boot_get_kernel
+ 33,158,617     44,539  fit_image_load
+ 33,159,461        844  fit_image_load
+ 33,159,483         22  fit_image_load
+ 33,251,924     92,441  fit_image_load
+ 33,860,117    608,193  fit_image_load
+ 33,860,232        115  fit_image_load
+ 33,860,435        203  fit_image_load
+ 33,860,502         67  fit_image_load
+ 33,860,609        107  fit_image_load
+ 33,905,588     44,979  fit_image_load
+ 33,905,794        206  fit_image_load
+ 33,905,797          3  fit_image_load
+ 34,304,097    398,300  fit_image_load
+ 34,304,141         44  fit_image_load
+ 34,304,171         30  fit_image_load
+ 34,304,220         49  fit_image_load
+ 34,340,406     36,186  fit_image_load
+ 34,921,179    580,773  bootm_load_os
+ 35,077,245    156,066  start_kernel
+
+Accumulated time:
+                 7,740  dm_f
+                 9,309  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot from SPI
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+CPU:   QEMU TCG CPU version 2.5+
+DRAM:  1 GiB
+Core:  22 devices, 15 uclasses, devicetree: separate
+Flash: ## Unknown flash on Bank 1 - Size = 0x00000000 = 0 MB
+0 Bytes
+Loading Environment from nowhere... OK
+Model: QEMU x86 (I440FX)
+Net:   e1000: 52:54:00:12:34:56
+       eth0: e1000#0
+[?25h
+TVS-PROTO start
+TVS-PROTO flash leer, schreiben
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+Error: end address (0xffdc0fff) not in flash!
+Bad address format
+TVS-PROTO flash_fehler
+## Loading kernel (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux (vmlinux, flach, gzip -9n)
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  gzip compressed
+     Data Start:   0x100000e8
+     Data Size:    6413363 Bytes = 6.1 MiB
+     Architecture: AMD x86_64
+     OS:           Linux
+     Load Address: 0x01000000
+     Entry Point:  0x00000000
+     Hash algo:    sha256
+     Hash value:   a63167c5d67e6082852a237e1c724c547f7288f9ad5a765f57fa6dae5ec7085d
+   Verifying Hash Integrity ... sha256+ OK
+## Loading setup (any) from FIT Image at 10000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'setup' setup subimage
+     Description:  Linux setup.bin
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         x86 setup.bin
+     Compression:  uncompressed
+     Data Start:   0x1061de14
+     Data Size:    14748 Bytes = 14.4 KiB
+     Hash algo:    sha256
+     Hash value:   0002dae3c8401aaef251b0e48cff23cd7d9716f1baa95f207dab2e9a0778c0d4
+   Verifying Hash Integrity ... sha256+ OK
+   Loading setup from 0x1061de14 to 0x00090000
+Working FDT set to 0
+Working FDT set to 10000000
+TVS-PROTO geprueft rolle=system
+   Uncompressing Kernel Image to 1000000
+Setup at 0x090000
+Kernel command line: "root=/dev/vdb ro rootwait console=ttyS0,115200 loglevel=7 panic=0 tvs.modus=prototyp"
+Not enough memory for DTB setup data
+
+Starting kernel ...
+
+Timer summary in microseconds (29 records):
+       Mark    Elapsed  Stage
+          0          0  reset
+116,014,666116,014,666  board_init_f
+116,541,321    526,655  board_init_r
+117,170,189    628,868  eth_common_init
+117,309,738    139,549  eth_initialize
+117,386,364     76,626  main_loop
+117,974,606    588,242  bootm_start
+117,975,378        772  boot_get_kernel
+118,096,038    120,660  fit_image_load
+118,099,427      3,389  fit_image_load
+118,099,509         82  fit_image_load
+118,335,914    236,405  fit_image_load
+120,081,291  1,745,377  fit_image_load
+120,081,599        308  fit_image_load
+120,082,226        627  fit_image_load
+120,082,439        213  fit_image_load
+120,082,781        342  fit_image_load
+120,251,370    168,589  fit_image_load
+120,252,245        875  fit_image_load
+120,252,255         10  fit_image_load
+121,800,259  1,548,004  fit_image_load
+121,800,434        175  fit_image_load
+121,800,540        106  fit_image_load
+121,800,698        158  fit_image_load
+122,001,059    200,361  fit_image_load
+124,130,557  2,129,498  bootm_load_os
+124,627,269    496,712  start_kernel
+
+Accumulated time:
+                23,468  dm_f
+                31,013  dm_r
+Resetting the board...
+
+U-Boot SPL 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+Trying to boot fro

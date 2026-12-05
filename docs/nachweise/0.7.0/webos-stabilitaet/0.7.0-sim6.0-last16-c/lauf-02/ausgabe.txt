@@ -1,0 +1,54 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.7.0
+Zeit: 2026-11-23T10:30:54.062Z
+IPK SHA-256: a633c0be51e6fcc81fab75c9b533abab6bebf2fe55cea3e68a077681af2eaad6
+Inhalt SHA-256: 8bbe37e49ba0f2de6a459a6f890e39503e7817b231377aad240b1c2422625a43
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+PASS  Bildschirmfoto 01-start ist nicht leer
+PASS  Fernbedienung rechts
+PASS  Fernbedienung links
+PASS  Fernbedienung runter
+PASS  Fernbedienung hoch
+PASS  App-Übersicht: fehlende Plattformfunktion wird ehrlich gezeigt
+PASS  Zurück (461) führt zum Start mit alter Markierung
+PASS  Medienbibliothek öffnet
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Bildadresse gespeichert
+PASS  Bild wird wirklich angezeigt
+PASS  Zurück schließt den Betrachter
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Tonadresse gespeichert
+FAIL  Ton läuft wirklich
+      {"zeit":"2026-11-23T10:31:50.100Z","sichtbar":"visible","fokus":true,"tag":"AUDIO","bereit":1,"netz":1,"pausiert":false,"position":0,"dauer":4,"fehler":null,"quelle":"http://127.0.0.1:59757/testton.wav","anfragen":["2026-11-23T10:31:34.270Z /testbild.png - 200","2026-11-23T10:31:40.320Z /testton.wav bytes=0- 206"]}
+FAIL  OK pausiert
+PASS  Zurück schließt den Tonspieler
+FAIL  Eingabefeld öffnet sich
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Videoadresse gespeichert
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Video läuft wirklich
+      {"h264":"probably"} {"zeit":"2026-11-23T10:32:12.501Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":["2026-11-23T10:31:34.270Z /testbild.png - 200","2026-11-23T10:31:40.320Z /testton.wav bytes=0- 206"]}
+PASS  Bildschirmfoto 02-video ist nicht leer
+FAIL  zurück in der Medienbibliothek
+      {"titel":"Start","fokus":"Netzwerk","meldung":"","netz":"Verbunden","ebene":"","namen":["Apps","Medien","Netzwerk","Updates","Einstellungen"]}
+PASS  Bildschirmfoto 03-medien ist nicht leer
+FAIL  Netzwerk zeigt echten Zustand
+      {"titel":"Start","fokus":"Netzwerk","meldung":"","netz":"Verbunden","ebene":"","namen":["Apps","Medien","Netzwerk","Updates","Einstellungen"]}
+PASS  Bildschirmfoto 04-netzwerk ist nicht leer
+FAIL  Ablauf ohne Ausnahme
+      Error: Zeitüberschreitung: Runtime.evaluate
+    at Timeout._onTimeout (file:///F:/Projekte/TV-SMARTTV/werkzeuge/cdp.mjs:37:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+
+Ergebnis: 29 PASS, 8 FAIL

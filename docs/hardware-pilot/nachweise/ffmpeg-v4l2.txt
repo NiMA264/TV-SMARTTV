@@ -1,0 +1,5 @@
+#define CONFIG_V4L2_M2M 1
+h264_v4l2m2m
+hevc_v4l2m2m
+mpeg2_v4l2m2m
+vp9_v4l2m2m

@@ -1,0 +1,18 @@
+./build/host-automake-1.16.5/bin/aclocal ./build/host-automake-1.16.5/bin/aclocal-1.16 
+./build/host-automake-1.16.5/bin/automake ./build/host-automake-1.16.5/bin/automake-1.16 
+./build/host-e2fsprogs-1.47.3/lib/e2p/libe2p.a ./build/host-e2fsprogs-1.47.3/lib/libe2p.a 
+./build/host-e2fsprogs-1.47.3/lib/e2p/libe2p.so.2.3 ./build/host-e2fsprogs-1.47.3/lib/libe2p.so ./build/host-e2fsprogs-1.47.3/lib/libe2p.so.2 ./build/host-e2fsprogs-1.47.3/lib/libe2p.so.2.3 
+./build/host-e2fsprogs-1.47.3/lib/et/libcom_err.a ./build/host-e2fsprogs-1.47.3/lib/libcom_err.a 
+./build/host-e2fsprogs-1.47.3/lib/et/libcom_err.so.2.1 ./build/host-e2fsprogs-1.47.3/lib/libcom_err.so ./build/host-e2fsprogs-1.47.3/lib/libcom_err.so.2 ./build/host-e2fsprogs-1.47.3/lib/libcom_err.so.2.1 
+./build/host-e2fsprogs-1.47.3/lib/ext2fs/libext2fs.a ./build/host-e2fsprogs-1.47.3/lib/libext2fs.a 
+./build/host-e2fsprogs-1.47.3/lib/ext2fs/libext2fs.so.2.4 ./build/host-e2fsprogs-1.47.3/lib/libext2fs.so ./build/host-e2fsprogs-1.47.3/lib/libext2fs.so.2 ./build/host-e2fsprogs-1.47.3/lib/libext2fs.so.2.4 
+./build/host-e2fsprogs-1.47.3/lib/libss.a ./build/host-e2fsprogs-1.47.3/lib/ss/libss.a 
+./build/host-e2fsprogs-1.47.3/lib/libss.so ./build/host-e2fsprogs-1.47.3/lib/libss.so.2 ./build/host-e2fsprogs-1.47.3/lib/libss.so.2.0 ./build/host-e2fsprogs-1.47.3/lib/ss/libss.so.2.0 
+./build/host-e2fsprogs-1.47.3/lib/libsupport.a ./build/host-e2fsprogs-1.47.3/lib/support/libsupport.a 
+./build/host-python3-3.14.5/libpython3.14.so ./build/host-python3-3.14.5/libpython3.14.so.1.0 
+./host/bin/aclocal ./host/bin/aclocal-1.16 
+./host/bin/automake ./host/bin/automake-1.16 
+./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-c++.br_real ./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-g++.br_real 
+./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-cc.br_real ./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-gcc-14.3.0.br_real ./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-gcc.br_real 
+./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-ld ./host/opt/ext-toolchain/bin/aarch64-buildroot-linux-musl-ld.bfd 
+./legal-info/host-sources/libzlib-1.3.2/zlib-1.3.2.tar.xz ./legal-info/sources/libzlib-1.3.2/zlib-1.3.2.tar.xz 

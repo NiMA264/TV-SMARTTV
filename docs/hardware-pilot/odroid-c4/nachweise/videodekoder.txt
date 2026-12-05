@@ -1,0 +1,59 @@
+== Kernel .config: Video und Medien
+CONFIG_MEDIA_SUPPORT=y
+CONFIG_VIDEO_DEV=y
+CONFIG_V4L2_MEM2MEM_DEV=y
+CONFIG_VIDEOBUF2_DMA_CONTIG=y
+CONFIG_STAGING_MEDIA=y
+CONFIG_VIDEO_MESON_VDEC=y
+CONFIG_MESON_CANVAS=y
+== Devicetree (aus linux.dtb): Videodekoder-Knoten
+2485-
+2486-		video-decoder@ff620000 {
+2487:			compatible = "amlogic,sm1-vdec";
+2488-			reg = <0x00 0xff620000 0x00 0x10000 0x00 0xffd0e180 0x00 0xe4>;
+2489-			reg-names = "dos", "esparser";
+2490-			interrupts = <0x00 0x2c 0x01 0x00 0x20 0x01>;
+2491-			interrupt-names = "vdec", "esparser";
+2492-			amlogic,ao-sysctrl = <0x12>;
+2493-			amlogic,canvas = <0x21>;
+2494-			clocks = <0x02 0x2e 0x02 0x10 0x02 0xcc 0x02 0xcf 0x02 0xd2>;
+2495-			clock-names = "dos_parser", "dos", "vdec_1", "vdec_hevc", "vdec_hevcf";
+2496-			resets = <0x05 0x28>;
+2497-			reset-names = "esparser";
+== Treiber: Name in VIDIOC_QUERYCAP, Faehigkeiten, Formate
+458:	strscpy(cap->driver, "meson-vdec", sizeof(cap->driver));
+459:	strscpy(cap->card, "Amlogic Video Decoder", sizeof(cap->card));
+1083:	vdev->device_caps = V4L2_CAP_VIDEO_M2M_MPLANE | V4L2_CAP_STREAMING;
+18:		.pixfmt = V4L2_PIX_FMT_H264,
+== Treiber im Kernel gebaut
+10
+2
+== FFmpeg (C4-Bau): V4L2-M2M-Dekoder und Hilfsfilter
+#define CONFIG_V4L2_M2M 1
+#define CONFIG_H264_MP4TOANNEXB_BSF 1
+#define CONFIG_VP9_SUPERFRAME_SPLIT_BSF 1
+#define CONFIG_H264_V4L2M2M_DECODER 1
+#define CONFIG_HEVC_V4L2M2M_DECODER 1
+#define CONFIG_MPEG4_V4L2M2M_DECODER 1
+#define CONFIG_MPEG2_V4L2M2M_DECODER 1
+#define CONFIG_VP8_V4L2M2M_DECODER 1
+#define CONFIG_VP9_V4L2M2M_DECODER 1
+#define CONFIG_MPEG2VIDEO_ENCODER 1
+== FFmpeg-Anforderungen an das Geraet (Quelle)
+44:    if (cap->capabilities & V4L2_CAP_VIDEO_M2M)
+56:    if (cap->capabilities & V4L2_CAP_VIDEO_M2M_MPLANE)
+/opt/tvsmart/bau-0.9.1-c4/build/ffmpeg-6.1.5/libavcodec/v4l2_m2m_dec.c:115:    sub.type = V4L2_EVENT_SOURCE_CHANGE;
+/opt/tvsmart/bau-0.9.1-c4/build/ffmpeg-6.1.5/libavcodec/v4l2_context.c:194:    if (evt.type != V4L2_EVENT_SOURCE_CHANGE)
+232:        .cmd = V4L2_DEC_CMD_STOP,
+65:#ifdef V4L2_PIX_FMT_NV12M
+71:#ifdef V4L2_PIX_FMT_YUV420M
+== Programme im Zielsystem
+-rwxr-xr-x 1 root root 1112752 Nov 30 20:59 /opt/tvsmart/bau-0.9.1-c4/target/usr/bin/tvs-oberflaeche
+-rwxr-xr-x 1 root root   18120 Nov 30 20:59 /opt/tvsmart/bau-0.9.1-c4/target/usr/bin/tvs-vdec-pruefung
+7
+== Profil im Zielsystem
+name=odroid-c4
+klasse=referenzhardware
+speicher.geraet=/dev/mmcblk0p5
+video=ffmpeg-software
+video.dekoder=v4l2m2m

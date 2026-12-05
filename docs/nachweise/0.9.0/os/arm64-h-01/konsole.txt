@@ -1,0 +1,14 @@
+﻿Lauf arm64-h-01, Abbild 2736ead6ec3b93a3514963323e8b1740dc2845a97b34ab4b2d91360d566d705b, U-Boot c837b677a56720ac9b3ecde0f357736c2e5fe686f1ac9c63f2de6a1dea435cd7
+
+== Teil grund
+INFO  a-arm64: QEMU-PID in WSL 237
+FAIL  A Start  (Zeitüberschreitung beim Warten auf TVS:start)
+FAIL  B Eingabe  (Zeitüberschreitung beim Warten auf TVS:taste)
+FAIL  C Einstellungen über Neustart  (Zeitüberschreitung beim Warten auf TVS:taste)
+FAIL  D Netzwerk  (Zeitüberschreitung beim Warten auf TVS:taste)
+FAIL  E Medien  (Zeitüberschreitung beim Warten auf TVS:taste)
+INFO  a-arm64: beendet über QMP quit; eigener QEMU übrig keiner
+FAIL  E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar  (1000 Hz 0 s, 660 Hz 0 s)
+
+0 PASS, 6 FAIL, 395 s
+exit 1

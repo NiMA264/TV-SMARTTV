@@ -1,0 +1,29 @@
+#!/bin/sh
+# Hardwarebericht fuer die Abnahme auf Referenzhardware (nur lesend, BusyBox): Anzeige, Ton, Fernbedienung, CEC,
+# Video, Netz, Datentraeger, Temperatur. Jede Zeile beginnt mit TVS:hw, damit das serielle Protokoll auswertbar ist.
+z() { printf 'TVS:hw %s %s\n' "$1" "$2"; }
+z kernel "$(uname -r) $(uname -m)"
+z profil "$(sed -n 's/^name=//p' /etc/tvs/profil.conf) $(sed -n 's/^version=//p' /etc/tvs/bau.conf)"
+for c in /sys/class/drm/card*-*; do
+	[ -e "$c/status" ] || continue
+	z anzeige "$(basename "$c") status=$(cat "$c/status") modi=$(tr '\n' ' ' < "$c/modes" 2>/dev/null | cut -c1-200)"
+done
+[ -r /proc/asound/cards ] && while read -r l; do z ton "$l"; done < /proc/asound/cards
+for r in /sys/class/rc/rc*; do
+	[ -d "$r" ] || continue
+	z fernbedienung "$(basename "$r") treiber=$(sed -n 's/^DRV_NAME=//p' "$r/uevent") tabelle=$(sed -n 's/^NAME=//p' "$r/uevent") protokolle=$(cat "$r/protocols" 2>/dev/null)"
+done
+grep -E '^N: Name=' /proc/bus/input/devices 2>/dev/null | while read -r l; do z eingabe "$l"; done
+for c in /dev/cec*; do [ -c "$c" ] && z cec "$(/usr/bin/tvs-cec --geraet "$c" --nur-pruefen)"; done
+/usr/bin/tvs-vdec-pruefung 2>/dev/null | while read -r l; do z video "$l"; done
+for n in /sys/class/net/*; do
+	i=$(basename "$n"); [ "$i" = lo ] && continue
+	z netz "$i zustand=$(cat "$n/operstate") mac=$(cat "$n/address") geschwindigkeit=$(cat "$n/speed" 2>/dev/null)"
+done
+for b in /sys/block/mmcblk* /sys/block/sd*; do
+	[ -d "$b" ] && z datentraeger "$(basename "$b") sektoren=$(cat "$b/size") wechselbar=$(cat "$b/removable")"
+done
+for t in /sys/class/thermal/thermal_zone*; do
+	[ -r "$t/temp" ] && z temperatur "$(cat "$t/type")=$(cat "$t/temp")"
+done
+exit 0

@@ -1,0 +1,17 @@
+﻿== nachher 2026-11-29T14:01:47Z
+== Gegenstuecke der 217 Inoden mit Links ausserhalb der vier
+summe_hl_aussen 0e627a9b61c0096e35a4ca660e820edd8a0ad32897a49bde62cc26a214591404  -
+== dl (Download-Cache): Inhalt
+summe_dl 2156b7c41cac2cece491f03d53eb65c4f3b633f76dbc9451e2249ce4bd1dd3cc  -
+== Fingerabdruck aktiver Ordner (Liste wie nachpruefung.sh) plus Exporte und s3-x86-a4/b4
+fingerabdruck_alt babf914f2e6a1179c563d678f37a350d5155c5e93ce1b966614b38dd5a72e5b5  -
+fingerabdruck_neu a63684ffaede8b6a89221530aa6468cabc8dce1648a9c820e0743d069276363d  -
+verdeckt: 0 0 0 0 Eintraege sichtbar
+== make -n in /opt/tvsmart/bau
+rc=0 zeilen=110 verweise_auf_die_vier=0
+== make -n in /opt/tvsmart/bau-0.9-aarch64
+rc=0 zeilen=113 verweise_auf_die_vier=0
+== make -n in /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4
+rc=0 zeilen=110 verweise_auf_die_vier=0
+toolchains: x86_64-linux-gcc.br_real (Buildroot 2026.02.3) 14.3.0 / aarch64-linux-gcc.br_real (Buildroot 2021.11-18033-g83947c7bb6) 14.3.0
+== nach Verlassen des Namensraums sichtbar: s3-arm-a3 s3-arm-b3 s3-x86-a s3-x86-a4 s3-x86-b s3-x86-b4 

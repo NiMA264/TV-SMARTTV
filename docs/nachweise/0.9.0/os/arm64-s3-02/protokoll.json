@@ -1,0 +1,186 @@
+{
+  "lauf": "arm64-s3-02",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "installation"
+  ],
+  "hinweis": "QEMU virt aarch64 per TCG auf x86-Wirt, Firmware U-Boot 2026.01. Kein Nachweis für Fernsehgeräte oder TV-SoCs.",
+  "ram_mb": 512,
+  "dauer_s": 3071,
+  "bestanden": 11,
+  "gescheitert": 9,
+  "pruefungen": [
+    {
+      "name": "WH Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6096 ms seit Kernelstart, 11633 ms seit QEMU-Start"
+    },
+    {
+      "name": "WH1 A und B nicht startfähig: U-Boot startet die signierte Wiederherstellung von Partition 6 (quelle=intern)",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT wiederherstellung quelle=intern folge=800 min=0\r"
+    },
+    {
+      "name": "WH1 Wiederherstellung meldet den Zustand (Medium erkannt, Tabelle wie Vorlage, A nicht mehr gut)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"zustand\",\"quelle\":\"intern\",\"medium\":1,\"tabelle\":\"gleich\",\"gut_A\":\"\",\"gut_B\":\"\",\"minfolge\":799,\"version\":\"0.9.0\",\"daten_sha\":\"149c326bed3ce2d13333e4d657ca76ee34ea5a8d5e0b62ec434d4dd36277919e\"}"
+    },
+    {
+      "name": "F1 Werkseinstellungen ohne Bestätigung",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "F2 Werkseinstellungen mit Bestätigung",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:wh_menue"
+    },
+    {
+      "name": "WH2 Installieren vom Medium",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:wh_menue"
+    },
+    {
+      "name": "WH3 Byte im Dateisystem der Wiederherstellung verändert: dm-verity erkennt es, Halt ohne Neustart-Schleife",
+      "ergebnis": "PASS",
+      "detail": "device-mapper: verity: 254:6: data block 0 is corrupted; U-Boot-Zeilen 2/2"
+    },
+    {
+      "name": "WH4 unsignierte Wiederherstellung ohne Medium: U-Boot verweigert sie, kein_system, kein Linux",
+      "ergebnis": "PASS",
+      "detail": "TVS-UBOOT kernel_fehlt ziel=A\r | TVS-UBOOT wh_fehlt quelle=intern\r | TVS-UBOOT wh_fehlt quelle=medium\r | TVS-UBOOT kein_system\r"
+    },
+    {
+      "name": "I1 leerer Datenträger: U-Boot startet die Wiederherstellung vom Medium (quelle=medium)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"zustand\",\"quelle\":\"medium\",\"medium\":1,\"tabelle\":\"keine\",\"gut_A\":\"\",\"gut_B\":\"\",\"minfolge\":0,\"version\":\"0.9.0\",\"daten_sha\":\"\"}"
+    },
+    {
+      "name": "I1 Erstinstallation",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "I1 Wiederherstellung nach der Erstinstallation",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:wiederherstellung"
+    },
+    {
+      "name": "I2 unsigniertes Wiederherstellungs-FIT auf dem Medium: U-Boot startet nichts (kein_system)",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "I3 paket-pruefsumme",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "I3: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    },
+    {
+      "name": "I3b paket-fremd",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "I3b: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    },
+    {
+      "name": "I4 vorlage-manipuliert",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "I4: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    },
+    {
+      "name": "I5 rueckschritt",
+      "ergebnis": "FAIL",
+      "detail": "Zeitüberschreitung beim Warten auf TVS:taste"
+    },
+    {
+      "name": "I5: nichts auf den Datenträger geschrieben",
+      "ergebnis": "PASS",
+      "detail": "0 Bytes in der Schreibschicht"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "installation /opt/tvsmart/laeufe/arm64-s3-02/installation-gut.img art=gut version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=ef7a6e1b859652e6e59a1cf887cd7f207a1b57ffd7f25cad246b67239102e406",
+      "installation /opt/tvsmart/laeufe/arm64-s3-02/installation-wh-unsigniert.img art=wh-unsigniert version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=8bc1f8b0f89a882fa4df40f978a06914d568bec53781af67be0221c90508ad50",
+      "installation /opt/tvsmart/laeufe/arm64-s3-02/installation-paket-pruefsumme.img art=paket-pruefsumme version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=0b51790954fe2c052a35fa946076d2b436153ab3ef5bf730f65c18cf1d44627f",
+      "installation /opt/tvsmart/laeufe/arm64-s3-02/installation-paket-fremd.img art=paket-fremd version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=4bf4c865f6310f84da82d56a25e2a5031733a3faff805d2ea156df24c9aa30f6",
+      "installation /opt/tvsmart/laeufe/arm64-s3-02/installation-vorlage-manipuliert.img art=vorlage-manipuliert version=0.9.0 folge=800 folge_system=800 geraet=tvsmart-qemu-aarch64 sha256=ab1cf28ac1ed136583b2357c921305517502abf4ac4db8ea26926e35f334441d",
+      "installation /opt/tvsmart/laeufe/arm64-s3-02/installation-rueckschritt.img art=rueckschritt version=0.9.0 folge=800 folge_system=700 geraet=tvsmart-qemu-aarch64 sha256=48e390c2e112274f7671369cd3b9c87681b617cef1e47518d72198d5d36bda33",
+      "wh0-vorbereitung: QEMU-PID in WSL 674",
+      "wh0-vorbereitung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "wh1-wiederherstellung: QEMU-PID in WSL 717",
+      "wh1-wiederherstellung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "geschrieben muster 222298112 512",
+      "wh3-manipuliert: QEMU-PID in WSL 789",
+      "wh3-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "eingespielt 25165824 Bytes bei 222298112",
+      "wh4-unsigniert: QEMU-PID in WSL 864",
+      "wh4-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/arm64-s3-02/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/arm64-s3-02/i1-leer.qcow2",
+      "i1-erstinstallation: QEMU-PID in WSL 939",
+      "i1-erstinstallation: beendet über QMP quit; eigener QEMU übrig keiner",
+      "geschrieben null 88080384 2097152",
+      "i1-wiederherstellung-intern: QEMU-PID in WSL 995",
+      "i1-wiederherstellung-intern: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/arm64-s3-02/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/arm64-s3-02/i2-leer.qcow2",
+      "i2-medium-unsigniert: QEMU-PID in WSL 1064",
+      "i2-medium-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/arm64-s3-02/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/arm64-s3-02/i3-leer.qcow2",
+      "i3-paket-pruefsumme: QEMU-PID in WSL 1136",
+      "i3-paket-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/arm64-s3-02/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/arm64-s3-02/i3b-leer.qcow2",
+      "i3b-paket-fremd: QEMU-PID in WSL 1219",
+      "i3b-paket-fremd: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/arm64-s3-02/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/arm64-s3-02/i4-leer.qcow2",
+      "i4-vorlage-manipuliert: QEMU-PID in WSL 1301",
+      "i4-vorlage-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "leer /opt/tvsmart/laeufe/arm64-s3-02/leer-256m.img 268435456",
+      "overlay /opt/tvsmart/laeufe/arm64-s3-02/i5-leer.qcow2",
+      "zaehlerspeicher /opt/tvsmart/laeufe/arm64-s3-02/i5-leer-sicher.qcow2 zaehler 799",
+      "i5-rueckschritt: QEMU-PID in WSL 1412",
+      "i5-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "disk": "d93c1cfd7489f67d9fad34bf552fb7d1ed0248e40de78cec5234eba61d7673ba",
+      "rootfs": "0d15f36cb6509b765be85aebdc7b018bcc4e0ea3c46cb7e34b1f039cb1bc0b0b",
+      "firmware": "ee60e6b61b99c70272453d54e5f07d310696f70e2e58a7b927e43dadfa2310f2",
+      "schluessel_dtb": "67746776e9cb4356752025fe6be47e63179b871bbd43a86b49798c5bd639b586"
+    },
+    "rechnerlast_beginn": {
+      "gesamt_prozent": 20.6,
+      "kerne": 16,
+      "fremd_prozent": 3.6,
+      "wsl_vm_prozent": 0,
+      "nicht_zuordenbar_prozent": 17,
+      "groesste": [
+        "node:2.2%",
+        "EpicGamesLauncher:0.9%",
+        "chrome:0.5%"
+      ]
+    },
+    "daten_ab_werk": "50796c01242f39da60e4c0aa8f5f2002f199fbdc3130df3f0aaf3ac58d76ac5b"
+  }
+}

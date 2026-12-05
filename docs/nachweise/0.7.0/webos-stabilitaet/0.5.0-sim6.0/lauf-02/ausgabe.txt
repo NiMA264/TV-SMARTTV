@@ -1,0 +1,21 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.5.0
+Zeit: 2026-11-23T09:00:07.963Z
+IPK SHA-256: 974fb687bdb1fd159bcfd6cb88ad5480a1086742e892ce4369e239aa13cb20c9
+Inhalt SHA-256: c3451e7403031dde3ca61c4cde2c666c15bc96bff6f66f21394f7832b317395a
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+FAIL  Ablauf ohne Ausnahme
+      Error: Zeitüberschreitung: Page.captureScreenshot
+    at Timeout._onTimeout (file:///F:/Projekte/TV-SMARTTV/.toolchain/pruefung-0.5.0/werkzeuge/cdp.mjs:37:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+
+Ergebnis: 9 PASS, 1 FAIL

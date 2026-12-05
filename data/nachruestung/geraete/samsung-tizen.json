@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "samsung-tizen",
+  "rolle": "plattform",
+  "bezeichnung": "Samsung Tizen (Plattform)",
+  "stand": "2026-12-02",
+  "adapter": "samsung-upgrade-msd",
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software; Updates nur als Originalfirmware dokumentiert; Treiberverfügbarkeit nicht nachgewiesen.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "support": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://www.samsung.com/hk_en/support/tv-audio-video/how-to-update-the-samsung-tvs-firmware-using-a-usb-drive/"
+    },
+    "entwickler": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html"
+    },
+    "opensource": {
+      "art": "herstellerdoku",
+      "guete": "A",
+      "fundstelle": "https://opensource.samsung.com/index.jsp"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Plattform, keine einzelnen Modelle erfasst",
+      "erfuellt": null,
+      "beleg": "support"
+    },
+    "mainboard_soc": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "tuner_treiber": {
+      "wert": "Quellpakete nach Modellcode auf opensource.samsung.com",
+      "erfuellt": null,
+      "beleg": "opensource",
+      "hinweis": "Kein Paket für ein konkretes Fernsehmodell gefunden oder eingesehen"
+    },
+    "betriebssystem": {
+      "wert": "Tizen",
+      "erfuellt": true,
+      "beleg": "entwickler"
+    },
+    "installationsweg": {
+      "wert": "Start fremder Programme von USB nicht dokumentiert, App-Installation per USB nicht mehr unterstützt",
+      "erfuellt": null,
+      "beleg": "entwickler",
+      "hinweis": "Nicht dokumentiert heißt nicht nachweislich unmöglich: ungeprüft"
+    },
+    "usb_update": {
+      "wert": "Offizielles Update mit IMAGE/upgrade.msd über das Supportmenü, nur Originalfirmware für genau dieses Modell",
+      "erfuellt": true,
+      "beleg": "support"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

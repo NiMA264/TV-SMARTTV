@@ -1,0 +1,253 @@
+﻿Lauf arm64-abnahme-p5-02, Abbild 76a8adc8135a529934ef0b8c3d9418e4413b77ff00572347e83719adc5e17207, U-Boot 94c84a8c72fccccf690e3eaff488344e2651c70771706023c6e28170ba31830d
+
+== Teil grund
+INFO  a-arm64: QEMU-PID in WSL 263
+PASS  A ARM64 Kaltstart über U-Boot: Oberfläche bereit  (Gast 5349 ms seit Kernelstart, 9539 ms seit QEMU-Start)
+PASS  A Profil qemu-aarch64, alle neun Schnittstellen bereit  ({"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"})
+PASS  A Bootlader U-Boot mit FIT-Signatur, Aktualisierung A/B aktiv
+PASS  A U-Boot startet System A ohne Probestart, Bootsteuerung aus der Hauptkopie  ([{"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"haupt"}])
+PASS  A Signatur des Kernels (RSA-3072, Schlüssel tvs-start) von U-Boot geprüft  (Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+)
+PASS  A Firmware U-Boot 2026.01 in qemu-system-aarch64, keine Panik  (QEMU-PID 263)
+PASS  A Datenpartition (Partition 4) eingehängt
+PASS  A Watchdog aktiv (i6300esb am PCI-Bus)  ({"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10})
+INFO  A Darstellung: raum (messung), höchste mögliche 3; bereit nach 5349 ms Gastzeit
+PASS  A grafische Oberfläche sichtbar, 1280x720 (virtio-gpu)  (99.9 % Inhalt)
+PASS  B Pfeiltasten bewegen den Fokus (Rundgang zurück auf Kachel 0)  ({"ansicht":"start","index":0,"text":"Medien"})
+PASS  B OK öffnet, Zurück kehrt um  (Taste bis Bild p95 92 ms (Eingang 32 ms, Bildaufbau 50 ms), Wechsel 172/143 ms)
+PASS  C Sprache umgestellt und beständig gespeichert  ({"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1})
+PASS  C nach Neustart (wieder über U-Boot) aus der Datei geladen  ({"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}})
+PASS  D Netzwerk aus dem Kernel: eth0 per DHCP  ({"schnittstelle":"eth0","art":"ethernet","vorhanden":1,"verbindung":1,"verbunden":1,"dhcp":1,"ipv4":"10.0.2.15","praefix":24,"gateway":"10.0.2.2","dns":"10.0.2.3","mac":"52:54:00:12:34:56"})
+PASS  E Film auf ARM64 dekodiert: Bild und Ton  (114 Bilder, 10 verworfen, CPU 46 %, RSS 17536 kB)
+PASS  E FLAC gestartet  ({"ereignis":"start","datei":"musik-flac.flac","video":"","ton":"flac","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":10000,"hinweis":""})
+INFO  a-arm64: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar  (1000 Hz 5.5 s, 660 Hz 2.5 s)
+
+== Teil startkette
+node : FATAL ERROR: Couldn't open "@DTB@": No such file or directory
+In Zeile:1 Zeichen:383
++ ... rt-laeufe'; node werkzeuge/os-abnahme-arm64.mjs --lauf arm64-abnahme- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (FATAL ERROR: Co...le or directory:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage: Can't open /tmp/tmp.gI28Afhgf7/neu.itb.tmp: No such file 
+or directory
+Error: Bad parameters for FIT image type
+Usage: /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-T type] -l image
+          -l ==> list image header information
+          -T ==> parse image file as 'type'
+          -q ==> quiet
+       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-x] -A arch -O os -T type -C comp -a addr -e ep -n 
+name -d data_file[:data_file...] image
+          -A ==> set architecture to 'arch'
+          -O ==> set operating system to 'os'
+          -T ==> set image type to 'type'
+          -C ==> set compression type 'comp'
+          -a ==> set load address to 'addr' (hex)
+          -e ==> set entry point to 'ep' (hex)
+          -n ==> set image name to 'name'
+          -R ==> set second image name to 'name'
+          -d ==> use image data from 'datafile'
+          -x ==> set XIP (execute in place)
+          -s ==> create an image with no data
+          -y ==> append TFA BL31 file to the image
+          -Y ==> set TFA BL31 file load and entry point address
+          -v ==> verbose
+       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-D dtc_options] [-f fit-image.its|-f auto|-f 
+auto-conf|-F] [-b <dtb> [-b <dtb>]] [-E] [-B size] [-i <ramdisk.cpio.gz>] fit-image
+           <dtb> file is used with -f auto, it may occur multiple times.
+          -D => set all options for device tree compiler
+          -f => input filename for FIT source
+          -i => input filename for ramdisk file
+          -E => place data outside of the FIT structure
+          -B => align size in hex for FIT structure and header
+          -b => append the device tree binary to the FIT
+          -t => update the timestamp in the FIT
+Signing / verified boot options: [-k keydir] [-K dtb] [ -c <comment>] [-p addr] [-r] [-N engine]
+          -k => set directory containing private keys
+          -K => write public keys to this .dtb file
+          -g => set key name hint
+          -G => use this signing key (in lieu of -k)
+          -c => add comment in signature node
+          -F => re-sign existing FIT image
+          -p => place external data at a static position
+          -r => mark keys used as 'required' in dtb
+          -N => openssl engine to use for signing
+          -o => algorithm to use for signing
+       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage -V ==> print version information and exit
+Use '-T list' to see a list of available image types
+Long options are available; read the man page for details
+node:internal/errors:985
+  const err = new Error(message);
+              ^
+
+Error: Command failed: wsl.exe -d TVSMART-Bau -u root -- sh /mnt/f/Projekte/TV-SMARTTV/os/bauhost/update-paket.sh 
+/mnt/f/Projekte/TV-SMARTTV/dist/os/0.8.0/aarch64/rootfs.ext2 
+/mnt/e/DevTools/tvsmart-laeufe/arm64-abnahme-p5-02/medium-kernel-fremd.img 0.8.0-kernel-fremd kernel-fremd
+FATAL ERROR: Couldn't open "@DTB@": No such file or directory
+/opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage: Can't open /tmp/tmp.gI28Afhgf7/neu.itb.tmp: No such file 
+or directory
+Error: Bad parameters for FIT image type
+Usage: /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-T type] -l image
+          -l ==> list image header information
+          -T ==> parse image file as 'type'
+          -q ==> quiet
+       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-x] -A arch -O os -T type -C comp -a addr -e ep -n 
+name -d data_file[:data_file...] image
+          -A ==> set architecture to 'arch'
+          -O ==> set operating system to 'os'
+          -T ==> set image type to 'type'
+          -C ==> set compression type 'comp'
+          -a ==> set load address to 'addr' (hex)
+          -e ==> set entry point to 'ep' (hex)
+          -n ==> set image name to 'name'
+          -R ==> set second image name to 'name'
+          -d ==> use image data from 'datafile'
+          -x ==> set XIP (execute in place)
+          -s ==> create an image with no data
+          -y ==> append TFA BL31 file to the image
+          -Y ==> set TFA BL31 file load and entry point address
+          -v ==> verbose
+       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-D dtc_options] [-f fit-image.its|-f auto|-f 
+auto-conf|-F] [-b <dtb> [-b <dtb>]] [-E] [-B size] [-i <ramdisk.cpio.gz>] fit-image
+           <dtb> file is used with -f auto, it may occur multiple times.
+          -D => set all options for device tree compiler
+          -f => input filename for FIT source
+          -i => input filename for ramdisk file
+          -E => place data outside of the FIT structure
+          -B => align size in hex for FIT structure and header
+          -b => append the device tree binary to the FIT
+          -t => update the timestamp in the FIT
+Signing / verified boot options: [-k keydir] [-K dtb] [ -c <comment>] [-p addr] [-r] [-N engine]
+          -k => set directory containing private keys
+          -K => write public keys to this .dtb file
+          -g => set key name hint
+          -G => use this signing key (in lieu of -k)
+          -c => add comment in signature node
+          -F => re-sign existing FIT image
+          -p => place external data at a static position
+          -r => mark keys used as 'required' in dtb
+          -N => openssl engine to use for signing
+          -o => algorithm to use for signing
+       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage -V ==> print version information and exit
+Use '-T list' to see a list of available image types
+Long options are available; read the man page for details
+
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execFileSync (node:child_process:961:15)
+    at wslSkript (file:///F:/Projekte/TV-SMARTTV/werkzeuge/os-abnahme.mjs:47:10)
+    at medium (file:///F:/Projekte/TV-SMARTTV/werkzeuge/os-abnahme-08.mjs:625:15)
+    at file:///F:/Projekte/TV-SMARTTV/werkzeuge/os-abnahme-arm64.mjs:139:112
+    at Array.map (<anonymous>)
+    at Object.teilStartkette [as startkette] (file:///F:/Projekte/TV-SMARTTV/werkzeuge/os-abnahme-arm64.mjs:139:97)
+    at file:///F:/Projekte/TV-SMARTTV/werkzeuge/os-abnahme-arm64.mjs:186:17 {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    '',
+    `FATAL ERROR: Couldn't open "@DTB@": No such file or directory\n` +
+      "/opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage: Can't open /tmp/tmp.gI28Afhgf7/neu.itb.tmp: No such 
+file or directory\n" +
+      'Error: Bad parameters for FIT image type\n' +
+      'Usage: /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-T type] -l image\n' +
+      '          -l ==> list image header information\n' +
+      "          -T ==> parse image file as 'type'\n" +
+      '          -q ==> quiet\n' +
+      '       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-x] -A arch -O os -T type -C comp -a addr -e 
+ep -n name -d data_file[:data_file...] image\n' +
+      "          -A ==> set architecture to 'arch'\n" +
+      "          -O ==> set operating system to 'os'\n" +
+      "          -T ==> set image type to 'type'\n" +
+      "          -C ==> set compression type 'comp'\n" +
+      "          -a ==> set load address to 'addr' (hex)\n" +
+      "          -e ==> set entry point to 'ep' (hex)\n" +
+      "          -n ==> set image name to 'name'\n" +
+      "          -R ==> set second image name to 'name'\n" +
+      "          -d ==> use image data from 'datafile'\n" +
+      '          -x ==> set XIP (execute in place)\n' +
+      '          -s ==> create an image with no data\n' +
+      '          -y ==> append TFA BL31 file to the image\n' +
+      '          -Y ==> set TFA BL31 file load and entry point address\n' +
+      '          -v ==> verbose\n' +
+      '       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-D dtc_options] [-f fit-image.its|-f auto|-f 
+auto-conf|-F] [-b <dtb> [-b <dtb>]] [-E] [-B size] [-i <ramdisk.cpio.gz>] fit-image\n' +
+      '           <dtb> file is used with -f auto, it may occur multiple times.\n' +
+      '          -D => set all options for device tree compiler\n' +
+      '          -f => input filename for FIT source\n' +
+      '          -i => input filename for ramdisk file\n' +
+      '          -E => place data outside of the FIT structure\n' +
+      '          -B => align size in hex for FIT structure and header\n' +
+      '          -b => append the device tree binary to the FIT\n' +
+      '          -t => update the timestamp in the FIT\n' +
+      'Signing / verified boot options: [-k keydir] [-K dtb] [ -c <comment>] [-p addr] [-r] [-N engine]\n' +
+      '          -k => set directory containing private keys\n' +
+      '          -K => write public keys to this .dtb file\n' +
+      '          -g => set key name hint\n' +
+      '          -G => use this signing key (in lieu of -k)\n' +
+      '          -c => add comment in signature node\n' +
+      '          -F => re-sign existing FIT image\n' +
+      '          -p => place external data at a static position\n' +
+      "          -r => mark keys used as 'required' in dtb\n" +
+      '          -N => openssl engine to use for signing\n' +
+      '          -o => algorithm to use for signing\n' +
+      '       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage -V ==> print version information and exit\n' +
+      "Use '-T list' to see a list of available image types\n" +
+      'Long options are available; read the man page for details\n'
+  ],
+  pid: 10312,
+  stdout: '',
+  stderr: `FATAL ERROR: Couldn't open "@DTB@": No such file or directory\n` +
+    "/opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage: Can't open /tmp/tmp.gI28Afhgf7/neu.itb.tmp: No such 
+file or directory\n" +
+    'Error: Bad parameters for FIT image type\n' +
+    'Usage: /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-T type] -l image\n' +
+    '          -l ==> list image header information\n' +
+    "          -T ==> parse image file as 'type'\n" +
+    '          -q ==> quiet\n' +
+    '       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-x] -A arch -O os -T type -C comp -a addr -e 
+ep -n name -d data_file[:data_file...] image\n' +
+    "          -A ==> set architecture to 'arch'\n" +
+    "          -O ==> set operating system to 'os'\n" +
+    "          -T ==> set image type to 'type'\n" +
+    "          -C ==> set compression type 'comp'\n" +
+    "          -a ==> set load address to 'addr' (hex)\n" +
+    "          -e ==> set entry point to 'ep' (hex)\n" +
+    "          -n ==> set image name to 'name'\n" +
+    "          -R ==> set second image name to 'name'\n" +
+    "          -d ==> use image data from 'datafile'\n" +
+    '          -x ==> set XIP (execute in place)\n' +
+    '          -s ==> create an image with no data\n' +
+    '          -y ==> append TFA BL31 file to the image\n' +
+    '          -Y ==> set TFA BL31 file load and entry point address\n' +
+    '          -v ==> verbose\n' +
+    '       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage [-D dtc_options] [-f fit-image.its|-f auto|-f 
+auto-conf|-F] [-b <dtb> [-b <dtb>]] [-E] [-B size] [-i <ramdisk.cpio.gz>] fit-image\n' +
+    '           <dtb> file is used with -f auto, it may occur multiple times.\n' +
+    '          -D => set all options for device tree compiler\n' +
+    '          -f => input filename for FIT source\n' +
+    '          -i => input filename for ramdisk file\n' +
+    '          -E => place data outside of the FIT structure\n' +
+    '          -B => align size in hex for FIT structure and header\n' +
+    '          -b => append the device tree binary to the FIT\n' +
+    '          -t => update the timestamp in the FIT\n' +
+    'Signing / verified boot options: [-k keydir] [-K dtb] [ -c <comment>] [-p addr] [-r] [-N engine]\n' +
+    '          -k => set directory containing private keys\n' +
+    '          -K => write public keys to this .dtb file\n' +
+    '          -g => set key name hint\n' +
+    '          -G => use this signing key (in lieu of -k)\n' +
+    '          -c => add comment in signature node\n' +
+    '          -F => re-sign existing FIT image\n' +
+    '          -p => place external data at a static position\n' +
+    "          -r => mark keys used as 'required' in dtb\n" +
+    '          -N => openssl engine to use for signing\n' +
+    '          -o => algorithm to use for signing\n' +
+    '       /opt/tvsmart/bau-aarch64/build/uboot-2026.01/tools/mkimage -V ==> print version information and exit\n' +
+    "Use '-T list' to see a list of available image types\n" +
+    'Long options are available; read the man page for details\n'
+}
+
+Node.js v24.14.0

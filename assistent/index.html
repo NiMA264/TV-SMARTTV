@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV-SMARTTV Assistent</title>
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<header>
+  <span class="marke">TV-SMARTTV</span>
+  <h1>Installationsassistent</h1>
+  <p class="sperre">Reale Geräte sind gesperrt. Installiert wird nur in Testumgebungen und nur nach wörtlicher Bestätigung.</p>
+</header>
+<nav aria-label="Bereiche">
+  <button type="button" data-seite="geraete" aria-current="page">Geräte</button>
+  <button type="button" data-seite="plattformen">Unterstützung</button>
+  <button type="button" data-seite="firmware">Firmware prüfen</button>
+</nav>
+<main>
+  <section id="geraete">
+    <div class="spalten">
+      <div class="links">
+        <button type="button" id="suchen" class="haupt">Geräte suchen</button>
+        <div id="funde" aria-live="polite"></div>
+        <form id="manuell">
+          <h2>Von Hand eingeben</h2>
+          <label>Marke <input name="marke" autocomplete="off"></label>
+          <label>Modell <input name="modell" autocomplete="off"></label>
+          <label>Mainboard <input name="board" autocomplete="off"></label>
+          <label>Firmware <input name="firmware" autocomplete="off"></label>
+          <label>Plattform <select name="plattform"><option value="">unbekannt</option></select></label>
+          <button type="submit">Prüfen</button>
+        </form>
+      </div>
+      <article id="detail" aria-live="polite"><p class="leise">Wähle ein Gerät. Es wird nur gelesen.</p></article>
+    </div>
+  </section>
+  <section id="plattformen" hidden>
+    <h2>Was wirklich unterstützt ist</h2>
+    <div id="matrix"></div>
+  </section>
+  <section id="firmware" hidden>
+    <h2>Firmwaredatei untersuchen</h2>
+    <p class="leise">Nur lesend. Es wird nichts entpackt, entschlüsselt, ausgeführt oder eingespielt.</p>
+    <form id="fw">
+      <label>Vollständiger Pfad zur Datei <input name="pfad" autocomplete="off"></label>
+      <button type="submit">Untersuchen</button>
+    </form>
+    <div id="fw-ergebnis" aria-live="polite"></div>
+  </section>
+</main>
+<footer class="leise" id="rechtliches">
+  <p><strong>Impressum:</strong> NIMAIUM – TV-SMARTTV. Impressums- und Kontaktangaben werden lokal gepflegt und sind nicht Teil des öffentlichen Quellcodes.</p>
+  <p><strong>Datenschutz:</strong> Keine Übertragung an Server von TV-SMARTTV. Einstellungen, Medienadressen und Protokolle bleiben auf diesem Gerät. Die Gerätesuche fragt nur im lokalen Netz. Vollständiger Text: docs/RECHTLICHES.md</p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

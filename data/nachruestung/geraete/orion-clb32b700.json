@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "orion-clb32b700",
+  "rolle": "testgeraet",
+  "bezeichnung": "ORION CLB32B700",
+  "stand": "2026-12-02",
+  "kennung": {
+    "modelle": [
+      "CLB32B700"
+    ]
+  },
+  "entscheidung": {
+    "stand": "weiter_untersuchen",
+    "grund": "Testgerät vorhanden: Typenschild und Infomenü nur ablesen (Mainboard, Softwarestand), ohne etwas zu ändern.",
+    "datum": "2026-12-02"
+  },
+  "quellen": {
+    "hifitest": {
+      "art": "datenblatt",
+      "fundstelle": "https://www.hifitest.de/test/ausstattungsliste/fernseher-ultra-hd-und-8k/orion-led-clb32b700--22348"
+    },
+    "ebay": {
+      "art": "suchauszug",
+      "fundstelle": "https://www.ebay.de/p/195253920"
+    },
+    "edid": {
+      "art": "edid",
+      "fundstelle": "Bildschirmkennung, am 22.11.2026 per HDMI ausgelesen"
+    }
+  },
+  "felder": {
+    "hersteller_modell": {
+      "wert": "ORION CLB32B700",
+      "erfuellt": true,
+      "beleg": "hifitest"
+    },
+    "mainboard_soc": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Typenschild, Servicemenü und Updatedatei noch nicht ausgewertet"
+    },
+    "speicher": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "anzeige_audio": {
+      "wert": "Panel 32 Zoll, 1366 x 768 laut Datenblatt; Treiber unbekannt",
+      "erfuellt": null,
+      "beleg": "hifitest"
+    },
+    "netzwerk": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "fernbedienung": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "dvb_tuner": {
+      "wert": "CI+-Schacht laut Datenblatt; welche Empfangswege (S/S2, C, T/T2) eingebaut sind, ist nicht belegt",
+      "erfuellt": null,
+      "beleg": "hifitest"
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "betriebssystem": {
+      "wert": "kein Smart-TV laut Händlerangebot (nicht belastbar); Baujahr 2013 laut EDID",
+      "erfuellt": null,
+      "beleg": "ebay"
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "usb_update": {
+      "wert": "USB-Anschluss und Hotelmodus mit USB-Cloning laut Datenblatt; ein Firmware-Update per USB ist damit nicht belegt",
+      "erfuellt": null,
+      "beleg": "hifitest"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    }
+  }
+}

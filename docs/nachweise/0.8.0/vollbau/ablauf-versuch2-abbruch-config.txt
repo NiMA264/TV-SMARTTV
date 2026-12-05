@@ -1,0 +1,6 @@
+== 2026-11-24T23:32:44Z Vorpruefung
+ext4 frei_kb=976307340
+== Quellstand: Oberflaeche im Bau gegen F:
+nur im Bau (Bauausgaben): 19 Eintraege
+Oberflaeche: alle Quelldateien gleich
+.config weicht ab, Abbruch

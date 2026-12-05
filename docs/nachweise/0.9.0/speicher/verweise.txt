@@ -1,0 +1,20 @@
+﻿bau: 0 Dateien mit Verweis
+bau-aarch64: 0 Dateien mit Verweis
+bau-0.9-aarch64: 0 Dateien mit Verweis
+buildroot-2026.02.3: 0 Dateien mit Verweis
+dl: 0 Dateien mit Verweis
+quellen: 0 Dateien mit Verweis
+quelle-0.8.0-530841e: 2 Dateien mit Verweis
+quelle-0.8.0-530841e/os/bauhost/vergleiche.sh
+quelle-0.8.0-530841e/docs/nachweise/0.8.0/os/bau/x86-1-20261127T052343Z.log
+quelle-0.8.0-8f446bd: 5 Dateien mit Verweis
+quelle-0.8.0-8f446bd/os/bauhost/vergleiche.sh
+quelle-0.8.0-8f446bd/docs/nachweise/0.8.0/os/bau/x86-b-20261127T064810Z.log
+quelle-0.8.0-8f446bd/docs/nachweise/0.8.0/os/bau/x86-a-20261127T060800Z.log
+quelle-0.8.0-8f446bd/docs/nachweise/0.8.0/os/bau-aarch64/arm-b-20261127T075503Z.log
+quelle-0.8.0-8f446bd/docs/nachweise/0.8.0/os/bau-aarch64/arm-a-20261127T072852Z.log
+--- Symlinks aktiver Ordner auf Kandidaten
+0
+--- Projekt (Git-Stand, nur Werkzeuge und os)
+/mnt/f/Projekte/TV-SMARTTV/werkzeuge/bau.mjs
+/mnt/f/Projekte/TV-SMARTTV/os/bauhost/vergleiche.sh

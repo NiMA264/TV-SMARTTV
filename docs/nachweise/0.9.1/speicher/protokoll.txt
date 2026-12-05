@@ -1,0 +1,377 @@
+beginn 2026-12-01T07:53:52Z
+/dev/sdd       1081101176832 133643423744 892465397760  14% /
+fingerabdruck_aktiv_vorher 51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+== 2026-12-01 08:55:41 quelle-0.9.0-fc7f0fc: Manifest Original
+  4102 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fc7f0fc.original.meta
+     0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fc7f0fc.original.gruppen
+  3777 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fc7f0fc.original.sha256
+  7879 total
+== 2026-12-01 08:55:42 quelle-0.9.0-fc7f0fc: Archiv erstellen
+tar=0 xz=0
+7f8a9d7ba1318f07c653d8b7468bc56308139db8e57c6a47fde2a48a8433abef  quelle-0.9.0-fc7f0fc.tar.xz
+-rwxrwxrwx 1 root root 123299476 Dec  1 08:56 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fc7f0fc.tar.xz
+== 2026-12-01 08:56:06 quelle-0.9.0-fc7f0fc: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 08:56:14 quelle-0.9.0-fc7f0fc: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 08:56:29 quelle-0.9.0-fc7f0fc: fertig
+== 2026-12-01 08:56:29 quelle-0.9.0-9c8aa56: Manifest Original
+  4424 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-9c8aa56.original.meta
+     0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-9c8aa56.original.gruppen
+  4085 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-9c8aa56.original.sha256
+  8509 total
+== 2026-12-01 08:56:30 quelle-0.9.0-9c8aa56: Archiv erstellen
+tar=0 xz=0
+c388c806aeff87cf0946086d20c20a977c99786adebcea87e3fa0084ea135cb2  quelle-0.9.0-9c8aa56.tar.xz
+-rwxrwxrwx 1 root root 124987456 Dec  1 08:56 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-9c8aa56.tar.xz
+== 2026-12-01 08:56:53 quelle-0.9.0-9c8aa56: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 08:57:03 quelle-0.9.0-9c8aa56: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 08:57:22 quelle-0.9.0-9c8aa56: fertig
+== 2026-12-01 08:57:22 quelle-0.9.0-d932f58: Manifest Original
+  4350 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-d932f58.original.meta
+     0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-d932f58.original.gruppen
+  4018 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-d932f58.original.sha256
+  8368 total
+== 2026-12-01 08:57:24 quelle-0.9.0-d932f58: Archiv erstellen
+tar=0 xz=0
+b21d86cf1d873d577625eb0f65d219cda121660770bcf715a2559b5c57ab9531  quelle-0.9.0-d932f58.tar.xz
+-rwxrwxrwx 1 root root 125816448 Dec  1 08:57 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-d932f58.tar.xz
+== 2026-12-01 08:57:50 quelle-0.9.0-d932f58: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 08:58:01 quelle-0.9.0-d932f58: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 08:58:22 quelle-0.9.0-d932f58: fertig
+== 2026-12-01 08:58:22 quelle-0.9.0-fd806d0: Manifest Original
+  4436 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fd806d0.original.meta
+     0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fd806d0.original.gruppen
+  4097 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fd806d0.original.sha256
+  8533 total
+== 2026-12-01 08:58:24 quelle-0.9.0-fd806d0: Archiv erstellen
+tar=0 xz=0
+be939f866b5c0f62fb4a2e89dfe50ed3ec91bdfda4cf332b87e02fba949020ac  quelle-0.9.0-fd806d0.tar.xz
+-rwxrwxrwx 1 root root 126134524 Dec  1 08:58 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-fd806d0.tar.xz
+== 2026-12-01 08:58:48 quelle-0.9.0-fd806d0: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 08:58:57 quelle-0.9.0-fd806d0: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 08:59:15 quelle-0.9.0-fd806d0: fertig
+== 2026-12-01 08:59:15 quelle-0.9.0-459ef7c: Manifest Original
+   4467 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-459ef7c.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-459ef7c.original.gruppen
+   4128 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-459ef7c.original.sha256
+   8595 total
+== 2026-12-01 08:59:16 quelle-0.9.0-459ef7c: Archiv erstellen
+tar=0 xz=0
+8f2443c209b96fe8ff680880053d5e7e08864a3ec60c74b57b6dbf4e5b14112e  quelle-0.9.0-459ef7c.tar.xz
+-rwxrwxrwx 1 root root 126153440 Dec  1 08:59 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.0-459ef7c.tar.xz
+== 2026-12-01 08:59:36 quelle-0.9.0-459ef7c: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 08:59:45 quelle-0.9.0-459ef7c: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:00:03 quelle-0.9.0-459ef7c: fertig
+== 2026-12-01 09:00:03 quelle-0.9.1-909956f: Manifest Original
+   5131 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-909956f.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-909956f.original.gruppen
+   4772 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-909956f.original.sha256
+   9903 total
+== 2026-12-01 09:00:05 quelle-0.9.1-909956f: Archiv erstellen
+tar=0 xz=0
+fbb4160d87bf4a9bb657af9aa3696376db896383b5a0e14e332d2b877e5fbd91  quelle-0.9.1-909956f.tar.xz
+-rwxrwxrwx 1 root root 146054740 Dec  1 09:00 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-909956f.tar.xz
+== 2026-12-01 09:00:29 quelle-0.9.1-909956f: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:00:39 quelle-0.9.1-909956f: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:00:59 quelle-0.9.1-909956f: fertig
+== 2026-12-01 09:00:59 quelle-0.9.1-1761d50: Manifest Original
+   5131 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-1761d50.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-1761d50.original.gruppen
+   4772 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-1761d50.original.sha256
+   9903 total
+== 2026-12-01 09:01:00 quelle-0.9.1-1761d50: Archiv erstellen
+tar=0 xz=0
+5b41734599fc3e4f2a0bc02b90768453c9be967075fcf3f8fb6f3830b1e33218  quelle-0.9.1-1761d50.tar.xz
+-rwxrwxrwx 1 root root 146057012 Dec  1 09:01 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-1761d50.tar.xz
+== 2026-12-01 09:01:22 quelle-0.9.1-1761d50: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:01:32 quelle-0.9.1-1761d50: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:01:53 quelle-0.9.1-1761d50: fertig
+== 2026-12-01 09:01:53 quelle-0.9.1-6988619: Manifest Original
+   5131 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-6988619.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-6988619.original.gruppen
+   4772 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-6988619.original.sha256
+   9903 total
+== 2026-12-01 09:01:55 quelle-0.9.1-6988619: Archiv erstellen
+tar=0 xz=0
+2a8314535c32590089e9e9d7879e7e1ad7012aa18fe29b440f1876eccdc2f744  quelle-0.9.1-6988619.tar.xz
+-rwxrwxrwx 1 root root 146055160 Dec  1 09:02 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-6988619.tar.xz
+== 2026-12-01 09:02:17 quelle-0.9.1-6988619: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:02:26 quelle-0.9.1-6988619: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:02:45 quelle-0.9.1-6988619: fertig
+== 2026-12-01 09:02:45 quelle-0.9.1-a2c17e0: Manifest Original
+   5132 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a2c17e0.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a2c17e0.original.gruppen
+   4773 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a2c17e0.original.sha256
+   9905 total
+== 2026-12-01 09:02:47 quelle-0.9.1-a2c17e0: Archiv erstellen
+tar=0 xz=0
+4e0f27f91e0e08cf672b66365d21084f2f79b8e686e2573d37abaac0480f0b12  quelle-0.9.1-a2c17e0.tar.xz
+-rwxrwxrwx 1 root root 146057108 Dec  1 09:03 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a2c17e0.tar.xz
+== 2026-12-01 09:03:08 quelle-0.9.1-a2c17e0: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:03:20 quelle-0.9.1-a2c17e0: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:03:40 quelle-0.9.1-a2c17e0: fertig
+== 2026-12-01 09:03:40 quelle-0.9.1-a835db5: Manifest Original
+   5132 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a835db5.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a835db5.original.gruppen
+   4773 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a835db5.original.sha256
+   9905 total
+== 2026-12-01 09:03:42 quelle-0.9.1-a835db5: Archiv erstellen
+tar=0 xz=0
+16d2634805aa2442c837faded5a5f82ff2dbb59e5ffd7e480ce39006239f1bc4  quelle-0.9.1-a835db5.tar.xz
+-rwxrwxrwx 1 root root 146050868 Dec  1 09:04 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-a835db5.tar.xz
+== 2026-12-01 09:04:04 quelle-0.9.1-a835db5: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:04:16 quelle-0.9.1-a835db5: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:04:35 quelle-0.9.1-a835db5: fertig
+== 2026-12-01 09:04:35 quelle-0.9.1-698507a: Manifest Original
+   5133 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-698507a.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-698507a.original.gruppen
+   4774 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-698507a.original.sha256
+   9907 total
+== 2026-12-01 09:04:37 quelle-0.9.1-698507a: Archiv erstellen
+tar=0 xz=0
+189ba75cabcf9221acb621e993fa1002b54de60169cc43ae65022eca4d028932  quelle-0.9.1-698507a.tar.xz
+-rwxrwxrwx 1 root root 146055164 Dec  1 09:04 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-698507a.tar.xz
+== 2026-12-01 09:04:59 quelle-0.9.1-698507a: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:05:09 quelle-0.9.1-698507a: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:05:28 quelle-0.9.1-698507a: fertig
+== 2026-12-01 09:05:28 quelle-0.9.1-306dc1b: Manifest Original
+   5181 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-306dc1b.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-306dc1b.original.gruppen
+   4810 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-306dc1b.original.sha256
+   9991 total
+== 2026-12-01 09:05:30 quelle-0.9.1-306dc1b: Archiv erstellen
+tar=0 xz=0
+2fd2b8afc6bd3e2cd11aeeef8445178d8a22b067c851a0bc096c3dd4546d8cff  quelle-0.9.1-306dc1b.tar.xz
+-rwxrwxrwx 1 root root 145999708 Dec  1 09:05 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-306dc1b.tar.xz
+== 2026-12-01 09:05:56 quelle-0.9.1-306dc1b: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:06:06 quelle-0.9.1-306dc1b: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:06:25 quelle-0.9.1-306dc1b: fertig
+== 2026-12-01 09:06:25 quelle-0.9.1-75c839e: Manifest Original
+   5183 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-75c839e.original.meta
+      0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-75c839e.original.gruppen
+   4811 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-75c839e.original.sha256
+   9994 total
+== 2026-12-01 09:06:27 quelle-0.9.1-75c839e: Archiv erstellen
+tar=0 xz=0
+053158bda4c1342e616df722a727423c07aae00afb22466878319f7521cd8eae  quelle-0.9.1-75c839e.tar.xz
+-rwxrwxrwx 1 root root 145999928 Dec  1 09:06 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/quelle-0.9.1-75c839e.tar.xz
+== 2026-12-01 09:06:49 quelle-0.9.1-75c839e: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:06:58 quelle-0.9.1-75c839e: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 09:07:17 quelle-0.9.1-75c839e: fertig
+== 2026-12-01 09:07:17 GESAMT ERG=0
+== 2026-12-01 09:07:17 s3-x86-a4: Manifest Original
+   804930 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/s3-x86-a4.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/s3-x86-a4.original.gruppen
+   762953 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/s3-x86-a4.original.sha256
+  1567984 total
+== 2026-12-01 09:09:01 s3-x86-a4: Archiv erstellen
+tar=0 xz=0
+a27da9467c9750d353e9cb06a4a087f022d15a01e80bc4d877fec0ad2099eb7b  s3-x86-a4.tar.xz
+-rwxrwxrwx 1 root root 2337872624 Dec  1 09:17 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/s3-x86-a4.tar.xz
+== 2026-12-01 09:17:37 s3-x86-a4: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:21:55 s3-x86-a4: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=ABWEICHUNG
+254653,254678c254653,254678
+< 9110d3059af805120092fc8ed7fdc00c7852669c9024243fbe8bbd8ec98aab55  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/co-yield-08-more-refs.C
+< f00b820fb36ed646409e76eb842fdd6a9bfcefb9d5db740ebcb845417d14ae17  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/co-yield-09-more-templ-refs.C
+< 408c7759a559de8bbb8f65f793e565384b19b218a2abc9a0952147e48915945b  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/coro-torture.exp
+< 7cc46796670e33d2dc6e700d72f012b9124aa96e4a08bd0f6e8fed6eb80a68a7  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/exceptions-test-0.C
+< 21def1ebc3e4e4e1efff5411a2a43d811875b4d830afc141b11bc189b11a644a  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/exceptions-test-01-n4849-a.C
+< f3a491e84ae8238b5204d94461d44531cd88219f3eadb027c50925f5fbc00312  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/extern-c-coroutine.C
+< 097075722c393510c0a65c829775514cfe610597861fc0f502b4bed84595414c  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-00.C
+< 9425ffea99e9801af2cdf5fe0ac9c37373c930487144fc5492cfe0bddd77d322  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-01.C
+< 887303a8666b2997d880ed48ce71e658f617f4c5215eac50c5de768c3d6ae6b2  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-02.C
+< f823f5eb660b9825246ca0e22b8fde28673d6f912867b844aab03e14ca9b5eda  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-03.C
+< 5602b6d664dc18ac1a1f9493adf48b65f60a76cdd8baa9d516334fd0fabfa68c  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-04.C
+< 06bf6cfda00acb23a510fd380cce8128267c182ba186a72127ead37c5ef640d1  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-05.C
+< 0f45bd19c9f1e925e89dc766f7e17b95094fd4209e25cd26225be63664d785db  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-06.C
+< 8eccfb6201f450606ddd8adc5d963477591d04ad97dc7edceaf7d8c547b7a580  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-07.C
+< 72fe5e980fe4b818934b9f16e3e4e2a862420822ef8df8f34bdb49402e4b9cf1  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-08.C
+< b869d233a5cb495fec26de8657607b8ed3b4012fac85e16918bc3d6aba53ec0b  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/func-params-09-awaitable-parms.C
+< 358fe7fd556afa290b89371678eaabf93045e9096010bf0c8eec8ed4898f3020  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/lambda-00-co-ret.C
+< ecc60429794ffff72b0e8b71ecf0a8e4fb087afb77fa005e334d63ae67433391  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/lambda-01-co-ret-parm.C
+< d777a66ad87316ef31e8de9abe70c017e78163c3c4183e013c825161de107b11  ./build/host-gcc-final-14.3.0/gcc/testsuite/g++.dg/coroutines/torture/lambda-02-co-yield-values.C
+== 2026-12-01 09:42:49 s3-x86-a4: fertig
+== 2026-12-01 09:42:49 GESAMT ERG=1
+== 2026-12-01 09:42:49 r1-arm-a: Manifest Original
+  286041 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-a.original.meta
+      18 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-a.original.gruppen
+  264460 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-a.original.sha256
+  550519 total
+== 2026-12-01 09:44:35 r1-arm-a: Archiv erstellen
+tar=0 xz=0
+c53355167cf73ba1ab55c12c295e5abf03278ff886b7a7b40154fe5582cd8de7  r1-arm-a.tar.xz
+-rwxrwxrwx 1 root root 1683541764 Dec  1 09:53 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-a.tar.xz
+== 2026-12-01 09:53:43 r1-arm-a: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 09:55:51 r1-arm-a: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 10:01:46 r1-arm-a: fertig
+== 2026-12-01 10:01:46 r1-arm-bbbbb: Manifest Original
+  286041 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-bbbbb.original.meta
+      18 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-bbbbb.original.gruppen
+  264460 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-bbbbb.original.sha256
+  550519 total
+== 2026-12-01 10:03:59 r1-arm-bbbbb: Archiv erstellen
+tar=0 xz=0
+3039a1e1666b698399ccc9cdc55a8f84ef842957a82aae53e68b529fc7424b31  r1-arm-bbbbb.tar.xz
+-rwxrwxrwx 1 root root 1682614172 Dec  1 10:11 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-arm-bbbbb.tar.xz
+== 2026-12-01 10:12:53 r1-arm-bbbbb: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 10:19:10 r1-arm-bbbbb: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 10:26:55 r1-arm-bbbbb: fertig
+== 2026-12-01 10:26:55 r1-x86-a: Manifest Original
+   804887 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-a.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-a.original.gruppen
+   762918 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-a.original.sha256
+  1567906 total
+== 2026-12-01 10:28:34 r1-x86-a: Archiv erstellen
+tar=0 xz=0
+c1c077af0d431ff197d19b7b1bef0714431bfc8a8ba49682d1a1c55992953dbc  r1-x86-a.tar.xz
+-rwxrwxrwx 1 root root 2334229444 Dec  1 10:36 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-a.tar.xz
+== 2026-12-01 10:36:48 r1-x86-a: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 10:41:59 r1-x86-a: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 10:52:34 r1-x86-a: fertig
+== 2026-12-01 10:52:34 r1-x86-bbbbb: Manifest Original
+   804887 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-bbbbb.original.meta
+      101 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-bbbbb.original.gruppen
+   762918 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-bbbbb.original.sha256
+  1567906 total
+== 2026-12-01 10:54:01 r1-x86-bbbbb: Archiv erstellen
+tar=0 xz=0
+f0f630ff2856857eafd3c5a75acbd6b9638d03d9aa34f357c0bf72c042886c66  r1-x86-bbbbb.tar.xz
+-rwxrwxrwx 1 root root 2336827068 Dec  1 11:01 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/r1-x86-bbbbb.tar.xz
+== 2026-12-01 11:01:23 r1-x86-bbbbb: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 11:06:03 r1-x86-bbbbb: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 11:19:22 r1-x86-bbbbb: fertig
+== 2026-12-01 11:19:22 GESAMT ERG=0
+== 2026-12-01 11:19:22 laeufe: Manifest Original
+   911 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/laeufe.original.meta
+     0 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/laeufe.original.gruppen
+   851 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/laeufe.original.sha256
+  1762 total
+== 2026-12-01 11:20:02 laeufe: Archiv erstellen
+tar=0 xz=0
+f9fc6b0c438aee0e5b30ab2bcf5a4246aa7588dd4132bd86b842570365ca96ae  laeufe.tar.xz
+-rwxrwxrwx 1 root root 6878218524 Dec  1 11:40 /mnt/f/Projekte/TV-SMARTTV-archiv/speicher-2026-12-01/laeufe.tar.xz
+== 2026-12-01 11:48:41 laeufe: Pruefung xz -t und tar --compare gegen Original
+xz_test=0
+tar_compare=0 zeilen=0
+== 2026-12-01 11:59:15 laeufe: Wiederherstellungsprobe auf separatem Pruefziel (E:)
+entpacken xz=0 tar=0
+probe_meta=GLEICH
+probe_gruppen=GLEICH
+probe_sha256=GLEICH
+== 2026-12-01 12:21:46 laeufe: fertig
+== 2026-12-01 12:21:46 GESAMT ERG=0
+== Gewinnrechnung (Bloecke nur in den Kandidaten)
+frei_werdend_bytes 89016524800
+mit_anderen_ordnern_geteilt_bytes 701526016 dateien 217
+fingerabdruck_aktiv_nachher 51696729bce1013036fa3538ec35c2386560e6ea4e460e3b490afa0365514a02
+aktive Ordner unveraendert
+archive_sha256_ok
+/dev/sdd       1081101176832 133643423744 892465397760  14% /
+ende 2026-12-01T11:30:21Z ERG=0

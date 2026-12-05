@@ -1,0 +1,1941 @@
+{
+  "lauf": "rel-x86-1",
+  "version": "0.9.0",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "teile": [
+    "start",
+    "einstellungen",
+    "medien",
+    "update",
+    "fehler",
+    "sicherheit",
+    "wache",
+    "last",
+    "haenger"
+  ],
+  "hinweis": "Emulatorprofil qemu-x86_64 per TCG. Kein Nachweis für einen Fernseher oder TV-SoC.",
+  "ram_mb": 512,
+  "dauer_s": 3943,
+  "bestanden": 145,
+  "gescheitert": 0,
+  "pruefungen": [
+    {
+      "name": "A Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 11214 ms seit Kernelstart, 26850 ms seit QEMU-Start"
+    },
+    {
+      "name": "A alle neun Schnittstellen bereit, Aktualisierung A/B aktiv",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"grub-bios\",\"update\":\"ab-grub\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A GRUB startet System A ohne Probestart",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Bootsteuerung gelesen: Partition A, Version 0.9.0",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "A Datenpartition (Partition 4) eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Kernel ohne Panik und ohne Speicherzugriffsfehler",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A Fähigkeiten der Grafik-Engine per Probezeichnung bestimmt",
+      "ergebnis": "PASS",
+      "detail": "{\"deckkraft\":1,\"unschaerfe\":1,\"schatten\":1,\"transformation\":1,\"hoechste\":3,\"probe_deckkraft\":\"fe7f7f/7e0000\",\"probe_unschaerfe\":37,\"probe_scharf\":255}"
+    },
+    {
+      "name": "A Darstellungsstufe nach Messung gewählt",
+      "ergebnis": "PASS",
+      "detail": "gewählt 3 (raum), höchste mögliche 3; raum p95 56 ms"
+    },
+    {
+      "name": "A Startbildschirm sichtbar, 1280x720",
+      "ergebnis": "PASS",
+      "detail": "99.9 % Inhalt"
+    },
+    {
+      "name": "B0 Rückfall nur bei gemessenem p95 ab 100 ms",
+      "ergebnis": "PASS",
+      "detail": "1 Rückfälle (auf milchglas nach p95 4131 ms), Endstufe milchglas"
+    },
+    {
+      "name": "B0 jeder Rückfall wird beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "1 gespeichert"
+    },
+    {
+      "name": "B jede freigegebene Stufe einstellbar, gemessen, ohne Absturz",
+      "ergebnis": "PASS",
+      "detail": "flach: Fokus p95 66 ms, Wechsel p95 249 ms, 4980 kB; glas: Fokus p95 842 ms, Wechsel p95 262 ms, 4984 kB; milchglas: Fokus p95 342 ms, Wechsel p95 270 ms, 4988 kB; raum: Fokus p95 214 ms, Wechsel p95 348 ms, 5000 kB"
+    },
+    {
+      "name": "B flache Darstellung: Fokuswechsel unter der Grenze",
+      "ergebnis": "PASS",
+      "detail": "p95 66 ms"
+    },
+    {
+      "name": "B zurück auf automatische Wahl",
+      "ergebnis": "PASS",
+      "detail": "{\"stufe\":2,\"name\":\"milchglas\",\"quelle\":\"auto\",\"p95_ms\":0,\"hoechste\":3,\"neubau\":1}"
+    },
+    {
+      "name": "C 20 Tasten schnell hintereinander: keine verloren, Ziel erreicht",
+      "ergebnis": "PASS",
+      "detail": "20 Tasten in 19 ms gesendet, Ziel 0 (erwartet 0)"
+    },
+    {
+      "name": "C kein Absturz der Oberfläche",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "D Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6349 ms seit Kernelstart, 15432 ms seit QEMU-Start"
+    },
+    {
+      "name": "D erster Start mit Vorgaben",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"vorgabe\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":-1,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "D Sprache, Schrift, Lautstärke, Darstellung beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "sprache=en, schrift=gross, lautstaerke=60, darstellung=flach"
+    },
+    {
+      "name": "E Schnittstelle erkannt (Kernel), Art und MAC",
+      "ergebnis": "PASS",
+      "detail": "[{\"name\":\"eth0\",\"art\":\"ethernet\",\"verbindung\":1,\"ipv4\":\"10.0.2.15\",\"mac\":\"52:54:00:12:34:56\"},{\"name\":\"sit0\",\"art\":\"sonstige\",\"verbindung\":0,\"ipv4\":\"\",\"mac\":\"00:00:00:00\"}]"
+    },
+    {
+      "name": "E DHCP-Adresse, Gateway und Status aus dem System",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":1,\"ipv4\":\"10.0.2.15\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "E Verbindungsdiagnose: Schnittstelle, Leitung, Adresse, Gateway",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"ok eth0\",\"leitung\":\"ok\",\"adresse\":\"ok 10.0.2.15/24\",\"gateway\":\"ok 10.0.2.2 antwortet\",\"dns\":\"ok example.org -> 172.66.157.237\"}"
+    },
+    {
+      "name": "E Leitung getrennt: Status und Diagnose melden den Fehler",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"ok eth0\",\"leitung\":\"fehler keine Verbindung\",\"adresse\":\"ok 10.0.2.15/24\",\"gateway\":\"fehler 10.0.2.2 nicht erreichbar\",\"dns\":\"fehler example.org nicht aufgeloest\"}"
+    },
+    {
+      "name": "E Leitung wieder da: verbunden mit derselben Adresse",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "E statische Adresse gesetzt und vom System übernommen",
+      "ergebnis": "PASS",
+      "detail": "{\"st\":{\"adresse\":\"ok 10.0.2.50/24\",\"gateway\":\"ok 10.0.2.2\",\"dns\":\"ok 10.0.2.3\"},\"neu\":{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":0,\"ipv4\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}}"
+    },
+    {
+      "name": "E Diagnose mit statischer Adresse: Gateway erreichbar",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"ok eth0\",\"leitung\":\"ok\",\"adresse\":\"ok 10.0.2.50/24\",\"gateway\":\"ok 10.0.2.2 antwortet\",\"dns\":\"ok example.org -> 172.66.157.237\"}"
+    },
+    {
+      "name": "E falsches Gateway wird als nicht erreichbar erkannt",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"ok eth0\",\"leitung\":\"ok\",\"adresse\":\"ok 10.0.2.50/24\",\"gateway\":\"fehler 10.0.2.99 nicht erreichbar\",\"dns\":\"ok example.org -> 104.20.26.136\"}"
+    },
+    {
+      "name": "E korrigiertes Gateway gespeichert und gesetzt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "F alle Einstellungen nach Neustart erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60,\"darstellung\":\"flach\",\"gemessen\":3,\"netz\":{\"modus\":\"statisch\",\"adresse\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}}}"
+    },
+    {
+      "name": "F Darstellung und Netz nach Neustart wiederhergestellt",
+      "ergebnis": "PASS",
+      "detail": "{\"d\":{\"stufe\":0,\"name\":\"flach\",\"quelle\":\"fest\",\"p95_ms\":0,\"hoechste\":3,\"neubau\":1},\"nk\":{\"modus\":\"statisch\",\"adresse\":\"10.0.2.50\",\"gestartet\":1}}"
+    },
+    {
+      "name": "F statische Adresse nach Neustart aktiv",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":0,\"ipv4\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "F zurück auf DHCP: Adresse wieder vom DHCP-Server",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":1,\"ipv4\":\"10.0.2.15\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "F Datenpartition war sauber ausgehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "G Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7935 ms seit Kernelstart, 19549 ms seit QEMU-Start"
+    },
+    {
+      "name": "G Einstellungen nach hartem Ausschalten erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60,\"darstellung\":\"flach\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}}}"
+    },
+    {
+      "name": "I Start: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7236 ms seit Kernelstart, 15254 ms seit QEMU-Start"
+    },
+    {
+      "name": "I Abbruch mitten im Schreiben: alte Fassung bleibt vollständig gültig",
+      "ergebnis": "PASS",
+      "detail": "vorher 60, nach Abbruch 60 (datei)"
+    },
+    {
+      "name": "H Start mit beschädigter Datei: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 10698 ms seit Kernelstart, 22035 ms seit QEMU-Start"
+    },
+    {
+      "name": "H Prüfsumme erkennt die Beschädigung, letzte gültige Fassung gilt",
+      "ergebnis": "PASS",
+      "detail": "{\"e\":{\"quelle\":\"sicherung\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"gross\",\"lautstaerke\":60,\"darstellung\":\"flach\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"10.0.2.50\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\"}}},\"f\":{\"modul\":\"einstellungen\",\"text\":\"Datei fehlerhaft, letzte gueltige Fassung wiederhergestellt\"}}"
+    },
+    {
+      "name": "H Start mit zwei beschädigten Dateien: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 8422 ms seit Kernelstart, 18074 ms seit QEMU-Start"
+    },
+    {
+      "name": "H Rückfall auf Standardwerte mit Fehlermeldung",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"vorgabe_nach_fehler\",\"bestaendig\":1,\"werte\":{\"sprache\":\"de\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":-1,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "J Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7243 ms seit Kernelstart, 15466 ms seit QEMU-Start"
+    },
+    {
+      "name": "J Mediathek listet die lokalen Dateien",
+      "ergebnis": "PASS",
+      "detail": "clip-mjpeg-mp2.avi, defekt-abgeschnitten.mp4, film-mpeg4-aac.mp4, musik-flac.flac, nur-untertitel.mkv, testton.wav, unbekannt.mp4"
+    },
+    {
+      "name": "J Film geöffnet: MPEG-4-Video und AAC-Ton dekodierbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"film-mpeg4-aac.mp4\",\"video\":\"mpeg4\",\"ton\":\"aac\",\"breite\":480,\"hoehe\":270,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":20000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J Bilder werden dekodiert und angezeigt (Bild ändert sich)",
+      "ergebnis": "PASS",
+      "detail": "10.44 % geändert, 82 Bilder, 12 verworfen"
+    },
+    {
+      "name": "J Ton wird dekodiert und ausgegeben",
+      "ergebnis": "PASS",
+      "detail": "190464 Rahmen an ALSA"
+    },
+    {
+      "name": "J Pause hält Bild und Position an",
+      "ergebnis": "PASS",
+      "detail": "Position 5433 -> 5433 ms, 0.000 % Bildänderung"
+    },
+    {
+      "name": "J Wiedergabetaste setzt fort",
+      "ergebnis": "PASS",
+      "detail": "Position 6203 ms"
+    },
+    {
+      "name": "J rechts springt 10 s vor",
+      "ergebnis": "PASS",
+      "detail": "6203 -> 18144 ms"
+    },
+    {
+      "name": "J Stopptaste hält an und setzt auf den Anfang",
+      "ergebnis": "PASS",
+      "detail": "{\"zustand\":\"gestoppt\",\"position_ms\":0,\"dauer_ms\":20000,\"bilder\":178,\"verworfen\":33,\"ton_rahmen\":433808,\"cpu_prozent\":22.6,\"rss_kb\":17572}"
+    },
+    {
+      "name": "J Zurück beendet die Wiedergabe",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "J FLAC ohne Bild wird dekodiert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"musik-flac.flac\",\"video\":\"\",\"ton\":\"flac\",\"breite\":0,\"hoehe\":0,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":10000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J AVI mit MJPEG und MP2 (44,1 kHz mono) wird dekodiert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"clip-mjpeg-mp2.avi\",\"video\":\"mjpeg\",\"ton\":\"mp2\",\"breite\":320,\"hoehe\":180,\"rate\":44100,\"kanaele\":1,\"dauer_ms\":8019,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "J abgeschnittene Datei: erkannt und gemeldet, kein Absturz",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"ende\",\"datei\":\"defekt-abgeschnitten.mp4\",\"position_ms\":6933,\"bilder\":162,\"verworfen\":12,\"ton_rahmen\":332800,\"fehler\":\"medien_unvollstaendig\",\"detail\":\"6933 von 20000 ms\"}"
+    },
+    {
+      "name": "J unbekanntes Format wird mit Grund abgewiesen",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"fehler\",\"datei\":\"unbekannt.mp4\",\"fehler\":\"medien_unbekannt\",\"detail\":\"Invalid data found when processing input\"}"
+    },
+    {
+      "name": "J Datei ohne Bild- und Tonspur: nicht unterstützt",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"fehler\",\"datei\":\"nur-untertitel.mkv\",\"fehler\":\"medien_keine_spur\",\"detail\":\"matroska,webm\"}"
+    },
+    {
+      "name": "J kein Absturz der Oberfläche während der Wiedergabe",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "J Tonausgang: 1000 Hz des Films, 660 Hz des FLAC, 440 Hz des AVI hörbar",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 15.5 s, 660 Hz 3 s, 440 Hz 3.5 s; Folge 1000x18 660x6 440x7 1000x13"
+    },
+    {
+      "name": "K Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6799 ms seit Kernelstart, 14880 ms seit QEMU-Start"
+    },
+    {
+      "name": "K Medium erkannt, Update gestartet",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.9.0\",\"probe\":\"\",\"rueckfall\":0,\"medium\":1,\"medium_version\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "K Prüfen, Schreiben, Kontrolle, fertig",
+      "ergebnis": "PASS",
+      "detail": "pruefen -> schreiben -> kontrolle -> fertig in 16590 ms"
+    },
+    {
+      "name": "K kontrollierter Neustart in Partition B, Probestart bestätigt",
+      "ergebnis": "PASS",
+      "detail": "{\"st\":{\"ereignis\":\"start\",\"slot\":\"B\",\"aktiv\":\"A\",\"probe\":\"B\",\"probe_rest\":\"2\",\"version\":\"0.8.0-u1\",\"folge\":801,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"},\"be\":{\"ereignis\":\"bestaetigt\",\"slot\":\"B\",\"version\":\"0.8.0-u1\",\"min_folge\":801}}"
+    },
+    {
+      "name": "K Benutzereinstellungen über das Update erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":2,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "K nach Bestätigung startet B dauerhaft",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"B\",\"aktiv\":\"B\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.8.0-u1\",\"folge\":801,\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"0\",\"gut_A\":\"1\",\"gut_B\":\"1\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "K gleiches Paket auf dem bestätigten System: als Rückschritt abgewiesen",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fehler\",\"fortschritt\":0,\"grund\":\"update_rueckschritt\",\"aktiv\":\"B\",\"medium\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "W5 beschädigte aktive Partition B: GRUB erkennt den fehlenden Kernel und startet sofort das gültige A",
+      "ergebnis": "PASS",
+      "detail": "A/normal/1, kernel_fehlt=true; {\"ereignis\":\"rueckfall\",\"art\":\"fehlstarts\",\"slot\":\"A\",\"gescheitert\":\"0.8.0-u1\"}"
+    },
+    {
+      "name": "L Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 8482 ms seit Kernelstart, 16535 ms seit QEMU-Start"
+    },
+    {
+      "name": "L hart ausgeschaltet während der Schreibphase",
+      "ergebnis": "PASS",
+      "detail": "pruefen -> schreiben"
+    },
+    {
+      "name": "L Start nach Unterbrechung: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7733 ms seit Kernelstart, 15726 ms seit QEMU-Start"
+    },
+    {
+      "name": "L nach Unterbrechung startet das bisherige System A unverändert",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"slot\":\"A\",\"aktiv\":\"A\",\"probe\":\"\",\"probe_rest\":\"\",\"version\":\"0.9.0\",\"folge\":800,\"modus\":\"normal\",\"zaehler\":\"2\",\"wache\":\"\",\"gut_A\":\"1\",\"gut_B\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "L erneuter Versuch gelingt vollständig",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "M Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6326 ms seit Kernelstart, 14282 ms seit QEMU-Start"
+    },
+    {
+      "name": "M falsche Prüfsumme: abgewiesen, nichts umgeschaltet, kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "{\"phase\":\"fehler\",\"fortschritt\":0,\"grund\":\"update_pruefsumme\",\"aktiv\":\"A\",\"medium\":\"0.8.0-u2\"}"
+    },
+    {
+      "name": "N Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6061 ms seit Kernelstart, 15055 ms seit QEMU-Start"
+    },
+    {
+      "name": "N gescheitertes Update: drei Probestarts, dann automatisch zurück auf A",
+      "ergebnis": "PASS",
+      "detail": "3 Probestarts, 0 Fehlstarts der Überwachung, 0 Kernel-Paniken, Rückfall nach 299 s"
+    },
+    {
+      "name": "N Einstellungen nach dem Rückfall erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "N Oberfläche zeigt den Rückfall",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.9.0\",\"probe\":\"\",\"rueckfall\":1,\"medium\":1,\"medium_version\":\"0.8.0-kaputt-ui\"}"
+    },
+    {
+      "name": "O Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6019 ms seit Kernelstart, 13958 ms seit QEMU-Start"
+    },
+    {
+      "name": "O gescheitertes Update: drei Probestarts, dann automatisch zurück auf A",
+      "ergebnis": "PASS",
+      "detail": "3 Probestarts, 0 Fehlstarts der Überwachung, 3 Kernel-Paniken, Rückfall nach 71 s"
+    },
+    {
+      "name": "O Einstellungen nach dem Rückfall erhalten",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "O Oberfläche zeigt den Rückfall",
+      "ergebnis": "PASS",
+      "detail": "{\"aktiv\":\"A\",\"version\":\"0.9.0\",\"probe\":\"\",\"rueckfall\":1,\"medium\":1,\"medium_version\":\"0.8.0-kaputt-init\"}"
+    },
+    {
+      "name": "P Vorbereitung: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7711 ms seit Kernelstart, 15647 ms seit QEMU-Start"
+    },
+    {
+      "name": "P Wiederherstellungsmodus über GRUB erreichbar",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "P Einstellungen und Sicherung zurückgesetzt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Q Absturz protokolliert, Oberfläche startet neu",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "R ohne Datenpartition: Fehler gemeldet, flüchtiger Betrieb mit Vorgaben",
+      "ergebnis": "PASS",
+      "detail": "Datenpartition /dev/vda4 nicht eingehaengt"
+    },
+    {
+      "name": "S unsigniert Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7234 ms seit Kernelstart, 15385 ms seit QEMU-Start"
+    },
+    {
+      "name": "S Paket ohne Signatur (altes Format): abgewiesen (update_unsigniert), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-unsigniert"
+    },
+    {
+      "name": "S unsigniert: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S manipuliert Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 14482 ms seit Kernelstart, 22281 ms seit QEMU-Start"
+    },
+    {
+      "name": "S Manifest nach dem Signieren verändert: abgewiesen (update_signatur), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-manipuliert"
+    },
+    {
+      "name": "S manipuliert: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S fremd Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6127 ms seit Kernelstart, 13750 ms seit QEMU-Start"
+    },
+    {
+      "name": "S mit nicht zugelassenem Schlüssel signiert: abgewiesen (update_schluessel), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-fremd"
+    },
+    {
+      "name": "S fremd: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S fremd-tarnung Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5909 ms seit Kernelstart, 14164 ms seit QEMU-Start"
+    },
+    {
+      "name": "S fremder Schlüssel unter der Kennung des zugelassenen: abgewiesen (update_signatur), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-fremd-tarnung"
+    },
+    {
+      "name": "S fremd-tarnung: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S rueckschritt Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6274 ms seit Kernelstart, 15677 ms seit QEMU-Start"
+    },
+    {
+      "name": "S gültig signiert, aber ältere Folgenummer: abgewiesen (update_rueckschritt), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-rueckschritt"
+    },
+    {
+      "name": "S rueckschritt: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "S anderes-geraet Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5807 ms seit Kernelstart, 14487 ms seit QEMU-Start"
+    },
+    {
+      "name": "S gültig signiert für ein anderes Gerät: abgewiesen (update_geraet), kein Neustart",
+      "ergebnis": "PASS",
+      "detail": "Medium 0.8.0-anderes-geraet"
+    },
+    {
+      "name": "S anderes-geraet: Partition B bytegleich zum Abbild (nichts geschrieben)",
+      "ergebnis": "PASS",
+      "detail": "gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8"
+    },
+    {
+      "name": "T haupt beschädigt: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7111 ms seit Kernelstart, 16643 ms seit QEMU-Start"
+    },
+    {
+      "name": "T Hauptdatei beschädigt: GRUB startet A normal (steuer=sicherung)",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"steuer\":\"sicherung\"}"
+    },
+    {
+      "name": "T haupt: Bootsteuerung repariert (durch das System)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"steuerung_repariert\",\"quelle\":\"sicherung\",\"grub\":\"sicherung\",\"slot\":\"A\"}"
+    },
+    {
+      "name": "T haupt: nächster Start liest wieder die Hauptdatei",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"2\",\"wache\":\"\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "T beide beschädigt: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 8770 ms seit Kernelstart, 18683 ms seit QEMU-Start"
+    },
+    {
+      "name": "T Haupt- und Sicherungsdatei beschädigt: GRUB startet A normal (steuer=keine)",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"1\",\"wache\":\"\",\"steuer\":\"keine\"}"
+    },
+    {
+      "name": "T beide: Bootsteuerung repariert (durch das System)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"steuerung_repariert\",\"quelle\":\"keine\",\"grub\":\"keine\",\"slot\":\"A\"}"
+    },
+    {
+      "name": "T beide: nächster Start liest wieder die Hauptdatei",
+      "ergebnis": "PASS",
+      "detail": "{\"ziel\":\"A\",\"probe\":\"\",\"rest\":\"\",\"modus\":\"normal\",\"zaehler\":\"2\",\"wache\":\"0\",\"steuer\":\"haupt\"}"
+    },
+    {
+      "name": "W1 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W1 Oberfläche friert nach dem Start ein: je Start eine Auslösung (eingefroren), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 38, 50, 51 s"
+    },
+    {
+      "name": "W1 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W1 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W2 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W2 Oberfläche startet nicht: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 80, 91, 91 s"
+    },
+    {
+      "name": "W2 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W2 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W3 Watchdog aktiv (i6300ESB timer, 20 s)",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"geraet\":\"/dev/watchdog\",\"treiber\":\"i6300ESB timer\",\"zeit_s\":20,\"zeit_gesetzt\":1,\"bootstatus\":0,\"start_s\":60,\"puls_max_s\":10}"
+    },
+    {
+      "name": "W3 Startbestätigung bleibt aus: je Start eine Auslösung (kein_bereit), Rücksetzen durch die Hardware",
+      "ergebnis": "PASS",
+      "detail": "3 normale Starts (Zähler 1,2,3), Abstände 80, 92, 92 s"
+    },
+    {
+      "name": "W3 nach drei Fehlstarts: Wiederherstellung ohne Watchdog, bedienbar",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"wiederherstellung\",\"slot\":\"A\",\"zaehler\":\"voll\",\"wache\":\"3\"}"
+    },
+    {
+      "name": "W3 keine Endlosschleife: 90 s nach der Wiederherstellung kein weiterer Start",
+      "ergebnis": "PASS",
+      "detail": "4 Starts insgesamt; Zähler zurückgesetzt: ja"
+    },
+    {
+      "name": "W4 ohne startfähiges System: GRUB meldet kein_system und startet nichts automatisch (keine Endlosschleife)",
+      "ergebnis": "PASS",
+      "detail": "kernel_fehlt 1 vor, 1 nach 90 s; Linux gestartet: nein"
+    },
+    {
+      "name": "W6 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7209 ms seit Kernelstart, 15099 ms seit QEMU-Start"
+    },
+    {
+      "name": "W6 Startmessung länger als die Pulsfrist (Oberfläche läuft): keine Auslösung, kein Neustart, gesunder Betrieb gemeldet",
+      "ergebnis": "PASS",
+      "detail": "Messung bis zur Hauptschleife 13168 ms, Stufen gemessen 1, Auslösungen keine, Systemstarts 1, gesund kurz"
+    },
+    {
+      "name": "X Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 5890 ms seit Kernelstart, 13339 ms seit QEMU-Start"
+    },
+    {
+      "name": "X Leerlauf auf der Startseite: keine unnötigen Neuzeichnungen",
+      "ergebnis": "PASS",
+      "detail": "{\"uptime_ms\":25300,\"rss_kb\":4916,\"mem_total_kb\":497060,\"mem_avail_kb\":462324,\"last1\":0.06,\"stufe\":3,\"taste_p95_ms\":172,\"bild_p95_ms\":121,\"bilder\":0,\"flaeche_kpx\":0,\"ansicht\":\"start\",\"gast_cpu_prozent\":0.1}"
+    },
+    {
+      "name": "X Aktualisierungsansicht im Leerlauf: Takt zeichnet nichts neu",
+      "ergebnis": "PASS",
+      "detail": "{\"uptime_ms\":45306,\"rss_kb\":4956,\"mem_total_kb\":497060,\"mem_avail_kb\":462964,\"last1\":0.04,\"stufe\":3,\"taste_p95_ms\":282,\"bild_p95_ms\":121,\"bilder\":0,\"flaeche_kpx\":0,\"ansicht\":\"aktualisierung\",\"gast_cpu_prozent\":2.9}"
+    },
+    {
+      "name": "X Film läuft während der Bedienung weiter (Bilder, Ton, ohne Neustart der Wiedergabe, kein Absturz)",
+      "ergebnis": "PASS",
+      "detail": "154 Bilder, 22 verworfen, Ton 425136 Rahmen, CPU 124 %"
+    },
+    {
+      "name": "X Ton des Films am Ausgang während der Bedienung",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 12.5 s; Folge 1000x25"
+    },
+    {
+      "name": "Y Kaltstart unter Last: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7685 ms seit Kernelstart, 15451 ms seit QEMU-Start"
+    },
+    {
+      "name": "Y Last im Gast gemessen (beide vCPU belegt)",
+      "ergebnis": "PASS",
+      "detail": "Gast-CPU 100 %, loadavg 0.72"
+    },
+    {
+      "name": "Y unter Last: Wahl und Rückfall nur nach gemessener Überschreitung, flach bleibt Rückfallebene",
+      "ergebnis": "PASS",
+      "detail": "Start gewählt milchglas (raum 117 ms, milchglas 58 ms), 1 Rückfälle (glas nach 327 ms), Endstufe glas; ohne Last: raum 56 ms"
+    },
+    {
+      "name": "Z Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7257 ms seit Kernelstart, 14745 ms seit QEMU-Start"
+    },
+    {
+      "name": "Z 10 min Bedienung und Wiedergabe: kein Absturz, kein Speicherzuwachs über 2 MB nach dem Einlauf",
+      "ergebnis": "PASS",
+      "detail": "73 Runden, RSS 4836 -> 11620 (nach 2 min) -> 11100 kB, MemAvailable 459276 -> 462896 kB"
+    },
+    {
+      "name": "H1 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7668 ms seit Kernelstart, 15173 ms seit QEMU-Start"
+    },
+    {
+      "name": "H1 synchrones Öffnen unter Last (Vergleichsweg): jeder Film startet, keine Watchdog-Auslösung, kein Neustart, kein Absturz",
+      "ergebnis": "PASS",
+      "detail": "Öffnen 424/77/76/308 ms (Probe 158/16/21/78 ms); Stillstände beim Öffnen keine; größter Stillstand 1100 ms; Watchdog-Auslösungen 0; Systemstarts 1"
+    },
+    {
+      "name": "H2 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 7899 ms seit Kernelstart, 15553 ms seit QEMU-Start"
+    },
+    {
+      "name": "H2 Öffnen im eigenen Faden unter gleicher Last: kein Stillstand ≥ 1 s beim Öffnen, Film startet",
+      "ergebnis": "PASS",
+      "detail": "Öffnen 625/450/253/322 ms (Probe 328/180/110/115 ms); Stillstände beim Öffnen keine; größter Stillstand 0 ms"
+    },
+    {
+      "name": "H3 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6021 ms seit Kernelstart, 13811 ms seit QEMU-Start"
+    },
+    {
+      "name": "H3 unter Schreiblast mit fsync: Film läuft, jeder Stillstand ≥ 1 s ist mit Ort und Wartestelle protokolliert",
+      "ergebnis": "PASS",
+      "detail": "kein Stillstand ≥ 1 s"
+    },
+    {
+      "name": "H4 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 6050 ms seit Kernelstart, 14982 ms seit QEMU-Start"
+    },
+    {
+      "name": "H4 Glasstufe während der Wiedergabe gewechselt: kein Neuaufbau, kein Neustart des Films, Position läuft weiter",
+      "ergebnis": "PASS",
+      "detail": "Stufe 3 -> 2 bei 4414 ms, danach 9200 ms; Start/Ende-Ereignisse 1; Positionen 2859,4971,7062,9200"
+    }
+  ],
+  "hypothesen": [
+    {
+      "name": "H1 synchrones Öffnen blockiert die Hauptschleife ≥ 1 s (vermutete Ursache des 10-s-Hängers aus abnahme-03)",
+      "ergebnis": "nicht_bestaetigt",
+      "detail": "Öffnen 424/77/76/308 ms (Probe 158/16/21/78 ms); Stillstände beim Öffnen keine; größter Stillstand 1100 ms"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-start: QEMU-PID in WSL 255",
+      "Stufe 0 flach: Fokus Taste bis Bild p95 66 ms (Eingang 170 ms, Verarbeitung 62 ms, Bildaufbau 27 ms, Fläche 466848 px), Ansichtswechsel p95 249 ms (Bildaufbau 123 ms), RSS 4980 kB, Rechnerlast 38.5 % (fremd 6.8 %, chrome:6.2%, testhost:0.6%)",
+      "Stufe 1 glas: Fokus Taste bis Bild p95 842 ms (Eingang 1254 ms, Verarbeitung 836 ms, Bildaufbau 33 ms, Fläche 469152 px), Ansichtswechsel p95 262 ms (Bildaufbau 43 ms), RSS 4984 kB, Rechnerlast 14.4 % (fremd 6.2 %, chrome:6.2%)",
+      "Stufe 2 milchglas: Fokus Taste bis Bild p95 342 ms (Eingang 105 ms, Verarbeitung 335 ms, Bildaufbau 31 ms, Fläche 586112 px), Ansichtswechsel p95 270 ms (Bildaufbau 33 ms), RSS 4988 kB, Rechnerlast 15.8 % (fremd 6.1 %, chrome:6.1%)",
+      "Stufe 3 raum: Fokus Taste bis Bild p95 214 ms (Eingang 29 ms, Verarbeitung 180 ms, Bildaufbau 64 ms, Fläche 1846742 px), Ansichtswechsel p95 348 ms (Bildaufbau 56 ms), RSS 5000 kB, Rechnerlast 40 % (fremd 8.4 %, chrome:8.4%)",
+      "a-start: beendet über QMP quit; eigener QEMU übrig keiner",
+      "b-einstellungen: QEMU-PID in WSL 295",
+      "E DNS-Prüfung: ok example.org -> 172.66.157.237 (hängt am Internetzugang des Prüfrechners, keine Abnahmebedingung)",
+      "c-nach-stromausfall: QEMU-PID in WSL 329",
+      "c-nach-stromausfall: beendet über QMP quit; eigener QEMU übrig keiner",
+      "f-schreibabbruch: QEMU-PID in WSL 355",
+      "f-schreibabbruch: beendet über QMP quit; eigener QEMU übrig keiner",
+      "d-datei-beschaedigt: QEMU-PID in WSL 391",
+      "d-datei-beschaedigt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "e-beide-beschaedigt: QEMU-PID in WSL 427",
+      "e-beide-beschaedigt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "g-medien: QEMU-PID in WSL 472",
+      "J Ressourcen beim Film: CPU 67 % (2 vCPU, TCG), RSS 17604 kB, 82 Bilder angezeigt, 12 verworfen",
+      "g-medien: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-gut.img art=gut version=0.8.0-u1 folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=8bf81814639f125dd2a5fb33d4e586c70d8ccb3d3efb14e936e6d74d485e896c",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-pruefsumme.img art=pruefsumme version=0.8.0-u2 folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=57824034aab6ae4851ebe1c5570d69d749f224caff4da2cb3441868588d01ef7",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-ohne-oberflaeche.img art=ohne-oberflaeche version=0.8.0-kaputt-ui folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=18cc1c1466902c6d48c23e4afe56a60906ccf27fcfc7105da6a391938926ae36",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-ohne-init.img art=ohne-init version=0.8.0-kaputt-init folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=325e934e04e24e260012242577669e5647e0f1582da8925117d020ae523faaac",
+      "h-update: QEMU-PID in WSL 685",
+      "h-update: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h2-system-b-kaputt: QEMU-PID in WSL 722",
+      "h2-system-b-kaputt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "i-update-unterbrochen: QEMU-PID in WSL 760",
+      "j-nach-unterbrechung: QEMU-PID in WSL 792",
+      "j-nach-unterbrechung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "k-update-pruefsumme: QEMU-PID in WSL 825",
+      "k-update-pruefsumme: beendet über QMP quit; eigener QEMU übrig keiner",
+      "l-update-ohne-oberflaeche: QEMU-PID in WSL 870",
+      "l-update-ohne-oberflaeche: beendet über QMP quit; eigener QEMU übrig keiner",
+      "m-update-ohne-init: QEMU-PID in WSL 919",
+      "m-update-ohne-init: beendet über QMP quit; eigener QEMU übrig keiner",
+      "n-wiederherstellung: QEMU-PID in WSL 966",
+      "n-wiederherstellung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "o-absturz: QEMU-PID in WSL 1012",
+      "o-absturz: beendet über QMP quit; eigener QEMU übrig keiner",
+      "p-ohne-daten: QEMU-PID in WSL 1060",
+      "p-ohne-daten: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-unsigniert.img art=unsigniert version=0.8.0-unsigniert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=7356cf94e99f59377d4de4b24bfabbc6e7feb8b8cbc231aa8a46d6f5cec7fe15",
+      "s-unsigniert: QEMU-PID in WSL 1128",
+      "s-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-manipuliert.img art=manipuliert version=0.8.0-manipuliert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=ce0d0b69569a3758ee0b96fc7ef1a085259a053be52b1773f124f6bd08f52f2e",
+      "s-manipuliert: QEMU-PID in WSL 1253",
+      "s-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-fremd.img art=fremd version=0.8.0-fremd folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=3b71c643fb51b3560c5ab272dd42fab558a234e64d8cc8ace291abcea9e14ea1",
+      "s-fremd: QEMU-PID in WSL 1370",
+      "s-fremd: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-fremd-tarnung.img art=fremd-tarnung version=0.8.0-fremd-tarnung folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=3a065812eb643464a5aaf68ef36ee293b644babd65d55f43017d4c14a4b16842",
+      "s-fremd-tarnung: QEMU-PID in WSL 1486",
+      "s-fremd-tarnung: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-rueckschritt.img art=rueckschritt version=0.8.0-rueckschritt folge=700 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=6757aba79af4a65088075f2c6b609e4d17c2a0d99842905408fa05b779799c57",
+      "s-rueckschritt: QEMU-PID in WSL 1604",
+      "s-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "medium /opt/tvsmart/laeufe/rel-x86-1/medium-anderes-geraet.img art=anderes-geraet version=0.8.0-anderes-geraet folge=801 geraet=tvsmart-anderes-geraet bytes=100663296 sha256=0fa77a696d62bb1ddad0f6565c221cbb6d96c7313b636dee33849fc2ca47bd63",
+      "s-anderes-geraet: QEMU-PID in WSL 1718",
+      "s-anderes-geraet: beendet über QMP quit; eigener QEMU übrig keiner",
+      "Bootsteuerung im Abbild: Hauptkopie bei 1814016, Sicherung bei 1815040",
+      "t-steuerung-haupt: QEMU-PID in WSL 1816",
+      "t-steuerung-haupt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "t-steuerung-beide: QEMU-PID in WSL 1867",
+      "t-steuerung-beide: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-einfrieren: QEMU-PID in WSL 1913",
+      "w-einfrieren: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-ui-startet-nicht: QEMU-PID in WSL 1975",
+      "w-ui-startet-nicht: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-kein-bereit: QEMU-PID in WSL 2027",
+      "w-kein-bereit: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-system-a-kaputt: QEMU-PID in WSL 2101",
+      "w-system-a-kaputt: beendet über QMP quit; eigener QEMU übrig keiner",
+      "w-messung-langsam: QEMU-PID in WSL 2142",
+      "w-messung-langsam: beendet über QMP quit; eigener QEMU übrig keiner",
+      "x-parallel: QEMU-PID in WSL 2192",
+      "X Taste bis Bild während der Wiedergabe: p95 257 ms (Eingang p95 63 ms, Bildaufbau p95 123 ms)",
+      "x-parallel: beendet über QMP quit; eigener QEMU übrig keiner",
+      "y-last: QEMU-PID in WSL 2243",
+      "y-last: beendet über QMP quit; eigener QEMU übrig keiner",
+      "z-dauer: QEMU-PID in WSL 2287",
+      "z-dauer: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h1-oeffnen-synchron: QEMU-PID in WSL 2332",
+      "h1-oeffnen-synchron: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h2-oeffnen-faden: QEMU-PID in WSL 2379",
+      "h2-oeffnen-faden: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h3-io-last: QEMU-PID in WSL 2427",
+      "h3-io-last: beendet über QMP quit; eigener QEMU übrig keiner",
+      "h4-stufe-im-spieler: QEMU-PID in WSL 2476",
+      "h4-stufe-im-spieler: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "bytes": 226642432,
+      "sha256": "5ce0f80a593f29c4ff3e624940153ffec09c7470eaaa471c2100d93599faa342"
+    },
+    "faehigkeit": {
+      "deckkraft": 1,
+      "unschaerfe": 1,
+      "schatten": 1,
+      "transformation": 1,
+      "hoechste": 3,
+      "probe_deckkraft": "fe7f7f/7e0000",
+      "probe_unschaerfe": 37,
+      "probe_scharf": 255
+    },
+    "startmessung": [
+      {
+        "stufe": 3,
+        "name": "raum",
+        "bilder": 8,
+        "median_ms": 51,
+        "p95_ms": 56,
+        "rss_kb": 4860,
+        "ok": 1
+      }
+    ],
+    "betrieb_auto": {
+      "rueckfaelle": [
+        {
+          "stufe": 2,
+          "name": "milchglas",
+          "quelle": "rueckfall",
+          "p95_ms": 4131,
+          "hoechste": 3,
+          "neubau": 1
+        }
+      ],
+      "latenz": [
+        {
+          "ms": 2793,
+          "stufe": 3,
+          "bild_ms": 1804,
+          "eingang_ms": 873,
+          "verarbeitung_ms": 989,
+          "gesamt_ms": 3666,
+          "flaeche_px": 9305821
+        },
+        {
+          "ms": 4375,
+          "stufe": 3,
+          "bild_ms": 40,
+          "eingang_ms": 10,
+          "verarbeitung_ms": 4335,
+          "gesamt_ms": 4385,
+          "flaeche_px": 1111521
+        },
+        {
+          "ms": 4131,
+          "stufe": 3,
+          "bild_ms": 45,
+          "eingang_ms": 28,
+          "verarbeitung_ms": 4086,
+          "gesamt_ms": 4159,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 521,
+          "stufe": 3,
+          "bild_ms": 49,
+          "eingang_ms": 14,
+          "verarbeitung_ms": 472,
+          "gesamt_ms": 535,
+          "flaeche_px": 9003483
+        },
+        {
+          "ms": 100,
+          "stufe": 3,
+          "bild_ms": 60,
+          "eingang_ms": 10,
+          "verarbeitung_ms": 40,
+          "gesamt_ms": 110,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 92,
+          "stufe": 3,
+          "bild_ms": 42,
+          "eingang_ms": 11,
+          "verarbeitung_ms": 50,
+          "gesamt_ms": 103,
+          "flaeche_px": 1811330
+        },
+        {
+          "ms": 187,
+          "stufe": 3,
+          "bild_ms": 67,
+          "eingang_ms": 26,
+          "verarbeitung_ms": 120,
+          "gesamt_ms": 213,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 124,
+          "stufe": 3,
+          "bild_ms": 36,
+          "eingang_ms": 30,
+          "verarbeitung_ms": 88,
+          "gesamt_ms": 154,
+          "flaeche_px": 9003483
+        },
+        {
+          "ms": 82,
+          "stufe": 3,
+          "bild_ms": 59,
+          "eingang_ms": 30,
+          "verarbeitung_ms": 23,
+          "gesamt_ms": 112,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 75,
+          "stufe": 3,
+          "bild_ms": 39,
+          "eingang_ms": 28,
+          "verarbeitung_ms": 36,
+          "gesamt_ms": 103,
+          "flaeche_px": 1811330
+        },
+        {
+          "ms": 2291,
+          "stufe": 3,
+          "bild_ms": 30,
+          "eingang_ms": 27,
+          "verarbeitung_ms": 2261,
+          "gesamt_ms": 2318,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 2506,
+          "stufe": 3,
+          "bild_ms": 55,
+          "eingang_ms": 30,
+          "verarbeitung_ms": 2451,
+          "gesamt_ms": 2536,
+          "flaeche_px": 9003483
+        },
+        {
+          "ms": 91,
+          "stufe": 3,
+          "bild_ms": 46,
+          "eingang_ms": 40,
+          "verarbeitung_ms": 45,
+          "gesamt_ms": 131,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 731,
+          "stufe": 3,
+          "bild_ms": 123,
+          "eingang_ms": 33,
+          "verarbeitung_ms": 608,
+          "gesamt_ms": 764,
+          "flaeche_px": 1811330
+        },
+        {
+          "ms": 3943,
+          "stufe": 3,
+          "bild_ms": 2965,
+          "eingang_ms": 948,
+          "verarbeitung_ms": 978,
+          "gesamt_ms": 4891,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 174,
+          "stufe": 3,
+          "bild_ms": 66,
+          "eingang_ms": 98,
+          "verarbeitung_ms": 108,
+          "gesamt_ms": 272,
+          "flaeche_px": 9003483
+        },
+        {
+          "ms": 107,
+          "stufe": 3,
+          "bild_ms": 66,
+          "eingang_ms": 31,
+          "verarbeitung_ms": 41,
+          "gesamt_ms": 138,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 112,
+          "stufe": 3,
+          "bild_ms": 45,
+          "eingang_ms": 28,
+          "verarbeitung_ms": 67,
+          "gesamt_ms": 140,
+          "flaeche_px": 1811330
+        },
+        {
+          "ms": 134,
+          "stufe": 3,
+          "bild_ms": 64,
+          "eingang_ms": 27,
+          "verarbeitung_ms": 70,
+          "gesamt_ms": 161,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 137,
+          "stufe": 3,
+          "bild_ms": 63,
+          "eingang_ms": 141,
+          "verarbeitung_ms": 74,
+          "gesamt_ms": 278,
+          "flaeche_px": 9003483
+        }
+      ]
+    },
+    "stufen": [
+      {
+        "stufe": 0,
+        "name": "flach",
+        "tasten": 24,
+        "p95_ms": 66,
+        "max_ms": 86,
+        "bild_p95_ms": 27,
+        "wechsel_p95_ms": 249,
+        "wechsel_bild_p95_ms": 123,
+        "eingang_p95_ms": 170,
+        "verarbeitung_p95_ms": 62,
+        "gesamt_p95_ms": 215,
+        "flaeche_median_px": 466848,
+        "rss_kb": 4980,
+        "rechnerlast": {
+          "gesamt_prozent": 38.5,
+          "kerne": 16,
+          "fremd_prozent": 6.8,
+          "wsl_vm_prozent": 0,
+          "nicht_zuordenbar_prozent": 31.7,
+          "groesste": [
+            "chrome:6.2%",
+            "testhost:0.6%"
+          ]
+        }
+      },
+      {
+        "stufe": 1,
+        "name": "glas",
+        "tasten": 24,
+        "p95_ms": 842,
+        "max_ms": 855,
+        "bild_p95_ms": 33,
+        "wechsel_p95_ms": 262,
+        "wechsel_bild_p95_ms": 43,
+        "eingang_p95_ms": 1254,
+        "verarbeitung_p95_ms": 836,
+        "gesamt_p95_ms": 2109,
+        "flaeche_median_px": 469152,
+        "rss_kb": 4984,
+        "rechnerlast": {
+          "gesamt_prozent": 14.4,
+          "kerne": 16,
+          "fremd_prozent": 6.2,
+          "wsl_vm_prozent": 0,
+          "nicht_zuordenbar_prozent": 8.2,
+          "groesste": [
+            "chrome:6.2%"
+          ]
+        }
+      },
+      {
+        "stufe": 2,
+        "name": "milchglas",
+        "tasten": 24,
+        "p95_ms": 342,
+        "max_ms": 805,
+        "bild_p95_ms": 31,
+        "wechsel_p95_ms": 270,
+        "wechsel_bild_p95_ms": 33,
+        "eingang_p95_ms": 105,
+        "verarbeitung_p95_ms": 335,
+        "gesamt_p95_ms": 353,
+        "flaeche_median_px": 586112,
+        "rss_kb": 4988,
+        "rechnerlast": {
+          "gesamt_prozent": 15.8,
+          "kerne": 16,
+          "fremd_prozent": 6.1,
+          "wsl_vm_prozent": 0,
+          "nicht_zuordenbar_prozent": 9.7,
+          "groesste": [
+            "chrome:6.1%"
+          ]
+        }
+      },
+      {
+        "stufe": 3,
+        "name": "raum",
+        "tasten": 24,
+        "p95_ms": 214,
+        "max_ms": 502,
+        "bild_p95_ms": 64,
+        "wechsel_p95_ms": 348,
+        "wechsel_bild_p95_ms": 56,
+        "eingang_p95_ms": 29,
+        "verarbeitung_p95_ms": 180,
+        "gesamt_p95_ms": 397,
+        "flaeche_median_px": 1846742,
+        "rss_kb": 5000,
+        "rechnerlast": {
+          "gesamt_prozent": 40,
+          "kerne": 16,
+          "fremd_prozent": 8.4,
+          "wsl_vm_prozent": 0,
+          "nicht_zuordenbar_prozent": 31.6,
+          "groesste": [
+            "chrome:8.4%"
+          ]
+        }
+      }
+    ],
+    "schnellfolge": {
+      "tasten": 20,
+      "gesendet_ms": 19,
+      "latenz_p95_ms": 287
+    },
+    "diagnose_dhcp": {
+      "art": "diagnose",
+      "ok": 1,
+      "schritte": {
+        "schnittstelle": "ok eth0",
+        "leitung": "ok",
+        "adresse": "ok 10.0.2.15/24",
+        "gateway": "ok 10.0.2.2 antwortet",
+        "dns": "ok example.org -> 172.66.157.237"
+      }
+    },
+    "film": {
+      "zustand": "laeuft",
+      "position_ms": 3720,
+      "dauer_ms": 20000,
+      "bilder": 82,
+      "verworfen": 12,
+      "ton_rahmen": 190464,
+      "cpu_prozent": 67,
+      "rss_kb": 17604
+    },
+    "tonfolge": [
+      {
+        "ton": 1000,
+        "fenster": 18
+      },
+      {
+        "ton": 660,
+        "fenster": 6
+      },
+      {
+        "ton": 440,
+        "fenster": 7
+      },
+      {
+        "ton": 1000,
+        "fenster": 13
+      }
+    ],
+    "medien_ort": "/opt/tvsmart/laeufe",
+    "update_dauer_ms": 16590,
+    "unterbrechung": [
+      "pruefen",
+      "schreiben"
+    ],
+    "wache_W1": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        38,
+        50,
+        51
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.4,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.2,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "eingefroren",
+          "seit_s": 12.4,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W2": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        80,
+        91,
+        91
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.3,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 63,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.6,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "wache_W3": {
+      "zeilen": [
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "1",
+          "wache": "",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "2",
+          "wache": "1",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "normal",
+          "zaehler": "3",
+          "wache": "2",
+          "steuer": "haupt"
+        },
+        {
+          "ziel": "A",
+          "probe": "",
+          "rest": "",
+          "modus": "wiederherstellung",
+          "zaehler": "voll",
+          "wache": "3",
+          "steuer": "haupt"
+        }
+      ],
+      "abstand_s": [
+        80,
+        92,
+        92
+      ],
+      "ausloesungen": [
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.7,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.6,
+          "helfer": 0,
+          "zeit_s": 20
+        },
+        {
+          "ereignis": "ausloesung",
+          "grund": "kein_bereit",
+          "seit_s": 62.6,
+          "helfer": 0,
+          "zeit_s": 20
+        }
+      ]
+    },
+    "leerlauf": [
+      {
+        "uptime_ms": 15296,
+        "rss_kb": 4916,
+        "mem_total_kb": 497060,
+        "mem_avail_kb": 459720,
+        "last1": 0.07,
+        "stufe": 3,
+        "taste_p95_ms": 172,
+        "bild_p95_ms": 121,
+        "bilder": 1,
+        "flaeche_kpx": 17623,
+        "ansicht": "start",
+        "gast_cpu_prozent": 1.2
+      },
+      {
+        "uptime_ms": 25300,
+        "rss_kb": 4916,
+        "mem_total_kb": 497060,
+        "mem_avail_kb": 462324,
+        "last1": 0.06,
+        "stufe": 3,
+        "taste_p95_ms": 172,
+        "bild_p95_ms": 121,
+        "bilder": 0,
+        "flaeche_kpx": 0,
+        "ansicht": "start",
+        "gast_cpu_prozent": 0.1
+      }
+    ],
+    "parallel": {
+      "latenz": [
+        {
+          "ms": 96,
+          "stufe": 3,
+          "bild_ms": 7,
+          "eingang_ms": 35,
+          "verarbeitung_ms": 89,
+          "gesamt_ms": 131,
+          "flaeche_px": 129600
+        },
+        {
+          "ms": 69,
+          "stufe": 3,
+          "bild_ms": 12,
+          "eingang_ms": 35,
+          "verarbeitung_ms": 57,
+          "gesamt_ms": 104,
+          "flaeche_px": 132608
+        },
+        {
+          "ms": 216,
+          "stufe": 3,
+          "bild_ms": 2,
+          "eingang_ms": 31,
+          "verarbeitung_ms": 214,
+          "gesamt_ms": 247,
+          "flaeche_px": 129600
+        },
+        {
+          "ms": 202,
+          "stufe": 3,
+          "bild_ms": 2,
+          "eingang_ms": 30,
+          "verarbeitung_ms": 200,
+          "gesamt_ms": 232,
+          "flaeche_px": 129600
+        },
+        {
+          "ms": 257,
+          "stufe": 3,
+          "bild_ms": 8,
+          "eingang_ms": 34,
+          "verarbeitung_ms": 249,
+          "gesamt_ms": 291,
+          "flaeche_px": 129600
+        },
+        {
+          "ms": 240,
+          "stufe": 3,
+          "bild_ms": 2,
+          "eingang_ms": 1,
+          "verarbeitung_ms": 238,
+          "gesamt_ms": 241,
+          "flaeche_px": 129600
+        },
+        {
+          "ms": 95,
+          "stufe": 3,
+          "bild_ms": 92,
+          "eingang_ms": 63,
+          "verarbeitung_ms": 3,
+          "gesamt_ms": 158,
+          "flaeche_px": 262208
+        },
+        {
+          "ms": 184,
+          "stufe": 3,
+          "bild_ms": 123,
+          "eingang_ms": 11,
+          "verarbeitung_ms": 61,
+          "gesamt_ms": 195,
+          "flaeche_px": 129600
+        }
+      ],
+      "vor": {
+        "zustand": "laeuft",
+        "position_ms": 4308,
+        "dauer_ms": 20000,
+        "bilder": 93,
+        "verworfen": 15,
+        "ton_rahmen": 218112,
+        "cpu_prozent": 54.7,
+        "rss_kb": 17620
+      },
+      "nach": {
+        "zustand": "laeuft",
+        "position_ms": 16667,
+        "dauer_ms": 20000,
+        "bilder": 247,
+        "verworfen": 37,
+        "ton_rahmen": 643248,
+        "cpu_prozent": 124,
+        "rss_kb": 17588
+      }
+    },
+    "last": {
+      "startmessung": [
+        {
+          "stufe": 3,
+          "name": "raum",
+          "bilder": 8,
+          "median_ms": 86,
+          "p95_ms": 117,
+          "rss_kb": 4996,
+          "ok": 0
+        },
+        {
+          "stufe": 2,
+          "name": "milchglas",
+          "bilder": 8,
+          "median_ms": 28,
+          "p95_ms": 58,
+          "rss_kb": 5000,
+          "ok": 1
+        }
+      ],
+      "gewaehlt": {
+        "stufe": 2,
+        "name": "milchglas",
+        "quelle": "messung",
+        "p95_ms": 58,
+        "hoechste": 3,
+        "neubau": 1
+      },
+      "rueckfaelle": [
+        {
+          "stufe": 1,
+          "name": "glas",
+          "quelle": "rueckfall",
+          "p95_ms": 327,
+          "hoechste": 3,
+          "neubau": 1
+        }
+      ],
+      "gast": {
+        "uptime_ms": 26308,
+        "rss_kb": 5020,
+        "mem_total_kb": 497060,
+        "mem_avail_kb": 461092,
+        "last1": 0.72,
+        "stufe": 1,
+        "taste_p95_ms": 226,
+        "bild_p95_ms": 77,
+        "bilder": 6,
+        "flaeche_kpx": 42237,
+        "ansicht": "start",
+        "gast_cpu_prozent": 100
+      },
+      "rechner": {
+        "gesamt_prozent": 14.8,
+        "kerne": 16,
+        "fremd_prozent": 8,
+        "wsl_vm_prozent": 0,
+        "nicht_zuordenbar_prozent": 6.8,
+        "groesste": [
+          "chrome:6.2%",
+          "node:1%",
+          "chrome:0.8%"
+        ]
+      },
+      "endstufe": {
+        "stufe": 1,
+        "name": "glas",
+        "quelle": "rueckfall",
+        "p95_ms": 327,
+        "hoechste": 3,
+        "neubau": 1
+      }
+    },
+    "langzeit": {
+      "minuten": 10,
+      "runden": 73,
+      "rss_kb": [
+        4836,
+        10928,
+        14904,
+        11580,
+        17828,
+        11072,
+        11084,
+        12792,
+        11600,
+        17852,
+        11084,
+        11084,
+        17788,
+        11620,
+        11084,
+        11084,
+        11600,
+        17844,
+        11640,
+        11084,
+        17768,
+        11596,
+        17840,
+        11084,
+        11556,
+        17828,
+        11636,
+        11084,
+        11084,
+        11548,
+        17832,
+        11636,
+        11092,
+        17252,
+        11612,
+        17836,
+        11092,
+        11272,
+        17768,
+        11620,
+        17852,
+        11084,
+        11084,
+        17840,
+        11628,
+        11100,
+        11084,
+        11572,
+        17836,
+        11088,
+        11084,
+        16404,
+        11604,
+        17844,
+        11100,
+        11100,
+        17856,
+        11632,
+        17872,
+        11088,
+        11100
+      ],
+      "frei_kb": [
+        459276,
+        460872,
+        457432,
+        462028,
+        456416,
+        462704,
+        463968,
+        461988,
+        462212,
+        457280,
+        462960,
+        461224,
+        457276,
+        462376,
+        461340,
+        462688,
+        462388,
+        457580,
+        463216,
+        461020,
+        457708,
+        462496,
+        456784,
+        461980,
+        462660,
+        457640,
+        463524,
+        462740,
+        462956,
+        462468,
+        457648,
+        463336,
+        462120,
+        456920,
+        463504,
+        456692,
+        463224,
+        462928,
+        456984,
+        461100,
+        455700,
+        462648,
+        461648,
+        457488,
+        463996,
+        464028,
+        464048,
+        464148,
+        457216,
+        463400,
+        463780,
+        459032,
+        461500,
+        457020,
+        463724,
+        461620,
+        457160,
+        463936,
+        456900,
+        462716,
+        462896
+      ]
+    },
+    "haenger_H1": [
+      {
+        "ms": 424,
+        "cpu_ms": 245,
+        "info_ms": 158,
+        "synchron": 1,
+        "stillstaende": [
+          {
+            "dauer_ms": 1100,
+            "ort": "eingabe",
+            "taetigkeit": "",
+            "luecke": 39,
+            "haupt": {
+              "zustand": "R",
+              "wchan": "0",
+              "syscall": "running"
+            },
+            "io": 0,
+            "leer": 0
+          }
+        ]
+      },
+      {
+        "ms": 77,
+        "cpu_ms": 68,
+        "info_ms": 16,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 76,
+        "cpu_ms": 59,
+        "info_ms": 21,
+        "synchron": 1,
+        "stillstaende": []
+      },
+      {
+        "ms": 308,
+        "cpu_ms": 185,
+        "info_ms": 78,
+        "synchron": 1,
+        "stillstaende": []
+      }
+    ],
+    "haenger_H2": [
+      {
+        "ms": 625,
+        "cpu_ms": 247,
+        "info_ms": 328,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 450,
+        "cpu_ms": 256,
+        "info_ms": 180,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 253,
+        "cpu_ms": 114,
+        "info_ms": 110,
+        "synchron": 0,
+        "stillstaende": []
+      },
+      {
+        "ms": 322,
+        "cpu_ms": 65,
+        "info_ms": 115,
+        "synchron": 0,
+        "stillstaende": []
+      }
+    ],
+    "haenger_H3": {
+      "stillstaende": [],
+      "film": {
+        "zustand": "ende",
+        "position_ms": 20010,
+        "dauer_ms": 20000,
+        "bilder": 204,
+        "verworfen": 45,
+        "ton_rahmen": 527568,
+        "cpu_prozent": 97.8,
+        "rss_kb": 18848
+      }
+    },
+    "haenger_H4": {
+      "wechsel": {
+        "art": "stufe-im-spieler",
+        "position_ms": 4414,
+        "stufe": 3
+      },
+      "darstellung": {
+        "stufe": 2,
+        "name": "milchglas",
+        "quelle": "testeingriff",
+        "p95_ms": 0,
+        "hoechste": 3,
+        "neubau": 0
+      },
+      "positionen": [
+        2859,
+        4971,
+        7062,
+        9200
+      ]
+    },
+    "haenger": {
+      "H1": [
+        {
+          "ms": 424,
+          "cpu_ms": 245,
+          "info_ms": 158,
+          "synchron": 1,
+          "stillstaende": [
+            {
+              "dauer_ms": 1100,
+              "ort": "eingabe",
+              "taetigkeit": "",
+              "luecke": 39,
+              "haupt": {
+                "zustand": "R",
+                "wchan": "0",
+                "syscall": "running"
+              },
+              "io": 0,
+              "leer": 0
+            }
+          ]
+        },
+        {
+          "ms": 77,
+          "cpu_ms": 68,
+          "info_ms": 16,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 76,
+          "cpu_ms": 59,
+          "info_ms": 21,
+          "synchron": 1,
+          "stillstaende": []
+        },
+        {
+          "ms": 308,
+          "cpu_ms": 185,
+          "info_ms": 78,
+          "synchron": 1,
+          "stillstaende": []
+        }
+      ],
+      "H2": [
+        {
+          "ms": 625,
+          "cpu_ms": 247,
+          "info_ms": 328,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 450,
+          "cpu_ms": 256,
+          "info_ms": 180,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 253,
+          "cpu_ms": 114,
+          "info_ms": 110,
+          "synchron": 0,
+          "stillstaende": []
+        },
+        {
+          "ms": 322,
+          "cpu_ms": 65,
+          "info_ms": 115,
+          "synchron": 0,
+          "stillstaende": []
+        }
+      ],
+      "H3": []
+    }
+  }
+}

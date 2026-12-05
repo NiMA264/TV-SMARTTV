@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "id": "webos",
+  "name": "LG webOS",
+  "quellen": {
+    "dev": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://webostv.developer.lge.com/develop/getting-started/developer-mode-app"
+    },
+    "tasten": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://webostv.developer.lge.com/develop/guides/back-button"
+    },
+    "engine": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://webostv.developer.lge.com/develop/specifications/web-api-and-web-engine"
+    },
+    "simulator": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://webostv.developer.lge.com/develop/tools/simulator-introduction"
+    },
+    "apps": {
+      "art": "herstellerdoku",
+      "fundstelle": "https://webostv.developer.lge.com/develop/references/application-manager"
+    }
+  },
+  "erkennung": {
+    "ssdp_suche": [
+      "urn:lge-com:service:webos-second-screen:1"
+    ],
+    "ssdp": [
+      "webos-second-screen",
+      "webos tv"
+    ],
+    "dateien": [
+      "com.webos.service",
+      "com.webos.app."
+    ]
+  },
+  "methoden": [
+    {
+      "id": "entwicklermodus",
+      "name": "App per Entwicklermodus",
+      "modus": "app-befristet",
+      "transporte": [
+        "lan",
+        "wlan"
+      ],
+      "beleg": "dokumentiert",
+      "startbildschirm": "bleibt",
+      "grund": "App per Entwicklermodus vom PC im selben Netz, LG-Konto nötig. Läuft die Sitzung ab, werden die Apps entfernt.",
+      "quellen": [
+        "dev"
+      ]
+    },
+    {
+      "id": "usb-app",
+      "name": "App per USB",
+      "modus": "app",
+      "transporte": [
+        "usb"
+      ],
+      "beleg": "ungeklaert",
+      "startbildschirm": "bleibt",
+      "grund": "Die LG-Anleitung beschreibt nur die Installation über das Netzwerk.",
+      "quellen": [
+        "dev"
+      ]
+    }
+  ],
+  "runtime": {
+    "art": "web",
+    "tasten": {
+      "links": [
+        37
+      ],
+      "hoch": [
+        38
+      ],
+      "rechts": [
+        39
+      ],
+      "runter": [
+        40
+      ],
+      "ok": [
+        13
+      ],
+      "zurueck": [
+        461
+      ],
+      "seite_vor": [
+        34
+      ],
+      "seite_zurueck": [
+        33
+      ]
+    },
+    "grund": "Web-App. Älteste dokumentierte Engine ist WebKit 537 (webOS 1.x)."
+  },
+  "usb": {
+    "datentraeger": {
+      "beleg": "ungeklaert",
+      "grund": "Die Entwickleranleitung beschreibt nur das Netzwerk.",
+      "quellen": [
+        "dev"
+      ]
+    },
+    "update": {
+      "beleg": "ungeklaert",
+      "grund": "Eine Herstellerseite zum USB-Update wurde nicht geprüft.",
+      "quellen": []
+    },
+    "installation": {
+      "beleg": "ungeklaert",
+      "grund": "Kein Startweg von USB dokumentiert.",
+      "quellen": []
+    }
+  },
+  "erprobung": [
+    {
+      "umgebung": "simulator",
+      "version": "webOS TV Simulator 6.0",
+      "ergebnis": "bestanden",
+      "datum": "2026-11-22",
+      "protokoll": "docs/nachweise/0.5.0/webos-6.0/protokoll.txt"
+    },
+    {
+      "umgebung": "simulator",
+      "version": "webOS TV Simulator 26",
+      "ergebnis": "bestanden",
+      "datum": "2026-11-22",
+      "protokoll": "docs/nachweise/0.5.0/webos-26/protokoll.txt"
+    }
+  ],
+  "grenzen": [
+    "IPK gebaut, Installation auf einem Fernseher nicht implementiert und nicht getestet.",
+    "Keine App-Übersicht: dafür gibt es keine dokumentierte Schnittstelle.",
+    "Medien nur über Adressen, kein Zugriff auf USB-Dateien.",
+    "Keine eigene Startoberfläche: kein Verfahren dokumentiert."
+  ]
+}

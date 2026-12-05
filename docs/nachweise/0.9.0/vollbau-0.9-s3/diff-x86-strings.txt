@@ -1,0 +1,16 @@
+﻿=== /usr/bin/aserver
+98c98
+< XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+---
+> XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+bytes_verschieden 3
+-rwxr-xr-x 1 root root 34680 Nov 29 10:32 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/bin/aserver
+-rwxr-xr-x 1 root root 34680 Nov 28 11:19 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a/target/usr/bin/aserver
+=== /usr/lib/libatopology.so.2.0.0
+189c189
+< XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+---
+> XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+bytes_verschieden 3
+-rwxr-xr-x 1 root root 134560 Nov 29 10:32 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4/target/usr/lib/libatopology.so.2.0.0
+-rwxr-xr-x 1 root root 134560 Nov 28 11:19 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a/target/usr/lib/libatopology.so.2.0.0

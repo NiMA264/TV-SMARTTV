@@ -1,0 +1,46 @@
+{
+  "stufen": [
+    {
+      "id": "app",
+      "name": "App",
+      "ist": "Ein Programm innerhalb des vorhandenen TV-Systems.",
+      "ist_nicht": "Weder Startoberfläche noch Betriebssystem. Der Fernseher startet weiter mit seiner eigenen Oberfläche.",
+      "modi": ["app", "app-befristet"],
+      "risiko": { "stufe": "gering", "text": "Debug-Zugang während des Entwicklermodus, Speicherverbrauch, Fehler der App." },
+      "sicherung": "Installierte Vorversion der App sichern. App-Einstellungen lassen sich nicht sichern.",
+      "wiederherstellung": "App entfernen oder Vorversion einspielen, Entwicklermodus ausschalten.",
+      "voraussetzungen": ["geraet", "plattform", "weg", "installer", "hardware", "rueckweg", "geraetetest"],
+      "zusatz": []
+    },
+    {
+      "id": "launcher",
+      "name": "Launcher",
+      "ist": "Eine App, die als Startoberfläche des vorhandenen Systems gewählt wird.",
+      "ist_nicht": "Kein Betriebssystem. Kernel, Treiber und Systemupdates bleiben beim Hersteller.",
+      "modi": ["launcher"],
+      "risiko": { "stufe": "mittel", "text": "Das Gerät kann schwer bedienbar werden, Systemupdates können die Wahl aufheben." },
+      "sicherung": "Bisherige Startoberfläche und deren Auswahl festhalten. Sie muss installiert bleiben.",
+      "wiederherstellung": "Ein am Gerät erprobter Weg zurück zur Originaloberfläche, der auch ohne den Launcher funktioniert.",
+      "voraussetzungen": ["geraet", "plattform", "weg", "installer", "hardware", "rueckweg", "geraetetest"],
+      "zusatz": ["Die Plattform erlaubt den Wechsel der Startoberfläche an genau dieser Firmware"]
+    },
+    {
+      "id": "betriebssystem",
+      "name": "Betriebssystem",
+      "ist": "Ersetzt Kernel, Treiber und Oberfläche des Fernsehers.",
+      "ist_nicht": "Keine App. Sie lässt sich nicht deinstallieren.",
+      "modi": ["firmware"],
+      "risiko": { "stufe": "kritisch", "text": "Der Fernseher kann dauerhaft unbrauchbar werden. Tuner, Panel, Ton, Standby und DRM können ausfallen." },
+      "sicherung": "Zweimal gelesenes, gleiches Vollabbild aller Speicher samt Bootloader, Panel-, Kalibrier- und Schlüsselpartitionen.",
+      "wiederherstellung": "Erprobter Weg auf baugleicher Hardware, der auch bei zerstörtem System ohne den neuen Code funktioniert.",
+      "voraussetzungen": ["geraet", "plattform", "weg", "installer", "hardware", "rueckweg", "geraetetest"],
+      "zusatz": [
+        "Board-Support-Paket für genau diese Hardware",
+        "Bootloader nimmt das System ohne Umgehung von Schutzmechanismen an",
+        "Treiber für Panel, Ton, Fernbedienung, Netzwerk und Standby",
+        "Nutzungsrechte für Treiber und Firmwarebestandteile",
+        "Ausdrückliche gesonderte Freigabe des Besitzers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+#!/bin/sh
+# Startet die Oberflaeche und protokolliert jeden Ausstieg. init startet dieses Skript danach neu.
+DATEN=$(sed -n 's/^speicher.daten=//p' /etc/tvs/profil.conf | head -n 1)
+[ -n "$DATEN" ] || DATEN=/daten
+mkdir -p "$DATEN/protokoll"
+/usr/bin/tvs-oberflaeche 2>>"$DATEN/protokoll/oberflaeche-stderr.log"
+code=$?
+if [ "$code" -ne 0 ]; then
+	zeit=$(cut -d' ' -f1 /proc/uptime)
+	echo "laufzeit_s=$zeit ausstieg=$code" >> "$DATEN/protokoll/fehler.log"
+	echo "TVS:ausstieg {\"code\":$code,\"laufzeit_s\":$zeit}"
+	sync
+	sleep 1
+fi

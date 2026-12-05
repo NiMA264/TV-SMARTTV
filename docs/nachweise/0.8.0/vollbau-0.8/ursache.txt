@@ -1,0 +1,47 @@
+﻿=== x86-a gegen x86-b
+usr/bin/ffmpeg: 6 Bytes verschieden, Groesse 333832 / 333832
+usr/lib/libavutil.so.58.29.100: 3 Bytes verschieden, Groesse 907072 / 907072
+usr/lib/libavcodec.so.60.31.102: 3 Bytes verschieden, Groesse 14067736 / 14067736
+-- Zeichenketten mit Bauordner in libavutil
+/opt/tvsmart/vollbau-0.8/x86-a/host/bin/pkg-config
+/opt/tvsmart/vollbau-0.8/x86-a/host/bin/x86_64-buildroot-linux-musl-
+/opt/tvsmart/vollbau-0.8/x86-a/host/x86_64-buildroot-linux-musl/sysroot
+/opt/tvsmart/vollbau-0.8/x86-b/host/bin/pkg-config
+/opt/tvsmart/vollbau-0.8/x86-b/host/bin/x86_64-buildroot-linux-musl-
+/opt/tvsmart/vollbau-0.8/x86-b/host/x86_64-buildroot-linux-musl/sysroot
+-- Unterschiedliche Zeichenketten ffmpeg (Auszug)
+1546c1546
+< --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/x86-a/host/bin/x86_64-buildroot-linux-musl- --sysroot=/opt/tvsmart/vollbau-0.8/x86-a/host/x86_64-buildroot-linux-musl/sysroot --host-cc
+---
+> --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/x86-b/host/bin/x86_64-buildroot-linux-musl- --sysroot=/opt/tvsmart/vollbau-0.8/x86-b/host/x86_64-buildroot-linux-musl/sysroot --host-cc
+1565c1565
+< %sconfiguration: --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/x86-a/host/bin/x86_64-buildroot-linux-musl- --sysroot=/opt/tvsmart/vollbau-0.8/x86-a/host/x86_64-buildroot-linux-musl/
+---
+> %sconfiguration: --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/x86-b/host/bin/x86_64-buildroot-linux-musl- --sysroot=/opt/tvsmart/vollbau-0.8/x86-b/host/x86_64-buildroot-linux-musl/
+=== arm-a gegen arm-b
+usr/bin/ffmpeg: 6 Bytes verschieden, Groesse 313344 / 313344
+usr/lib/libavutil.so.58.29.100: 3 Bytes verschieden, Groesse 767736 / 767736
+usr/lib/libavcodec.so.60.31.102: 3 Bytes verschieden, Groesse 12146528 / 12146528
+-- Zeichenketten mit Bauordner in libavutil
+/opt/tvsmart/vollbau-0.8/arm-a/host/aarch64-buildroot-linux-musl/sysroot
+/opt/tvsmart/vollbau-0.8/arm-a/host/bin/aarch64-linux-
+/opt/tvsmart/vollbau-0.8/arm-a/host/bin/pkg-config
+/opt/tvsmart/vollbau-0.8/arm-b/host/aarch64-buildroot-linux-musl/sysroot
+/opt/tvsmart/vollbau-0.8/arm-b/host/bin/aarch64-linux-
+/opt/tvsmart/vollbau-0.8/arm-b/host/bin/pkg-config
+-- Unterschiedliche Zeichenketten ffmpeg (Auszug)
+1270c1270
+< --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/arm-a/host/bin/aarch64-linux- --sysroot=/opt/tvsmart/vollbau-0.8/arm-a/host/aarch64-buildroot-linux-musl/sysroot --host-cc=/usr/bin/gcc
+---
+> --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/arm-b/host/bin/aarch64-linux- --sysroot=/opt/tvsmart/vollbau-0.8/arm-b/host/aarch64-buildroot-linux-musl/sysroot --host-cc=/usr/bin/gcc
+1297c1297
+< %sconfiguration: --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/arm-a/host/bin/aarch64-linux- --sysroot=/opt/tvsmart/vollbau-0.8/arm-a/host/aarch64-buildroot-linux-musl/sysroot --hos
+---
+> %sconfiguration: --enable-cross-compile --cross-prefix=/opt/tvsmart/vollbau-0.8/arm-b/host/bin/aarch64-linux- --sysroot=/opt/tvsmart/vollbau-0.8/arm-b/host/aarch64-buildroot-linux-musl/sysroot --hos
+-- gdb.py
+22,23c22,23
+< pythondir = '/opt/tvsmart/vollbau-0.8/arm-a/host/opt/ext-toolchain/share/gcc-14.3.0/python'
+< libdir = "/opt/tvsmart/vollbau-0.8/arm-a/host/aarch64-buildroot-linux-musl/sysroot/lib"
+---
+> pythondir = '/opt/tvsmart/vollbau-0.8/arm-b/host/opt/ext-toolchain/share/gcc-14.3.0/python'
+> libdir = "/opt/tvsmart/vollbau-0.8/arm-b/host/aarch64-buildroot-linux-musl/sysroot/lib"

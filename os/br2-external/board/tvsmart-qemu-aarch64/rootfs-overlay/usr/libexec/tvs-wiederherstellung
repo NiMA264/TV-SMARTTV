@@ -1,0 +1,296 @@
+#!/bin/sh
+# Wiederherstellungssystem (ab S3, qemu-aarch64). Laeuft als init (PID 1) des eigenen, nur lesbaren und signierten
+# Wiederherstellungs-Slots, den U-Boot startet, wenn weder A noch B startfaehig ist (Partition 6 oder Partition 1 des
+# Installationsmediums). Kein Schritt, der etwas ueberschreibt, laeuft ohne ausdrueckliche Bestaetigung.
+# Menue (Tasten wie im System, taste.* aus profil.conf; Ausgabe auf der seriellen Konsole):
+#   installieren        vom Installationsmedium. Hat der Datentraeger die Tabelle der Vorlage: nur System A neu,
+#                       Daten bleiben. Sonst Erstinstallation (Tabelle, Steuerung, Wiederherstellung, A, Daten).
+#   werkseinstellungen  Datenpartition auf den Stand ab Werk (leer), sonst nichts
+#   neustart
+# Vertrauen: Pakete wie bei jeder Aktualisierung (TVS-UPDATE-2, Ed25519, tvs-update medium-pruefe), Folge nicht unter
+# dem Mindestzaehler (tvs.minfolge, von U-Boot aus dem Zaehlerspeicher); alles wird vollstaendig geprueft, bevor das
+# erste Byte geschrieben wird. A und die Wiederherstellung prueft U-Boot beim naechsten Start zusaetzlich (FIT, dm-verity).
+# Meldungen fuer Pruefungen: TVS:wiederherstellung, TVS:wh_menue, TVS:wh_frage, TVS:wh_antwort, TVS:wh_ergebnis, TVS:taste.
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+PROFIL=/etc/tvs/profil.conf
+UPDATE=/usr/libexec/tvs-update
+RUN=/run/tvs
+MB=1048576
+# Protokoll von tvs-update nicht auf das nur lesbare Wurzeldateisystem
+export TVS_DATEN=$RUN/wh-daten
+
+if [ "$$" = 1 ]; then
+	mount -t proc proc /proc
+	mount -t sysfs sys /sys
+	mount -t devtmpfs dev /dev 2>/dev/null
+	# Platz fuer die gepruefte Kopie der Installationsdaten (25 MiB)
+	mount -t tmpfs -o size=64m,mode=0755 tmpfs /run
+	mount -t tmpfs -o size=4m tmpfs /tmp
+fi
+mkdir -p "$RUN" "$TVS_DATEN"
+
+wert() { sed -n "s/^$1=//p" "$PROFIL" | head -n 1; }
+kopt() { sed -n "s/.*[[:space:]]$1=\([^[:space:]]*\).*/\1/p; s/^$1=\([^[:space:]]*\).*/\1/p" /proc/cmdline | head -n 1; }
+zahl() { case "$1" in ''|*[!0-9]*) echo 0 ;; *) echo "$1" ;; esac; }
+melde() { echo "TVS:$1 $2" >&2; }
+text() { echo "$*" >&2; }
+teil() { case "$1" in *[0-9]) echo "${1}p$2" ;; *) echo "$1$2" ;; esac; }
+bytes_von() { n=$(basename "$1"); [ -f "/sys/class/block/$n/size" ] && echo $(( $(cat "/sys/class/block/$n/size") * 512 )) || echo 0; }
+sha() { [ -b "$1" ] && dd if="$1" bs=$MB 2>/dev/null | sha256sum | cut -c1-64; }
+
+ZIEL=$(wert wiederherstellung.datentraeger)
+MEDIUM=$(wert wiederherstellung.medium)
+A=$(wert update.system.A)
+B=$(wert update.system.B)
+STEUER=$(wert update.steuerung)
+DATEN=$(wert speicher.geraet)
+WH=$(wert wiederherstellung.geraet)
+QUELLE=$(kopt tvs.quelle)
+MINFOLGE=$(zahl "$(kopt tvs.minfolge)")
+
+# ---------- Tasten (evdev) ----------
+# Erstes Eingabegeraet mit Tasten; Ereignis struct input_event (aarch64: 16 Bytes Zeit, Typ u16, Code u16, Wert s32).
+EV=
+ev_finden() {
+	i=0
+	while [ "$i" -lt 20 ]; do
+		for d in /sys/class/input/event*; do
+			[ -e "$d/device/capabilities/key" ] || continue
+			case "$(cat "$d/device/capabilities/key")" in ''|0) continue ;; esac
+			EV=/dev/input/$(basename "$d"); [ -c "$EV" ] && return 0
+		done
+		sleep 1; i=$((i + 1))
+	done
+	# Ohne Angaben in sysfs: erstes Ereignisgeraet
+	for EV in /dev/input/event*; do [ -c "$EV" ] && return 0; done
+	EV=
+	# Befund fuer die Fehlersuche
+	text "sysfs: $(ls /sys/class/input 2>&1 | tr '\n' ' ')"
+	text "dev: $(ls /dev/input 2>&1 | tr '\n' ' ')"
+	text "mounts: $(tr '\n' ';' < /proc/mounts)"
+	return 1
+}
+# Das Geraet bleibt ueber Deskriptor 3 dauerhaft offen (exec 3< im Ablauf unten): evdev stellt Ereignisse nur offenen
+# Lesern zu, ein je Taste neu geoeffnetes Geraet verloere Tasten, die zwischen zwei Lesevorgaengen kommen.
+taste() {
+	while :; do
+		dd of="$RUN/ev" bs=24 count=1 <&3 2>/dev/null || { sleep 1; continue; }
+		[ "$(wc -c < "$RUN/ev")" = 24 ] || continue
+		set -- $(od -An -tu2 -j16 -N4 "$RUN/ev")
+		druck=$(od -An -td4 -j20 -N4 "$RUN/ev" | tr -d ' ')
+		[ "$1" = 1 ] && [ "$druck" = 1 ] || continue
+		f=$(wert "taste.$2")
+		case "$f" in
+			hoch|runter|links|rechts|ok|zurueck) melde taste "{\"name\":\"$f\",\"code\":$2}"; echo "$f"; return 0 ;;
+		esac
+	done
+}
+
+# Bestaetigung: Vorgabe "nein"; links/rechts wechselt, OK bestaetigt, Zurueck bricht ab. 0 nur bei "ja".
+frage() {
+	wahl=nein
+	while :; do
+		melde wh_frage "{\"frage\":\"$1\",\"wahl\":\"$wahl\"}"
+		text "  $2  [ $wahl ]   links/rechts: waehlen, OK: bestaetigen, Zurueck: abbrechen"
+		case "$(taste)" in
+			links|rechts) if [ "$wahl" = nein ]; then wahl=ja; else wahl=nein; fi ;;
+			ok) melde wh_antwort "{\"frage\":\"$1\",\"wahl\":\"$wahl\"}"; [ "$wahl" = ja ]; return ;;
+			zurueck) melde wh_antwort "{\"frage\":\"$1\",\"wahl\":\"abbruch\"}"; return 1 ;;
+		esac
+	done
+}
+
+# ---------- Zustand ----------
+medium_da() { [ -n "$MEDIUM" ] && [ -b "$(teil "$MEDIUM" 2)" ] && [ -b "$(teil "$MEDIUM" 3)" ]; }
+# Tabelle des Datentraegers: gleich (Vorlage des Mediums), vorhanden (ohne Medium nicht vergleichbar), andere, keine
+tabelle() {
+	[ -b "$ZIEL" ] || { echo keine; return; }
+	[ "$(dd if="$ZIEL" bs=1 skip=510 count=2 2>/dev/null | od -An -tx1 | tr -d ' ')" = 55aa ] || { echo keine; return; }
+	if [ -f "$RUN/vorlage" ]; then
+		dd if="$ZIEL" bs=1 skip=440 count=72 2>/dev/null > "$RUN/mbr-ist"
+		dd if="$RUN/vorlage" bs=1 skip=4096 count=72 2>/dev/null > "$RUN/mbr-soll"
+		if cmp -s "$RUN/mbr-ist" "$RUN/mbr-soll"; then echo gleich; else echo andere; fi
+	else
+		echo vorhanden
+	fi
+}
+zustand() {
+	md=0; medium_da && md=1
+	tb=$(tabelle)
+	ga=; gb=
+	if [ -b "$STEUER" ]; then
+		"$UPDATE" env > "$RUN/env" 2>/dev/null
+		ga=$(sed -n 's/^gut_A=//p' "$RUN/env"); gb=$(sed -n 's/^gut_B=//p' "$RUN/env")
+	fi
+	ds=$(sha "$DATEN")
+	melde wiederherstellung "{\"ereignis\":\"zustand\",\"quelle\":\"$QUELLE\",\"medium\":$md,\"tabelle\":\"$tb\",\"gut_A\":\"$ga\",\"gut_B\":\"$gb\",\"minfolge\":$MINFOLGE,\"version\":\"$(sed -n 's/^version=//p' /etc/tvs/bau.conf)\",\"daten_sha\":\"$ds\"}"
+}
+ergebnis() {  # ergebnis AKTION ERGEBNIS [GRUND] [ZUSATZ-JSON]
+	melde wh_ergebnis "{\"aktion\":\"$1\",\"ergebnis\":\"$2\",\"grund\":\"${3:-}\"${4:+,$4}}"
+	text "  $1: $2 ${3:-}"
+}
+
+# tvs-update aufrufen, seine Meldungen weitergeben; Angaben name=wert nach $RUN/werte. Bei Abweisung: GRUND gesetzt.
+pruefe_paket() {  # pruefe_paket PARTITION ZIEL
+	GRUND=
+	"$UPDATE" medium-pruefe "$1" "$2" > "$RUN/werte" 2>&1; r=$?
+	grep '^TVS:' "$RUN/werte" >&2
+	[ "$r" = 0 ] && return 0
+	GRUND=$(sed -n 's/.*"ereignis":"abgewiesen","grund":"\([^"]*\)".*/\1/p' "$RUN/werte" | head -n 1)
+	[ -n "$GRUND" ] || GRUND=update_format
+	return 1
+}
+w() { sed -n "s/^$1=//p" "$RUN/werte" | head -n 1; }
+
+# Vorlage der Tabelle vom Medium lesen (nur fuer den Vergleich im Menue, ungeprueft; geschrieben wird nur die
+# gepruefte Kopie).
+vorlage_lesen() {
+	rm -f "$RUN/vorlage"
+	medium_da || return 0
+	dd if="$(teil "$MEDIUM" 3)" of="$RUN/vorlage" bs=$MB skip=1 count=1 2>/dev/null
+}
+
+partitionen_warten() {
+	partprobe "$ZIEL" 2>/dev/null
+	i=0
+	while [ "$i" -lt 20 ]; do
+		[ -b "$STEUER" ] && [ -b "$A" ] && [ -b "$B" ] && [ -b "$DATEN" ] && [ -b "$WH" ] && return 0
+		sleep 1; i=$((i + 1))
+	done
+	return 1
+}
+
+# ---------- Aktionen ----------
+installieren() {
+	tb=$(tabelle)
+	if [ "$tb" = gleich ]; then
+		frage installieren "System A vom Medium neu schreiben (Einstellungen bleiben erhalten)?" \
+			|| { ergebnis installieren abgebrochen; return; }
+	else
+		frage erstinstallation "Erstinstallation: Datentraeger $ZIEL wird vollstaendig neu eingerichtet, alles darauf geht verloren. Fortfahren?" \
+			|| { ergebnis erstinstallation abgebrochen; return; }
+	fi
+	art=installieren; [ "$tb" = gleich ] || art=erstinstallation
+	# 1. Alles pruefen, bevor irgendetwas geschrieben wird.
+	pruefe_paket "$(teil "$MEDIUM" 2)" system || { ergebnis "$art" abgewiesen "$GRUND"; return; }
+	s_sha=$(w sha256); s_folge=$(w folge); s_version=$(w version)
+	[ "$s_folge" -ge "$MINFOLGE" ] || { ergebnis "$art" abgewiesen update_rueckschritt "\"folge\":$s_folge,\"minfolge\":$MINFOLGE"; return; }
+	if [ "$art" = erstinstallation ]; then
+		pruefe_paket "$(teil "$MEDIUM" 3)" installation || { ergebnis "$art" abgewiesen "$GRUND"; return; }
+		i_sha=$(w sha256); i_bytes=$(w bytes); i_folge=$(w folge)
+		[ "$i_folge" -ge "$MINFOLGE" ] || { ergebnis "$art" abgewiesen update_rueckschritt "\"folge\":$i_folge,\"minfolge\":$MINFOLGE"; return; }
+		[ "$i_bytes" = $((25 * MB)) ] || { ergebnis "$art" abgewiesen update_format "\"bytes\":$i_bytes"; return; }
+		# Gepruefte Kopie im Arbeitsspeicher: geschrieben wird nur, was hier gegen die Signatur stimmt.
+		dd if="$(teil "$MEDIUM" 3)" of="$RUN/inst.bin" bs=$MB skip=1 count=25 2>/dev/null
+		[ "$(sha256sum "$RUN/inst.bin" | cut -c1-64)" = "$i_sha" ] || { rm -f "$RUN/inst.bin"; ergebnis "$art" abgewiesen update_pruefsumme; return; }
+		dd if="$RUN/inst.bin" of="$RUN/vorlage.ok" bs=$MB count=1 2>/dev/null
+		dd if="$RUN/inst.bin" of="$RUN/wh.ok" bs=$MB skip=1 count=24 2>/dev/null
+		rm -f "$RUN/inst.bin"
+		head -c 4096 "$RUN/vorlage.ok" | tr -d '\000' > "$RUN/vorlage.txt"
+		grep -q '^format=TVS-TABELLE-1$' "$RUN/vorlage.txt" || { ergebnis "$art" abgewiesen vorlage_format; return; }
+		bedarf=$(zahl "$(sed -n 's/^bedarf=//p' "$RUN/vorlage.txt")")
+		platz=$(bytes_von "$ZIEL")
+		[ "$bedarf" -gt 0 ] && [ "$platz" -ge "$bedarf" ] || { ergebnis "$art" abgewiesen ziel_zu_klein "\"bedarf\":$bedarf,\"platz\":$platz"; return; }
+	fi
+	melde wh_ergebnis "{\"aktion\":\"$art\",\"ergebnis\":\"geprueft\",\"version\":\"$s_version\",\"folge\":$s_folge}"
+
+	# 2. Schreiben
+	if [ "$art" = erstinstallation ]; then
+		# Tabelle aus der Vorlage, dann zuruecklesen
+		pos=4096
+		for z in $(sed -n 's/^stueck \([0-9]*\) \([0-9]*\)$/\1:\2/p' "$RUN/vorlage.txt"); do
+			o=${z%:*}; l=${z#*:}
+			dd if="$RUN/vorlage.ok" of="$ZIEL" bs=1 skip="$pos" seek="$o" count="$l" conv=notrunc 2>/dev/null
+			sync
+			dd if="$ZIEL" bs=1 skip="$o" count="$l" 2>/dev/null > "$RUN/stueck-ist"
+			dd if="$RUN/vorlage.ok" bs=1 skip="$pos" count="$l" 2>/dev/null > "$RUN/stueck-soll"
+			cmp -s "$RUN/stueck-ist" "$RUN/stueck-soll" || { ergebnis "$art" fehler tabelle_kontrolle "\"versatz\":$o"; return; }
+			pos=$((pos + l))
+		done
+		partitionen_warten || { ergebnis "$art" fehler partitionen_fehlen; return; }
+		# Steuerung neu: A noch nicht gut, bis es geschrieben und kontrolliert ist
+		dd if=/dev/zero of="$STEUER" bs=$MB count=1 conv=notrunc 2>/dev/null
+		"$UPDATE" setze aktiv=A gut_A= gut_B= probe= probe_rest= rueckfall=0 zaehler=0 wache=0 wechsel=0 \
+			|| { ergebnis "$art" fehler steuerung; return; }
+		# Wiederherstellung (Partition 6) und Kontrolle
+		dd if="$RUN/wh.ok" of="$WH" bs=$MB conv=notrunc 2>/dev/null; sync
+		[ "$(dd if="$WH" bs=$MB count=24 2>/dev/null | sha256sum | cut -c1-64)" = "$(sha256sum "$RUN/wh.ok" | cut -c1-64)" ] \
+			|| { ergebnis "$art" fehler wiederherstellung_kontrolle; return; }
+		rm -f "$RUN/wh.ok"
+		# B leer: Anfang und FIT-Bereich loeschen, damit kein frueheres System dort liegen bleibt
+		dd if=/dev/zero of="$B" bs=$MB count=1 conv=notrunc 2>/dev/null
+		dd if=/dev/zero of="$B" bs=$MB seek=82 count=14 conv=notrunc 2>/dev/null
+		sync
+	else
+		"$UPDATE" setze gut_A= || { ergebnis "$art" fehler steuerung; return; }
+	fi
+	# System A (gleiche Funktion wie jede Aktualisierung, mit Kontrolle gegen die signierte Pruefsumme)
+	"$UPDATE" medium-schreibe "$(teil "$MEDIUM" 2)" system "$s_sha" "$A" > "$RUN/werte" 2>&1 \
+		|| { grep '^TVS:' "$RUN/werte" >&2; ergebnis "$art" fehler "$(sed -n 's/.*"grund":"\([^"]*\)".*/\1/p' "$RUN/werte" | head -n 1)"; return; }
+	if [ "$art" = erstinstallation ]; then
+		zcat /usr/share/tvs/daten.ext4.gz | dd of="$DATEN" bs=$MB conv=notrunc 2>/dev/null; sync
+	fi
+	"$UPDATE" setze aktiv=A gut_A=1 probe= probe_rest= rueckfall=0 zaehler=0 wache=0 wechsel=0 \
+		|| { ergebnis "$art" fehler steuerung; return; }
+	sync
+	ergebnis "$art" fertig "" "\"version\":\"$s_version\",\"folge\":$s_folge,\"daten_sha\":\"$(sha "$DATEN")\""
+	text "  Neustart in 3 s"
+	sleep 3
+	neustart
+}
+
+werkseinstellungen() {
+	if ! frage werkseinstellungen "Werkseinstellungen: alle Einstellungen und Protokolle loeschen?"; then
+		ergebnis werkseinstellungen abgebrochen "" "\"daten_sha\":\"$(sha "$DATEN")\""
+		return
+	fi
+	zcat /usr/share/tvs/daten.ext4.gz | dd of="$DATEN" bs=$MB conv=notrunc 2>/dev/null; sync
+	ergebnis werkseinstellungen fertig "" "\"daten_sha\":\"$(sha "$DATEN")\""
+}
+
+neustart() {
+	melde wh_ergebnis '{"aktion":"neustart","ergebnis":"jetzt"}'
+	sync
+	reboot -f
+}
+
+# ---------- Ablauf ----------
+text ""
+text "TV-SMARTTV Wiederherstellung (Quelle: ${QUELLE:-unbekannt})"
+melde wiederherstellung "{\"ereignis\":\"start\",\"quelle\":\"$QUELLE\",\"minfolge\":$MINFOLGE}"
+if ! ev_finden; then
+	melde wiederherstellung '{"ereignis":"fehler","grund":"keine_eingabe"}'
+	text "Kein Eingabegeraet; nichts wird veraendert."
+	while :; do sleep 3600; done
+fi
+text "Eingabe: $EV"
+exec 3< "$EV"
+while :; do
+	vorlage_lesen
+	zustand
+	punkte=
+	medium_da && punkte="installieren"
+	[ -b "$DATEN" ] && punkte="$punkte werkseinstellungen"
+	punkte="${punkte# } neustart"
+	punkte=${punkte# }
+	set -- $punkte
+	n=$#
+	i=1
+	while :; do
+		eval "aktuell=\${$i}"
+		melde wh_menue "{\"punkte\":\"$punkte\",\"auswahl\":\"$aktuell\"}"
+		text "  Auswahl: $aktuell   (hoch/runter, OK)"
+		k=$(taste)
+		case "$k" in
+			hoch) i=$((i - 1)); [ "$i" -ge 1 ] || i=$n ;;
+			runter) i=$((i + 1)); [ "$i" -le "$n" ] || i=1 ;;
+			ok)
+				case "$aktuell" in
+					installieren) installieren ;;
+					werkseinstellungen) werkseinstellungen ;;
+					neustart) neustart ;;
+				esac
+				break ;;
+		esac
+	done
+done

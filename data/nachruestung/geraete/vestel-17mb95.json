@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "vestel-17mb95",
+  "rolle": "familie",
+  "bezeichnung": "Vestel-Mainboard 17MB95 (MStar MSD8WB9BX)",
+  "stand": "2026-12-02",
+  "adapter": "vestel-usb-boot",
+  "kennung": {
+    "mainboards": [
+      "17MB95"
+    ]
+  },
+  "entscheidung": {
+    "stand": "zurueckgestellt",
+    "datum": "2026-12-02",
+    "grund": "Kein Nachweis eines Weges zur Installation eigener Software (dokumentiert ist nur das Herstellerupdate mit Herstellerdateien); keine Treiber für SoC, Anzeige und Videoverarbeitung veröffentlicht. Kein universeller Unmöglichkeitsbeweis."
+  },
+  "bootfaehigkeit": {
+    "status": "herstellerupdate_nachgewiesen",
+    "beleg": "servicehandbuch",
+    "felder": {
+      "boot_rom": {
+        "implementierung": "SoC MStar MSD8WB9BX; Bootlader nicht als Quelltext veröffentlicht",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "usb_boot": {
+        "implementierung": null,
+        "konfiguration": "Start eines eigenen Abbilds von USB nicht dokumentiert und nicht nachgewiesen",
+        "beleg": null
+      },
+      "usb_update": {
+        "implementierung": "Manuelles Herstellerupdate: Updatedatei im Stammordner eines FAT-Sticks, Stick bei ausgeschaltetem Gerät einstecken, beim Einschalten OK halten",
+        "konfiguration": "Im Servicehandbuch dokumentiert",
+        "beleg": "servicehandbuch"
+      },
+      "paketformat": {
+        "implementierung": "Herstellerdatei (z. B. *.bin; neuere Boards zusätzlich RomBoot/PM51/mboot)",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signaturpruefung": {
+        "implementierung": "Im Handbuch keine Angabe zu Signatur, Verschlüsselung oder Prüfsumme; Bootlader-Quelltext liegt nicht vor",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "signatur_erzwingung": {
+        "implementierung": null,
+        "konfiguration": "Unbekannt (weder Quelltext noch Angabe)",
+        "beleg": null
+      },
+      "kernel_start": {
+        "implementierung": null,
+        "konfiguration": "Nicht dokumentiert",
+        "beleg": null
+      },
+      "anzeige_audio": {
+        "implementierung": null,
+        "konfiguration": "Treiber vom Hersteller nicht veröffentlicht",
+        "beleg": null
+      },
+      "dvb": {
+        "implementierung": "Empfangsbausteine im Handbuch benannt",
+        "konfiguration": "Treiber für ein eigenes System nicht veröffentlicht",
+        "beleg": "servicehandbuch"
+      },
+      "recovery": {
+        "implementierung": null,
+        "konfiguration": "Kein Wiederherstellungsverfahren beschrieben; Diagnose nur über serielle Ausgabe (Zusatzgerät)",
+        "beleg": null
+      },
+      "speicher_ram": {
+        "implementierung": "NAND (NAND128-A); RAM nicht ausgewertet",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      },
+      "nachweisguete": {
+        "implementierung": "Servicehandbuch, Güte A; kein Bootlader-Quelltext",
+        "konfiguration": null,
+        "beleg": "servicehandbuch"
+      }
+    }
+  },
+  "quellen": {
+    "servicehandbuch": {
+      "art": "handbuch",
+      "guete": "A",
+      "fundstelle": "https://www.vestelservice.com/VestelService/docs/3002/SM/TFT/MB95/17MB95_SERVICE_MANUAL.PDF"
+    }
+  },
+  "befunde": [
+    {
+      "art": "dokumentation",
+      "gegenstand": "17MB95_SERVICE_MANUAL.PDF (SHA-256 BDA0CBD2…52FD43)",
+      "stand": "analysiert",
+      "ergebnis": "Offizielles Servicehandbuch nur lesend ausgewertet. SoC MStar MSD8WB9BX (Schaltplan). Keine Angabe zu Signatur, Verschlüsselung oder Prüfsummen und kein Wiederherstellungsverfahren beschrieben.",
+      "beleg": "servicehandbuch"
+    }
+  ],
+  "felder": {
+    "hersteller_modell": {
+      "wert": "Mainboard 17MB95, verbaut in Geräten mehrerer Marken",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Familie: gilt nur für genau dieses Mainboard, nicht für ähnlich benannte"
+    },
+    "mainboard_soc": {
+      "wert": "17MB95, MStar MSD8WB9BX (Schaltplan)",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "speicher": {
+      "wert": "NAND (Schaltplan: NAND128-A); RAM nicht ausgewertet",
+      "erfuellt": null,
+      "beleg": "servicehandbuch"
+    },
+    "anzeige_audio": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Anzeige und Videoverarbeitung im SoC; Treiber vom Hersteller nicht veröffentlicht"
+    },
+    "netzwerk": {
+      "wert": "Ethernet (Schaltplan)",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Baustein beschrieben, Treiber für ein eigenes System nicht nachgewiesen"
+    },
+    "fernbedienung": {
+      "wert": "IR-Empfänger am SoC; HDMI-CEC-Leitung vorhanden",
+      "erfuellt": null,
+      "beleg": "servicehandbuch",
+      "hinweis": "Treiber nicht nachgewiesen"
+    },
+    "dvb_tuner": {
+      "wert": "Si2156; MSB1231 (DVB-T2); M88TS2022 mit M88DS3002 (DVB-S/S2)",
+      "erfuellt": true,
+      "beleg": "servicehandbuch"
+    },
+    "tuner_treiber": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Treiber der Empfangsbausteine für ein eigenes System nicht nachgewiesen (Vestel veröffentlicht keine Treiber)"
+    },
+    "betriebssystem": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null
+    },
+    "installationsweg": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Weg für fremde Systeme dokumentiert"
+    },
+    "usb_update": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Updateabschnitt im Handbuch nicht ausgewertet"
+    },
+    "signatur": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Das Handbuch enthält keine Angabe zu Signatur oder Verschlüsselung"
+    },
+    "recovery": {
+      "wert": null,
+      "erfuellt": null,
+      "beleg": null,
+      "hinweis": "Kein Wiederherstellungsverfahren beschrieben; Diagnose laut Handbuch über serielle Ausgabe (braucht Zusatzgerät)"
+    }
+  }
+}

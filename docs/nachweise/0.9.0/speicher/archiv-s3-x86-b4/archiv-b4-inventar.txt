@@ -1,0 +1,37 @@
+﻿== absoluter Pfad
+/opt/tvsmart/vollbau-0.9-s3/s3-x86-b4
+== Belegung
+12417068	/opt/tvsmart/vollbau-0.9-s3/s3-x86-b4
+== Belegung a4 allein und a4+b4 zusammen
+12417032	/opt/tvsmart/vollbau-0.9-s3/s3-x86-a4
+24315732	total
+Filesystem      1K-blocks       Used  Available Use% Mounted on
+/dev/sdd       1055762868   77444064  924615332   8% /
+F:\            3907000316 2686350228 1220650088  69% /mnt/f
+dateien 762953
+ordner 40626
+symlinks 1351
+sonstige 0
+dateien_mit_mehreren_links 336
+symlinks_absolut_nach_aussen 0
+mountpunkte_darin 0
+setuid_setgid_sticky 29
+nicht_root 446534
+dateiliste_zeilen 804930
+== Hardlinks
+336
+inoden_mit_links_ausserhalb 208
+bytes_mit_links_ausserhalb 530335542
+== Gegenstuecke (Stichprobe 8 Inoden, Ordner)
+      3 /opt/tvsmart/bau-0.9-aarch64/legal-info
+      3 /opt/tvsmart/bau-aarch64/legal-info
+     11 /opt/tvsmart/bau/legal-info
+      3 /opt/tvsmart/buildroot-2026.02.3/boot
+      2 /opt/tvsmart/buildroot-2026.02.3/package
+      1 /opt/tvsmart/dl/binutils
+      1 /opt/tvsmart/dl/python-flit-core
+      1 /opt/tvsmart/dl/python-pyproject-hooks
+     11 /opt/tvsmart/vollbau-0.9-s3/s3-x86-a4
+== Verweise von aussen auf s3-x86-b4
+== Benutzung
+benutzung_treffer=0

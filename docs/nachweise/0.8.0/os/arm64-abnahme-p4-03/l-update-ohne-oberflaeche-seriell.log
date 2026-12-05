@@ -1,0 +1,582 @@
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> d5ef951c93fb8731c2839be042d6cbb20d4eb1d8d855f9a685159ce4d76fc207
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+sha256 for 47f00000 ... 47f0037f ==> 9d50c668779f241fc080af6ef3a8cae4f987ee31d5bf91d22f47ab8ccf28e59e
+13576446 bytes read in 105 ms (123.3 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:bereit {"uptime_ms":5189,"rss_kb":4884,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":46,"p95_ms":57,"rss_kb":4884,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":57,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Medien"}
+TVS:mess {"uptime_ms":5906,"rss_kb":4888,"mem_total_kb":500828,"mem_avail_kb":462916,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":111,"bilder":9,"flaeche_kpx":34843,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Sprache: Deutsch"}
+TVS:latenz {"ms":272,"stufe":3,"bild_ms":69,"eingang_ms":200,"verarbeitung_ms":203,"gesamt_ms":472,"flaeche_px":17364303}
+TVS:taste {"name":"rechts","ansicht":"einstellungen"}
+TVS:einstellung {"schluessel":"sprache","wert":"en","gespeichert":1,"bestaendig":1}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:taste {"name":"start","ansicht":"einstellungen"}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":150,"stufe":3,"bild_ms":40,"eingang_ms":27,"verarbeitung_ms":110,"gesamt_ms":177,"flaeche_px":25693424}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":73,"stufe":3,"bild_ms":27,"eingang_ms":34,"verarbeitung_ms":46,"gesamt_ms":107,"flaeche_px":2022292}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:latenz {"ms":70,"stufe":3,"bild_ms":29,"eingang_ms":31,"verarbeitung_ms":41,"gesamt_ms":101,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Spatial)"}
+TVS:latenz {"ms":86,"stufe":3,"bild_ms":30,"eingang_ms":32,"verarbeitung_ms":56,"gesamt_ms":118,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":64,"stufe":3,"bild_ms":26,"eingang_ms":33,"verarbeitung_ms":38,"gesamt_ms":97,"flaeche_px":2064730}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-kaputt-ui"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":283,"stufe":3,"bild_ms":40,"eingang_ms":31,"verarbeitung_ms":243,"gesamt_ms":314,"flaeche_px":10362455}
+TVS:taste {"name":"ok","ansicht":"aktualisierung"}
+TVS:ansicht {"name":"frage","elemente":2,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"frage","index":0,"text":"No"}
+TVS:latenz {"ms":127,"stufe":3,"bild_ms":25,"eingang_ms":35,"verarbeitung_ms":102,"gesamt_ms":162,"flaeche_px":8637481}
+hrtimer: interrupt took 49052416 ns
+TVS:taste {"name":"rechts","ansicht":"frage"}
+TVS:fokus {"ansicht":"frage","index":1,"text":"Yes"}
+TVS:taste {"name":"ok","ansicht":"frage"}
+TVS:update_start {"gestartet":1}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":0,"medium":1,"medium_version":"0.8.0-kaputt-ui"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":291,"stufe":3,"bild_ms":41,"eingang_ms":30,"verarbeitung_ms":250,"gesamt_ms":321,"flaeche_px":10928877}
+TVS:update_phase {"phase":"pruefen","fortschritt":0,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:mess {"uptime_ms":14561,"rss_kb":4948,"mem_total_kb":500828,"mem_avail_kb":464716,"last1":0.15,"stufe":3,"taste_p95_ms":291,"bild_p95_ms":111,"bilder":10,"flaeche_kpx":81812,"ansicht":"aktualisierung","gast_cpu_prozent":63.7}
+TVS:update_phase {"phase":"schreiben","fortschritt":8,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:update_phase {"phase":"kontrolle","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:update_phase {"phase":"fertig","fortschritt":100,"grund":"","aktiv":"A","medium":"0.8.0-kaputt-ui"}
+TVS:mess {"uptime_ms":24569,"rss_kb":4956,"mem_total_kb":500828,"mem_avail_kb":466484,"last1":0.28,"stufe":3,"taste_p95_ms":291,"bild_p95_ms":44,"bilder":7,"flaeche_kpx":2302,"ansicht":"aktualisierung","gast_cpu_prozent":38.7}
+TVS:herunterfahren {"art":"neustart"}
+TVS:beendet {"uptime_ms":25501}
+TVS:daten {"ausgehaengt":true}
+Stopping crond: stopped /usr/sbin/crond (pid 213)
+OK
+Stopping network: OK
+watchdog: watchdog0: watchdog did not stop!
+Stopping klogd: stopped /sbin/klogd (pid 59)
+OK
+Stopping syslogd: stopped /sbin/syslogd (pid 55)
+OK
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system reboot
+reboot: Restarting system
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> 2cfd0cf64c6f91f39dfff34b7ed67f074bf86a6ad566e891a1a1b3c6bab774c0
+sha256 for 47f00000 ... 47f0037f ==> ffa1075e0256dd8171cf44a2a96b59ed4634cbbe164dd1843aa4e2f20826d5d5
+sha256 for 47f00000 ... 47f0037f ==> ffa1075e0256dd8171cf44a2a96b59ed4634cbbe164dd1843aa4e2f20826d5d5
+13576446 bytes read in 21 ms (616.5 MiB/s)
+TVS-UBOOT ziel=B probe=B rest=2 modus=normal zaehler=1 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"2","version":"0.8.0-kaputt-ui","folge":801,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"2","warte_s":90}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:ausstieg {"code":127,"laufzeit_s":3.86}
+TVS:ausstieg {"code":127,"laufzeit_s":5.99}
+TVS:ausstieg {"code":127,"laufzeit_s":8.10}
+TVS:ausstieg {"code":127,"laufzeit_s":10.22}
+TVS:ausstieg {"code":127,"laufzeit_s":12.33}
+TVS:ausstieg {"code":127,"laufzeit_s":14.45}
+TVS:ausstieg {"code":127,"laufzeit_s":16.56}
+TVS:ausstieg {"code":127,"laufzeit_s":18.67}
+TVS:ausstieg {"code":127,"laufzeit_s":20.78}
+TVS:ausstieg {"code":127,"laufzeit_s":22.90}
+TVS:ausstieg {"code":127,"laufzeit_s":25.01}
+TVS:ausstieg {"code":127,"laufzeit_s":27.13}
+TVS:ausstieg {"code":127,"laufzeit_s":29.25}
+TVS:ausstieg {"code":127,"laufzeit_s":31.37}
+TVS:ausstieg {"code":127,"laufzeit_s":33.48}
+TVS:ausstieg {"code":127,"laufzeit_s":35.59}
+TVS:ausstieg {"code":127,"laufzeit_s":37.71}
+TVS:ausstieg {"code":127,"laufzeit_s":39.82}
+TVS:ausstieg {"code":127,"laufzeit_s":41.94}
+TVS:ausstieg {"code":127,"laufzeit_s":44.05}
+TVS:ausstieg {"code":127,"laufzeit_s":46.16}
+TVS:ausstieg {"code":127,"laufzeit_s":48.28}
+TVS:ausstieg {"code":127,"laufzeit_s":50.39}
+TVS:ausstieg {"code":127,"laufzeit_s":52.50}
+TVS:ausstieg {"code":127,"laufzeit_s":54.61}
+TVS:ausstieg {"code":127,"laufzeit_s":56.72}
+TVS:ausstieg {"code":127,"laufzeit_s":58.84}
+TVS:ausstieg {"code":127,"laufzeit_s":60.95}
+TVS:ausstieg {"code":127,"laufzeit_s":63.07}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:ausstieg {"code":127,"laufzeit_s":65.18}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","probestart":1}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.2,"helfer":0,"zeit_s":20}
+TVS:ausstieg {"code":127,"laufzeit_s":67.33}
+TVS:ausstieg {"code":127,"laufzeit_s":69.45}
+TVS:ausstieg {"code":127,"laufzeit_s":71.57}
+TVS:ausstieg {"code":127,"laufzeit_s":73.69}
+TVS:ausstieg {"code":127,"laufzeit_s":75.81}
+TVS:ausstieg {"code":127,"laufzeit_s":77.93}
+TVS:ausstieg {"code":127,"laufzeit_s":80.04}
+TVS:ausstieg {"code":127,"laufzeit_s":82.15}
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> ffa1075e0256dd8171cf44a2a96b59ed4634cbbe164dd1843aa4e2f20826d5d5
+sha256 for 47f00000 ... 47f0037f ==> adffb61488cdd024e7614ee0168374194a4a063f4e55ee4140592e1cc7c2a971
+sha256 for 47f00000 ... 47f0037f ==> adffb61488cdd024e7614ee0168374194a4a063f4e55ee4140592e1cc7c2a971
+13576446 bytes read in 18 ms (719.3 MiB/s)
+TVS-UBOOT ziel=B probe=B rest=1 modus=normal zaehler=1 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"1","version":"0.8.0-kaputt-ui","folge":801,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"1","warte_s":90}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:ausstieg {"code":127,"laufzeit_s":3.86}
+TVS:ausstieg {"code":127,"laufzeit_s":5.98}
+TVS:ausstieg {"code":127,"laufzeit_s":8.10}
+TVS:ausstieg {"code":127,"laufzeit_s":10.21}
+TVS:ausstieg {"code":127,"laufzeit_s":12.33}
+TVS:ausstieg {"code":127,"laufzeit_s":14.44}
+TVS:ausstieg {"code":127,"laufzeit_s":16.55}
+TVS:ausstieg {"code":127,"laufzeit_s":18.66}
+TVS:ausstieg {"code":127,"laufzeit_s":20.77}
+TVS:ausstieg {"code":127,"laufzeit_s":22.88}
+TVS:ausstieg {"code":127,"laufzeit_s":25.00}
+TVS:ausstieg {"code":127,"laufzeit_s":27.12}
+TVS:ausstieg {"code":127,"laufzeit_s":29.23}
+TVS:ausstieg {"code":127,"laufzeit_s":31.35}
+TVS:ausstieg {"code":127,"laufzeit_s":33.46}
+TVS:ausstieg {"code":127,"laufzeit_s":35.58}
+TVS:ausstieg {"code":127,"laufzeit_s":37.69}
+TVS:ausstieg {"code":127,"laufzeit_s":39.81}
+TVS:ausstieg {"code":127,"laufzeit_s":41.93}
+TVS:ausstieg {"code":127,"laufzeit_s":44.04}
+TVS:ausstieg {"code":127,"laufzeit_s":46.16}
+TVS:ausstieg {"code":127,"laufzeit_s":48.28}
+TVS:ausstieg {"code":127,"laufzeit_s":50.39}
+TVS:ausstieg {"code":127,"laufzeit_s":52.51}
+TVS:ausstieg {"code":127,"laufzeit_s":54.62}
+TVS:ausstieg {"code":127,"laufzeit_s":56.73}
+TVS:ausstieg {"code":127,"laufzeit_s":58.86}
+TVS:ausstieg {"code":127,"laufzeit_s":60.99}
+TVS:ausstieg {"code":127,"laufzeit_s":63.10}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:ausstieg {"code":127,"laufzeit_s":65.21}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","probestart":1}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.1,"helfer":0,"zeit_s":20}
+TVS:ausstieg {"code":127,"laufzeit_s":67.32}
+TVS:ausstieg {"code":127,"laufzeit_s":69.44}
+TVS:ausstieg {"code":127,"laufzeit_s":71.55}
+TVS:ausstieg {"code":127,"laufzeit_s":73.67}
+TVS:ausstieg {"code":127,"laufzeit_s":75.79}
+TVS:ausstieg {"code":127,"laufzeit_s":77.92}
+TVS:ausstieg {"code":127,"laufzeit_s":80.04}
+TVS:ausstieg {"code":127,"laufzeit_s":82.15}
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> adffb61488cdd024e7614ee0168374194a4a063f4e55ee4140592e1cc7c2a971
+sha256 for 47f00000 ... 47f0037f ==> 08decdecf1b0914fe15d4ddc07562f8a7b32c64e5af0899e38b7d9f09d158b75
+sha256 for 47f00000 ... 47f0037f ==> 08decdecf1b0914fe15d4ddc07562f8a7b32c64e5af0899e38b7d9f09d158b75
+13576446 bytes read in 19 ms (681.4 MiB/s)
+TVS-UBOOT ziel=B probe=B rest=0 modus=normal zaehler=1 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"B","aktiv":"A","probe":"B","probe_rest":"0","version":"0.8.0-kaputt-ui","folge":801,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"probestart","slot":"B","rest":"0","warte_s":90}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:ausstieg {"code":127,"laufzeit_s":3.77}
+TVS:ausstieg {"code":127,"laufzeit_s":5.89}
+TVS:ausstieg {"code":127,"laufzeit_s":8.00}
+TVS:ausstieg {"code":127,"laufzeit_s":10.11}
+TVS:ausstieg {"code":127,"laufzeit_s":12.22}
+TVS:ausstieg {"code":127,"laufzeit_s":14.33}
+TVS:ausstieg {"code":127,"laufzeit_s":16.44}
+TVS:ausstieg {"code":127,"laufzeit_s":18.55}
+TVS:ausstieg {"code":127,"laufzeit_s":20.66}
+TVS:ausstieg {"code":127,"laufzeit_s":22.78}
+TVS:ausstieg {"code":127,"laufzeit_s":24.89}
+TVS:ausstieg {"code":127,"laufzeit_s":27.01}
+TVS:ausstieg {"code":127,"laufzeit_s":29.13}
+TVS:ausstieg {"code":127,"laufzeit_s":31.26}
+TVS:ausstieg {"code":127,"laufzeit_s":33.38}
+TVS:ausstieg {"code":127,"laufzeit_s":35.49}
+TVS:ausstieg {"code":127,"laufzeit_s":37.61}
+TVS:ausstieg {"code":127,"laufzeit_s":39.73}
+TVS:ausstieg {"code":127,"laufzeit_s":41.85}
+TVS:ausstieg {"code":127,"laufzeit_s":43.98}
+TVS:ausstieg {"code":127,"laufzeit_s":46.10}
+TVS:ausstieg {"code":127,"laufzeit_s":48.22}
+TVS:ausstieg {"code":127,"laufzeit_s":50.34}
+TVS:ausstieg {"code":127,"laufzeit_s":52.47}
+TVS:ausstieg {"code":127,"laufzeit_s":54.59}
+TVS:ausstieg {"code":127,"laufzeit_s":56.71}
+TVS:ausstieg {"code":127,"laufzeit_s":58.83}
+TVS:ausstieg {"code":127,"laufzeit_s":60.95}
+TVS:ausstieg {"code":127,"laufzeit_s":63.06}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:wache {"ereignis":"befund","faeden":[]}
+TVS:ausstieg {"code":127,"laufzeit_s":65.22}
+TVS:update {"ereignis":"wache","grund":"kein_bereit","probestart":1}
+TVS:wache {"ereignis":"ausloesung","grund":"kein_bereit","seit_s":62.2,"helfer":0,"zeit_s":20}
+TVS:ausstieg {"code":127,"laufzeit_s":67.34}
+TVS:ausstieg {"code":127,"laufzeit_s":69.46}
+TVS:ausstieg {"code":127,"laufzeit_s":71.58}
+TVS:ausstieg {"code":127,"laufzeit_s":73.69}
+TVS:ausstieg {"code":127,"laufzeit_s":75.80}
+TVS:ausstieg {"code":127,"laufzeit_s":77.92}
+TVS:ausstieg {"code":127,"laufzeit_s":80.03}
+TVS:ausstieg {"code":127,"laufzeit_s":82.14}
+Bloblist at 0 not found (err=-2)
+alloc space exhausted ptr 400 limit 0
+Bloblist at 0 not found (err=-2)
+
+
+U-Boot 2026.01 (Nov 25 2026 - 00:00:00 +0000)
+
+DRAM:  512 MiB
+using memory 0x5e65c000-0x5f69c000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from nowhere... OK
+In:    serial
+Out:   serial
+Err:   serial
+No USB controllers found
+Net:   eth0: virtio-net#35
+[?25h
+sha256 for 47f00000 ... 47f0037f ==> 08decdecf1b0914fe15d4ddc07562f8a7b32c64e5af0899e38b7d9f09d158b75
+sha256 for 47f00000 ... 47f0037f ==> 02ae556c739157edacc4874ea48639e8ba5bb93688e2d15f9be16bcd0fe348bf
+sha256 for 47f00000 ... 47f0037f ==> 02ae556c739157edacc4874ea48639e8ba5bb93688e2d15f9be16bcd0fe348bf
+13576446 bytes read in 101 ms (128.2 MiB/s)
+TVS-UBOOT ziel=A probe= rest= modus=normal zaehler=2 wache= steuer=haupt
+## Loading kernel (any) from FIT Image at 48000000 ...
+   Using 'tvs' configuration
+   Verifying Hash Integrity ... sha256,rsa3072:tvs-start+ OK
+   Trying 'kernel' kernel subimage
+     Description:  Linux
+     Created:      2026-11-25   0:00:00 UTC
+     Type:         Kernel Image
+     Compression:  uncompressed
+     Data Start:   0x480000bc
+     Data Size:    13574656 Bytes = 12.9 MiB
+     Architecture: AArch64
+     OS:           Linux
+     Load Address: 0x40400000
+     Entry Point:  0x40400000
+     Hash algo:    sha256
+     Hash value:   e30fc129e7444cdd97cca9c7c2b43f4da6fa31698bb9bb6a5828be583bf14070
+   Verifying Hash Integrity ... sha256+ OK
+## Flattened Device Tree blob at 40000000
+   Booting using the fdt blob at 0x40000000
+Working FDT set to 40000000
+   Loading Kernel Image to 40400000
+   Loading Device Tree to 000000005d612000, end 000000005d61dfdf ... OK
+Working FDT set to 5d612000
+
+Starting kernel ...
+
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:fehler {"modul":"speicher","text":"Datenpartition war nicht sauber ausgehaengt"}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.8.0","folge":800,"modus":"normal","zaehler":"2","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:update {"ereignis":"rueckfall","art":"probestart","slot":"A","gescheitert":"0.8.0-kaputt-ui"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":32,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-aarch64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"uboot-fit","update":"ab-uboot","bsp":"linux-generisch"}}
+TVS:einstellungen {"quelle":"datei","bestaendig":1,"werte":{"sprache":"en","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":3,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"gespeichert","p95_ms":57,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"start","elemente":6,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"start","index":0,"text":"Media"}
+TVS:mess {"uptime_ms":5682,"rss_kb":4796,"mem_total_kb":500828,"mem_avail_kb":462664,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":0,"bilder":0,"flaeche_kpx":0,"ansicht":"start","gast_cpu_prozent":-1.0}
+TVS:bereit {"uptime_ms":5921,"rss_kb":4832,"marke":1}
+TVS:taste {"name":"menue","ansicht":"start"}
+TVS:ansicht {"name":"einstellungen","elemente":5,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"einstellungen","index":0,"text":"Language: English"}
+TVS:latenz {"ms":372,"stufe":3,"bild_ms":63,"eingang_ms":28,"verarbeitung_ms":309,"gesamt_ms":400,"flaeche_px":8698130}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":1,"text":"Text size: Normal"}
+TVS:latenz {"ms":75,"stufe":3,"bild_ms":27,"eingang_ms":33,"verarbeitung_ms":48,"gesamt_ms":108,"flaeche_px":2022292}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":2,"text":"Volume: 70 %"}
+TVS:latenz {"ms":72,"stufe":3,"bild_ms":30,"eingang_ms":32,"verarbeitung_ms":42,"gesamt_ms":104,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":3,"text":"Appearance: Automatic (Spatial)"}
+TVS:latenz {"ms":82,"stufe":3,"bild_ms":30,"eingang_ms":34,"verarbeitung_ms":52,"gesamt_ms":116,"flaeche_px":2188570}
+TVS:taste {"name":"runter","ansicht":"einstellungen"}
+TVS:fokus {"ansicht":"einstellungen","index":4,"text":"Update"}
+TVS:latenz {"ms":70,"stufe":3,"bild_ms":26,"eingang_ms":33,"verarbeitung_ms":44,"gesamt_ms":103,"flaeche_px":2064730}
+TVS:taste {"name":"ok","ansicht":"einstellungen"}
+TVS:update_lage {"aktiv":"A","version":"0.8.0","probe":"","rueckfall":1,"medium":1,"medium_version":"0.8.0-kaputt-ui"}
+TVS:ansicht {"name":"aktualisierung","elemente":1,"sprache":"en","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"aktualisierung","index":0,"text":"Install update"}
+TVS:latenz {"ms":301,"stufe":3,"bild_ms":41,"eingang_ms":31,"verarbeitung_ms":260,"gesamt_ms":332,"flaeche_px":10362455}

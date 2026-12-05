@@ -1,0 +1,103 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.7.0
+Zeit: 2026-11-24T05:30:02.708Z
+IPK SHA-256: 0c07797f1eea9b434ae6b0ff3ab359184a1b51525b8478bfa1126e11a1ae789d
+Inhalt SHA-256: 8bbe37e49ba0f2de6a459a6f890e39503e7817b231377aad240b1c2422625a43
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+PASS  Bildschirmfoto 01-start ist nicht leer
+PASS  Fernbedienung rechts
+PASS  Fernbedienung links
+PASS  Fernbedienung runter
+PASS  Fernbedienung hoch
+PASS  App-Übersicht: fehlende Plattformfunktion wird ehrlich gezeigt
+PASS  Zurück (461) führt zum Start mit alter Markierung
+PASS  Medienbibliothek öffnet
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+FAIL  Bildadresse gespeichert
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"","namen":["Medienadresse hinzufügen"]}
+FAIL  Bild wird wirklich angezeigt
+      {"zeit":"2026-11-24T05:30:57.787Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":[]} nach weiteren 5 s: {"zeit":"2026-11-24T05:31:02.804Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":[]}
+FAIL  Zurück schließt den Betrachter
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","namen":["Medienadresse hinzufügen"]}
+FAIL  Eingabefeld öffnet sich
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"","namen":["Medienadresse hinzufügen"]}
+FAIL  Tonadresse gespeichert
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","namen":["Medienadresse hinzufügen"]}
+FAIL  Ton läuft wirklich
+      {"zeit":"2026-11-24T05:31:40.659Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":[]}
+FAIL  OK pausiert
+FAIL  Zurück schließt den Tonspieler
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","namen":["Medienadresse hinzufügen"]}
+FAIL  Eingabefeld öffnet sich
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"","namen":["Medienadresse hinzufügen"]}
+FAIL  Videoadresse gespeichert
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","namen":["Medienadresse hinzufügen"]}
+FAIL  Video läuft wirklich
+      {"h264":"probably"} {"zeit":"2026-11-24T05:32:11.002Z","sichtbar":"visible","fokus":true,"ebene":null,"anfragen":[]}
+PASS  Bildschirmfoto 02-video ist nicht leer
+FAIL  zurück in der Medienbibliothek
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","namen":["Medienadresse hinzufügen"]}
+PASS  Bildschirmfoto 03-medien ist nicht leer
+FAIL  Netzwerk zeigt echten Zustand
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"offen dialog","namen":["Medienadresse hinzufügen"]}
+PASS  Bildschirmfoto 04-netzwerk ist nicht leer
+FAIL  Updates zeigt Paketversion
+      {"titel":"Medien","fokus":"Medienadresse hinzufügen","meldung":"","netz":"Verbunden","ebene":"","namen":["Medienadresse hinzufügen"]}
+FAIL  Einstellungen öffnen
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache en
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache fr
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache es
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache it
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache pt
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache tr
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache pl
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Sprache de
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Schrift groß
+      {"titel":"Netzwerk","fokus":"Kabel","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+PASS  Bildschirmfoto 05-einstellungen ist nicht leer
+FAIL  Systemart nennt die App
+      {"titel":"Netzwerk","fokus":"Kabel","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+PASS  Bildschirmfoto 05b-systemart ist nicht leer
+FAIL  Systemart ist nur Auskunft
+      {"titel":"Netzwerk","fokus":"Kabel","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  zurück auf Schriftgröße, unverändert
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+PASS  große Schrift schneidet in den Einstellungen nichts ab (de)
+FAIL  Sprachrunde endet auf Schriftgröße
+      {"titel":"Netzwerk","fokus":"Kabel","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+PASS  große Schrift schneidet keinen Bereichsnamen ab
+PASS  Bildschirmfoto 06-start-grosse-schrift ist nicht leer
+FAIL  Ablauf ohne Ausnahme
+      Error: TypeError: Cannot read property 'split' of null
+    at <anonymous>:2:51
+    at <anonymous>:9:4
+    at Object.werte (file:///F:/Projekte/TV-SMARTTV/werkzeuge/cdp.mjs:62:37)
+    at async file:///F:/Projekte/TV-SMARTTV/werkzeuge/webos-abnahme.mjs:393:3
+
+Ergebnis: 34 PASS, 29 FAIL
+Skript SHA-256: cf23b96d82faea09facbf472ced60aa9dd8c964e008ccd205307211055c020aa

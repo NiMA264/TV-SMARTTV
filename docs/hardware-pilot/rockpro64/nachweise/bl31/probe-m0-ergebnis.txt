@@ -1,0 +1,15 @@
+-rwxr-xr-x 1 root root 288072 Dec  1 19:49 /opt/tvsmart/probe-m0/build/arm-trusted-firmware-v2.14//build/rk3399/release/bl31/bl31.elf
+-rwxr-xr-x 1 root root    784 Dec  1 19:49 /opt/tvsmart/probe-m0/build/arm-trusted-firmware-v2.14//build/rk3399/release/m0/rk3399m0.bin
+-rwxr-xr-x 1 root root    576 Dec  1 19:49 /opt/tvsmart/probe-m0/build/arm-trusted-firmware-v2.14//build/rk3399/release/m0/rk3399m0pmu.bin
+-rw-r--r-- 1 root root 288072 Dec  1 19:49 /opt/tvsmart/probe-m0/images/bl31.elf
+eb86d98e774a1f1333677a75389744bb52dcb81cda3a84c73d4a012cf3a4f2f9  /opt/tvsmart/probe-m0/images/bl31.elf
+4a4b5f6ea66ddc5787ef73a82798be60bc08b17158d82b411e897205ad13e236  /opt/tvsmart/probe-m0/build/arm-trusted-firmware-v2.14//build/rk3399/release/m0/rk3399m0.bin
+358b57f6c17dfc221333181f62baebabf92011270910ffe6c8e1c168cfb71288  /opt/tvsmart/probe-m0/build/arm-trusted-firmware-v2.14//build/rk3399/release/m0/rk3399m0pmu.bin
+== M0 mit arm-none-eabi aus Quellen uebersetzt?
+7
+== HDCP in BL31?
+kein HDCP-Symbol
+cdn_dp im Protokoll: 0
+hdcp.bin im Protokoll: 0
+arm-none-eabi-addr2line arm-none-eabi-ar arm-none-eabi-as arm-none-eabi-c++filt arm-none-eabi-cpp arm-none-eabi-elfedit arm-none-eabi-gcc arm-none-eabi-gcc-14.3.0 arm-none-eabi-gcc-ar arm-none-eabi-gcc-nm arm-none-eabi-gcc-ranlib arm-none-eabi-gcov arm-none-eabi-gcov-dump arm-none-eabi-gcov-tool arm-none-eabi-ld arm-none-eabi-ld.bfd arm-none-eabi-nm arm-none-eabi-objcopy arm-none-eabi-objdump arm-none-eabi-ranlib arm-none-eabi-readelf arm-none-eabi-size arm-none-eabi-strings arm-none-eabi-strip kein Arm-Binaerpaket
+1921348044	/opt/tvsmart/probe-m0

@@ -1,0 +1,58 @@
+﻿== x86-a
+4.0K	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/README
+140K	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/buildroot.config
+1.6M	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/host-licenses
+20K	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/host-manifest.csv
+232M	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/host-sources
+56K	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/legal-info.sha256
+348K	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/licenses
+8.0K	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/manifest.csv
+276M	/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/legal-info/sources
+-- Lizenzarten (Ziel):
+15 Pakete
+    4  MIT
+    2  GPL-2.0
+    1  GPL-3.0-with-GCC-exception
+    1  LGPL-2.1+ (library), GPL-2.0+ (aserver)
+    1  GPL-2.0, bzip2-1.0.4
+    1  unknown
+    1  LGPL-2.1+, libjpeg license
+    1  Zlib
+    1  ISC
+    1  GPL-3.0+
+    1  Projektlizenz
+-- ohne Lizenzdatei / unbekannt:
+   dejavu 2.37 | unknown | LICENSE
+   tvs-oberflaeche 0.8.0 | Projektlizenz | 
+== arm-a
+4.0K	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/README
+128K	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/buildroot.config
+1.1M	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/host-licenses
+16K	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/host-manifest.csv
+135M	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/host-sources
+28K	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/legal-info.sha256
+272K	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/licenses
+4.0K	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/manifest.csv
+385M	/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/legal-info/sources
+-- Lizenzarten (Ziel):
+13 Pakete
+    3  MIT
+    2  unknown
+    1  LGPL-2.1+ (library), GPL-2.0+ (aserver)
+    1  GPL-2.0, bzip2-1.0.4
+    1  LGPL-2.1+, libjpeg license
+    1  Zlib
+    1  ISC
+    1  GPL-2.0+
+    1  GPL-2.0
+    1  Projektlizenz
+-- ohne Lizenzdatei / unbekannt:
+   toolchain-external-bootlin 2025.08-1 | unknown | 
+   dejavu 2.37 | unknown | LICENSE
+   tvs-oberflaeche 0.8.0 | Projektlizenz | 
+"ffmpeg","6.1.5","LGPL-2.1+, libjpeg license","LICENSE.md COPYING.LGPLv2.1","ffmpeg-6.1.5.tar.xz","https://ffmpeg.org/releases","alsa-lib [LGPL-2.1+ (library), GPL-2.0+ (aserver)] gcc-final [GPL-3.0-with-GCC-exception] libdrm [MIT] libpthread-stubs [MIT] libzlib [Zlib] linux-headers [GPL-2.0] musl [MIT] musl-compat-headers [BSD-3-Clause, Public Domain or CC0] skeleton-init-common [unknown] skeleton-init-sysv [unknown]"
+"tvs-oberflaeche","0.8.0","Projektlizenz","","tvs-oberflaeche-0.8.0.tar.gz","/opt/tvsmart/quelle-0.9.0-459ef7c/os/br2-external/../oberflaeche","alsa-lib [LGPL-2.1+ (library), GPL-2.0+ (aserver)] ffmpeg [LGPL-2.1+, libjpeg license] gcc-final [GPL-3.0-with-GCC-exception] libdrm [MIT] libpthread-stubs [MIT] libsodium [ISC] libzlib [Zlib] linux-headers [GPL-2.0] lvgl [MIT] musl [MIT] musl-compat-headers [BSD-3-Clause, Public Domain or CC0] skeleton-init-common [unknown] skeleton-init-sysv [unknown]"
+/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/.config:# BR2_PACKAGE_FFMPEG_GPL is not set
+/opt/tvsmart/vollbau-0.9-r1/r1-x86-a/.config:# BR2_PACKAGE_FFMPEG_NONFREE is not set
+/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/.config:# BR2_PACKAGE_FFMPEG_GPL is not set
+/opt/tvsmart/vollbau-0.9-r1/r1-arm-a/.config:# BR2_PACKAGE_FFMPEG_NONFREE is not set

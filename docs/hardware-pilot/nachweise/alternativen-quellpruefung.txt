@@ -1,0 +1,165 @@
+﻿== Buildroot: Firmware-/Bootpakete und Lizenzangaben
+-- /opt/tvsmart/buildroot-2026.02.3/package/rpi-firmware/rpi-firmware.mk
+RPI_FIRMWARE_SITE = $(call github,raspberrypi,firmware,$(RPI_FIRMWARE_VERSION))
+RPI_FIRMWARE_LICENSE = BSD-3-Clause
+RPI_FIRMWARE_LICENSE_FILES = boot/LICENCE.broadcom
+-- /opt/tvsmart/buildroot-2026.02.3/boot/arm-trusted-firmware/arm-trusted-firmware.mk
+ARM_TRUSTED_FIRMWARE_SITE = $(patsubst %/,%,$(dir $(ARM_TRUSTED_FIRMWARE_TARBALL)))
+ARM_TRUSTED_FIRMWARE_SITE = $(call qstrip,$(BR2_TARGET_ARM_TRUSTED_FIRMWARE_CUSTOM_REPO_URL))
+ARM_TRUSTED_FIRMWARE_SITE = https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git
+ARM_TRUSTED_FIRMWARE_LICENSE = BSD-3-Clause
+ARM_TRUSTED_FIRMWARE_LICENSE_FILES = $(call qstrip,$(BR2_TARGET_ARM_TRUSTED_FIRMWARE_LICENSE_FILES))
+-- /opt/tvsmart/buildroot-2026.02.3/package/amlogic-boot-fip/amlogic-boot-fip.mk
+AMLOGIC_BOOT_FIP_SITE = $(call github,LibreELEC,amlogic-boot-fip,$(AMLOGIC_BOOT_FIP_VERSION))
+AMLOGIC_BOOT_FIP_LICENSE = PROPRIETARY
+AMLOGIC_BOOT_FIP_LICENSE_FILES = LICENSE
+AMLOGIC_BOOT_FIP_REDISTRIBUTE = NO
+-- /opt/tvsmart/buildroot-2026.02.3/package/odroidc2-firmware/odroidc2-firmware.mk
+ODROIDC2_FIRMWARE_SITE = $(call github,hardkernel,u-boot,$(ODROIDC2_FIRMWARE_VERSION))
+-- crust: kein Paket
+-- /opt/tvsmart/buildroot-2026.02.3/package/rockchip-rkbin/rockchip-rkbin.mk
+ROCKCHIP_RKBIN_SITE = https://github.com/rockchip-linux/rkbin.git
+ROCKCHIP_RKBIN_LICENSE = PROPRIETARY
+ROCKCHIP_RKBIN_LICENSE_FILES = LICENSE
+-- rkbin: kein Paket
+-- sun50i-h6-scp: kein Paket
+== Buildroot: defconfigs der Kandidaten
+khadas_vim3_defconfig
+orangepi_zero2w_defconfig
+orangepi_zero3_defconfig
+raspberrypi4_64_defconfig
+raspberrypi5_defconfig
+rock5b_defconfig
+rockpro64_defconfig
+rockpro64_ebbr_defconfig
+-- rockpro64_defconfig
+BR2_TARGET_ARM_TRUSTED_FIRMWARE_PLATFORM="rk3399"
+BR2_TARGET_UBOOT_BOARD_DEFCONFIG="rockpro64-rk3399"
+BR2_TARGET_UBOOT_NEEDS_ATF_BL31=y
+BR2_TARGET_UBOOT_NEEDS_ATF_BL31_ELF=y
+-- raspberrypi4_64_defconfig
+BR2_PACKAGE_RPI_FIRMWARE=y
+BR2_PACKAGE_RPI_FIRMWARE_VARIANT_PI4=y
+BR2_PACKAGE_RPI_FIRMWARE_CONFIG_FILE="board/raspberrypi4-64/config_4_64bit.txt"
+== U-Boot 2026.01: Rockchip/sunxi DDR-Initialisierung
+-- rockpro64-rk3399: CONFIG_DEFAULT_DEVICE_TREE="rockchip/rk3399-rockpro64" CONFIG_TPL=y 
+-- rock-pi-4-rk3399: CONFIG_DEFAULT_DEVICE_TREE="rockchip/rk3399-rock-pi-4a" CONFIG_TPL=y 
+-- nanopc-t4-rk3399: CONFIG_DEFAULT_DEVICE_TREE="rockchip/rk3399-nanopc-t4" CONFIG_TPL=y 
+-- orangepi_3: CONFIG_DEFAULT_DEVICE_TREE="sun50i-h6-orangepi-3" CONFIG_SPL=y 
+-- pine_h64: CONFIG_DEFAULT_DEVICE_TREE="sun50i-h6-pine-h64" CONFIG_SPL=y 
+210-
+211:        git clone --depth 1 https://github.com/rockchip-linux/rkbin
+212-
+213-TPL
+214-^^^
+--
+216-For some SoCs U-Boot sources lack of support to inizialize DRAM.
+217:In these cases, to get a fully functional image following :ref:`PackageWithTPLandSPL`, use DDR binary provided by Rockchip rkbin repository as ROCKCHIP_TPL when building U-Boot.
+218-Otherwise, follow :ref:`PackageWithRockchipMiniloader`. 
+219-
+220-U-Boot
+--
+253-
+254:        export BL31=../rkbin/bin/rk33/rk3308_bl31_v2.26.elf
+255:        export ROCKCHIP_TPL=../rkbin/bin/rk33/rk3308_ddr_589MHz_uartX_mY_v2.07.bin
+256-        make evb-rk3308_defconfig
+257-        make CROSS_COMPILE=aarch64-linux-gnu-
+258-
+--
+286-
+287:        export BL31=../rkbin/bin/rk35/rk3528_bl31_v1.18.elf
+288:        export ROCKCHIP_TPL=../rkbin/bin/rk35/rk3528_ddr_1056MHz_v1.10.bin
+289-        make generic-rk3528_defconfig
+290-        make CROSS_COMPILE=aarch64-linux-gnu-
+291-
+--
+296-        export BL31=../trusted-firmware-a/build/rk3568/release/bl31/bl31.elf
+297:        [or]export BL31=../rkbin/bin/rk35/rk3568_bl31_v1.34.elf
+298:        export ROCKCHIP_TPL=../rkbin/bin/rk35/rk3568_ddr_1560MHz_v1.13.bin
+299-        make evb-rk3568_defconfig
+300-        make CROSS_COMPILE=aarch64-linux-gnu-
+301-
+--
+305-
+306:        export BL31=../rkbin/bin/rk35/rk3576_bl31_v1.04.elf
+307:        export ROCKCHIP_TPL=../rkbin/bin/rk35/rk3576_ddr_lp4_2112MHz_lp5_2736MHz_v1.03.bin
+308-        make roc-pc-rk3576_defconfig
+309-        make CROSS_COMPILE=aarch64-linux-gnu-
+310-
+--
+12:  you will need its ``bl31.bin``. See below for more details.
+13:* Optionally on 64-bit SoCs, build the `crust`_ management processor firmware,
+14:  you will need its ``scp.bin``. See below for more details.
+15-* Build U-Boot::
+16-
+17:  $ export BL31=/path/to/bl31.bin		# required for 64-bit SoCs
+18:  $ export SCP=/path/to/scp.bin			# optional for some 64-bit SoCs
+19-  $ make <yourboardname>_defconfig
+20-  $ make
+--
+38:Boards using a 64-bit Soc (A64, H5, H6, H616, R329) require the BL31 stage of
+39-the `Arm Trusted Firmware-A`_ firmware. This provides the reference
+40-implementation of secure software for Armv8-A, offering PSCI and SMCCC
+41:services. Allwinner support is fully mainlined. To build bl31.bin::
+42-
+43-  $ git clone https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git
+--
+46:  $ export BL31=$(pwd)/build/sun50i_a64/debug/bl31.bin
+47-
+48-The target platform (``PLAT=``) for A64 and H5 SoCs is sun50i_a64, for the H6
+== Kernel: DTS der Kandidaten
+arch/arm/boot/dts/broadcom/bcm2711-rpi-4-b.dts
+arch/arm64/boot/dts/allwinner/sun50i-h6-orangepi-3.dts
+arch/arm64/boot/dts/allwinner/sun50i-h6-pine-h64.dts
+arch/arm64/boot/dts/allwinner/sun50i-h6-tanix-tx6.dts
+arch/arm64/boot/dts/allwinner/sun50i-h618-orangepi-zero3.dts
+arch/arm64/boot/dts/broadcom/bcm2711-rpi-4-b.dts
+arch/arm64/boot/dts/rockchip/rk3399-nanopc-t4.dts
+arch/arm64/boot/dts/rockchip/rk3399-nanopi-m4.dts
+arch/arm64/boot/dts/rockchip/rk3399-nanopi-m4.dtsi
+arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4b.dts
+arch/arm64/boot/dts/rockchip/rk3399-rockpro64.dts
+arch/arm64/boot/dts/rockchip/rk3399-rockpro64.dtsi
+== Kernel: IR-Empfaenger/CEC/HDMI-Ton in den Board-DTS
+-- rockchip/rk3399-rockpro64.dtsi: ir=1 cec=1 hdmi_sound=1 spdif=8
+-- rockchip/rk3399-rock-pi-4.dtsi: ir=0 cec=1 hdmi_sound=1 spdif=7
+-- rockchip/rk3399-nanopc-t4.dts: ir=1 cec=0 hdmi_sound=0 spdif=0
+-- rockchip/rk3399-nanopi4.dtsi: ir=0 cec=1 hdmi_sound=1 spdif=0
+-- allwinner/sun50i-h6-orangepi-3.dts: ir=1 cec=0 hdmi_sound=0 spdif=0
+-- allwinner/sun50i-h6-pine-h64.dts: ir=1 cec=0 hdmi_sound=0 spdif=0
+-- allwinner/sun50i-h6-tanix.dtsi: ir=1 cec=0 hdmi_sound=0 spdif=8
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-base.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-khadas-edge.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-nanopi4.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-roc-pc.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-rock-pi-4.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-rock960.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-rockpro64.dtsi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/arch/arm64/boot/dts/rockchip/rk3399-sapphire.dtsi
+== Kernel: Dekoder (zustandslos?) RK3399 / H6 / RPi
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/drivers/media/platform/rockchip/rkvdec/rkvdec.c:1113:	{ .compatible = "rockchip,rk3399-vdec" },
+/opt/tvsmart/bau-0.9.1-c4/build/linux-6.18.7/drivers/media/platform/verisilicon/hantro_drv.c:719:	{ .compatible = "rockchip,rk3399-vpu", .data = &rk3399_vpu_variant, },
+256:		.fourcc = V4L2_PIX_FMT_H264_SLICE,
+272:		.fourcc = V4L2_PIX_FMT_VP9_FRAME,
+692:		.compatible = "allwinner,sun50i-h6-video-engine",
+39:		.pixelformat	= V4L2_PIX_FMT_MPEG2_SLICE,
+44:		.pixelformat	= V4L2_PIX_FMT_H264_SLICE,
+49:		.pixelformat	= V4L2_PIX_FMT_HEVC_SLICE,
+54:		.pixelformat	= V4L2_PIX_FMT_VP8_FRAME,
+127:	case V4L2_PIX_FMT_MPEG2_SLICE:
+128:	case V4L2_PIX_FMT_H264_SLICE:
+129:	case V4L2_PIX_FMT_HEVC_SLICE:
+130:	case V4L2_PIX_FMT_VP8_FRAME:
+342:	case V4L2_PIX_FMT_H264_SLICE:
+343:	case V4L2_PIX_FMT_HEVC_SLICE:
+built-in.a
+Kconfig
+Makefile
+pisp_be
+rp1-cfe
+== Kernel: HDMI-Audio H6 / RK3399
+1669:		.compatible = "allwinner,sun50i-h6-i2s",
+671:		i2s1: i2s@5091000 {
+673:			compatible = "allwinner,sun50i-h6-i2s";
+== FFmpeg 6.1.5: V4L2 Request vorhanden?
+kein v4l2_request in FFmpeg 6.1.5

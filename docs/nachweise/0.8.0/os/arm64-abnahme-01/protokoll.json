@@ -1,0 +1,204 @@
+{
+  "lauf": "arm64-abnahme-01",
+  "profil": "qemu-aarch64",
+  "umgebung": "emulator",
+  "geraeteerfolg": false,
+  "hinweis": "QEMU virt aarch64 per TCG auf x86-Wirt. Kein Nachweis für Fernsehgeräte oder TV-SoCs.",
+  "ram_mb": 512,
+  "dauer_s": 40,
+  "bestanden": 13,
+  "gescheitert": 1,
+  "pruefungen": [
+    {
+      "name": "A ARM64 Kaltstart: Oberfläche bereit",
+      "ergebnis": "PASS",
+      "detail": "Gast 4711 ms seit Kernelstart, 5633 ms seit QEMU-Start"
+    },
+    {
+      "name": "A Profil qemu-aarch64, alle neun Schnittstellen bereit",
+      "ergebnis": "PASS",
+      "detail": "{\"anzeige\":\"drm\",\"eingabe\":\"evdev\",\"audio\":\"alsa\",\"netz\":\"linux\",\"speicher\":\"linux\",\"video\":\"ffmpeg-software\",\"bootloader\":\"kernel-direkt\",\"update\":\"keins\",\"bsp\":\"linux-generisch\"}"
+    },
+    {
+      "name": "A dieselbe Oberfläche, Bootlader kernel-direkt, ohne A/B",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A ARM64-Kernel (aarch64), keine Panik",
+      "ergebnis": "FAIL",
+      "detail": ""
+    },
+    {
+      "name": "A Datenpartition (Partition 2) eingehängt",
+      "ergebnis": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "A grafische Oberfläche sichtbar, 1280x720 (virtio-gpu)",
+      "ergebnis": "PASS",
+      "detail": "99.9 % Inhalt"
+    },
+    {
+      "name": "B Pfeiltasten bewegen den Fokus (Rundgang zurück auf Kachel 0)",
+      "ergebnis": "PASS",
+      "detail": "{\"ansicht\":\"start\",\"index\":0,\"text\":\"Medien\"}"
+    },
+    {
+      "name": "B OK öffnet, Zurück kehrt um",
+      "ergebnis": "PASS",
+      "detail": "Taste bis Bild p95 83 ms (Eingang 131 ms, Bildaufbau 44 ms), Wechsel 160/136 ms"
+    },
+    {
+      "name": "C Sprache umgestellt und beständig gespeichert",
+      "ergebnis": "PASS",
+      "detail": "{\"schluessel\":\"sprache\",\"wert\":\"en\",\"gespeichert\":1,\"bestaendig\":1}"
+    },
+    {
+      "name": "C nach Neustart aus der Datei geladen",
+      "ergebnis": "PASS",
+      "detail": "{\"quelle\":\"datei\",\"bestaendig\":1,\"werte\":{\"sprache\":\"en\",\"schrift\":\"normal\",\"lautstaerke\":70,\"darstellung\":\"auto\",\"gemessen\":3,\"netz\":{\"modus\":\"dhcp\",\"adresse\":\"\",\"praefix\":24,\"gateway\":\"\",\"dns\":\"\"}}}"
+    },
+    {
+      "name": "D Netzwerk aus dem Kernel: eth0 per DHCP",
+      "ergebnis": "PASS",
+      "detail": "{\"schnittstelle\":\"eth0\",\"art\":\"ethernet\",\"vorhanden\":1,\"verbindung\":1,\"verbunden\":1,\"dhcp\":1,\"ipv4\":\"10.0.2.15\",\"praefix\":24,\"gateway\":\"10.0.2.2\",\"dns\":\"10.0.2.3\",\"mac\":\"52:54:00:12:34:56\"}"
+    },
+    {
+      "name": "E Film auf ARM64 dekodiert: Bild und Ton",
+      "ergebnis": "PASS",
+      "detail": "97 Bilder, 8 verworfen, CPU 50.7 %, RSS 17392 kB"
+    },
+    {
+      "name": "E FLAC gestartet",
+      "ergebnis": "PASS",
+      "detail": "{\"ereignis\":\"start\",\"datei\":\"musik-flac.flac\",\"video\":\"\",\"ton\":\"flac\",\"breite\":0,\"hoehe\":0,\"rate\":48000,\"kanaele\":2,\"dauer_ms\":10000,\"hinweis\":\"\"}"
+    },
+    {
+      "name": "E Tonausgang: 1000 Hz des Films und 660 Hz des FLAC hörbar",
+      "ergebnis": "PASS",
+      "detail": "1000 Hz 5.5 s, 660 Hz 4.5 s"
+    }
+  ],
+  "messungen": {
+    "prozesse": [
+      "a-arm64: QEMU-PID in WSL 252",
+      "A Darstellung: raum (messung), höchste mögliche 3; bereit nach 4711 ms Gastzeit",
+      "a-arm64: beendet über QMP quit; eigener QEMU übrig keiner"
+    ],
+    "abbild": {
+      "disk": "ca5033117326c9a1c839094c602df264171cd55642d249ff4de1e38ac0be3186",
+      "kernel": "b8df84ca51a4a91a596eccef71064226065f6dced9d99fd76159a44e545ce537"
+    },
+    "rechnerlast_beginn": {
+      "gesamt_prozent": 16.7,
+      "kerne": 16,
+      "fremd_prozent": 3.2,
+      "wsl_vm_prozent": 0,
+      "nicht_zuordenbar_prozent": 13.5,
+      "groesste": [
+        "chrome:1.3%",
+        "node:1.2%",
+        "chrome:0.7%"
+      ]
+    },
+    "faehigkeit": {
+      "deckkraft": 1,
+      "unschaerfe": 1,
+      "schatten": 1,
+      "transformation": 1,
+      "hoechste": 3,
+      "probe_deckkraft": "fe7f7f/7e0000",
+      "probe_unschaerfe": 37,
+      "probe_scharf": 255
+    },
+    "latenz": {
+      "fokus": [
+        {
+          "ms": 80,
+          "stufe": 3,
+          "bild_ms": 43,
+          "eingang_ms": 131,
+          "verarbeitung_ms": 37,
+          "gesamt_ms": 211,
+          "flaeche_px": 1837813
+        },
+        {
+          "ms": 78,
+          "stufe": 3,
+          "bild_ms": 39,
+          "eingang_ms": 31,
+          "verarbeitung_ms": 39,
+          "gesamt_ms": 109,
+          "flaeche_px": 1846742
+        },
+        {
+          "ms": 71,
+          "stufe": 3,
+          "bild_ms": 31,
+          "eingang_ms": 28,
+          "verarbeitung_ms": 40,
+          "gesamt_ms": 99,
+          "flaeche_px": 1677922
+        },
+        {
+          "ms": 83,
+          "stufe": 3,
+          "bild_ms": 44,
+          "eingang_ms": 28,
+          "verarbeitung_ms": 39,
+          "gesamt_ms": 111,
+          "flaeche_px": 1932436
+        },
+        {
+          "ms": 74,
+          "stufe": 3,
+          "bild_ms": 39,
+          "eingang_ms": 29,
+          "verarbeitung_ms": 35,
+          "gesamt_ms": 103,
+          "flaeche_px": 1893124
+        },
+        {
+          "ms": 65,
+          "stufe": 3,
+          "bild_ms": 29,
+          "eingang_ms": 27,
+          "verarbeitung_ms": 36,
+          "gesamt_ms": 92,
+          "flaeche_px": 1588032
+        }
+      ],
+      "wechsel": [
+        {
+          "ms": 160,
+          "stufe": 3,
+          "bild_ms": 38,
+          "eingang_ms": 27,
+          "verarbeitung_ms": 122,
+          "gesamt_ms": 187,
+          "flaeche_px": 8303589
+        },
+        {
+          "ms": 136,
+          "stufe": 3,
+          "bild_ms": 37,
+          "eingang_ms": 35,
+          "verarbeitung_ms": 99,
+          "gesamt_ms": 171,
+          "flaeche_px": 9003483
+        }
+      ]
+    },
+    "film": {
+      "zustand": "laeuft",
+      "position_ms": 4161,
+      "dauer_ms": 20000,
+      "bilder": 97,
+      "verworfen": 8,
+      "ton_rahmen": 211968,
+      "cpu_prozent": 50.7,
+      "rss_kb": 17392
+    }
+  }
+}

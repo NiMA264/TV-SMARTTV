@@ -1,0 +1,54 @@
+Abnahme webOS TV Simulator 6.0, TV-SMARTTV 0.6.0
+Zeit: 2026-11-22T20:49:23.272Z
+IPK SHA-256: fbc973d0d277746aed4e5dc69216e4f4767238d99da3e272c46645e65c7ad86c
+Inhalt SHA-256: d187b10d123630aba9ee1f6e84ea8d3e41967ad2d8a8786faecf9b4e1f6dda95
+Umgebung: Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 WebAppManager
+PASS  echte webOS-TV-Umgebung des Simulators
+PASS  App aus dem entpackten IPK gestartet
+PASS  Auflösung 1920x1080
+PASS  Startbildschirm mit fünf Bereichen
+PASS  Markierung auf dem ersten Bereich
+PASS  alle Kacheln gleich breit
+PASS  im TV-sicheren Bereich (5 %)
+PASS  kleinste Schrift mindestens 24 px
+PASS  Netzwerkstatus aus der Luna-Schnittstelle
+PASS  Bildschirmfoto 01-start ist nicht leer
+PASS  Fernbedienung rechts
+PASS  Fernbedienung links
+PASS  Fernbedienung runter
+PASS  Fernbedienung hoch
+PASS  App-Übersicht: fehlende Plattformfunktion wird ehrlich gezeigt
+PASS  Zurück (461) führt zum Start mit alter Markierung
+PASS  Medienbibliothek öffnet
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Bildadresse gespeichert
+PASS  Bild wird wirklich angezeigt
+PASS  Zurück schließt den Betrachter
+PASS  Eingabefeld öffnet sich
+PASS  Zurück schließt nur die Bildschirmtastatur
+PASS  Tonadresse gespeichert
+FAIL  Ton läuft wirklich
+FAIL  OK pausiert
+PASS  Zurück schließt den Tonspieler
+FAIL  Eingabefeld öffnet sich
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Videoadresse gespeichert
+      {"titel":"Netzwerk","fokus":"Verbunden","meldung":"","netz":"Verbunden","ebene":"","namen":["Verbunden","Kabel"]}
+FAIL  Video läuft wirklich
+      {"h264":"probably"}
+PASS  Bildschirmfoto 02-video ist nicht leer
+FAIL  zurück in der Medienbibliothek
+      {"titel":"Start","fokus":"Netzwerk","meldung":"","netz":"Verbunden","ebene":"","namen":["Apps","Medien","Netzwerk","Updates","Einstellungen"]}
+PASS  Bildschirmfoto 03-medien ist nicht leer
+FAIL  Netzwerk zeigt echten Zustand
+      {"titel":"Start","fokus":"Netzwerk","meldung":"","netz":"Verbunden","ebene":"","namen":["Apps","Medien","Netzwerk","Updates","Einstellungen"]}
+PASS  Bildschirmfoto 04-netzwerk ist nicht leer
+FAIL  Ablauf ohne Ausnahme
+      Error: Zeitüberschreitung: Runtime.evaluate
+    at Timeout._onTimeout (file:///F:/Projekte/TV-SMARTTV/werkzeuge/cdp.mjs:37:14)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+
+Ergebnis: 29 PASS, 8 FAIL
+Skript SHA-256: ea688a61a102e0bb2b03a5155b05f982398f27f51324af49dfb4b17c8089f63b

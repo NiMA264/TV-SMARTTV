@@ -1,0 +1,5 @@
+﻿proben=832 fehlschlag=0 max=60.6 ms
+vmmem-Wechsel:
+  s=0 vmmem=False
+  s=10.3 vmmem=True
+  s=93 vmmem=False

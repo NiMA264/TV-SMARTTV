@@ -1,0 +1,11 @@
+﻿== Wiederholung Lauf 5 gegen Lauf 4 (gleicher Ordner, U-Boot und Oberflaeche neu gebaut, alle Abbilder neu erzeugt)
+disk.img gleich
+installation.img gleich
+system.img gleich
+wiederherstellung.img gleich
+tvs.itb gleich
+Image gleich
+linux.dtb gleich
+idbloader.img gleich
+u-boot.itb gleich
+rootfs.ext2 gleich

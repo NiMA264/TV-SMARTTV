@@ -1,0 +1,92 @@
+[H[J[1;1HTVS-GRUB ziel=A probe= rest= modus=normal zaehler=1 wache= steuer=haupt
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.12
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*TV-SMARTTV                                                                 [m[5;78H[m[m[6;3H TV-SMARTTV Wiederherstellung                                               [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[22;1H   The highlighted entry will be executed automatically in 2s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 1s.                 [5;78H[22;1H   The highlighted entry will be executed automatically in 0s.                 [5;78H[?25h[H[J[1;1H[H[J[1;1H  Booting `TV-SMARTTV'
+
+tsc: Unable to calibrate against PIT
+mtrr: your CPUs had inconsistent fixed MTRR settings
+mtrr: your CPUs had inconsistent variable MTRR settings
+mtrr: your CPUs had inconsistent MTRRdefType settings
+amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+check access for rdinit=/init failed: -2, ignoring
+seedrng: can't create directory '/var/lib/seedrng': Read-only file system
+Starting syslogd: OK
+Starting klogd: OK
+Running sysctl: OK
+TVS:daten {"geraet":"/dev/vda4","ziel":"/daten","bestaendig":true}
+TVS:update {"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.10.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"}
+TVS:wache {"ereignis":"start","geraet":"/dev/watchdog","treiber":"i6300ESB timer","zeit_s":20,"zeit_gesetzt":1,"bootstatus":0,"start_s":60,"puls_max_s":10}
+Starting network: udhcpc: started, v1.37.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2
+udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400
+deleting routers
+adding dns 10.0.2.3
+OK
+Starting crond: OK
+TVS:start {"version":"0.8.0","profil":"qemu-x86_64","modus":"normal","module":{"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch","empfang":"simuliert"}}
+TVS:einstellungen {"quelle":"vorgabe","bestaendig":1,"werte":{"sprache":"de","schrift":"normal","lautstaerke":70,"darstellung":"auto","gemessen":-1,"netz":{"modus":"dhcp","adresse":"","praefix":24,"gateway":"","dns":""}}}
+TVS:senderliste {"ereignis":"geladen","ok":0,"quelle":"keine","sender":0,"empfang":"simuliert","tuner":"Testanlage","systeme":31}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":0}
+TVS:fokus {"ansicht":"installer","index":0,"text":"Fernseher erkennen"}
+TVS:darstellung_faehigkeit {"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"probe","p95_ms":0,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"installer","index":0,"text":"Fernseher erkennen"}
+clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1129831291 wd_nsec: 1129831760
+TVS:bereit {"uptime_ms":5715,"rss_kb":5044,"marke":1}
+TVS:darstellung_mess {"stufe":3,"name":"raum","bilder":8,"median_ms":49,"p95_ms":80,"rss_kb":5048,"ok":1}
+TVS:einstellung {"schluessel":"darstellung.gemessen","wert":"3","gespeichert":1,"bestaendig":1}
+TVS:darstellung {"stufe":3,"name":"raum","quelle":"messung","p95_ms":80,"hoechste":3,"neubau":1}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"installer","index":0,"text":"Fernseher erkennen"}
+TVS:mess {"uptime_ms":6418,"rss_kb":5048,"mem_total_kb":497056,"mem_avail_kb":461036,"last1":0.08,"stufe":3,"taste_p95_ms":0,"bild_p95_ms":164,"bilder":9,"flaeche_kpx":36841,"ansicht":"installer","gast_cpu_prozent":-1.0}
+TVS:taste {"name":"runter","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":1,"text":"Hardware und Kompatibilität prüfen"}
+TVS:latenz {"ms":110,"stufe":3,"bild_ms":39,"eingang_ms":50,"verarbeitung_ms":71,"gesamt_ms":160,"flaeche_px":2318087}
+TVS:taste {"name":"hoch","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":0,"text":"Fernseher erkennen"}
+TVS:latenz {"ms":83,"stufe":3,"bild_ms":37,"eingang_ms":31,"verarbeitung_ms":46,"gesamt_ms":114,"flaeche_px":2233030}
+TVS:taste {"name":"ok","ansicht":"installer"}
+TVS:installer_erkennung {"board":"QEMU Standard PC (Q35 + ICH9, 2009)","prozessor":"QEMU TCG CPU version 2.5+","modell":"qemu-x86_64"}
+TVS:ansicht {"name":"installer_erkennen","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":264,"stufe":3,"bild_ms":31,"eingang_ms":28,"verarbeitung_ms":233,"gesamt_ms":292,"flaeche_px":33449721}
+TVS:taste {"name":"zurueck","ansicht":"installer_erkennen"}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"installer","index":0,"text":"Fernseher erkennen"}
+TVS:taste {"name":"runter","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":1,"text":"Hardware und Kompatibilität prüfen"}
+TVS:latenz {"ms":96,"stufe":3,"bild_ms":44,"eingang_ms":103,"verarbeitung_ms":52,"gesamt_ms":199,"flaeche_px":9300861}
+TVS:taste {"name":"ok","ansicht":"installer"}
+TVS:installer_daten {"datei":"/usr/share/tvs/kompatibilitaet.tsv","geladen":1,"geraete":16}
+TVS:installer_kompat {"idx":-1,"id":"","einstufung":"unbekannt","entscheidung":0}
+TVS:ansicht {"name":"installer_kompat","elemente":0,"sprache":"de","schrift":"normal","stufe":3}
+TVS:latenz {"ms":217,"stufe":3,"bild_ms":20,"eingang_ms":29,"verarbeitung_ms":197,"gesamt_ms":246,"flaeche_px":15823931}
+TVS:taste {"name":"zurueck","ansicht":"installer_kompat"}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"installer","index":0,"text":"Fernseher erkennen"}
+TVS:latenz {"ms":143,"stufe":3,"bild_ms":50,"eingang_ms":34,"verarbeitung_ms":93,"gesamt_ms":177,"flaeche_px":8882855}
+TVS:taste {"name":"runter","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":1,"text":"Hardware und Kompatibilität prüfen"}
+TVS:latenz {"ms":104,"stufe":3,"bild_ms":42,"eingang_ms":144,"verarbeitung_ms":62,"gesamt_ms":248,"flaeche_px":2318087}
+TVS:taste {"name":"runter","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":2,"text":"Systemvoraussetzungen anzeigen"}
+TVS:latenz {"ms":96,"stufe":3,"bild_ms":41,"eingang_ms":121,"verarbeitung_ms":55,"gesamt_ms":217,"flaeche_px":2513590}
+TVS:taste {"name":"runter","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":3,"text":"TV-SMARTTV installieren"}
+TVS:latenz {"ms":85,"stufe":3,"bild_ms":83,"eingang_ms":36,"verarbeitung_ms":2,"gesamt_ms":121,"flaeche_px":2513590}
+TVS:taste {"name":"ok","ansicht":"installer"}
+TVS:installer_install_pruefung {"entscheidung":0,"testumgebung":0,"grund":"Unbekanntes Gerät: keine nachgewiesene Kompatibilität. Installation gesperrt."}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"installer","index":3,"text":"TV-SMARTTV installieren"}
+TVS:latenz {"ms":280,"stufe":3,"bild_ms":105,"eingang_ms":8,"verarbeitung_ms":175,"gesamt_ms":288,"flaeche_px":8907355}
+TVS:taste {"name":"runter","ansicht":"installer"}
+TVS:fokus {"ansicht":"installer","index":4,"text":"Diagnosebericht speichern"}
+TVS:latenz {"ms":90,"stufe":3,"bild_ms":38,"eingang_ms":30,"verarbeitung_ms":52,"gesamt_ms":120,"flaeche_px":2256550}
+TVS:taste {"name":"ok","ansicht":"installer"}
+TVS:installer_diagnose {"ok":1,"datei":"diagnose.json","ort":"/daten","bytes":317}
+TVS:ansicht {"name":"installer","elemente":6,"sprache":"de","schrift":"normal","stufe":3}
+TVS:fokus {"ansicht":"installer","index":4,"text":"Diagnosebericht speichern"}
+TVS:latenz {"ms":285,"stufe":3,"bild_ms":50,"eingang_ms":33,"verarbeitung_ms":235,"gesamt_ms":318,"flaeche_px":8892655}

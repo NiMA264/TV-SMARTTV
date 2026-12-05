@@ -1,0 +1,100 @@
+﻿Lauf nachtest-x86, Abbild 5ce0f80a593f29c4ff3e624940153ffec09c7470eaaa471c2100d93599faa342, RAM 512 MB
+
+== Teil start
+INFO  a-start: QEMU-PID in WSL 245
+PASS  A Kaltstart: Oberfläche bereit  (Gast 5950 ms seit Kernelstart, 14055 ms seit QEMU-Start)
+PASS  A alle neun Schnittstellen bereit, Aktualisierung A/B aktiv  ({"anzeige":"drm","eingabe":"evdev","audio":"alsa","netz":"linux","speicher":"linux","video":"ffmpeg-software","bootloader":"grub-bios","update":"ab-grub","bsp":"linux-generisch"})
+PASS  A GRUB startet System A ohne Probestart
+PASS  A Bootsteuerung gelesen: Partition A, Version 0.9.0  ({"ereignis":"start","slot":"A","aktiv":"A","probe":"","probe_rest":"","version":"0.9.0","folge":800,"modus":"normal","zaehler":"1","wache":"","gut_A":"1","gut_B":"","steuer":"haupt"})
+PASS  A Datenpartition (Partition 4) eingehängt
+PASS  A Kernel ohne Panik und ohne Speicherzugriffsfehler
+PASS  A Fähigkeiten der Grafik-Engine per Probezeichnung bestimmt  ({"deckkraft":1,"unschaerfe":1,"schatten":1,"transformation":1,"hoechste":3,"probe_deckkraft":"fe7f7f/7e0000","probe_unschaerfe":37,"probe_scharf":255})
+PASS  A Darstellungsstufe nach Messung gewählt  (gewählt 3 (raum), höchste mögliche 3; raum p95 69 ms)
+PASS  A Startbildschirm sichtbar, 1280x720  (99.9 % Inhalt)
+PASS  B0 Rückfall nur bei gemessenem p95 ab 100 ms  (1 Rückfälle (auf milchglas nach p95 312 ms), Endstufe milchglas)
+PASS  B0 jeder Rückfall wird beständig gespeichert  (1 gespeichert)
+INFO  Stufe 0 flach: Fokus Taste bis Bild p95 88 ms (Eingang 55 ms, Verarbeitung 77 ms, Bildaufbau 11 ms, Fläche 466848 px), Ansichtswechsel p95 121 ms (Bildaufbau 34 ms), RSS 4900 kB, Rechnerlast 17.3 % (fremd 10.7 %, chrome:6.2%, chrome:2.4%, node:2.1%)
+INFO  Stufe 1 glas: Fokus Taste bis Bild p95 70 ms (Eingang 34 ms, Verarbeitung 63 ms, Bildaufbau 8 ms, Fläche 469152 px), Ansichtswechsel p95 139 ms (Bildaufbau 21 ms), RSS 4904 kB, Rechnerlast 45.1 % (fremd 37.4 %, chrome:37.4%)
+INFO  Stufe 2 milchglas: Fokus Taste bis Bild p95 80 ms (Eingang 33 ms, Verarbeitung 60 ms, Bildaufbau 33 ms, Fläche 586112 px), Ansichtswechsel p95 166 ms (Bildaufbau 57 ms), RSS 4908 kB, Rechnerlast 43.1 % (fremd 11.6 %, chrome:8.5%, node:3.1%)
+INFO  Stufe 3 raum: Fokus Taste bis Bild p95 107 ms (Eingang 33 ms, Verarbeitung 63 ms, Bildaufbau 64 ms, Fläche 1846742 px), Ansichtswechsel p95 174 ms (Bildaufbau 76 ms), RSS 4920 kB, Rechnerlast 43 % (fremd 8.6 %, chrome:8%, chrome:0.6%)
+PASS  B jede freigegebene Stufe einstellbar, gemessen, ohne Absturz  (flach: Fokus p95 88 ms, Wechsel p95 121 ms, 4900 kB; glas: Fokus p95 70 ms, Wechsel p95 139 ms, 4904 kB; milchglas: Fokus p95 80 ms, Wechsel p95 166 ms, 4908 kB; raum: Fokus p95 107 ms, Wechsel p95 174 ms, 4920 kB)
+PASS  B flache Darstellung: Fokuswechsel unter der Grenze  (p95 88 ms)
+PASS  B zurück auf automatische Wahl  ({"stufe":2,"name":"milchglas","quelle":"auto","p95_ms":0,"hoechste":3,"neubau":1})
+PASS  C 20 Tasten schnell hintereinander: keine verloren, Ziel erreicht  (20 Tasten in 207 ms gesendet, Ziel 0 (erwartet 0))
+PASS  C kein Absturz der Oberfläche
+INFO  a-start: beendet über QMP quit; eigener QEMU übrig keiner
+
+== Teil medien
+INFO  g-medien: QEMU-PID in WSL 279
+PASS  J Kaltstart: Oberfläche bereit  (Gast 6359 ms seit Kernelstart, 14859 ms seit QEMU-Start)
+PASS  J Mediathek listet die lokalen Dateien  (clip-mjpeg-mp2.avi, defekt-abgeschnitten.mp4, film-mpeg4-aac.mp4, musik-flac.flac, nur-untertitel.mkv, testton.wav, unbekannt.mp4)
+PASS  J Film geöffnet: MPEG-4-Video und AAC-Ton dekodierbar  ({"ereignis":"start","datei":"film-mpeg4-aac.mp4","video":"mpeg4","ton":"aac","breite":480,"hoehe":270,"rate":48000,"kanaele":2,"dauer_ms":20000,"hinweis":""})
+PASS  J Bilder werden dekodiert und angezeigt (Bild ändert sich)  (10.39 % geändert, 108 Bilder, 4 verworfen)
+PASS  J Ton wird dekodiert und ausgegeben  (226304 Rahmen an ALSA)
+INFO  J Ressourcen beim Film: CPU 52.6 % (2 vCPU, TCG), RSS 17868 kB, 108 Bilder angezeigt, 4 verworfen
+PASS  J Pause hält Bild und Position an  (Position 5895 -> 5895 ms, 0.000 % Bildänderung)
+PASS  J Wiedergabetaste setzt fort  (Position 6700 ms)
+PASS  J rechts springt 10 s vor  (6700 -> 18615 ms)
+PASS  J Stopptaste hält an und setzt auf den Anfang  ({"zustand":"gestoppt","position_ms":0,"dauer_ms":20000,"bilder":202,"verworfen":17,"ton_rahmen":459840,"cpu_prozent":33.1,"rss_kb":17796})
+PASS  J Zurück beendet die Wiedergabe
+PASS  J FLAC ohne Bild wird dekodiert  ({"ereignis":"start","datei":"musik-flac.flac","video":"","ton":"flac","breite":0,"hoehe":0,"rate":48000,"kanaele":2,"dauer_ms":10000,"hinweis":""})
+PASS  J AVI mit MJPEG und MP2 (44,1 kHz mono) wird dekodiert  ({"ereignis":"start","datei":"clip-mjpeg-mp2.avi","video":"mjpeg","ton":"mp2","breite":320,"hoehe":180,"rate":44100,"kanaele":1,"dauer_ms":8019,"hinweis":""})
+PASS  J abgeschnittene Datei: erkannt und gemeldet, kein Absturz  ({"ereignis":"ende","datei":"defekt-abgeschnitten.mp4","position_ms":6933,"bilder":152,"verworfen":22,"ton_rahmen":332800,"fehler":"medien_unvollstaendig","detail":"6933 von 20000 ms"})
+PASS  J unbekanntes Format wird mit Grund abgewiesen  ({"ereignis":"fehler","datei":"unbekannt.mp4","fehler":"medien_unbekannt","detail":"Invalid data found when processing input"})
+PASS  J Datei ohne Bild- und Tonspur: nicht unterstützt  ({"ereignis":"fehler","datei":"nur-untertitel.mkv","fehler":"medien_keine_spur","detail":"matroska,webm"})
+PASS  J kein Absturz der Oberfläche während der Wiedergabe
+INFO  g-medien: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  J Tonausgang: 1000 Hz des Films, 660 Hz des FLAC, 440 Hz des AVI hörbar  (1000 Hz 17.5 s, 660 Hz 3 s, 440 Hz 2.5 s; Folge 1000x21 660x6 440x5 1000x14)
+
+== Teil sicherheit
+INFO  medium /opt/tvsmart/laeufe/nachtest-x86/medium-unsigniert.img art=unsigniert version=0.8.0-unsigniert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=f264b9f2952f63a210aa7d4ebe2aef141390b242e9e948c0d657cf81c066b524
+INFO  s-unsigniert: QEMU-PID in WSL 358
+PASS  S unsigniert Kaltstart: Oberfläche bereit  (Gast 5674 ms seit Kernelstart, 13676 ms seit QEMU-Start)
+PASS  S Paket ohne Signatur (altes Format): abgewiesen (update_unsigniert), kein Neustart  (Medium 0.8.0-unsigniert)
+INFO  s-unsigniert: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S unsigniert: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/nachtest-x86/medium-manipuliert.img art=manipuliert version=0.8.0-manipuliert folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=14fd20219178da56b54f8f74c1eea82fcee94b34d3de5910e49235a16dc6bcaf
+INFO  s-manipuliert: QEMU-PID in WSL 482
+PASS  S manipuliert Kaltstart: Oberfläche bereit  (Gast 5694 ms seit Kernelstart, 14938 ms seit QEMU-Start)
+PASS  S Manifest nach dem Signieren verändert: abgewiesen (update_signatur), kein Neustart  (Medium 0.8.0-manipuliert)
+INFO  s-manipuliert: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S manipuliert: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/nachtest-x86/medium-fremd.img art=fremd version=0.8.0-fremd folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=0fe783b6c61e92b79695caaa89830d1f22a1dde29c04881b7c90a7fa6791a371
+INFO  s-fremd: QEMU-PID in WSL 600
+PASS  S fremd Kaltstart: Oberfläche bereit  (Gast 6263 ms seit Kernelstart, 15260 ms seit QEMU-Start)
+PASS  S mit nicht zugelassenem Schlüssel signiert: abgewiesen (update_schluessel), kein Neustart  (Medium 0.8.0-fremd)
+INFO  s-fremd: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S fremd: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/nachtest-x86/medium-fremd-tarnung.img art=fremd-tarnung version=0.8.0-fremd-tarnung folge=801 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=b82de327230ddd4cb1b01377f8562e849e4c87e1b58dc14a2a60b21f392f633f
+INFO  s-fremd-tarnung: QEMU-PID in WSL 717
+PASS  S fremd-tarnung Kaltstart: Oberfläche bereit  (Gast 6042 ms seit Kernelstart, 14220 ms seit QEMU-Start)
+PASS  S fremder Schlüssel unter der Kennung des zugelassenen: abgewiesen (update_signatur), kein Neustart  (Medium 0.8.0-fremd-tarnung)
+INFO  s-fremd-tarnung: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S fremd-tarnung: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/nachtest-x86/medium-rueckschritt.img art=rueckschritt version=0.8.0-rueckschritt folge=700 geraet=tvsmart-qemu-x86_64 bytes=100663296 sha256=2f57ce58921894c9da2ab4f3fa9b04b1af5978f61e8883e247928e9122e0fa1a
+INFO  s-rueckschritt: QEMU-PID in WSL 833
+PASS  S rueckschritt Kaltstart: Oberfläche bereit  (Gast 6090 ms seit Kernelstart, 14858 ms seit QEMU-Start)
+PASS  S gültig signiert, aber ältere Folgenummer: abgewiesen (update_rueckschritt), kein Neustart  (Medium 0.8.0-rueckschritt)
+INFO  s-rueckschritt: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S rueckschritt: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  medium /opt/tvsmart/laeufe/nachtest-x86/medium-anderes-geraet.img art=anderes-geraet version=0.8.0-anderes-geraet folge=801 geraet=tvsmart-anderes-geraet bytes=100663296 sha256=853e775fab4e93d6d030242221bb5241618cdb8588fae647415586cb11e01a83
+INFO  s-anderes-geraet: QEMU-PID in WSL 947
+PASS  S anderes-geraet Kaltstart: Oberfläche bereit  (Gast 6060 ms seit Kernelstart, 15191 ms seit QEMU-Start)
+PASS  S gültig signiert für ein anderes Gerät: abgewiesen (update_geraet), kein Neustart  (Medium 0.8.0-anderes-geraet)
+INFO  s-anderes-geraet: beendet über QMP quit; eigener QEMU übrig keiner
+PASS  S anderes-geraet: Partition B bytegleich zum Abbild (nichts geschrieben)  (gleich 425382d5857f04fc49585cabbdef6fc647472ee26f52c54caaaeaad17320b3f8)
+INFO  Bootsteuerung im Abbild: Hauptkopie bei 1814016, Sicherung bei 1815040
+INFO  t-steuerung-haupt: QEMU-PID in WSL 1051
+PASS  T haupt beschädigt: Oberfläche bereit  (Gast 6687 ms seit Kernelstart, 16170 ms seit QEMU-Start)
+PASS  T Hauptdatei beschädigt: GRUB startet A normal (steuer=sicherung)  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"sicherung"})
+PASS  T haupt: Bootsteuerung repariert (durch das System)  ({"ereignis":"steuerung_repariert","quelle":"sicherung","grub":"sicherung","slot":"A"})
+PASS  T haupt: nächster Start liest wieder die Hauptdatei  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"2","wache":"","steuer":"haupt"})
+INFO  t-steuerung-haupt: beendet über QMP quit; eigener QEMU übrig keiner
+INFO  t-steuerung-beide: QEMU-PID in WSL 1098
+PASS  T beide beschädigt: Oberfläche bereit  (Gast 8319 ms seit Kernelstart, 17220 ms seit QEMU-Start)
+PASS  T Haupt- und Sicherungsdatei beschädigt: GRUB startet A normal (steuer=keine)  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"1","wache":"","steuer":"keine"})
+PASS  T beide: Bootsteuerung repariert (durch das System)  ({"ereignis":"steuerung_repariert","quelle":"keine","grub":"keine","slot":"A"})
+PASS  T beide: nächster Start liest wieder die Hauptdatei  ({"ziel":"A","probe":"","rest":"","modus":"normal","zaehler":"2","wache":"0","steuer":"haupt"})
+INFO  t-steuerung-beide: beendet über QMP quit; eigener QEMU übrig keiner
+
+59 PASS, 0 FAIL, 758 s. F:\Projekte\TV-SMARTTV-nachtest-0.9.0-beta.1\docs\nachweise\0.9.0\os\nachtest-x86\protokoll.json

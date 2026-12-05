@@ -1,0 +1,2 @@
+﻿last-archiv-xz einzeln n=20 fehlschlag_echt=0 erster_aufruf avg=53.5 max=233.1 ms; import max=146.5; eventloop max=138.7; fehler: 
+last-archiv-xz parallel n=48 fehlschlag_echt=0 erster_aufruf avg=59.2 max=68.9 ms; import max=12.4; eventloop max=33.7; fehler: 
